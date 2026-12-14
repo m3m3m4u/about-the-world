@@ -21,6 +21,8 @@ type DragPayload =
   | { type: 'exercise'; exerciseId: string; fromSecIdx: number; fromItemIdx: number }
   | { type: 'section'; fromSecIdx: number };
 
+const CATALOG_PAGE_SIZE = 100;
+
 function UebungenPageInner() {
   const router = useRouter();
   const searchParams = useSearchParams();
@@ -39,6 +41,7 @@ function UebungenPageInner() {
 
   const [search, setSearch] = useState('');
   const [subjectFilter, setSubjectFilter] = useState('all');
+  const [catalogPage, setCatalogPage] = useState(0);
 
   const [dragPayload, setDragPayload] = useState<DragPayload | null>(null);
   const [dropTargetSecIdx, setDropTargetSecIdx] = useState<number | null>(null);
@@ -74,6 +77,7 @@ function UebungenPageInner() {
           fetch('/api/h5p/catalog'),
           fetch(assignUrl),
         ]);
+        if (!catRes.ok) throw new Error('Übungskatalog nicht erreichbar');
         const catData = await catRes.json();
         const assignData = await assignRes.json();
 
@@ -116,6 +120,9 @@ function UebungenPageInner() {
       }),
     [catalog, search, subjectFilter]
   );
+  const catalogPageCount = Math.ceil(filteredCatalog.length / CATALOG_PAGE_SIZE);
+  const pageIndex = Math.min(catalogPage, Math.max(0, catalogPageCount - 1));
+  const firstCatalogItem = pageIndex * CATALOG_PAGE_SIZE;
 
   const toggleExercise = (id: string) => {
     setSections((prev) => {
@@ -378,13 +385,19 @@ function UebungenPageInner() {
                   className="login-input"
                   placeholder="Übung oder Thema suchen..."
                   value={search}
-                  onChange={(e) => setSearch(e.target.value)}
+                  onChange={(e) => {
+                    setSearch(e.target.value);
+                    setCatalogPage(0);
+                  }}
                   style={{ flex: 1, minWidth: 160 }}
                 />
                 <select
                   className="login-input"
                   value={subjectFilter}
-                  onChange={(e) => setSubjectFilter(e.target.value)}
+                  onChange={(e) => {
+                    setSubjectFilter(e.target.value);
+                    setCatalogPage(0);
+                  }}
                   style={{ width: 'auto', minWidth: 140 }}
                 >
                   <option value="all">Alle Fächer</option>
@@ -407,7 +420,7 @@ function UebungenPageInner() {
                   background: 'var(--bg-white)',
                 }}
               >
-                {filteredCatalog.map((ex) => {
+                {filteredCatalog.slice(firstCatalogItem, firstCatalogItem + CATALOG_PAGE_SIZE).map((ex) => {
                   const isChecked = selectedIds.has(ex.id);
                   return (
                     <div
@@ -469,6 +482,17 @@ function UebungenPageInner() {
                   );
                 })}
               </div>
+              {catalogPageCount > 1 && (
+                <nav aria-label="Seiten im Übungskatalog" style={{ display: 'flex', alignItems: 'center', gap: 8, marginTop: 10 }}>
+                  <button type="button" className="nav-btn" disabled={pageIndex === 0} onClick={() => setCatalogPage(pageIndex - 1)}>
+                    Zurück
+                  </button>
+                  <span aria-live="polite">Seite {pageIndex + 1} von {catalogPageCount}</span>
+                  <button type="button" className="nav-btn" disabled={pageIndex + 1 >= catalogPageCount} onClick={() => setCatalogPage(pageIndex + 1)}>
+                    Weiter
+                  </button>
+                </nav>
+              )}
             </section>
 
             {/* RECHTE SPALTE: Bereiche & Reihenfolge (Drag & Drop) */}

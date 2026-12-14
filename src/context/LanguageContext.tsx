@@ -47,6 +47,7 @@ export interface Translations {
   footerCookieSettings: string;
   pdfHandbookBadge: string;
   loading: string;
+  h5pLoadError: string;
   noResults: string;
   subChaptersTitle: string;
   relatedExercises: string;
@@ -287,6 +288,7 @@ export const translations: Record<Language, Translations> = {
     footerCookieSettings: 'Cookie-Einstellungen',
     pdfHandbookBadge: 'PDF-Handbuch integriert',
     loading: 'Wird geladen...',
+    h5pLoadError: 'Diese Übung konnte nicht geladen werden.',
     noResults: 'Keine Inhalte gefunden.',
     subChaptersTitle: 'Unterthemen & Kapitel',
     relatedExercises: 'Interaktive Übungen zum Thema',
@@ -516,6 +518,7 @@ navBiology: 'Tiere- und Pflanzenquiz',
     footerCookieSettings: 'Cookie Settings',
     pdfHandbookBadge: 'PDF Guide Integrated',
     loading: 'Loading...',
+    h5pLoadError: 'This exercise could not be loaded.',
     noResults: 'No content found.',
     subChaptersTitle: 'Sub-topics & Chapters',
     relatedExercises: 'Interactive Exercises on this Topic',
@@ -745,6 +748,7 @@ navBiology: 'Tiere- und Pflanzenquiz',
     footerCookieSettings: 'Paramètres des Cookies',
     pdfHandbookBadge: 'Guide PDF Intégré',
     loading: 'Chargement...',
+    h5pLoadError: 'Impossible de charger cet exercice.',
     noResults: 'Aucun contenu trouvé.',
     subChaptersTitle: 'Sous-thèmes & Chapitres',
     relatedExercises: 'Exercices Interactifs Associés',
@@ -974,6 +978,7 @@ navBiology: 'Tiere- und Pflanzenquiz',
     footerCookieSettings: 'Configuración de Cookies',
     pdfHandbookBadge: 'Guía PDF Integrada',
     loading: 'Cargando...',
+    h5pLoadError: 'No se pudo cargar este ejercicio.',
     noResults: 'No se encontraron contenidos.',
     subChaptersTitle: 'Subtemas y Capítulos',
     relatedExercises: 'Ejercicios Interactivos Asociados',
@@ -1203,6 +1208,7 @@ navBiology: 'Tiere- und Pflanzenquiz',
     footerCookieSettings: 'Impostazioni dei Cookie',
     pdfHandbookBadge: 'Guida PDF Integrata',
     loading: 'Caricamento...',
+    h5pLoadError: 'Impossibile caricare questo esercizio.',
     noResults: 'Nessun contenuto trovato.',
     subChaptersTitle: 'Sotto-temi & Capitoli',
     relatedExercises: 'Esercizi Interattivi Correlati',

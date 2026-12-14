@@ -1,4 +1,6 @@
-import { getDatabase } from './mongodb';
+import { readFile } from 'node:fs/promises';
+import { join } from 'node:path';
+import mappingData from '@/data/slug_and_id_map.json';
 
 export interface CatalogExercise {
   id: string;
@@ -10,90 +12,82 @@ export interface CatalogExercise {
   url: string;
 }
 
-let cachedExercises: CatalogExercise[] | null = null;
-let cacheTime = 0;
-const CACHE_TTL = 1000 * 60 * 5; // 5 minutes
+function getSubject(slug: string): [name: string, slug: string] {
+  if (/geographie|erde|kontinent/.test(slug)) return ['Geographie', 'geographie'];
+  if (/nahost|israel|palaestina/.test(slug)) return ['Der Nahostkonflikt', 'der-nahostkonflikt'];
+  if (/praesident/.test(slug)) return ['US-Präsidenten', 'praesidenten-der-usa'];
+  if (/bundesstaat|usa/.test(slug)) return ['US-Bundesstaaten', 'us-bundesstaaten'];
+  if (/laender|land/.test(slug)) return ['Länder der Erde', 'laender-der-erde'];
+  if (/bio|tier|pflanze/.test(slug)) return ['Biologie', 'biologie'];
+  return ['Allgemein', 'allgemein'];
+}
 
-export async function getAllExercises(): Promise<CatalogExercise[]> {
-  const now = Date.now();
-  if (cachedExercises && now - cacheTime < CACHE_TTL) {
-    return cachedExercises;
-  }
-
+async function loadPackage(slug: string): Promise<CatalogExercise | null> {
   try {
-    const db = await getDatabase();
-    const contents = await db.collection('h5p_contents').find({}).toArray();
-
-    const list: CatalogExercise[] = contents.map((doc: any) => {
-      const slug = doc.slug || `h5p-${doc.h5p_id}`;
-      const title = doc.title || slug;
-      let subject = 'Allgemein';
-      let subjectSlug = 'allgemein';
-
-      if (slug.includes('geographie') || slug.includes('erde') || slug.includes('kontinent')) {
-        subject = 'Geographie';
-        subjectSlug = 'geographie';
-      } else if (slug.includes('nahost') || slug.includes('israel') || slug.includes('palaestina')) {
-        subject = 'Der Nahostkonflikt';
-        subjectSlug = 'der-nahostkonflikt';
-      } else if (slug.includes('bundesstaat') || slug.includes('usa')) {
-        subject = 'US-Bundesstaaten';
-        subjectSlug = 'us-bundesstaaten';
-      } else if (slug.includes('praesident')) {
-        subject = 'US-Präsidenten';
-        subjectSlug = 'praesidenten-der-usa';
-      } else if (slug.includes('laender') || slug.includes('land')) {
-        subject = 'Länder der Erde';
-        subjectSlug = 'laender-der-erde';
-      } else if (slug.includes('bio') || slug.includes('tier') || slug.includes('pflanze')) {
-        subject = 'Biologie';
-        subjectSlug = 'biologie';
-      }
-
-      return {
-        id: slug,
-        title,
-        subject,
-        subjectSlug,
-        topicTitle: subject,
-        topicSlug: subjectSlug,
-        url: `/${slug}`,
-      };
-    });
-
-    // Add standalone Tiere- und Pflanzenquiz
-    list.push(
-      {
-        id: 'biologie-quiz',
-        title: 'Tiere- und Pflanzenquiz (Artenbestimmung)',
-        subject: 'Tiere- und Pflanzenquiz',
-        subjectSlug: 'biologie',
-        topicTitle: 'Tiere- und Pflanzenquiz',
-        topicSlug: 'biologie',
-        url: '/biologie/quiz',
-      },
-      {
-        id: 'biologie-tierart-quiz',
-        title: 'Tierart-Klassifikation (Säugetier, Vogel, Fisch, Reptil, Amphibie, Wirbellose)',
-        subject: 'Tiere- und Pflanzenquiz',
-        subjectSlug: 'biologie',
-        topicTitle: 'Tiere- und Pflanzenquiz',
-        topicSlug: 'biologie',
-        url: '/biologie/tierart-quiz',
-      }
-    );
-
-    list.sort((a, b) => a.subject.localeCompare(b.subject, 'de') || a.title.localeCompare(b.title, 'de'));
-    cachedExercises = list;
-    cacheTime = now;
-    return list;
-  } catch (err) {
-    console.error('Failed to get exercises from DB:', err);
-    return cachedExercises || [];
+    const manifestPath = join(process.cwd(), 'public', 'h5p-content', slug, 'h5p.json');
+    const manifest = JSON.parse(await readFile(manifestPath, 'utf8')) as { title?: string };
+    const [subject, subjectSlug] = getSubject(slug);
+    return {
+      id: slug,
+      title: manifest.title?.trim() || slug,
+      subject,
+      subjectSlug,
+      topicTitle: subject,
+      topicSlug: subjectSlug,
+      url: `/${slug}`,
+    };
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code === 'ENOENT') return null;
+    throw error;
   }
+}
+
+async function loadExercises(): Promise<CatalogExercise[]> {
+  // Use the same package IDs as the public exercise routes, independent of the legacy import.
+  const slugs = [...new Set(Object.values(mappingData.id_to_package))];
+  const list: CatalogExercise[] = [];
+  for (let offset = 0; offset < slugs.length; offset += 64) {
+    const packages = await Promise.all(slugs.slice(offset, offset + 64).map(loadPackage));
+    for (const exercise of packages) {
+      if (exercise) list.push(exercise);
+    }
+  }
+
+  list.push(
+    {
+      id: 'biologie-quiz',
+      title: 'Tiere- und Pflanzenquiz (Artenbestimmung)',
+      subject: 'Tiere- und Pflanzenquiz',
+      subjectSlug: 'biologie',
+      topicTitle: 'Tiere- und Pflanzenquiz',
+      topicSlug: 'biologie',
+      url: '/biologie/quiz',
+    },
+    {
+      id: 'biologie-tierart-quiz',
+      title: 'Tierart-Klassifikation (Säugetier, Vogel, Fisch, Reptil, Amphibie, Wirbellose)',
+      subject: 'Tiere- und Pflanzenquiz',
+      subjectSlug: 'biologie',
+      topicTitle: 'Tiere- und Pflanzenquiz',
+      topicSlug: 'biologie',
+      url: '/biologie/tierart-quiz',
+    },
+  );
+
+  const collator = new Intl.Collator('de');
+  return list.sort((a, b) => collator.compare(a.subject, b.subject) || collator.compare(a.title, b.title));
+}
+
+let catalog: Promise<CatalogExercise[]> | undefined;
+
+export function getAllExercises(): Promise<CatalogExercise[]> {
+  return catalog ??= loadExercises().catch((error) => {
+    catalog = undefined;
+    throw error;
+  });
 }
 
 export async function getExerciseById(id: string): Promise<CatalogExercise | null> {
   const all = await getAllExercises();
-  return all.find((e) => e.id === id || e.id.endsWith(`-${id}`)) || null;
+  return all.find((exercise) => exercise.id === id || exercise.id.endsWith(`-${id}`)) || null;
 }

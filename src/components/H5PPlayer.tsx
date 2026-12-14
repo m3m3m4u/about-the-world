@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useEffectEvent, useRef, useState } from 'react';
 import { ModuleItem } from '@/types';
 import { useLanguage } from '@/context/LanguageContext';
 import TeacherExerciseAssigner from './TeacherExerciseAssigner';
@@ -26,6 +26,26 @@ interface SavedResult {
   timestamp: string;
 }
 
+interface XapiEvent {
+  getVerb?: () => string;
+  data?: {
+    statement?: {
+      verb?: { id?: string };
+      result?: { score?: Partial<Pick<SavedResult, 'raw' | 'max' | 'scaled'>>; completion?: boolean; success?: boolean };
+    };
+  };
+}
+
+interface H5PFrameWindow extends Window {
+  H5P?: {
+    instances?: { getCurrentState?: () => unknown }[];
+    externalDispatcher?: {
+      on(type: 'xAPI', listener: (event: XapiEvent) => void): void;
+      off(type: 'xAPI', listener: (event: XapiEvent) => void): void;
+    };
+  };
+}
+
 export function H5PPlayer({ module, showTitle = false, onComplete }: H5PPlayerProps) {
   const { t, language } = useLanguage();
   const containerRef = useRef<HTMLDivElement>(null);
@@ -35,83 +55,93 @@ export function H5PPlayer({ module, showTitle = false, onComplete }: H5PPlayerPr
   const [hasRestoredNotice, setHasRestoredNotice] = useState(false);
   const [savedResult, setSavedResult] = useState<SavedResult | null>(null);
 
-  const storageKey = `atw_h5p_state_${module.slug || module.id}`;
-  const resultStorageKey = `atw_h5p_result_${module.slug || module.id}`;
+  const packageId = module.slug || module.id;
+  const courseTitle = module.title.de || module.title.en || packageId;
+  const storageKey = `atw_h5p_state_${packageId}`;
+  const resultStorageKey = `atw_h5p_result_${packageId}`;
+  const notifyComplete = useEffectEvent(() => onComplete?.());
 
   // Load any previously saved result on mount (localStorage + server)
   useEffect(() => {
-    try {
-      const storedRes = localStorage.getItem(resultStorageKey);
-      if (storedRes) {
-        setSavedResult(JSON.parse(storedRes));
-      }
-    } catch (e) {}
-
-    // Check server progress for student
-    fetch(`/api/student/progress?h5pId=${encodeURIComponent(module.slug || module.id)}`)
+    const controller = new AbortController();
+    fetch(`/api/student/progress?h5pId=${encodeURIComponent(packageId)}`, { signal: controller.signal })
       .then((r) => r.json())
+      .catch(() => null)
       .then((data) => {
-        if (data.entry?.score !== undefined) {
-          setSavedResult((prev) => ({
-            raw: data.entry.score,
-            max: 100,
-            completed: true,
-            timestamp: data.entry.updatedAt || new Date().toISOString(),
-            ...prev,
-          }));
+        if (controller.signal.aborted) return;
+        try {
+          const storedRes = localStorage.getItem(resultStorageKey);
+          if (storedRes) {
+            setSavedResult(JSON.parse(storedRes));
+            return;
+          }
+        } catch {
+          // A missing or unreadable local result can still be available on the server.
         }
-      })
-      .catch(() => {});
-  }, [module.slug, module.id, resultStorageKey]);
+        const entry = data?.entry;
+        setSavedResult(typeof entry?.score === 'number' ? {
+          raw: entry.score,
+          max: 100,
+          completed: true,
+          timestamp: entry.updatedAt || new Date().toISOString(),
+        } : null);
+      });
+    return () => controller.abort();
+  }, [packageId, resultStorageKey]);
 
   // Initialize H5P Standalone Player with PDF manual specifications
   useEffect(() => {
+    const container = containerRef.current;
+    if (!container) return;
     let isMounted = true;
     let saveInterval: NodeJS.Timeout | null = null;
+    let attachRetry: NodeJS.Timeout | undefined;
+    let stopAttaching: NodeJS.Timeout | undefined;
+    let noticeTimeout: NodeJS.Timeout | undefined;
+    let detachListener: (() => void) | undefined;
+    const controller = new AbortController();
 
     async function initH5P() {
-      if (!containerRef.current) return;
-      setH5pStatus('loading');
-      
       try {
         const { H5P } = await import('h5p-standalone');
-        const h5pPath = `/h5p-content/${module.slug}`;
+        if (!isMounted) return;
+        setH5pStatus('loading');
+        setHasRestoredNotice(false);
+        const h5pPath = `/h5p-content/${encodeURIComponent(packageId)}`;
         
         // Verify that h5p.json exists
-        const checkRes = await fetch(`${h5pPath}/h5p.json`);
-        if (checkRes.ok && isMounted && containerRef.current) {
-          containerRef.current.innerHTML = '';
+        const checkRes = await fetch(`${h5pPath}/h5p.json`, { signal: controller.signal });
+        if (checkRes.ok && isMounted && container) {
           
-          let savedProgress: any = null;
+          let savedProgress: unknown = null;
           try {
             const stored = localStorage.getItem(storageKey);
             if (stored) {
               savedProgress = JSON.parse(stored);
             }
-          } catch (e) {}
+          } catch {
+            // Continue without a local attempt if storage is unavailable or invalid.
+          }
 
           // Fallback to server-saved state for logged-in students if no local storage
           if (!savedProgress) {
             try {
-              const apiRes = await fetch(`/api/student/progress?h5pId=${encodeURIComponent(module.slug || module.id)}`);
+              const apiRes = await fetch(`/api/student/progress?h5pId=${encodeURIComponent(packageId)}`, { signal: controller.signal });
               if (apiRes.ok) {
                 const apiData = await apiRes.json();
-                if (apiData.entry?.state) {
+                if (isMounted && apiData.entry?.state) {
                   savedProgress = typeof apiData.entry.state === 'string'
                     ? JSON.parse(apiData.entry.state)
                     : apiData.entry.state;
                   localStorage.setItem(storageKey, JSON.stringify(savedProgress));
                 }
               }
-            } catch (e) {}
+            } catch {
+              // The exercise also works without server-saved progress.
+            }
           }
 
-          if (savedProgress && isMounted) {
-            setHasRestoredNotice(true);
-            setTimeout(() => {
-              if (isMounted) setHasRestoredNotice(false);
-            }, 3500);
-          }
+          if (!isMounted) return;
 
           // Options according to PDF Entwickler-Handbuch (Kapitel 5 & 7)
           const options = {
@@ -123,116 +153,98 @@ export function H5PPlayer({ module, showTitle = false, onComplete }: H5PPlayerPr
             contentUserData: savedProgress ? [{ state: JSON.stringify(savedProgress) }] : undefined,
           };
           
-          await new H5P(containerRef.current, options);
+          const mount = document.createElement('div');
+          container.replaceChildren(mount);
+          await new H5P(mount, options);
           
           if (!isMounted) return;
           setH5pStatus('ready');
 
-          // PDF Handbuch Schritt 3: Nach Laden von altem Zustand automatisch 'Überprüfen' klicken
           if (savedProgress) {
-            setTimeout(() => {
-              try {
-                const iframe = containerRef.current?.querySelector('iframe');
-                const doc = iframe?.contentDocument || (iframe?.contentWindow as any)?.document;
-                doc?.querySelectorAll('.h5p-question-check-answer, button').forEach((b: any) => {
-                  if (
-                    b.textContent?.toLowerCase().includes('überprüfen') || 
-                    b.textContent?.toLowerCase().includes('check') ||
-                    b.classList?.contains('h5p-question-check-answer')
-                  ) {
-                    b.click();
-                  }
-                });
-              } catch (e) {}
-            }, 400);
+            setHasRestoredNotice(true);
+            noticeTimeout = setTimeout(() => setHasRestoredNotice(false), 3500);
           }
 
-          // Attach xAPI and state tracking listeners
-          const attachListeners = () => {
+          const getH5P = () => (mount.querySelector('iframe')?.contentWindow as H5PFrameWindow | null)?.H5P;
+          const saveState = () => {
+            let serialized: string | undefined;
             try {
-              const iframe = containerRef.current?.querySelector('iframe');
-              const iframeWin = iframe?.contentWindow as any;
-
-              if (iframeWin && iframeWin.H5P && iframeWin.H5P.externalDispatcher) {
-                iframeWin.H5P.externalDispatcher.on('xAPI', (event: any) => {
-                  // 1. Save state to localStorage & API
-                  let stateToSave: any = null;
-                  if (iframeWin.H5P.instances && iframeWin.H5P.instances[0]) {
-                    try {
-                      const state = iframeWin.H5P.instances[0].getCurrentState();
-                      if (state !== undefined && state !== null) {
-                        stateToSave = state;
-                        localStorage.setItem(storageKey, JSON.stringify(state));
-                      }
-                    } catch (err) {}
-                  }
-
-                  // 2. Track score & completion results (Ergebnisverfolgung)
-                  const verb = event.getVerb ? event.getVerb() : event.data?.statement?.verb?.id;
-                  const result = event.data?.statement?.result;
-
-                  if (result && result.score) {
-                    const resultData: SavedResult = {
-                      raw: result.score.raw ?? 0,
-                      max: result.score.max ?? 0,
-                      scaled: result.score.scaled,
-                      completed: verb === 'completed' || verb?.includes('completed') || result.completion === true,
-                      success: result.success,
-                      timestamp: new Date().toISOString()
-                    };
-                    try {
-                      localStorage.setItem(resultStorageKey, JSON.stringify(resultData));
-                      if (isMounted) setSavedResult(resultData);
-                    } catch (e) {}
-
-                    // Post to student progress API
-                    fetch('/api/student/progress', {
-                      method: 'POST',
-                      headers: { 'Content-Type': 'application/json' },
-                      body: JSON.stringify({
-                        courseId: module.slug || module.id,
-                        courseTitle: module.title?.de || module.title?.en || module.slug,
-                        totalExercises: 1,
-                        exerciseId: module.slug || module.id,
-                        h5pId: module.slug || module.id,
-                        h5pTitle: module.title?.de || module.title?.en || module.slug,
-                        score: typeof result.score.scaled === 'number' ? result.score.scaled : (result.score.max ? result.score.raw / result.score.max : undefined),
-                        state: stateToSave ? JSON.stringify(stateToSave) : undefined,
-                      }),
-                    }).catch(() => {});
-
-                    if (onComplete && (resultData.completed || resultData.success)) {
-                      onComplete();
-                    }
-                  }
-                });
-              }
-            } catch (e) {}
+              const state = getH5P()?.instances?.[0]?.getCurrentState?.();
+              if (state === undefined || state === null) return;
+              serialized = JSON.stringify(state);
+              if (serialized !== undefined) localStorage.setItem(storageKey, serialized);
+            } catch {
+              // Save to the server if the state was readable but browser storage failed.
+            }
+            return serialized;
           };
 
-          setTimeout(attachListeners, 500);
-          setTimeout(attachListeners, 1500);
+          const handleXapi = (event: XapiEvent) => {
+            if (!isMounted) return;
+            const state = saveState();
+            const statement = event.data?.statement;
+            const result = statement?.result;
+            if (!result?.score) return;
 
-          // Periodic state-saver to ensure progress is never lost during interaction
-          saveInterval = setInterval(() => {
+            const { raw = 0, max = 0, scaled } = result.score;
+            const verb = event.getVerb?.() || statement?.verb?.id;
+            const resultData: SavedResult = {
+              raw,
+              max,
+              scaled,
+              completed: !!verb?.includes('completed') || result.completion === true,
+              success: result.success,
+              timestamp: new Date().toISOString(),
+            };
             try {
-              const iframe = containerRef.current?.querySelector('iframe');
-              const iframeWin = iframe?.contentWindow as any;
-              if (iframeWin?.H5P?.instances?.[0]) {
-                const state = iframeWin.H5P.instances[0].getCurrentState();
-                if (state !== undefined && state !== null) {
-                  localStorage.setItem(storageKey, JSON.stringify(state));
-                }
-              }
-            } catch (e) {}
-          }, 2000);
+              localStorage.setItem(resultStorageKey, JSON.stringify(resultData));
+            } catch {
+              // Results remain visible and can still be sent to the server.
+            }
+            setSavedResult(resultData);
+
+            fetch('/api/student/progress', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                courseId: packageId,
+                courseTitle,
+                totalExercises: 1,
+                exerciseId: packageId,
+                h5pId: packageId,
+                h5pTitle: courseTitle,
+                score: scaled ?? (max ? raw / max : undefined),
+                state,
+              }),
+            }).catch(() => {});
+
+            if (resultData.completed || resultData.success) notifyComplete();
+          };
+
+          const attachListeners = () => {
+            const dispatcher = getH5P()?.externalDispatcher;
+            if (!dispatcher) return;
+            clearInterval(attachRetry);
+            clearTimeout(stopAttaching);
+            dispatcher.on('xAPI', handleXapi);
+            detachListener = () => dispatcher.off('xAPI', handleXapi);
+          };
+
+          attachRetry = setInterval(attachListeners, 100);
+          stopAttaching = setTimeout(() => clearInterval(attachRetry), 10000);
+          attachListeners();
+
+          // Save interactions that do not emit xAPI events, such as changing slides.
+          saveInterval = setInterval(saveState, 2000);
 
         } else {
           if (isMounted) setH5pStatus('waiting_package');
         }
       } catch (err) {
-        console.error('H5P initialization error:', err);
-        if (isMounted) setH5pStatus('waiting_package');
+        if (isMounted) {
+          console.error('H5P initialization error:', err);
+          setH5pStatus('waiting_package');
+        }
       }
     }
 
@@ -240,16 +252,24 @@ export function H5PPlayer({ module, showTitle = false, onComplete }: H5PPlayerPr
 
     return () => {
       isMounted = false;
+      controller.abort();
+      clearInterval(attachRetry);
+      clearTimeout(stopAttaching);
+      clearTimeout(noticeTimeout);
       if (saveInterval) clearInterval(saveInterval);
+      detachListener?.();
+      container.replaceChildren();
     };
-  }, [module.slug, storageKey, resultStorageKey, onComplete]);
+  }, [packageId, courseTitle, storageKey, resultStorageKey]);
 
   // Reset Progress according to PDF Checklist item 5
   const handleReset = () => {
     try {
       localStorage.removeItem(storageKey);
       localStorage.removeItem(resultStorageKey);
-    } catch (e) {}
+    } catch {
+      // Reload even if browser storage is unavailable.
+    }
     setSavedResult(null);
     setShowResetModal(false);
     
@@ -364,7 +384,7 @@ export function H5PPlayer({ module, showTitle = false, onComplete }: H5PPlayerPr
                 cursor: 'pointer',
                 transition: 'all 0.15s ease'
               }}
-              title="Übungsstand zurücksetzen"
+              title={t.resetModalTitle}
             >
               <RotateCcw style={{ width: 14, height: 14, color: 'var(--green-dark)', flexShrink: 0 }} />
               <span>{t.btnRestart || 'Neu starten'}</span>
@@ -416,7 +436,7 @@ export function H5PPlayer({ module, showTitle = false, onComplete }: H5PPlayerPr
               cursor: 'pointer',
               transition: 'all 0.15s ease'
             }}
-            title="Übungsstand zurücksetzen"
+            title={t.resetModalTitle}
           >
             <RotateCcw style={{ width: 13, height: 13, color: 'var(--green-dark)', flexShrink: 0 }} />
             <span>{t.btnRestart || 'Neu starten'}</span>
@@ -451,7 +471,7 @@ export function H5PPlayer({ module, showTitle = false, onComplete }: H5PPlayerPr
 
       {/* Package Waiting State */}
       {h5pStatus === 'waiting_package' && (
-        <div style={{
+        <div role="status" style={{
           padding: '30px 20px',
           textAlign: 'center',
           background: 'var(--bg-body)',
@@ -461,10 +481,10 @@ export function H5PPlayer({ module, showTitle = false, onComplete }: H5PPlayerPr
         }}>
           <AlertCircle style={{ width: 32, height: 32, margin: '0 auto 10px auto', color: 'var(--green-dark)' }} />
           <h4 style={{ fontSize: '15px', color: 'var(--text-color)', margin: '0 0 6px 0', fontWeight: 600 }}>
-            Lernmodul bereit
+            {t.h5pLoadError}
           </h4>
           <p style={{ fontSize: '13px', margin: 0, color: 'var(--text-muted)' }}>
-            Die interaktive H5P-Komponente für „{currentTitle}“ ist verknüpft.
+            {currentTitle}
           </p>
         </div>
       )}
