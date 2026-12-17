@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Renacimiento* - periodo de cambios artísticos y urbanos\n*Revolución Industrial* - era de fábricas y crecimiento rápido\n*Suburbios* - zonas periféricas fuera del centro urbano\n*Megaciudades* - ciudades con millones de habitantes",
+                "textField": "*Renacimiento* - periodo de cambios artísticos y urbanos\n*Revolución Industrial* - era de fábricas y crecimiento rápido\n*Suburbios* - zonas periféricas fuera del centro urbano\n*Megaciudades* - aglomeraciones urbanas de al menos diez millones de habitantes",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Las primeras ciudades ...* - ... surgieron hace miles de años.\n*El centro antiguo ...* - ... tenía templos y palacios grandes.\n*Las murallas ...* - ... protegían y delimitaban las ciudades.",
+                "textField": "En varias regiones del mundo, los primeros centros urbanos se apoyaron en excedentes de *alimentos* que podían sostener a personas dedicadas a otros oficios.\nUn mercado, un templo o un edificio de gobierno podían desempeñar funciones distintas en un *centro* urbano antiguo.\nLas murallas se construían, entre otros motivos, para la *defensa* de la ciudad.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Durante la Edad Media ...* - ... las ciudades aumentaron su tamaño.\n*El Renacimiento ...* - ... introdujo plazas y calles amplias.\n*Las fábricas ...* - ... atrajeron personas en busca de trabajo.",
+                "textField": "Durante la Revolución Industrial, el empleo en fábricas atrajo a muchos trabajadores hacia *ciudades industriales*.\nLa ONU suele definir una megaciudad como un área urbana con al menos *diez millones* habitantes.\nUna ciudad puede aumentar su población registrada al incorporar municipios cercanos y cambiar sus límites *administrativos*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Las primeras ciudades se construyeron cerca de ríos.",
-                      "Las primeras ciudades no tenían murallas defensivas."
+                      "En varias regiones del mundo, los primeros centros urbanos se apoyaron en excedentes de alimentos que podían sostener a personas dedicadas a otros oficios.",
+                      "En varias regiones del mundo, los primeros centros urbanos se apoyaron en excedentes de combustible fósil industrial que podían sostener a personas dedicadas a otros oficios."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los centros urbanos antiguos tenían templos grandes.",
-                      "Las ciudades del Renacimiento no cambiaron su estructura."
+                      "Las murallas se construían, entre otros motivos, para la defensa de la ciudad.",
+                      "Las murallas se construían, entre otros motivos, para la filtración del agua del río de la ciudad."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Las murallas simbolizaban poder y seguridad.",
-                      "Las fábricas no afectaron el crecimiento urbano."
+                      "La ONU suele definir una megaciudad como un área urbana con al menos diez millones habitantes.",
+                      "La ONU suele definir una megaciudad como un área urbana con al menos un millón habitantes."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Dónde surgieron las primeras ciudades?",
+                    "question": "En varias regiones del mundo, los primeros centros urbanos se apoyaron en excedentes de ___ que podían sostener a personas dedicadas a otros oficios.",
                     "answers": [
-                      "Mesopotamia, Egipto e India",
-                      "Europa y América",
-                      "África y Oceanía"
+                      "alimentos",
+                      "combustible fósil industrial",
+                      "automóviles"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué función tenían los templos en la ciudad antigua?",
+                    "question": "Un mercado, un templo o un edificio de gobierno podían desempeñar funciones distintas en un ___ urbano antiguo.",
                     "answers": [
-                      "Ceremonias religiosas",
-                      "Mercados y comercio",
-                      "Viviendas para la población"
+                      "centro",
+                      "barrio industrial ferroviario",
+                      "intercambiador de autopistas"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Por qué se construían murallas en las ciudades antiguas?",
+                    "question": "Las murallas se construían, entre otros motivos, para la ___ de la ciudad.",
                     "answers": [
-                      "Para protección y delimitación",
-                      "Para decorar la ciudad",
-                      "Para agricultura y ganadería"
+                      "defensa",
+                      "filtración del agua del río",
+                      "producción de electricidad"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué causó la expansión urbana en la Edad Media?",
+                    "question": "Durante la Revolución Industrial, el empleo en fábricas atrajo a muchos trabajadores hacia ___.",
                     "answers": [
-                      "Aumento de población y comercio",
-                      "Descubrimiento de América",
-                      "Uso de nuevas tecnologías"
+                      "ciudades industriales",
+                      "puertos sin actividad industrial por definición",
+                      "regiones despobladas sin empleos"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Cómo influyó el Renacimiento en las ciudades?",
+                    "question": "La ONU suele definir una megaciudad como un área urbana con al menos ___ habitantes.",
                     "answers": [
-                      "Nuevos planes urbanos y arquitectura",
-                      "Desaparición de murallas",
-                      "Reducción del comercio"
+                      "diez millones",
+                      "un millón",
+                      "cien mil"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué problemas trajeron las fábricas en la Revolución Industrial?",
+                    "question": "Una ciudad puede aumentar su población registrada al incorporar municipios cercanos y cambiar sus límites ___.",
                     "answers": [
-                      "Sobrepoblación y problemas sociales",
-                      "Mejora en la calidad del aire",
-                      "Disminución de enfermedades"
+                      "administrativos",
+                      "climáticos",
+                      "oceánicos"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*urbano* - relativo a la ciudad\n*sostenibilidad* - uso eficiente de recursos\n*movilidad* - capacidad para moverse fácilmente\n*carsharing* - compartir coche entre usuarios",
+                "textField": "*urbano* - relativo a la ciudad\n*sostenibilidad* - uso eficiente de recursos\n*movilidad* - capacidad para moverse fácilmente\n*carsharing* - servicio que permite a distintas personas reservar un mismo vehículo para usarlo en momentos diferentes",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La ciudad crece rápido ...* - ... con nuevos barrios y viviendas.\n*Los espacios verdes ...* - ... mejoran la calidad del aire.\n*La tecnología ayuda ...* - ... a crear ciudades inteligentes.",
+                "textField": "Además de recibir migrantes, una ciudad puede ganar habitantes si hay más nacimientos que *defunciones*.\nCombinar viviendas, comercios y servicios en un barrio se conoce como uso *mixto* del suelo.\nLos árboles y parques pueden ayudar a bajar las temperaturas locales al proporcionar *sombra*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Los edificios modernos ...* - ... buscan funcionalidad y estética.\n*El carsharing facilita ...* - ... la movilidad urbana eficiente.\n*Los barrios urbanos ...* - ... integran trabajo y ocio.",
+                "textField": "Un sensor que mide el tráfico puede informar a un sistema digital, pero esos datos no sustituyen por sí solos la *planificación urbana*.\nConstruir viviendas y parques en terrenos industriales en desuso es una forma de *reutilización* de suelo urbano.\nPara evaluar si una mejora beneficia a la población, conviene comprobar quién tiene *acceso* a ella.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "El número de habitantes urbanos aumenta globalmente.",
-                      "Las ciudades eliminan totalmente el tráfico automotor."
+                      "Además de recibir migrantes, una ciudad puede ganar habitantes si hay más nacimientos que defunciones.",
+                      "Además de recibir migrantes, una ciudad puede ganar habitantes si hay más nacimientos que escuelas."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Se promueven bicicletas y autobuses eléctricos.",
-                      "Los edificios solo buscan ser estéticos."
+                      "Los árboles y parques pueden ayudar a bajar las temperaturas locales al proporcionar sombra.",
+                      "Los árboles y parques pueden ayudar a bajar las temperaturas locales al proporcionar calor residual."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los barrios combinan viviendas, trabajo y ocio.",
-                      "No hay diversidad en las ciudades."
+                      "Construir viviendas y parques en terrenos industriales en desuso es una forma de reutilización de suelo urbano.",
+                      "Construir viviendas y parques en terrenos industriales en desuso es una forma de abandono definitivo de suelo urbano."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué causa el aumento de habitantes urbanos?",
+                    "question": "Además de recibir migrantes, una ciudad puede ganar habitantes si hay más nacimientos que ___.",
                     "answers": [
-                      "la migración del campo a la ciudad",
-                      "la disminución de nacimientos",
-                      "la mejora del transporte rural"
+                      "defunciones",
+                      "escuelas",
+                      "viviendas"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué busca la sostenibilidad urbana?",
+                    "question": "Combinar viviendas, comercios y servicios en un barrio se conoce como uso ___ del suelo.",
                     "answers": [
-                      "hacer ciudades más ecológicas",
-                      "aumentar el tráfico urbano",
-                      "reducir los espacios verdes"
+                      "mixto",
+                      "exclusivamente residencial",
+                      "agrícola por definición"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué medios de transporte se fomentan?",
+                    "question": "Los árboles y parques pueden ayudar a bajar las temperaturas locales al proporcionar ___.",
                     "answers": [
-                      "bicicletas y autobuses eléctricos",
-                      "autos particulares tradicionales",
-                      "aviones y barcos"
+                      "sombra",
+                      "calor residual",
+                      "más superficies asfaltadas"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué caracteriza a las ciudades inteligentes?",
+                    "question": "Un sensor que mide el tráfico puede informar a un sistema digital, pero esos datos no sustituyen por sí solos la ___.",
                     "answers": [
-                      "uso de soluciones digitales",
-                      "edificios antiguos renovados",
-                      "calles sin ningún tráfico"
+                      "planificación urbana",
+                      "medición automática que acaba de realizar",
+                      "conexión eléctrica del sensor"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué función tienen los espacios verdes?",
+                    "question": "Construir viviendas y parques en terrenos industriales en desuso es una forma de ___ de suelo urbano.",
                     "answers": [
-                      "mejoran el clima urbano",
-                      "reducen el transporte público",
-                      "aumentan la contaminación"
+                      "reutilización",
+                      "abandono definitivo",
+                      "expansión sobre suelo agrícola nuevo"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué desafío enfrentan las ciudades diversas?",
+                    "question": "Para evaluar si una mejora beneficia a la población, conviene comprobar quién tiene ___ a ella.",
                     "answers": [
-                      "crear convivencia social",
-                      "evitar nuevos barrios",
-                      "impedir la digitalización"
+                      "acceso",
+                      "el mismo puesto de trabajo",
+                      "el mismo domicilio"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

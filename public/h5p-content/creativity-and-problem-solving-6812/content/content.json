@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Creativity* - ability to develop new ideas\n*Problem-solving* - process to overcome difficult challenges\n*Patterns of thought* - usual ways of thinking\n*Creative thinking* - thinking in new unusual ways",
+                "textField": "*Creativity* - ability to produce ideas that are original and useful or meaningful in context\n*Problem-solving* - process to overcome difficult challenges\n*Patterns of thought* - usual ways of thinking\n*Creative thinking* - thinking in new unusual ways",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Perspectives* - different ways of looking at something\n*Teamwork* - working together with other people\n*Mistakes* - errors that lead to learning\n*Hobbies* - activities done for pleasure",
+                "textField": "*Perspectives* - different ways of looking at something\n*Teamwork* - working together with other people\n*Mistakes* - errors that can contribute to learning if their causes are examined\n*Hobbies* - activities done for pleasure",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Creativity ...* - ... helps solve problems in many ways.\n*Creative people ...* - ... question usual patterns of thought.\n*You ...* - ... can promote creativity by trying hobbies.",
+                "textField": "Generating many different possible answers before evaluating them is *divergent* thinking.\nChoosing a promising option by applying agreed criteria calls for *convergent* thinking.\nBefore looking for solutions, identifying what exactly needs to change helps *define* the problem.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Mistakes ...* - ... are important parts of creativity.\n*Teamwork ...* - ... allows exchanging ideas for solutions.\n*Creativity  ...* - ...  makes everyday life more interesting.",
+                "textField": "A small trial version of an idea that can be changed after feedback is a *prototype*.\nA novel idea that does not address the problem may still lack *usefulness*.\nWhen a trial fails, examining why it failed can guide the next *iteration*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Creativity helps find new solutions.",
-                      "Creativity only applies to artistic tasks."
+                      "Generating many different possible answers before evaluating them is divergent thinking.",
+                      "Generating many different possible answers before evaluating them is convergent thinking."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Problem-solving requires analyzing the situation.",
-                      "Mistakes are failures to avoid."
+                      "Before looking for solutions, identifying what exactly needs to change helps define the problem.",
+                      "Before looking for solutions, identifying what exactly needs to change helps hide the problem."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Creativity is useful beyond art.",
-                      "Problem-solving never needs creativity."
+                      "A novel idea that does not address the problem may still lack usefulness.",
+                      "A novel idea that does not address the problem may still lack originality by definition."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What is creativity?",
+                    "question": "Generating many different possible answers before evaluating them is ___ thinking.",
                     "answers": [
-                      "Ability to develop new ideas",
-                      "Following usual patterns of thought",
-                      "Repeating mistakes constantly"
+                      "divergent",
+                      "convergent",
+                      "memorising"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "How does problem-solving work?",
+                    "question": "Choosing a promising option by applying agreed criteria calls for ___ thinking.",
                     "answers": [
-                      "Analyzing situation to find solutions",
-                      "Ignoring the problem completely",
-                      "Using only simple answers"
+                      "convergent",
+                      "divergent brainstorming",
+                      "random guessing"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "Why is creativity important in problem-solving?",
+                    "question": "Before looking for solutions, identifying what exactly needs to change helps ___ the problem.",
                     "answers": [
-                      "It finds new and unusual solutions",
-                      "It stops people from thinking",
-                      "It repeats common ideas"
+                      "define",
+                      "hide",
+                      "solve without knowing it"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "How can you promote creativity?",
+                    "question": "A small trial version of an idea that can be changed after feedback is a ___.",
                     "answers": [
-                      "Trying new hobbies and ideas",
-                      "Ignoring other people’s thoughts",
-                      "Doing only familiar tasks"
+                      "prototype",
+                      "final proof",
+                      "certificate"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What role does teamwork play?",
+                    "question": "A novel idea that does not address the problem may still lack ___.",
                     "answers": [
-                      "Exchanging ideas develops new solutions",
-                      "Working alone is always better",
-                      "Ignoring other opinions helps creativity"
+                      "usefulness",
+                      "originality by definition",
+                      "novelty"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "Why are mistakes important?",
+                    "question": "When a trial fails, examining why it failed can guide the next ___.",
                     "answers": [
-                      "They help learn and grow",
-                      "They show failure only",
-                      "They should be hidden"
+                      "iteration",
+                      "permanent conclusion",
+                      "decision to ignore the data"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

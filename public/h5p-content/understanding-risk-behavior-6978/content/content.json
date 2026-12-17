@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Risk behavior* - actions involving potential harm\n*Peer pressure* - influence from friends or group\n*Risk management* - identifying and weighing risks\n*Consequences* - effects resulting from actions",
+                "textField": "*Risk behavior* - actions involving potential harm\n*Peer pressure* - influence from friends or group\n*Risk management* - identifying possible harms, assessing their likelihood and severity, and deciding how to address them\n*Consequences* - effects resulting from actions",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Health damage* - harm to physical well-being\n*Prevention* - actions to stop something from happening\n*Risk-averse* - avoiding risky situations\n*Responsibility* - being accountable for actions",
+                "textField": "*Health damage* - harm to physical well-being\n*Prevention* - actions to stop something from happening\n*Risk-averse* - preferring a less uncertain option when comparing possible outcomes\n*Responsibility* - being accountable for actions",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Risk behavior can affect many areas ...* - ... of life.\n*Youth often seek new experiences ...* - ... and test limits.\n*Peer pressure influences decisions ...* - ... in many cases.",
+                "textField": "Risk concerns both the likelihood and the *severity* of a possible harm.\nPeers can encourage or discourage taking risks, so their influence is not always in the same *direction*.\nIf a harm is unlikely but severe, looking only at likelihood can underestimate the overall *risk*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Media representations can make risky behavior ...* - ... seem exciting.\n*Risk management helps in making careful ...* - ... decisions.\n*Personal experiences can influence how we  ...* - ...  assess risks.",
+                "textField": "A story that shows an exciting outcome but hides adverse outcomes offers an incomplete view of the *consequences*.\nAn incident that could have caused harm but did not is called a *near miss*.\nAn informed decision weighs potential benefits against harms to oneself and to *others*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Risk behavior can affect many areas of life.",
-                      "Risk behavior always leads to accidents."
+                      "Risk concerns both the likelihood and the severity of a possible harm.",
+                      "Risk concerns both the likelihood and the certainty of a possible harm."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Youth often engage in risk behavior.",
-                      "Media has no influence on risk behavior."
+                      "If a harm is unlikely but severe, looking only at likelihood can underestimate the overall risk.",
+                      "If a harm is unlikely but severe, looking only at likelihood can underestimate the overall safety guarantee."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Peer pressure plays a key role in decisions.",
-                      "Peer groups have little impact on decision-making."
+                      "An incident that could have caused harm but did not is called a near miss.",
+                      "An incident that could have caused harm but did not is called a risk assessment."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What is risk behavior?",
+                    "question": "Risk concerns both the likelihood and the ___ of a possible harm.",
                     "answers": [
-                      "actions involving potential harm",
-                      "making careful decisions",
-                      "avoiding risky situations"
+                      "severity",
+                      "certainty",
+                      "wording"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What role do peer groups play in risk behavior?",
+                    "question": "Peers can encourage or discourage taking risks, so their influence is not always in the same ___.",
                     "answers": [
-                      "they influence decisions",
-                      "they discourage risky behavior",
-                      "they have no influence"
+                      "direction",
+                      "social setting",
+                      "friend group"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What does risk management help prevent?",
+                    "question": "If a harm is unlikely but severe, looking only at likelihood can underestimate the overall ___.",
                     "answers": [
-                      "unnecessary dangers",
-                      "peer pressure",
-                      "social media influence"
+                      "risk",
+                      "safety guarantee",
+                      "benefit"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "How can media influence risk behavior?",
+                    "question": "A story that shows an exciting outcome but hides adverse outcomes offers an incomplete view of the ___.",
                     "answers": [
-                      "it portrays risky actions as exciting",
-                      "it teaches young people to avoid risks",
-                      "it has no effect on behavior"
+                      "consequences",
+                      "advertising budget",
+                      "length of the video"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What is a consequence of risk behavior?",
+                    "question": "An incident that could have caused harm but did not is called a ___.",
                     "answers": [
-                      "health damage",
-                      "improved social status",
-                      "financial success"
+                      "near miss",
+                      "risk assessment",
+                      "confirmed injury"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What is the importance of responsibility in dealing with risks?",
+                    "question": "An informed decision weighs potential benefits against harms to oneself and to ___.",
                     "answers": [
-                      "it protects oneself and others",
-                      "it avoids risky experiences",
-                      "it makes risk behavior fun"
+                      "others",
+                      "the plan's name",
+                      "the information available"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

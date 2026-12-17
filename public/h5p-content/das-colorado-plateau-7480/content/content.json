@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Colorado River fließt ...* - ... durch tiefe Canyons im Plateau.\n*Das Plateau hat eine Fläche ...* - ... von etwa 337.000 Quadratkilometern.\n*Hoodoos stehen hoch ...* - ... im Bryce-Canyon der Region.",
+                "textField": "Die Höhe des Colorado-Plateaus ist nicht überall gleich: Hochflächen, Gipfel und *Canyons* unterscheiden sich deutlich.\nHoodoos sind schmale Felsnadeln, die *durch Verwitterung und Erosion geformt werden*.\nEin Nationalpark auf dem Colorado-Plateau ist *Bryce Canyon*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Im Arches-Park findet man ...* - ... natürliche Bögen aus Stein.\n*Die Gesteinsschichten zeigen ...* - ... verschiedene Erdzeitalter im Grand Staircase.\n*Der Sunset Crater entstand ...* - ... durch Vulkanismus in Arizona.",
+                "textField": "Das Colorado-Plateau liegt in Teilen von Utah, Colorado, Arizona und *New Mexico*.\nDer Colorado River hat tiefe Canyons in die *Hochfläche* eingeschnitten.\nDer Barringer-Krater in Arizona entstand durch einen *Meteoriteneinschlag*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Das Plateau liegt westlich der Rocky Mountains.",
-                      "Das Plateau liegt östlich der Rocky Mountains."
+                      "Die Höhe des Colorado-Plateaus ist nicht überall gleich: Hochflächen, Gipfel und Canyons unterscheiden sich deutlich.",
+                      "Die Höhe des Colorado-Plateaus ist nicht überall gleich: Hochflächen, Gipfel und Meeresbuchten unterscheiden sich deutlich."
                     ],
                     "subContentId": "0164f773-1545-4ff2-9180-d9eac63f2fb9",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Bryce-Canyon ist über 3000 Meter hoch.",
-                      "Der Grand Canyon ist ein Vulkan."
+                      "Hoodoos sind schmale Felsnadeln, die durch Verwitterung und Erosion geformt werden.",
+                      "Hoodoos sind Wasserfälle, die durch Gletscher entstanden sind."
                     ],
                     "subContentId": "fdf0a332-5617-4ab2-a014-d6e2380a8827",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Colorado River fließt durch das Plateau.",
-                      "Es gibt nur drei Nationalparks im Plateau."
+                      "Ein Nationalpark auf dem Colorado-Plateau ist Bryce Canyon.",
+                      "Ein Nationalpark auf dem Colorado-Plateau ist Everglades."
                     ],
                     "subContentId": "71c1171c-abc4-4277-93c8-3ffa3ae48677",
                     "tip": ""
@@ -697,20 +697,20 @@
                 },
                 "choices": [
                   {
-                    "question": "Welche Bundesstaaten umfasst das Colorado-Plateau?",
+                    "question": "Das Colorado-Plateau erstreckt sich über Teile von ___.",
                     "answers": [
-                      "Utah, Arizona, New Mexico, Colorado",
-                      "Kalifornien, Nevada, Utah, Colorado",
-                      "Texas, Arizona, Colorado, Nevada"
+                      "Utah, Arizona, New Mexico und Colorado",
+                      "Oregon, Washington, Idaho und Montana",
+                      "Texas, Louisiana, Arkansas und Oklahoma"
                     ],
                     "subContentId": "3cadd401-f585-460e-8d5b-915d8b6561f0"
                   },
                   {
-                    "question": "Wie hoch liegt das Plateau durchschnittlich?",
+                    "question": "Die Höhe des Colorado-Plateaus ist nicht überall gleich: Hochflächen, Gipfel und ___ unterscheiden sich deutlich.",
                     "answers": [
-                      "1500 Meter über dem Meeresspiegel",
-                      "3000 Meter über dem Meeresspiegel",
-                      "500 Meter über dem Meeresspiegel"
+                      "Canyons",
+                      "Meeresbuchten",
+                      "Korallenriffe"
                     ],
                     "subContentId": "515ac26b-c6c2-4d9e-a28b-073d1723db07"
                   },
@@ -724,11 +724,11 @@
                     "subContentId": "a8ec8070-a1ba-4006-bd50-f84ee6330cf6"
                   },
                   {
-                    "question": "Was sind Hoodoos?",
+                    "question": "Hoodoos sind ___.",
                     "answers": [
-                      "Hohe, schmale Fels-Säulen",
-                      "Runde Vulkankrater",
-                      "Tiefe Flussschluchten"
+                      "schmale Felsnadeln, die durch Verwitterung und Erosion geformt werden",
+                      "Wasserfälle, die durch Gletscher entstanden sind",
+                      "überflutete Stranddünen"
                     ],
                     "subContentId": "a2c565a4-f139-4ea1-9a5a-4bd02cf8f275"
                   },
@@ -742,11 +742,11 @@
                     "subContentId": "95d39804-0363-4093-a579-7e2eb1887ea0"
                   },
                   {
-                    "question": "Wie viele Nationalparks gibt es auf dem Plateau?",
+                    "question": "Ein Nationalpark auf dem Colorado-Plateau ist ___.",
                     "answers": [
-                      "Acht",
-                      "Fünf",
-                      "Zehn"
+                      "Bryce Canyon",
+                      "Everglades",
+                      "Acadia"
                     ],
                     "subContentId": "8fe2a19a-5be0-4c9a-b755-017ef927a2c7"
                   }

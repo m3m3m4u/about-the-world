@@ -11,7 +11,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:3em;\"><strong>Mauritius</strong></span></p>\n\n<p><strong><span style=\"font-size:1.5em;\">Informationen und Übungen</span></strong></p>\n"
+                "text": "<p><span style=\"font-size:2em;\"><strong>Mauritius</strong></span></p>\n<p><strong>Quellen:</strong> <a href=\"https://data.un.org/legacy/en/iso/mu.html\" target=\"_blank\" rel=\"noopener noreferrer\">United Nations: Mauritius</a> · <a href=\"https://statsmauritius.govmu.org/Documents/Statistics/ESI/2022/EI1687/2022%20Population%20Census_Main%20Results_18112022.pdf#page=11\" target=\"_blank\" rel=\"noopener noreferrer\">Statistics Mauritius: Languages spoken at home, 2022 census</a> · <a href=\"https://www.nhm.ac.uk/discover/the-dodo-bird-the-real-facts-about-this-icon-of-extinction.html\" target=\"_blank\" rel=\"noopener noreferrer\">Natural History Museum: The dodo</a> · <a href=\"https://whc.unesco.org/en/list/1259/\" target=\"_blank\" rel=\"noopener noreferrer\">UNESCO: Le Morne Cultural Landscape</a></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -136,7 +136,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*tropisch* - warmes Klima, hohe Feuchtigkeit, in Äquatornähe\n*Zyklone* - starke Windstürme, vor allem Januar bis März\n*multiethnisch* - mehrere Ethnien und Kulturen vertreten\n*endemisch* - nur in einem bestimmten Gebiet vorkommend",
+                "textField": "*Port Louis* – Wie heißt die Hauptstadt?\n*im Indischen Ozean* – In welcher Region liegt das Land?\n*Mauritius-Rupie* – Welche Währung wird verwendet?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -228,7 +228,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Amtssprache* - offizielle Sprache für Verwaltung und Politik\n*Einnahmequelle* - Mittel, um Geld für eine Region zu generieren\n*Port Louis* - Hauptstadt von Mauritius, wirtschaftliches Zentrum\n*Korallenriffe* - Kalkstrukturen im Meer, Lebensraum für Tiere",
+                "textField": "*Mauritius-Kreolisch* – Welche Sprache wird in Mauritius laut Volkszählung 2022 am häufigsten zu Hause gesprochen?\n*Dodo* – Welcher ausgestorbene flugunfähige Vogel war auf der Insel Mauritius heimisch?\n*die Kulturlandschaft Le Morne* – Welche UNESCO-Welterbestätte liegt in diesem Land?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -320,7 +320,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Mauritius ist etwa ...* - ... 2.000 Kilometer von Afrika entfernt.\n*Der Dodo ist ein ...* - ... ausgestorbener Vogel von Mauritius.\n*Zyklone können von ...* - ... Januar bis März auftreten.",
+                "textField": "Die Hauptstadt heißt *Port Louis*.\nDas Land liegt *im Indischen Ozean*.\nDie Währung heißt *Mauritius-Rupie*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -412,7 +412,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Amtssprachen sind ...* - ... Englisch und Französisch.\n*Zuckerrohranbau ist für ...* - ... die Wirtschaft relevant.\n*Sega-Tanz ist in ...* - ... der Kultur populär.\n*Fisch und Meeresfrüchte ...* - ... sind in der Küche beliebt.",
+                "textField": "Laut Volkszählung 2022 sprechen die meisten Menschen zu Hause *Mauritius-Kreolisch*.\nDer *Dodo* war ein flugunfähiger Vogel, der auf der Insel Mauritius heimisch war.\nEin Beispiel aus der UNESCO-Welterbeliste: *die Kulturlandschaft Le Morne*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -470,7 +470,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:1.5em;\"><strong>Wahr oder falsch?</strong></span></p>\n"
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Richtig oder falsch?</strong></span></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -515,32 +515,32 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Mauritius wurde im Jahr 1968 unabhängig.",
-                      "Mauritius hat ein Wüstenklima."
+                      "Die Hauptstadt heißt Port Louis.",
+                      "Die Hauptstadt heißt Curepipe."
                     ],
                     "subContentId": "4a2dff0b-687d-436e-9d10-01ffacc33041",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Port Louis ist das wirtschaftliche und politische Zentrum von Mauritius.",
-                      "Die Insel wurde erstmals von den Spaniern kolonisiert."
+                      "Das Land liegt im Indischen Ozean.",
+                      "Das Land liegt im Pazifik."
                     ],
                     "subContentId": "4ce571dd-9ca8-472c-bc28-99be0fcd66a7",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die Durchschnittstemperatur liegt bei etwa 23 Grad Celsius.",
-                      "Die Amtssprache ist nur Französisch."
+                      "Die Währung heißt Mauritius-Rupie.",
+                      "Die Währung heißt Seychellen-Rupie."
                     ],
                     "subContentId": "7b2ef97b-fa3f-4d3c-941b-c0fac2d924d7",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Mauritius ist Teil des afrikanischen Kontinents.",
-                      "Der Tourismus spielt keine Rolle in der Wirtschaft."
+                      "Laut Volkszählung 2022 sprechen die meisten Menschen zu Hause Mauritius-Kreolisch.",
+                      "Laut Volkszählung 2022 sprechen die meisten Menschen zu Hause Französisch."
                     ],
                     "subContentId": "a7ecb1c6-aa7b-4b77-81f3-87ae92ea1831",
                     "tip": ""
@@ -634,62 +634,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Was ist die Hauptstadt von Mauritius?",
+                    "question": "Wie heißt die Hauptstadt?",
                     "answers": [
                       "Port Louis",
-                      "Durban",
-                      "Antananarivo",
-                      "Zanzibar"
+                      "Curepipe",
+                      "Mahébourg"
                     ],
                     "subContentId": "d71c0ede-f06f-4724-a171-f6c52d3c9637"
                   },
                   {
-                    "question": "Welche Jahreszeiten gibt es in Mauritius?",
+                    "question": "In welcher Region liegt das Land?",
                     "answers": [
-                      "Sommer und Winter",
-                      "Frühling und Herbst",
-                      "nur Sommer",
-                      "nur Winter"
+                      "im Indischen Ozean",
+                      "im Pazifik",
+                      "im Atlantik"
                     ],
                     "subContentId": "387ff71f-63a8-4b73-a1cf-135f42d86824"
                   },
                   {
-                    "question": "Welche Sprache wird in Mauritius gesprochen?",
+                    "question": "Welche Währung wird verwendet?",
                     "answers": [
-                      "Kreolisch",
-                      "Spanisch",
-                      "Italienisch",
-                      "Russisch"
+                      "Mauritius-Rupie",
+                      "Seychellen-Rupie",
+                      "Ariary"
                     ],
                     "subContentId": "02fbd717-1e54-4974-b154-4bc80e5939ed"
                   },
                   {
-                    "question": "Was ist ein wichtiger Wirtschaftszweig?",
+                    "question": "Welche Sprache wird in Mauritius laut Volkszählung 2022 am häufigsten zu Hause gesprochen?",
                     "answers": [
-                      "Tourismus",
-                      "Ölproduktion",
-                      "Autoproduktion",
-                      "Landwirtschaft"
+                      "Mauritius-Kreolisch",
+                      "Französisch",
+                      "Englisch"
                     ],
                     "subContentId": "b8f6313c-6f04-4964-9a32-91df3600f849"
                   },
                   {
-                    "question": "Wo liegt Mauritius?",
+                    "question": "Welcher ausgestorbene flugunfähige Vogel war auf der Insel Mauritius heimisch?",
                     "answers": [
-                      "Indischer Ozean",
-                      "Pazifischer Ozean",
-                      "Atlantischer Ozean",
-                      "Mittelmeer"
+                      "Dodo",
+                      "Kiwi",
+                      "Kakapo"
                     ],
                     "subContentId": "bb8a083d-46b8-4e16-abc3-5975bdf97318"
                   },
                   {
-                    "question": "Welches Tier stammte von Mauritius?",
+                    "question": "Welche UNESCO-Welterbestätte liegt in diesem Land?",
                     "answers": [
-                      "Dodo",
-                      "Känguru",
-                      "Panda",
-                      "Tiger"
+                      "die Kulturlandschaft Le Morne",
+                      "der Nationalpark Tikal",
+                      "der Mesa-Verde-Nationalpark"
                     ],
                     "subContentId": "77e1afc4-ec00-4fea-bd69-ef423390084b"
                   }

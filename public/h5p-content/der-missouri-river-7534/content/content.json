@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Mündung* - Ende eines Flusses im anderen Gewässer\n*Stausee* - künstlicher See zur Wasserregulierung\n*National Monument* - geschütztes Naturgebiet\n*Wildlife Refuge* - Schutzgebiet für Tiere",
+                "textField": "*Mündung* - Ende eines Flusses im anderen Gewässer\n*Stausee* - künstlicher See zur Wasserregulierung\n*National Monument* - US-Schutzkategorie für wichtige Natur- oder Kulturstätten\n*Wildlife Refuge* - Schutzgebiet für Tiere",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Missouri River fließt durch Montana ...* - ... und North Dakota.\n*St. Joseph und Kansas City ...* - ... liegen in Missouri.\n*Der Fort Peck Lake dient ...* - ... der Energiegewinnung und Flutkontrolle.",
+                "textField": "Bei Three Forks in Montana bilden Jefferson, Madison und Gallatin den namentlich so bezeichneten *Missouri River*.\nDer Missouri mündet unmittelbar flussaufwärts von St. Louis in den *Mississippi River*.\nDer Name Missouri geht auf die Bezeichnung für *eine indigene Nation der Region* zurück.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Lewis-und-Clark-Expedition nutzte ...* - ... den Missouri zum Pazifik.\n*Viele Nebenflüsse speisen ...* - ... den Missouri River von Westen.\n*Das Charles M. Russell Refuge schützt ...* - ... Tiere und Pflanzen.",
+                "textField": "Der *Yellowstone River* mündet in den Missouri.\n*Stauseen* am Missouri dienen unter anderem Hochwasserschutz und Stromerzeugung.\nDie Lewis-und-Clark-*Expedition* folgte dem Missouri über eine lange Strecke.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Der Missouri River ist länger als der Mississippi.",
-                      "Der Missouri River fließt nach Kanada."
+                      "Bei Three Forks in Montana bilden Jefferson, Madison und Gallatin den namentlich so bezeichneten Missouri River.",
+                      "Bei Three Forks in Montana bilden Jefferson, Madison und Gallatin den namentlich so bezeichneten Yellowstone River."
                     ],
                     "subContentId": "db454b1f-dc55-4d22-a429-6ddfa6c93ef9",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Er startet in Montana, USA.",
-                      "Er beginnt im Mississippi River."
+                      "Der Missouri mündet unmittelbar flussaufwärts von St. Louis in den Mississippi River.",
+                      "Der Missouri mündet unmittelbar flussaufwärts von St. Louis in den Ohio River."
                     ],
                     "subContentId": "68fc699c-5963-4db8-93d2-bfc397a73f65",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Yellowstone River mündet in den Missouri.",
-                      "Omaha liegt in Missouri."
+                      "Der Name Missouri geht auf die Bezeichnung für eine indigene Nation der Region zurück.",
+                      "Der Name Missouri geht auf die Bezeichnung für einen Gouverneur von Montana zurück."
                     ],
                     "subContentId": "1a86f83e-3256-4ac1-81ed-173ec3a7733b",
                     "tip": ""
@@ -697,29 +697,29 @@
                 },
                 "choices": [
                   {
-                    "question": "Wo beginnt der Missouri River?",
+                    "question": "Bei Three Forks in Montana bilden Jefferson, Madison und Gallatin den namentlich so bezeichneten ___.",
                     "answers": [
-                      "in Montana",
-                      "in Iowa",
-                      "in Nebraska"
+                      "Missouri River",
+                      "Yellowstone River",
+                      "Colorado River"
                     ],
                     "subContentId": "7e41b04e-3690-4af0-81f9-0a6a50e1dc90"
                   },
                   {
-                    "question": "Welcher Fluss mündet in den Missouri?",
+                    "question": "Der Yellowstone River tritt an der Grenze zwischen Montana und North Dakota in ___ ein.",
                     "answers": [
-                      "Yellowstone River",
-                      "Mississippi River",
-                      "Red Rock River"
+                      "den Missouri River",
+                      "den Mississippi River",
+                      "den Platte River"
                     ],
                     "subContentId": "9b180960-a2a1-4f14-93d1-9fb8031ac1df"
                   },
                   {
-                    "question": "Welche Stadt liegt am Missouri River?",
+                    "question": "Der Missouri mündet unmittelbar flussaufwärts von St. Louis in den ___.",
                     "answers": [
-                      "St. Louis",
-                      "Chicago",
-                      "Denver"
+                      "Mississippi River",
+                      "Ohio River",
+                      "Arkansas River"
                     ],
                     "subContentId": "b2736e4b-c51e-4bc0-8713-41cfa664e329"
                   },
@@ -742,11 +742,11 @@
                     "subContentId": "34bd0ac5-27ef-4d5b-8139-fe296dfc7ab1"
                   },
                   {
-                    "question": "Was bedeutet Missouri?",
+                    "question": "Der Name Missouri geht auf die Bezeichnung für ___ zurück.",
                     "answers": [
-                      "Indianervolk an der Flussmündung",
-                      "Großer Fluss in Kanada",
-                      "Kanuhersteller"
+                      "eine indigene Nation der Region",
+                      "einen Gouverneur von Montana",
+                      "den ersten Kapitän eines Mississippi-Dampfschiffs"
                     ],
                     "subContentId": "9d96c5c6-b8f6-4ced-aa4e-12ca23fa38f0"
                   }

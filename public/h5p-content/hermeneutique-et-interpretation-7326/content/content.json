@@ -399,7 +399,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*L’herméneutique analyse le sens caché ...* - ... d’un texte littéraire.\n*L’intention de l’auteur est essentielle ...* - ... pour une bonne interprétation.\n*Le contexte historique aide à comprendre ...* - ... la signification d’un texte ancien.",
+                "textField": "L’herméneutique est une réflexion sur *la compréhension et l’interprétation*.\nPour interpréter un symbole, on examine sa fonction *dans le texte et son contexte*.\nDans le cercle herméneutique, comprendre une partie conduit à revoir *notre compréhension de l’ensemble*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*Chaque lecteur a une perspective différente ...* - ... lors de l’interprétation d’un texte.\n*Les symboles peuvent exprimer des idées profondes ...* - ... dans les œuvres littéraires.\n*L’interprétation nécessite des connaissances et de l’empathie ...* - ... pour saisir le sens du texte.",
+                "textField": "Le contexte *historique* aide à reconnaître des allusions qui ne sont plus familières.\nUne interprétation se défend par des *indices* tirés du texte.\n*Relire* un passage peut modifier le sens que nous lui donnions d’abord.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "L’herméneutique s’intéresse à l’interprétation des textes.",
-                      "L’interprétation d’un texte n’a pas besoin de contexte."
+                      "L’herméneutique est une réflexion sur la compréhension et l’interprétation.",
+                      "L’herméneutique est une réflexion sur le nombre de mots d’un texte."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "L’intention de l’auteur influence la compréhension d’un texte.",
-                      "L’herméneutique ignore la perspective du lecteur."
+                      "Pour interpréter un symbole, on examine sa fonction dans le texte et son contexte.",
+                      "Pour interpréter un symbole, on examine sa fonction dans un dictionnaire sans lire le passage."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Le contexte historique aide à interpréter un texte correctement.",
-                      "Le langage n’a pas d’importance en herméneutique."
+                      "Dans le cercle herméneutique, comprendre une partie conduit à revoir notre compréhension de l’ensemble.",
+                      "Dans le cercle herméneutique, comprendre une partie conduit à revoir le nombre de pages du texte."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Que signifie l’herméneutique ?",
+                    "question": "L’herméneutique est une réflexion sur ___.",
                     "answers": [
-                      "science de la compréhension des textes",
-                      "étude des symboles dans un texte",
-                      "interprétation des émotions humaines"
+                      "la compréhension et l’interprétation",
+                      "le nombre de mots d’un texte",
+                      "la seule correction orthographique"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Pourquoi est-il important d’interpréter un texte ?",
+                    "question": "Relire un texte en tenant compte de son contexte aide à ___.",
                     "answers": [
-                      "Pour comprendre son sens profond",
-                      "Pour connaître l’histoire de l’auteur",
-                      "Pour traduire le texte dans d’autres langues"
+                      "repérer un sens qui ne se voyait pas à la première lecture",
+                      "démontrer que le premier sens est toujours faux",
+                      "écarter les mots qui résistent à une interprétation"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Qu’est-ce que le contexte historique aide à faire ?",
+                    "question": "Situer un texte dans son époque peut aider à ___.",
                     "answers": [
-                      "Comprendre l’époque du texte",
-                      "Expliquer la vie de l’auteur",
-                      "Interpréter les symboles d’un texte"
+                      "comprendre des références qui ne sont plus familières",
+                      "remplacer la lecture du texte par une date",
+                      "imposer une réponse unique à toute question"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Que représente un symbole dans un texte ?",
+                    "question": "Pour interpréter un symbole, on examine sa fonction ___.",
                     "answers": [
-                      "Une idée ou un sentiment caché",
-                      "Une image réelle de l’histoire",
-                      "Une opinion directe de l’auteur"
+                      "dans le texte et son contexte",
+                      "dans un dictionnaire sans lire le passage",
+                      "dans la seule intention qu’on prête au lecteur"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Que permet l’interprétation dans les études littéraires ?",
+                    "question": "Pour défendre une interprétation d’un texte, on peut ___.",
                     "answers": [
-                      "Découvrir des significations plus profondes",
-                      "Obtenir une version simplifiée du texte",
-                      "Comprendre uniquement le récit de l’histoire"
+                      "citer des passages et montrer comment ils se répondent",
+                      "s’appuyer uniquement sur son premier sentiment",
+                      "rejeter tout passage qui pose une difficulté"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Comment les symboles influencent-ils l’interprétation ?",
+                    "question": "Dans le cercle herméneutique, comprendre une partie conduit à revoir ___.",
                     "answers": [
-                      "Ils expriment des idées cachées",
-                      "Ils rendent le texte plus long",
-                      "Ils expliquent l’histoire principale du texte"
+                      "notre compréhension de l’ensemble",
+                      "le nombre de pages du texte",
+                      "l’identité certaine de l’auteur"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

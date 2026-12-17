@@ -11,7 +11,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:3em;\"><strong>Magnetic Data Storage</strong></span></p>\n\n<p><strong><span style=\"font-size:1.5em;\">Information and exercises</span></strong></p>\n"
+                "text": "<p><span style=\"font-size:2em;\"><strong>Magnetic Data Storage</strong></span></p>\n<p><strong>Sources:</strong> <a href=\"https://www.ibm.com/history/ramac\" target=\"_blank\" rel=\"noopener noreferrer\">IBM: history of disk storage</a> · <a href=\"https://www.ibm.com/think/topics/hard-disk-drive-vs-solid-state-drive\" target=\"_blank\" rel=\"noopener noreferrer\">IBM: hard disks and solid-state drives</a></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Magnetic data storage* - storing data using magnetic fields\n*Magnetizable layer* - surface that can be magnetized\n*Read-write head* - device that reads or changes magnetization\n*Magnetization* - alignment of magnetic poles in material",
+                "textField": "*platters* – A hard disk drive stores information on rotating ___ with a magnetic coating.\n*magnetization* – A write head changes the local ___ on the disk surface.\n*patterns* – A read head detects signals associated with the recorded magnetic ___.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -240,7 +240,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:1.5em;\"><strong>Important Terms (1)</strong></span></p>\n"
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Key terms (1)</strong></span></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Bits* - smallest data units with two states\n*Magnetic heads* - components that detect magnetic fields\n*Storage media* - physical material that holds data\n*Digital information* - data represented by 0s and 1s",
+                "textField": "*bits* – The drive electronics decode the recorded information as ___.\n*nonvolatile* – Magnetic data on a hard disk remains stored when the power is off, so this is ___ storage.\n*flash memory* – An ordinary solid-state drive instead stores data in ___ and has no spinning platters.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -334,7 +334,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:1.5em;\"><strong>Important Terms (2)</strong></span></p>\n"
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Key terms (2)</strong></span></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Magnetic data storage ...* - ... uses magnetizable layers to save data.\n*The read-write head ...* - ... moves quickly over the disk surface.\n*Data is stored ...* - ... in tiny areas on disks precisely.",
+                "textField": "A hard disk drive stores information on rotating *platters* with a magnetic coating.\nA write head changes the local *magnetization* on the disk surface.\nA read head detects signals associated with the recorded magnetic *patterns*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -428,7 +428,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:1.5em;\"><strong>Complete Sentences (1)</strong></span></p>\n"
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Fill in the blanks (1)</strong></span></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Magnetization changes ...* - ... represent bits of digital information.\n*Hard drives can ...* - ... delete data by reversing magnetization bits.\n*Mechanical wear ...* - ... can cause data loss over long time.",
+                "textField": "The drive electronics decode the recorded information as *bits*.\nMagnetic data on a hard disk remains stored when the power is off, so this is *nonvolatile* storage.\nAn ordinary solid-state drive instead stores data in *flash memory* and has no spinning platters.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -522,7 +522,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:1.5em;\"><strong>Complete Sentences (2)</strong></span></p>\n"
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Fill in the blanks (2)</strong></span></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -553,7 +553,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:1.5em;\"><strong>True or false?</strong></span></p>\n"
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Choose the true statements</strong></span></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Magnetic data storage keeps data when power is off.",
-                      "Magnetic data storage deletes data by erasing disks."
+                      "A hard disk drive stores information on rotating platters with a magnetic coating.",
+                      "A hard disk drive stores information on rotating optical lenses with a magnetic coating."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "A hard drive uses disks with magnetizable layers.",
-                      "Bits are large physical units on the hard drive."
+                      "A write head changes the local magnetization on the disk surface.",
+                      "A write head changes the local temperature of the whole computer on the disk surface."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Bits represent data as north or south poles.",
-                      "Data is stored without any magnetic changes."
+                      "A read head detects signals associated with the recorded magnetic patterns.",
+                      "A read head detects signals associated with the recorded magnetic labels printed on the casing."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -652,7 +652,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:1.5em;\"><strong>Questions</strong></span></p>\n"
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Complete the statements</strong></span></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What is magnetic data storage?",
+                    "question": "A hard disk drive stores information on rotating ___ with a magnetic coating.",
                     "answers": [
-                      "A method of storing information magnetically",
-                      "A way to store data optically",
-                      "A form of wireless data transfer"
+                      "platters",
+                      "optical lenses",
+                      "rolls of paper"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "How does a read-write head work?",
+                    "question": "A write head changes the local ___ on the disk surface.",
                     "answers": [
-                      "It changes or reads the magnetization",
-                      "It only reads optical signals",
-                      "It stores power in batteries"
+                      "magnetization",
+                      "temperature of the whole computer",
+                      "color of the casing"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What do magnetic bits represent?",
+                    "question": "A read head detects signals associated with the recorded magnetic ___.",
                     "answers": [
-                      "Data as 0 or 1 poles",
-                      "Only zeros on the disk",
-                      "Colors on the storage surface"
+                      "patterns",
+                      "labels printed on the casing",
+                      "decoration on the surface"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "How is data deleted on a hard drive?",
+                    "question": "The drive electronics decode the recorded information as ___.",
                     "answers": [
-                      "By reversing magnetization of bits",
-                      "By wiping the disk physically",
-                      "By erasing with a laser"
+                      "bits",
+                      "sound waves",
+                      "lines of printed text"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What is one disadvantage of magnetic storage?",
+                    "question": "Magnetic data on a hard disk remains stored when the power is off, so this is ___ storage.",
                     "answers": [
-                      "Susceptible to shocks and wear",
-                      "Unlimited lifespan without damage",
-                      "Never affected by temperature"
+                      "nonvolatile",
+                      "volatile",
+                      "optical"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What is one advantage of magnetic storage?",
+                    "question": "An ordinary solid-state drive instead stores data in ___ and has no spinning platters.",
                     "answers": [
-                      "High capacity and low cost",
-                      "Very slow data transfer",
-                      "Expensive to manufacture"
+                      "flash memory",
+                      "magnetic tape",
+                      "a compact disc"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

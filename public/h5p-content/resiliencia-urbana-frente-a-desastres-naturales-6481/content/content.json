@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Resiliencia urbana* - capacidad de recuperación de una ciudad\n*Infraestructura* - estructuras físicas básicas de una ciudad\n*Prevención* - medidas para evitar daños\n*Simulacros* - ejercicios prácticos de emergencia",
+                "textField": "*Resiliencia urbana* - capacidad de una ciudad para resistir, adaptarse y recuperarse de una perturbación\n*Infraestructura* - estructuras físicas básicas de una ciudad\n*Prevención* - medidas para evitar daños\n*Simulacros* - ejercicios prácticos de emergencia",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Alerta temprana* - aviso anticipado de un peligro\n*Densidad de población* - cantidad de personas por área\n*Infraestructura verde* - naturaleza integrada en la ciudad\n*Normas antisísmicas* - reglas para resistir terremotos",
+                "textField": "*Alerta temprana* - aviso anticipado de un peligro\n*Densidad de población* - cantidad de personas por área\n*Infraestructura verde* - naturaleza integrada en la ciudad\n*Normas sismorresistentes* - requisitos de diseño y construcción para reducir el daño por sacudidas sísmicas",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La ciudad resistente se adapta rápidamente ...* - ... ante cualquier desastre natural\n*Los parques ayudan a absorber el agua ...* - ... durante fuertes lluvias intensas\n*Las redes vecinales ofrecen apoyo directo ...* - ... en momentos de emergencia",
+                "textField": "Prepararse para un terremoto no evita el movimiento de las placas, pero puede reducir sus *consecuencias*.\nUn mapa de zonas inundables puede ayudar a decidir por dónde trazar una ruta de *evacuación*.\nUn parque diseñado para inundarse de forma controlada puede almacenar parte del agua de una *crecida*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Las simulaciones entrenan a las personas ...* - ... para actuar sin demora\n*Una buena planificación anticipa daños ...* - ... y reduce el impacto urbano\n*Los refugios temporales protegen a muchos ...* - ... cuando hay evacuación urgente",
+                "textField": "Identificar un local alternativo para atender a pacientes ayuda a mantener la *continuidad* del servicio si cierra el centro habitual.\nInvitar a grupos con distintas necesidades a probar un plan permite detectar barreras de *accesibilidad*.\nRestablecer el suministro de agua tras un desastre forma parte de la *recuperación* de la comunidad.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La resiliencia protege a los habitantes de la ciudad.",
-                      "Las tormentas fortalecen la infraestructura urbana."
+                      "Prepararse para un terremoto no evita el movimiento de las placas, pero puede reducir sus consecuencias.",
+                      "Prepararse para un terremoto no evita el movimiento de las placas, pero puede reducir sus magnitudes antes de la ruptura."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los parques urbanos reducen el riesgo de inundaciones.",
-                      "Las ciudades no necesitan gestión de emergencias."
+                      "Un parque diseñado para inundarse de forma controlada puede almacenar parte del agua de una crecida.",
+                      "Un parque diseñado para inundarse de forma controlada puede almacenar parte del agua de una sequía."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los sistemas de alerta salvan vidas en emergencias.",
-                      "La naturaleza urbana no mejora la resiliencia."
+                      "Invitar a grupos con distintas necesidades a probar un plan permite detectar barreras de accesibilidad.",
+                      "Invitar a grupos con distintas necesidades a probar un plan permite detectar barreras de subducción."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué es la resiliencia urbana?",
+                    "question": "Prepararse para un terremoto no evita el movimiento de las placas, pero puede reducir sus ___.",
                     "answers": [
-                      "capacidad de recuperación tras desastres",
-                      "plan de crecimiento urbano",
-                      "diseño arquitectónico innovador"
+                      "consecuencias",
+                      "magnitudes antes de la ruptura",
+                      "desplazamientos tectónicos"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué importancia tiene la infraestructura?",
+                    "question": "Un mapa de zonas inundables puede ayudar a decidir por dónde trazar una ruta de ___.",
                     "answers": [
-                      "refuerza la ciudad frente a desastres",
-                      "mejora la estética del paisaje",
-                      "disminuye la movilidad ciudadana"
+                      "evacuación",
+                      "sedimentación",
+                      "lluvia"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Cómo se previenen los desastres naturales?",
+                    "question": "Un parque diseñado para inundarse de forma controlada puede almacenar parte del agua de una ___.",
                     "answers": [
-                      "con planificación y medidas preventivas",
-                      "a través de aumento poblacional",
-                      "reduciendo los simulacros"
+                      "crecida",
+                      "sequía",
+                      "helada"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué hacen los sistemas de alerta temprana?",
+                    "question": "Identificar un local alternativo para atender a pacientes ayuda a mantener la ___ del servicio si cierra el centro habitual.",
                     "answers": [
-                      "avisan a tiempo sobre peligros naturales",
-                      "eliminan desastres automáticamente",
-                      "crean desastres controlados"
+                      "continuidad",
+                      "predicción",
+                      "suspensión"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué papel tienen las estructuras sociales?",
+                    "question": "Invitar a grupos con distintas necesidades a probar un plan permite detectar barreras de ___.",
                     "answers": [
-                      "favorecen ayuda mutua en emergencias",
-                      "reducen espacios verdes",
-                      "sustituyen a la infraestructura física"
+                      "accesibilidad",
+                      "subducción",
+                      "evaporación"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Por qué son importantes los edificios seguros?",
+                    "question": "Restablecer el suministro de agua tras un desastre forma parte de la ___ de la comunidad.",
                     "answers": [
-                      "resisten desastres naturales",
-                      "cuestan menos en zonas sísmicas",
-                      "evitan el uso de refugios"
+                      "recuperación",
+                      "medición del peligro previo",
+                      "formación del fenómeno natural"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

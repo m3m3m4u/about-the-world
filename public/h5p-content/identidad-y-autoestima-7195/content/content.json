@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Identidad* - conjunto de valores, creencias y experiencias\n*Autoestima* - aceptación de fortalezas y debilidades\n*Familia* - grupo que influye en la identidad\n*Amigos* - personas que afectan tu identidad",
+                "textField": "*Identidad* - forma en que una persona o un grupo se entiende y se reconoce, en parte a través de sus relaciones y pertenencias\n*Autoestima* - valoración que una persona hace de sí misma\n*Familia* - grupo que influye en la identidad\n*Amigos* - personas que afectan tu identidad",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Sociedad* - entorno que moldea la identidad\n*Autorreflexión* - reflexión sobre tus sentimientos y comportamientos\n*Experiencias* - eventos que forman tu identidad\n*Normas* - reglas que guían el comportamiento social",
+                "textField": "*Sociedad* - entorno que moldea la identidad\n*Autorreflexión* - examen deliberado de las propias experiencias, emociones o elecciones\n*Experiencias* - eventos que forman tu identidad\n*Normas* - reglas que guían el comportamiento social",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Tu familia te transmite valores|que aplicas en tu vida. ...* - ... 0\n*La sociedad forma tu identidad|a través de los medios y la escuela. ...* - ... 0\n*La autorreflexión te ayuda|a comprender lo que es importante para ti. ...* - ... 0",
+                "textField": "La autoestima es la *valoración* que una persona hace de sí misma.\nLas ideas que una persona tiene sobre sus capacidades y rasgos forman su *autoconcepto*.\nDescribirse como parte de una familia y de una comunidad muestra que la identidad puede integrar varias *pertenencias*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La autoestima fuerte te hace|comportarte con más seguridad. ...* - ... 0\n*Los amigos te ayudan|a descubrir tu verdadera personalidad. ...* - ... 0\n*Las experiencias positivas y negativas|te permiten crecer y evolucionar. ...* - ... 0",
+                "textField": "Los comentarios de otras personas pueden modificar la manera en que alguien se describe: influyen en su *autoimagen*.\nComparar la vida cotidiana con publicaciones cuidadosamente seleccionadas puede dar una impresión *parcial* de la vida ajena.\nPreguntarse qué cambió en uno mismo tras una experiencia es un ejercicio de *autorreflexión*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La autoestima te ayuda a comportarte con seguridad.",
-                      "La sociedad no tiene influencia sobre la identidad."
+                      "La autoestima es la valoración que una persona hace de sí misma.",
+                      "La autoestima es la estatura que una persona hace de sí misma."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Tu familia te apoya para que te descubras.",
-                      "Los amigos no afectan la autoestima de una persona."
+                      "Describirse como parte de una familia y de una comunidad muestra que la identidad puede integrar varias pertenencias.",
+                      "Describirse como parte de una familia y de una comunidad muestra que la identidad puede integrar varias fechas de nacimiento."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los amigos influyen en cómo te ves a ti mismo.",
-                      "La autoestima se desarrolla comparándote con otros."
+                      "Comparar la vida cotidiana con publicaciones cuidadosamente seleccionadas puede dar una impresión parcial de la vida ajena.",
+                      "Comparar la vida cotidiana con publicaciones cuidadosamente seleccionadas puede dar una impresión exhaustiva de la vida ajena."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué es la autoestima?",
+                    "question": "La autoestima es la ___ que una persona hace de sí misma.",
                     "answers": [
-                      "Aceptar fortalezas y debilidades propias (r)",
-                      "Ser siempre perfecto",
-                      "No compararse con los demás"
+                      "valoración",
+                      "estatura",
+                      "ocupación"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Cuál es el papel de la familia en la identidad?",
+                    "question": "Las ideas que una persona tiene sobre sus capacidades y rasgos forman su ___.",
                     "answers": [
-                      "Transmitir valores y normas (r)",
-                      "Ignorar las creencias del individuo",
-                      "Formar parte del círculo de amigos"
+                      "autoconcepto",
+                      "grupo de pares",
+                      "estado de ánimo del día"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué influencia tienen los amigos sobre la identidad?",
+                    "question": "Describirse como parte de una familia y de una comunidad muestra que la identidad puede integrar varias ___.",
                     "answers": [
-                      "Ayudan a comprenderte mejor (r)",
-                      "No afectan en absoluto",
-                      "Forman las normas sociales"
+                      "pertenencias",
+                      "fechas de nacimiento",
+                      "estaturas"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué refuerza tu autoestima?",
+                    "question": "Los comentarios de otras personas pueden modificar la manera en que alguien se describe: influyen en su ___.",
                     "answers": [
-                      "Superar miedos o situaciones difíciles (r)",
-                      "Compararte con los demás",
-                      "Ignorar tus debilidades"
+                      "autoimagen",
+                      "fecha de nacimiento",
+                      "lugar de origen"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué rol tiene la sociedad en la identidad?",
+                    "question": "Comparar la vida cotidiana con publicaciones cuidadosamente seleccionadas puede dar una impresión ___ de la vida ajena.",
                     "answers": [
-                      "Enseñar qué es aceptable o normal (r)",
-                      "No influir en tu forma de pensar",
-                      "Ignorar tus valores personales"
+                      "parcial",
+                      "exhaustiva",
+                      "independiente de toda elección"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué es la autorreflexión?",
+                    "question": "Preguntarse qué cambió en uno mismo tras una experiencia es un ejercicio de ___.",
                     "answers": [
-                      "Pensar sobre tu comportamiento y sentimientos (r)",
-                      "Imitar el comportamiento de otros",
-                      "Aceptar sin cuestionar las normas sociales"
+                      "autorreflexión",
+                      "imitación pasiva",
+                      "clasificación estadística"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

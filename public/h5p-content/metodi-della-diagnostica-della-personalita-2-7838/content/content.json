@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Personality* - insieme di caratteristiche individuali\n*Questionnaire* - raccolta di domande su atteggiamenti\n*Interview* - colloquio per conoscere una persona\n*Behavior observation* - osservazione del comportamento in situazioni",
+                "textField": "*Personalità* - insieme di tendenze relativamente stabili nel modo di pensare, sentire e agire\n*Questionario* - strumento con domande standardizzate su esperienze, atteggiamenti o comportamenti\n*Colloquio* - colloquio che raccoglie informazioni pertinenti agli obiettivi della valutazione\n*Osservazione del comportamento* - registrazione di comportamenti in contesti o compiti definiti",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Projective methods* - compiti per scoprire conflitti interiori\n*Psychophysiological measurements* - misurazioni di reazioni corporee\n*Introspection* - riflessione sui propri pensieri e sentimenti\n*Longitudinal studies* - studi sulla personalità nel tempo",
+                "textField": "*Metodi proiettivi* - compiti con stimoli ambigui le cui risposte vengono interpretate con criteri da valutare criticamente\n*Misure psicofisiologiche* - registrazioni di segnali corporei associati a processi psicologici\n*Introspezione* - osservazione e descrizione della propria esperienza interiore\n*Studi longitudinali* - studi che seguono gli stessi partecipanti in più momenti",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*I test di intelligenza misurano ...* - ... le capacità cognitive di una persona.\n*Le procedure proiettive scoprano conflitti interiori ...* - ... attraverso compiti ambigui.\n*L&#039;introspezione stimola una riflessione ...* - ... sui propri sentimenti e pensieri.",
+                "textField": "Interpretare una risposta a un compito proiettivo richiede cautela e non consente da sola di *dimostrare un conflitto interiore*.\nUno studio longitudinale raccoglie dati sugli stessi partecipanti in *momenti diversi*.\nPer interpretare un questionario di personalità si considerano le prove di validità e *il contesto della valutazione*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Gli studi longitudinali mostrano il cambiamento ...* - ... della personalità nel tempo.\n*Le osservazioni comportamentali analizzano ...* - ... i modi di comportarsi in vari contesti.\n*I questionari sono utilizzati per ...* - ... raccogliere informazioni sui comportamenti.",
+                "textField": "Un *colloquio* è una possibile fonte di informazioni in una valutazione.\nL’osservazione registra un comportamento senza consentire da sola di conoscere *direttamente* i pensieri.\nUn indice fisiologico, come la *frequenza cardiaca*, non identifica da solo un tratto di personalità.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "L'introspezione è utile per lo sviluppo personale.",
-                      "Le interviste strutturate non contengono domande libere."
+                      "Interpretare una risposta a un compito proiettivo richiede cautela e non consente da sola di dimostrare un conflitto interiore.",
+                      "Interpretare una risposta a un compito proiettivo richiede cautela e non consente da sola di registrare la risposta data."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Le misurazioni psicofisiologiche analizzano il comportamento.",
-                      "Le procedure biografiche si basano su test psicologici."
+                      "Uno studio longitudinale raccoglie dati sugli stessi partecipanti in momenti diversi.",
+                      "Uno studio longitudinale raccoglie dati sugli stessi partecipanti in un unico momento."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Gli studi longitudinali seguono la personalità nel tempo.",
-                      "L'osservazione del comportamento riguarda solo le emozioni."
+                      "Per interpretare un questionario di personalità si considerano le prove di validità e il contesto della valutazione.",
+                      "Per interpretare un questionario di personalità si considerano le prove di validità e soltanto la lunghezza delle risposte."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Cosa misura un test di intelligenza?",
+                    "question": "Un test cognitivo non coincide con un test di personalità perché i due strumenti sono costruiti per valutare ___.",
                     "answers": [
-                      "le capacità cognitive di una persona (r)",
-                      "i conflitti interiori",
-                      "i cambiamenti nel comportamento"
+                      "costrutti differenti",
+                      "sempre lo stesso tratto",
+                      "solo il livello di sincerità"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Qual è lo scopo delle procedure proiettive?",
+                    "question": "Interpretare una risposta a un compito proiettivo richiede cautela e non consente da sola di ___.",
                     "answers": [
-                      "scoprire i conflitti interiori (r)",
-                      "misurare il battito cardiaco",
-                      "valutare l'intelligenza di una persona"
+                      "dimostrare un conflitto interiore",
+                      "registrare la risposta data",
+                      "descrivere lo stimolo presentato"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Che cosa osservano gli studi longitudinali?",
+                    "question": "Uno studio longitudinale raccoglie dati sugli stessi partecipanti in ___.",
                     "answers": [
-                      "il cambiamento della personalità nel tempo (r)",
-                      "la stabilità fisica nel tempo",
-                      "i cambiamenti nei sentimenti"
+                      "momenti diversi",
+                      "un unico momento",
+                      "un unico compito non ripetuto"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Cosa si misura nelle misurazioni psicofisiologiche?",
+                    "question": "Le misure psicofisiologiche registrano reazioni come la frequenza cardiaca, la cui interpretazione dipende anche dal ___.",
                     "answers": [
-                      "le reazioni corporee a stimoli (r)",
-                      "la qualità del pensiero critico",
-                      "i comportamenti in ambienti di test"
+                      "contesto",
+                      "solo nome del partecipante",
+                      "numero di lettere del test"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Qual è la funzione dei questionari?",
+                    "question": "Per interpretare un questionario di personalità si considerano le prove di validità e ___.",
                     "answers": [
-                      "raccogliere informazioni sui comportamenti (r)",
-                      "analizzare i sentimenti inconscienti",
-                      "misurare la reazione fisica"
+                      "il contesto della valutazione",
+                      "soltanto la lunghezza delle risposte",
+                      "soltanto il punteggio più alto"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Cosa fa l'introspezione?",
+                    "question": "L’introspezione fornisce informazioni sul vissuto riferito dalla persona, non un accesso infallibile a ___.",
                     "answers": [
-                      "stimola la riflessione sui pensieri (r)",
-                      "misura la capacità cognitiva",
-                      "osserva i comportamenti in pubblico"
+                      "tutti i processi mentali",
+                      "ciò che la persona dice di sentire",
+                      "ciò che è stato riferito"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Zonas climáticas* - áreas con condiciones climáticas específicas\n*Radiación solar* - energía del sol que recibe la Tierra\n*Gases de efecto invernadero* - gases que calientan la atmósfera\n*Calentamiento global* - aumento de la temperatura terrestre",
+                "textField": "*Zonas climáticas* - áreas con condiciones climáticas específicas\n*Radiación solar* - energía del sol que recibe la Tierra\n*Gases de efecto invernadero* - gases atmosféricos que absorben y emiten radiación infrarroja\n*Calentamiento global* - aumento de la temperatura terrestre",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Precipitaciones* - lluvia, nieve u otra agua que cae del cielo\n*Equilibrio ecológico* - balance natural entre seres vivos y ambiente\n*Biodiversidad* - variedad de especies en un ecosistema\n*Fuentes de energía renovables* - energía que no se agota",
+                "textField": "*Precipitaciones* - lluvia, nieve u otra agua que cae del cielo\n*Equilibrio ecológico* - balance natural entre seres vivos y ambiente\n*Biodiversidad* - variedad de especies en un ecosistema\n*Fuentes de energía renovables* - fuentes que se reponen mediante procesos naturales, como el sol y el viento",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El cambio climático altera ...* - ... las zonas tropicales rápidamente.\n*Las tormentas aumentan ...* - ... en las zonas templadas hoy.\n*El derretimiento del hielo ...* - ... eleva el nivel del mar.",
+                "textField": "El aumento de gases de efecto invernadero dificulta la pérdida de calor al espacio y eleva la temperatura *media* del planeta.\nUn día frío no contradice una tendencia de calentamiento que se comprueba con registros de varias *décadas*.\nAlgunas zonas pueden tener más lluvia intensa y otras sufrir sequías más graves: los cambios no son iguales en todas las *regiones*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Los gases invernadero causan ...* - ... el calentamiento global ahora.\n*Las sequías prolongadas ...* - ... afectan la agricultura localmente.\n*La biodiversidad sufre ...* - ... por la pérdida de hábitats.",
+                "textField": "El derretimiento de glaciares terrestres añade agua al océano y contribuye al aumento del nivel del *mar*.\nCambiar a fuentes de energía con menos emisiones es un ejemplo de *mitigación* del cambio climático.\nAjustar edificios y espacios públicos a olas de calor más frecuentes es un ejemplo de *adaptación* a sus efectos.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Las zonas climáticas dependen de la radiación solar.",
-                      "Las zonas frías aumentan su cantidad de hielo."
+                      "El aumento de gases de efecto invernadero dificulta la pérdida de calor al espacio y eleva la temperatura media del planeta.",
+                      "El aumento de gases de efecto invernadero dificulta la pérdida de calor al espacio y eleva la temperatura mínima de cada día sin excepción del planeta."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El calentamiento global desplaza las zonas climáticas.",
-                      "Las precipitaciones no cambian con el clima."
+                      "Algunas zonas pueden tener más lluvia intensa y otras sufrir sequías más graves: los cambios no son iguales en todas las regiones.",
+                      "Algunas zonas pueden tener más lluvia intensa y otras sufrir sequías más graves: los cambios no son iguales en todas las escalas de temperatura."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Las zonas tropicales tienen altas temperaturas.",
-                      "El cambio climático no afecta a la fauna."
+                      "Cambiar a fuentes de energía con menos emisiones es un ejemplo de mitigación del cambio climático.",
+                      "Cambiar a fuentes de energía con menos emisiones es un ejemplo de adaptación únicamente del cambio climático."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué causan los gases de efecto invernadero?",
+                    "question": "El aumento de gases de efecto invernadero dificulta la pérdida de calor al espacio y eleva la temperatura ___ del planeta.",
                     "answers": [
-                      "Calentamiento global",
-                      "Disminución de lluvia",
-                      "Enfriamiento global"
+                      "media",
+                      "mínima de cada día sin excepción",
+                      "local de todas las ciudades por igual"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Cómo cambian las zonas tropicales?",
+                    "question": "Un día frío no contradice una tendencia de calentamiento que se comprueba con registros de varias ___.",
                     "answers": [
-                      "Se vuelven más calurosas",
-                      "Se vuelven más frías",
-                      "No cambian"
+                      "décadas",
+                      "horas",
+                      "noches seguidas"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué pasa con los inviernos en zonas templadas?",
+                    "question": "Algunas zonas pueden tener más lluvia intensa y otras sufrir sequías más graves: los cambios no son iguales en todas las ___.",
                     "answers": [
-                      "Se vuelven más suaves",
-                      "Se vuelven más fríos",
-                      "No cambian"
+                      "regiones",
+                      "escalas de temperatura",
+                      "unidades de medida"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué sucede con las masas de hielo en zonas frías?",
+                    "question": "El derretimiento de glaciares terrestres añade agua al océano y contribuye al aumento del nivel del ___.",
                     "answers": [
-                      "Se derriten",
-                      "Aumentan",
-                      "No cambian"
+                      "mar",
+                      "suelo agrícola",
+                      "hielo continental"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Cómo afectan las precipitaciones el cambio climático?",
+                    "question": "Cambiar a fuentes de energía con menos emisiones es un ejemplo de ___ del cambio climático.",
                     "answers": [
-                      "Provocan sequías e inundaciones",
-                      "No cambian",
-                      "Solo aumentan"
+                      "mitigación",
+                      "adaptación únicamente",
+                      "variabilidad meteorológica"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué medidas ayudan a frenar el cambio climático?",
+                    "question": "Ajustar edificios y espacios públicos a olas de calor más frecuentes es un ejemplo de ___ a sus efectos.",
                     "answers": [
-                      "Reducir gases de efecto invernadero",
-                      "Quemar más combustibles fósiles",
-                      "Ignorar el problema"
+                      "adaptación",
+                      "medición de emisiones",
+                      "compensación contable de emisiones"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

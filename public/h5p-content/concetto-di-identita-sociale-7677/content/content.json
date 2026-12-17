@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Identità sociale* - percezione di sé attraverso i gruppi\n*Appartenenza* - essere parte di un gruppo specifico\n*Orientamento* - indicazione su come comportarsi\n*Autostima* - valutazione di sé stesso",
+                "textField": "*Identità sociale* - parte dell’immagine di sé legata all’appartenenza a gruppi sociali\n*Appartenenza* - essere parte di un gruppo specifico\n*Orientamento* - indicazione su come comportarsi\n*Autostima* - valutazione di sé stesso",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Gruppo interno* - gruppo a cui si appartiene\n*Gruppo esterno* - gruppo a cui non si appartiene\n*Pregiudizi* - giudizi preconcetti e negativi\n*Stereotipi* - convinzioni generali su un gruppo",
+                "textField": "*Gruppo interno* - gruppo a cui si appartiene\n*Gruppo esterno* - gruppo a cui non si appartiene\n*Pregiudizi* - giudizi preconcetti e negativi\n*Stereotipi* - generalizzazioni che attribuiscono caratteristiche ai membri di un gruppo",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Il gruppo interno rafforza il nostro senso di ...* - ... appartenenza e autostima.\n*La cultura influisce sul modo in cui vediamo ...* - ... gli altri e noi stessi.\n*I cambiamenti nella vita possono modificare l&#039;identità ...* - ... sociale di una persona.",
+                "textField": "L’identità sociale comprende il modo in cui ci definiamo attraverso le nostre *appartenenze di gruppo*.\nAttribuire a ogni membro di un gruppo le stesse qualità è un esempio di *stereotipo*.\nUn gruppo esterno è un gruppo al quale *non sentiamo* di appartenere.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Il pregiudizio nasce quando non comprendiamo ...* - ... altre identità sociali.\n*L&#039;inclusione in un gruppo esterno può portare a ...* - ... nuove esperienze e percezioni.\n*La digitalizzazione può creare conflitti nelle ...* - ... identità sociali dei giovani.",
+                "textField": "L’*autostima* riguarda il valore che una persona attribuisce a se stessa.\nUna persona può identificarsi con più gruppi *contemporaneamente*.\nLe appartenenze che diventano rilevanti possono cambiare a seconda del *contesto*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "L'identità sociale è influenzata dai gruppi di appartenenza.",
-                      "L'identità sociale nasce solo da esperienze negative."
+                      "L’identità sociale comprende il modo in cui ci definiamo attraverso le nostre appartenenze di gruppo.",
+                      "L’identità sociale comprende il modo in cui ci definiamo attraverso le nostre sole preferenze alimentari."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "L'identità sociale cambia solo durante l'infanzia.",
-                      "Il cambiamento di scuola non influisce sull'identità."
+                      "Attribuire a ogni membro di un gruppo le stesse qualità è un esempio di stereotipo.",
+                      "Attribuire a ogni membro di un gruppo le stesse qualità è un esempio di ascolto attivo."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "I gruppi esterni possono influenzare la percezione di sé.",
-                      "I conflitti tra gruppi non dipendono dagli stereotipi."
+                      "Un gruppo esterno è un gruppo al quale non sentiamo di appartenere.",
+                      "Un gruppo esterno è un gruppo al quale sentiamo necessariamente di appartenere."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Che cos'è l'identità sociale?",
+                    "question": "L’identità sociale comprende il modo in cui ci definiamo attraverso le nostre ___.",
                     "answers": [
-                      "la percezione di sé attraverso i gruppi (r)",
-                      "un modo di relazionarsi con il mondo",
-                      "un valore che nasce nella famiglia"
+                      "appartenenze di gruppo",
+                      "sole preferenze alimentari",
+                      "sole caratteristiche fisiche"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Cos'è l'autostima?",
+                    "question": "L’autostima riguarda il ___ che si attribuisce a sé stessi.",
                     "answers": [
-                      "la valutazione di sé stesso (r)",
-                      "la capacità di socializzare",
-                      "l'appartenenza a un gruppo di successo"
+                      "valore",
+                      "luogo di nascita",
+                      "numero di gruppi esterni"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Cosa succede quando una persona cambia scuola?",
+                    "question": "In un nuovo ambiente, alcune delle nostre appartenenze possono diventare più o meno ___.",
                     "answers": [
-                      "può riconsiderare le sue appartenenze (r)",
-                      "perde ogni legame sociale",
-                      "sviluppa un nuovo gruppo di amici"
+                      "rilevanti",
+                      "ereditabili geneticamente",
+                      "misurabili in metri"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Cosa possono causare i conflitti tra gruppi?",
+                    "question": "Attribuire a ogni membro di un gruppo le stesse qualità è un esempio di ___.",
                     "answers": [
-                      "pregiudizi e stereotipi (r)",
-                      "una mancanza di interessi comuni",
-                      "un'alta autostima"
+                      "stereotipo",
+                      "ascolto attivo",
+                      "osservazione individuale"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Cosa significa gruppo esterno?",
+                    "question": "Un gruppo esterno è un gruppo al quale ___ di appartenere.",
                     "answers": [
-                      "un gruppo a cui non apparteniamo (r)",
-                      "un gruppo con cui ci identifichiamo",
-                      "un gruppo che include solo amici"
+                      "non sentiamo",
+                      "sentiamo necessariamente",
+                      "abbiamo il dovere"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Come la cultura influenza l'identità sociale?",
+                    "question": "I valori e le tradizioni condivisi in un gruppo possono contribuire alla sua ___.",
                     "answers": [
-                      "trasmette valori e tradizioni (r)",
-                      "la rende più simile agli altri gruppi",
-                      "crea divisioni tra gruppi diversi"
+                      "identità",
+                      "latitudine",
+                      "durata matematica"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

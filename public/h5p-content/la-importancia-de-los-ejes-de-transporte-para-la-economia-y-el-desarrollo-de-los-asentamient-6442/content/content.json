@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Ejes de transporte* - vías que conectan lugares distantes\n*Arterias vitales* - conexiones esenciales para la economía\n*Asentamientos* - ciudades o pueblos donde vive gente\n*Comercio internacional* - intercambio de bienes entre países",
+                "textField": "*Ejes de transporte* - vías que conectan lugares distantes\n*Arterias vitales* - conexiones esenciales para la economía\n*Asentamientos* - ciudades o pueblos donde vive gente\n*Comercio internacional* - intercambio de bienes y servicios entre países",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Globalización* - conexión mundial de países y regiones\n*Planificación sostenible* - diseño que protege el medio ambiente\n*Digitalización* - uso de tecnologías digitales modernas\n*Mano de obra* - trabajadores disponibles para empleo",
+                "textField": "*Globalización* - conexión mundial de países y regiones\n*Planificación sostenible* - planificación que considera efectos ambientales, sociales y económicos a largo plazo\n*Digitalización* - uso de tecnologías digitales modernas\n*Mano de obra* - trabajadores disponibles para empleo",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Los ejes de transporte ...* - ... conectan grandes distancias entre regiones.\n*Las empresas usan ejes ...* - ... para transportar productos eficientemente.\n*Las ciudades crecen ...* - ... a lo largo de ejes importantes.",
+                "textField": "Un eje de transporte conecta lugares a lo largo de un *corredor* por el que circulan personas o mercancías.\nUn servicio de carga fiable permite reducir costos asociados a *retrasos*.\nEn una terminal intermodal, la carga puede cambiar de un *modo* de transporte a otro.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La globalización exige ...* - ... infraestructuras de transporte bien desarrolladas.\n*Los ejes mejoran ...* - ... la calidad de vida de personas.\n*La planificación debe ...* - ... proteger el medio ambiente natural.",
+                "textField": "Un corredor que pasa junto a un pueblo sin ofrecer acceso local puede aportar poca *conectividad*.\nConectar trenes, camiones y barcos reduce obstáculos en los *transbordos* de carga.\nLos desvíos y enlaces alternativos hacen que una red sea más *resiliente* ante cortes.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Los ejes conectan zonas rurales y urbanas.",
-                      "Los ejes de transporte destruyen todas las ciudades."
+                      "Un eje de transporte conecta lugares a lo largo de un corredor por el que circulan personas o mercancías.",
+                      "Un eje de transporte conecta lugares a lo largo de un límite sin cruces por el que circulan personas o mercancías."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El comercio internacional depende de los ejes.",
-                      "Las zonas rurales no se benefician de ejes."
+                      "En una terminal intermodal, la carga puede cambiar de un modo de transporte a otro.",
+                      "En una terminal intermodal, la carga puede cambiar de un clima de transporte a otro."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los ejes permiten llegar a mercados lejanos.",
-                      "Los ejes no afectan la economía global."
+                      "Conectar trenes, camiones y barcos reduce obstáculos en los transbordos de carga.",
+                      "Conectar trenes, camiones y barcos reduce obstáculos en los meridianos de carga."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué son los ejes de transporte?",
+                    "question": "Un eje de transporte conecta lugares a lo largo de un ___ por el que circulan personas o mercancías.",
                     "answers": [
-                      "vías que conectan lugares distantes",
-                      "mercados donde se venden productos",
-                      "ciudades ubicadas en zonas rurales"
+                      "corredor",
+                      "límite sin cruces",
+                      "punto sin accesos"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Cómo influyen los ejes en la economía?",
+                    "question": "Un servicio de carga fiable permite reducir costos asociados a ___.",
                     "answers": [
-                      "permiten transportar productos rápidamente",
-                      "reducen el comercio internacional",
-                      "eliminan las ciudades pequeñas"
+                      "retrasos",
+                      "cambios de latitud",
+                      "horas del día solar"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Por qué crecen los asentamientos cerca de ejes?",
+                    "question": "En una terminal intermodal, la carga puede cambiar de un ___ de transporte a otro.",
                     "answers": [
-                      "porque son de fácil acceso",
-                      "porque están alejados de mercados",
-                      "porque no hay infraestructura"
+                      "modo",
+                      "clima",
+                      "idioma"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué conecta los ejes de transporte?",
+                    "question": "Un corredor que pasa junto a un pueblo sin ofrecer acceso local puede aportar poca ___.",
                     "answers": [
-                      "zonas rurales y ciudades grandes",
-                      "solo ciudades grandes",
-                      "solo áreas rurales"
+                      "conectividad",
+                      "altitud",
+                      "precipitación"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Cuál es el papel de los ejes en la globalización?",
+                    "question": "Conectar trenes, camiones y barcos reduce obstáculos en los ___ de carga.",
                     "answers": [
-                      "facilitan intercambio rápido de bienes",
-                      "reducen la conexión entre países",
-                      "limitan el comercio internacional"
+                      "transbordos",
+                      "meridianos",
+                      "cierres sin alternativas"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué desafío deben enfrentar los ejes en el futuro?",
+                    "question": "Los desvíos y enlaces alternativos hacen que una red sea más ___ ante cortes.",
                     "answers": [
-                      "cambio climático y digitalización",
-                      "menos empleo en ciudades",
-                      "disminución del comercio internacional"
+                      "resiliente",
+                      "dependiente de una sola vía",
+                      "imposible de reorganizar"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

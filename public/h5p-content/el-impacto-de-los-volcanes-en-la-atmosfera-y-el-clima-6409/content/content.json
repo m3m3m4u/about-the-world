@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Erupción volcánica* - liberación de lava, gases y ceniza\n*Ceniza* - partículas sólidas expulsadas por volcanes\n*Dióxido de azufre* - gas que afecta el ozono\n*Estratosfera* - capa alta de la atmósfera",
+                "textField": "*Erupción volcánica* - liberación de lava, gases y ceniza\n*Ceniza* - partículas sólidas expulsadas por volcanes\n*Dióxido de azufre* - gas volcánico a partir del cual pueden formarse aerosoles de sulfato\n*Estratosfera* - capa alta de la atmósfera",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Condensación* - proceso de formación de gotas\n*Radiación UV* - energía solar dañina para humanos\n*Núcleos de condensación* - partículas que forman gotas de lluvia\n*Calidad del aire* - nivel de pureza del aire",
+                "textField": "*Condensación* - proceso de formación de gotas\n*Radiación UV* - radiación ultravioleta; una exposición excesiva puede dañar la piel y los ojos\n*Núcleos de condensación* - partículas sobre las que puede condensarse vapor y formarse gotas de nube\n*Calidad del aire* - nivel de pureza del aire",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Los gases volcánicos suben a la atmósfera ...* - ... y alteran el clima global.\n*La ceniza densa bloquea la luz solar ...* - ... y enfría la superficie terrestre.\n*El dióxido de azufre daña el ozono ...* - ... y aumenta la radiación solar.",
+                "textField": "Durante una gran erupción, el dióxido de azufre puede llegar a la estratosfera y formar *aerosoles de sulfato*.\nLos aerosoles de sulfato pueden enfriar temporalmente la superficie al dispersar parte de la *luz solar* hacia el espacio.\nLa *ceniza volcánica* puede oscurecer el cielo y afectar a la aviación sin ser la causa principal del enfriamiento global prolongado.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Las erupciones pueden provocar lluvias intensas ...* - ... o sequías prolongadas.\n*Los volcanes expulsan sustancias peligrosas ...* - ... que afectan la salud humana.\n*Las partículas de ceniza flotan en el aire ...* - ... y dificultan la respiración.",
+                "textField": "El enfriamiento tras la erupción del Pinatubo en 1991 fue *temporal*.\nA escala global, la causa principal del aumento actual del dióxido de carbono atmosférico es la *actividad humana, sobre todo la quema de combustibles fósiles*.\nNo todas las erupciones enfrían el planeta: para un efecto global apreciable importa cuánto azufre llega a la *estratosfera*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La ceniza puede oscurecer el cielo.",
-                      "Los volcanes solo calientan el planeta."
+                      "Durante una gran erupción, el dióxido de azufre puede llegar a la estratosfera y formar aerosoles de sulfato.",
+                      "Durante una gran erupción, el dióxido de azufre puede llegar a la estratosfera y formar nuevas placas tectónicas."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los volcanes emiten dióxido de carbono.",
-                      "La ceniza mejora la visibilidad."
+                      "La ceniza volcánica puede oscurecer el cielo y afectar a la aviación sin ser la causa principal del enfriamiento global prolongado.",
+                      "La lava que fluye por el suelo puede oscurecer el cielo y afectar a la aviación sin ser la causa principal del enfriamiento global prolongado."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Las partículas ayudan a formar lluvia.",
-                      "El ozono protege contra cenizas."
+                      "A escala global, la causa principal del aumento actual del dióxido de carbono atmosférico es la actividad humana, sobre todo la quema de combustibles fósiles.",
+                      "A escala global, la causa principal del aumento actual del dióxido de carbono atmosférico es la desgasificación de los volcanes."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué ocurre durante una erupción volcánica?",
+                    "question": "Durante una gran erupción, el dióxido de azufre puede llegar a la estratosfera y formar ___.",
                     "answers": [
-                      "se libera lava, gases y ceniza",
-                      "se congela el magma",
-                      "caen rocas del cielo"
+                      "aerosoles de sulfato",
+                      "nuevas placas tectónicas",
+                      "nubes de vapor sin partículas"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué gas volcánico daña el ozono?",
+                    "question": "Los aerosoles de sulfato pueden enfriar temporalmente la superficie al dispersar parte de la ___ hacia el espacio.",
                     "answers": [
-                      "dióxido de azufre",
-                      "vapor de agua",
-                      "oxígeno"
+                      "luz solar",
+                      "lava de la erupción",
+                      "corriente oceánica"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué efecto tiene la ceniza en la luz solar?",
+                    "question": "La ___ puede oscurecer el cielo y afectar a la aviación sin ser la causa principal del enfriamiento global prolongado.",
                     "answers": [
-                      "la bloquea y oscurece el cielo",
-                      "la intensifica mucho",
-                      "la convierte en calor"
+                      "ceniza volcánica",
+                      "lava que fluye por el suelo",
+                      "lluvia en una cuenca no afectada"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué ocurrió tras la erupción del Tambora?",
+                    "question": "El enfriamiento tras la erupción del Pinatubo en 1991 fue ___.",
                     "answers": [
-                      "hubo un año sin verano",
-                      "la atmósfera se volvió más cálida",
-                      "desaparecieron los volcanes"
+                      "temporal",
+                      "permanente",
+                      "una glaciación de todo el planeta"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué pueden causar las partículas en el aire?",
+                    "question": "A escala global, la causa principal del aumento actual del dióxido de carbono atmosférico es la ___.",
                     "answers": [
-                      "cambios en la lluvia",
-                      "sismos fuertes",
-                      "olas de calor"
+                      "actividad humana, sobre todo la quema de combustibles fósiles",
+                      "desgasificación de los volcanes",
+                      "evaporación del mar"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué efecto tienen las erupciones en la temperatura?",
+                    "question": "No todas las erupciones enfrían el planeta: para un efecto global apreciable importa cuánto azufre llega a la ___.",
                     "answers": [
-                      "pueden reducirla globalmente",
-                      "la aumentan todo el tiempo",
-                      "la mantienen constante"
+                      "estratosfera",
+                      "lava solidificada en el suelo",
+                      "capa superficial de un río"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

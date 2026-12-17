@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Identidad cultural* - sentido de pertenencia cultural\n*Tradiciones* - costumbres transmitidas por generaciones\n*Fronteras geográficas* - límites naturales o políticos\n*Migración* - traslado de personas entre países",
+                "textField": "*Identidad cultural* - sentido de pertenencia cultural\n*Tradiciones* - costumbres transmitidas por generaciones\n*Fronteras geográficas* - límites naturales o políticos\n*Migración* - cambio de residencia dentro de un país o entre países",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La identidad cultural ...* - ... une a las personas fuertes.\n*Las fronteras geográficas ...* - ... limitan el intercambio cultural.\n*La migración actual ...* - ... crea identidades híbridas únicas.",
+                "textField": "La identidad cultural puede incluir lengua, recuerdos y prácticas que contribuyen al sentido de *pertenencia*.\nLas fronteras políticas delimitan jurisdicciones, pero no siempre separan comunidades *culturales*.\nLa migración y el comercio pueden hacer circular prácticas e ideas *a través de* las fronteras.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El idioma hablado ...* - ... refleja la historia de pueblos.\n*Las diferencias culturales ...* - ... pueden causar malentendidos frecuentes.\n*La globalización mundial ...* - ... reduce la importancia de fronteras.",
+                "textField": "Compartir una lengua no implica que todos tengan la misma *identidad cultural*.\nUna persona puede sentirse vinculada a *más de una* comunidad cultural al mismo tiempo.\nLas fronteras culturales pueden cambiar cuando las comunidades se desplazan o *interactúan* entre sí.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La identidad cultural incluye tradiciones e idioma.",
-                      "Las fronteras siempre facilitan el intercambio cultural."
+                      "La identidad cultural puede incluir lengua, recuerdos y prácticas que contribuyen al sentido de pertenencia.",
+                      "La identidad cultural puede incluir lengua, recuerdos y prácticas que contribuyen al sentido de altitud."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Las fronteras separan países y regiones.",
-                      "La identidad cultural nunca cambia con el tiempo."
+                      "La migración y el comercio pueden hacer circular prácticas e ideas a través de las fronteras.",
+                      "La migración y el comercio pueden hacer circular prácticas e ideas sin atravesar nunca las fronteras."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La migración influye en la identidad cultural.",
-                      "La globalización elimina completamente las fronteras."
+                      "Una persona puede sentirse vinculada a más de una comunidad cultural al mismo tiempo.",
+                      "Una persona puede sentirse vinculada a una sola por ley natural comunidad cultural al mismo tiempo."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué incluye la identidad cultural?",
+                    "question": "La identidad cultural puede incluir lengua, recuerdos y prácticas que contribuyen al sentido de ___.",
                     "answers": [
-                      "tradiciones, valores, idioma y costumbres",
-                      "solo idioma y tradiciones",
-                      "solo valores y costumbres"
+                      "pertenencia",
+                      "altitud",
+                      "precipitación"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Por qué surgen las líneas geográficas?",
+                    "question": "Las fronteras políticas delimitan jurisdicciones, pero no siempre separan comunidades ___.",
                     "answers": [
-                      "por montañas, ríos y decisiones políticas",
-                      "por tradiciones culturales",
-                      "por idiomas diferentes"
+                      "culturales",
+                      "administrativas por definición",
+                      "ubicadas en continentes diferentes únicamente"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué puede causar las fronteras geográficas?",
+                    "question": "La migración y el comercio pueden hacer circular prácticas e ideas ___ las fronteras.",
                     "answers": [
-                      "conflictos cuando no están claras",
-                      "entendimiento entre culturas",
-                      "aumento del intercambio cultural"
+                      "a través de",
+                      "sin atravesar nunca",
+                      "solo en ausencia de"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Cómo afecta la migración a la identidad?",
+                    "question": "Compartir una lengua no implica que todos tengan la misma ___.",
                     "answers": [
-                      "crea mezcla de influencias culturales",
-                      "elimina todas las tradiciones",
-                      "reduce la diversidad cultural"
+                      "identidad cultural",
+                      "lengua en común",
+                      "posibilidad de entender algunas palabras de esa lengua"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué rol tiene el idioma en la cultura?",
+                    "question": "Una persona puede sentirse vinculada a ___ comunidad cultural al mismo tiempo.",
                     "answers": [
-                      "permite intercambio de valores",
-                      "solo sirve para hablar",
-                      "no tiene importancia cultural"
+                      "más de una",
+                      "una sola por ley natural",
+                      "ninguna como regla universal"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué ocurre con las líneas geográficas hoy?",
+                    "question": "Las fronteras culturales pueden cambiar cuando las comunidades se desplazan o ___ entre sí.",
                     "answers": [
-                      "son menos significativas por globalización",
-                      "desaparecen completamente",
-                      "aumentan su importancia cultural"
+                      "interactúan",
+                      "dejan de existir siempre",
+                      "viven sin ningún contacto durante el intercambio"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

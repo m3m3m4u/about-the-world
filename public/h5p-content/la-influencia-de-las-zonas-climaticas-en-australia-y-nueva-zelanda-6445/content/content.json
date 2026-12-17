@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Clima templado* - veranos cálidos e inviernos frescos\n*Clima tropical* - cálido, húmedo y con lluvias\n*Clima desértico* - seco, caluroso de día, frío de noche\n*Ciclón tropical* - tormenta intensa con viento y lluvia",
+                "textField": "*Clima templado* - conjunto de climas de temperaturas moderadas, con variaciones estacionales\n*Clima tropical* - clima cálido todo el año, con lluvias que pueden variar según la estación\n*Clima desértico* - clima muy seco que puede ser cálido o frío\n*Ciclón tropical* - tormenta intensa con viento y lluvia",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Selva tropical* - bosque denso en zonas húmedas\n*Glaciar* - masa de hielo en montañas\n*Precipitación* - cantidad de lluvia caída\n*Continental* - clima con más diferencias térmicas",
+                "textField": "*Selva tropical* - bosque denso en zonas húmedas\n*Glaciar* - masa de hielo terrestre que se desplaza por su propio peso\n*Precipitación* - agua que cae de la atmósfera, por ejemplo, como lluvia, nieve o granizo\n*Continental* - clima con más diferencias térmicas",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El desierto australiano es muy árido ...* - ... y tiene escasa vegetación\n*Las selvas tropicales del norte ...* - ... albergan gran biodiversidad animal\n*Las montañas dividen las lluvias ...* - ... y enfrían el clima local",
+                "textField": "En el norte de Australia, el monzón suele aportar buena parte de la lluvia durante el *verano austral*.\nGran parte del interior de Australia es árido porque recibe poca *precipitación*.\nEl Niño suele favorecer condiciones más secas en partes del este de Australia; La Niña puede favorecer condiciones más *húmedas*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El mar regula las temperaturas ...* - ... en regiones cercanas a la costa\n*La costa este de Nueva Zelanda ...* - ... es cálida y poco lluviosa\n*Las lluvias constantes del oeste ...* - ... crean bosques muy densos",
+                "textField": "En Nueva Zelanda, la cercanía al mar tiende a moderar las temperaturas: es una influencia *oceánica*.\nLos Alpes del Sur interceptan vientos húmedos del oeste y suelen dejar *una sombra de lluvia* al este.\nLas actividades agrícolas dependen del clima, pero también del suelo, del agua y de los *mercados*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "En el norte de Australia hay clima tropical.",
-                      "En el centro de Australia llueve todo el año."
+                      "En el norte de Australia, el monzón suele aportar buena parte de la lluvia durante el verano austral.",
+                      "En el norte de Australia, el monzón suele aportar buena parte de la lluvia durante el invierno austral."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El sur de Australia es ideal para agricultura.",
-                      "Las ciudades grandes están en el desierto."
+                      "El Niño suele favorecer condiciones más secas en partes del este de Australia; La Niña puede favorecer condiciones más húmedas.",
+                      "El Niño suele favorecer condiciones más secas en partes del este de Australia; La Niña puede favorecer condiciones más gélidas todo el año."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Nueva Zelanda tiene muchas zonas climáticas.",
-                      "La costa este de Nueva Zelanda es lluviosa."
+                      "Los Alpes del Sur interceptan vientos húmedos del oeste y suelen dejar una sombra de lluvia al este.",
+                      "Los Alpes del Sur interceptan vientos húmedos del oeste y suelen dejar la costa más húmeda de la isla en todos los lugares al este."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué tipo de clima hay en el sur de Australia?",
+                    "question": "En el norte de Australia, el monzón suele aportar buena parte de la lluvia durante el ___.",
                     "answers": [
-                      "clima templado",
-                      "clima tropical",
-                      "clima polar"
+                      "verano austral",
+                      "invierno austral",
+                      "inicio de la primavera austral"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Dónde se encuentran las selvas tropicales en Australia?",
+                    "question": "Gran parte del interior de Australia es árido porque recibe poca ___.",
                     "answers": [
-                      "en el norte del país",
-                      "en el centro del país",
-                      "en el sur del país"
+                      "precipitación",
+                      "radiación solar",
+                      "distancia a la costa"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué caracteriza al clima desértico australiano?",
+                    "question": "El Niño suele favorecer condiciones más secas en partes del este de Australia; La Niña puede favorecer condiciones más ___.",
                     "answers": [
-                      "alta temperatura y poca lluvia",
-                      "mucha nieve todo el año",
-                      "veranos fríos y lluviosos"
+                      "húmedas",
+                      "gélidas todo el año",
+                      "secas en todos los casos"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Cómo es el clima en el oeste de Nueva Zelanda?",
+                    "question": "En Nueva Zelanda, la cercanía al mar tiende a moderar las temperaturas: es una influencia ___.",
                     "answers": [
-                      "lluvioso y húmedo",
-                      "muy seco",
-                      "extremadamente caluroso"
+                      "oceánica",
+                      "desértica continental",
+                      "polar obligatoria"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué efecto tiene el océano en el clima?",
+                    "question": "Los Alpes del Sur interceptan vientos húmedos del oeste y suelen dejar ___ al este.",
                     "answers": [
-                      "modera temperaturas y genera lluvias",
-                      "causa sequías permanentes",
-                      "enfría las montañas del interior"
+                      "una sombra de lluvia",
+                      "la costa más húmeda de la isla en todos los lugares",
+                      "un clima tropical uniforme"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué ocurre en las montañas de Nueva Zelanda?",
+                    "question": "Las actividades agrícolas dependen del clima, pero también del suelo, del agua y de los ___.",
                     "answers": [
-                      "se forman glaciares por el frío",
-                      "llueve constantemente todo el año",
-                      "las temperaturas son muy elevadas"
+                      "mercados",
+                      "meridianos por sí solos",
+                      "husos horarios por sí solos"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

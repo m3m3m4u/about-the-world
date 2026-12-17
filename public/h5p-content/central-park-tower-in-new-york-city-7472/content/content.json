@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Central Park Tower* - Wolkenkratzer in Manhattan, New York\n*Midtown Manhattan* - zentraler Stadtteil von New York\n*Billionaires&#039; Row* - Reihe sehr teurer Hochhäuser\n*Wolkenkratzer* - sehr hohes mehrstöckiges Gebäude",
+                "textField": "*Central Park Tower* - Wolkenkratzer in Manhattan, New York\n*Midtown Manhattan* - zentraler Teil der Insel Manhattan und Standort vieler New Yorker Hochhäuser\n*Billionaires&#039; Row* - Reihe sehr teurer Hochhäuser\n*Wolkenkratzer* - sehr hohes mehrstöckiges Gebäude",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Central Park Tower ...* - ... steht in Midtown Manhattan.\n*Adrian Smith ...* - ... entwarf den gesamten Wolkenkratzer.\n*Die Wohnungen ...* - ... haben zwei bis acht Schlafzimmer.",
+                "textField": "Die architektonische Höhe des Central Park Tower beträgt ungefähr *472 Meter*.\nBei widersprüchlichen Etagenzahlen ist zu prüfen, ob eine Quelle physische Geschosse zählt *oder die vermarktete Nummerierung wiedergibt*.\nDer Central Park Tower kombiniert Wohnungen mit *Einzelhandelsflächen im Sockel*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Nordstrom nutzt ...* - ... die ersten sieben Etagen.\n*Der Central Park Club ...* - ... liegt zwischen Etage acht und zwölf.\n*Ein Penthouse ...* - ... kostet 250 Millionen Dollar.",
+                "textField": "Der Central Park Tower steht an der *West 57th Street* in Manhattan.\nDas Büro *Adrian Smith* + Gordon Gill Architecture entwarf das Hochhaus.\nEin *Angebotspreis* für ein Penthouse ist nicht automatisch der erzielte Verkaufspreis.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Der Central Park Tower ist 472 Meter hoch.",
-                      "Der Turm hat nur 50 Etagen."
+                      "Die architektonische Höhe des Central Park Tower beträgt ungefähr 472 Meter.",
+                      "Die architektonische Höhe des Central Park Tower beträgt ungefähr 381 Meter."
                     ],
                     "subContentId": "48f88c06-95e7-49bc-b4c9-27eb01c3eebf",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Er ist das höchste Wohngebäude weltweit.",
-                      "Er befindet sich im Brooklyn Borough."
+                      "Bei widersprüchlichen Etagenzahlen ist zu prüfen, ob eine Quelle physische Geschosse zählt oder die vermarktete Nummerierung wiedergibt.",
+                      "Bei widersprüchlichen Etagenzahlen ist zu prüfen, ob eine Quelle die Anzahl der Fenster mit dem Baujahr vergleicht."
                     ],
                     "subContentId": "531858ff-4885-4378-aec9-0ef624d86a6a",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Bau begann im Juli 2014.",
-                      "Das Penthouse kostet 100 Millionen Dollar."
+                      "Der Central Park Tower kombiniert Wohnungen mit Einzelhandelsflächen im Sockel.",
+                      "Der Central Park Tower kombiniert Wohnungen mit einem Flughafen auf dem Dach."
                     ],
                     "subContentId": "97b98b2b-046b-46b1-a836-c5218c182524",
                     "tip": ""
@@ -706,47 +706,47 @@
                     "subContentId": "148fe612-4128-4052-bdbb-b2979d7784dc"
                   },
                   {
-                    "question": "Wie hoch ist der Central Park Tower?",
+                    "question": "Die architektonische Höhe des Central Park Tower beträgt ungefähr ___.",
                     "answers": [
                       "472 Meter",
-                      "500 Meter",
-                      "450 Meter"
+                      "381 Meter",
+                      "319 Meter"
                     ],
                     "subContentId": "da6682cc-1e5f-4f34-82db-a7b287d4da3c"
                   },
                   {
-                    "question": "Wann begannen die Bauarbeiten?",
+                    "question": "In welchem Jahr begannen die Bauarbeiten am Central Park Tower?",
                     "answers": [
-                      "41821",
-                      "41974",
-                      "42186"
+                      "2014",
+                      "2012",
+                      "2016"
                     ],
                     "subContentId": "6ddb9e8a-b006-4c50-9044-1d849f9df29c"
                   },
                   {
-                    "question": "Wie viele Etagen hat das Gebäude?",
+                    "question": "Bei widersprüchlichen Etagenzahlen ist zu prüfen, ob eine Quelle ___.",
                     "answers": [
-                      "98 Etagen",
-                      "100 Etagen",
-                      "95 Etagen"
+                      "physische Geschosse zählt oder die vermarktete Nummerierung wiedergibt",
+                      "die Anzahl der Fenster mit dem Baujahr vergleicht",
+                      "ein Hochhaus allein nach der Lage benennt"
                     ],
                     "subContentId": "6d1d890f-dfb0-4c7f-a8f2-e761527bada9"
                   },
                   {
-                    "question": "Welche Firma stellt die Aufzüge?",
+                    "question": "Der Central Park Tower steht in einer durch sehr teure Wohnhochhäuser bekannten Gegend namens ___.",
                     "answers": [
-                      "Otis",
-                      "Schindler",
-                      "Kone"
+                      "Billionaires’ Row",
+                      "Wall Street",
+                      "Museum Mile"
                     ],
                     "subContentId": "0e8786d9-6d4c-40d9-a62d-8f15b50048f9"
                   },
                   {
-                    "question": "Welche Etagen haben Gemeinschaftsräume?",
+                    "question": "Der Central Park Tower kombiniert Wohnungen mit ___.",
                     "answers": [
-                      "acht bis zwölf",
-                      "eins bis sieben",
-                      "dreißig bis dreiunddreißig"
+                      "Einzelhandelsflächen im Sockel",
+                      "einem Flughafen auf dem Dach",
+                      "einem offenen Baseballstadion"
                     ],
                     "subContentId": "b2382693-4c2d-4b14-8c12-a948ea92fc12"
                   }

@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Migración* - traslado de personas entre lugares\n*Globalización* - conexión creciente entre países\n*Diversidad cultural* - variedad de culturas en una sociedad\n*Integración* - inclusión de migrantes en la sociedad",
+                "textField": "*Migración* - cambio de residencia habitual dentro de un país o hacia otro\n*Globalización* - conexión creciente entre países\n*Diversidad cultural* - variedad de culturas en una sociedad\n*Integración* - inclusión de migrantes en la sociedad",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Desastres naturales* - fenómenos que dañan la vida humana\n*Mano de obra* - fuerza laboral disponible\n*Seguridad social* - sistema de apoyo económico estatal\n*Impuestos* - pagos obligatorios al estado",
+                "textField": "*Desastres naturales* - alteraciones graves de una comunidad al verse afectada por una amenaza de origen natural\n*Mano de obra* - fuerza laboral disponible\n*Seguridad social* - sistema de apoyo económico estatal\n*Impuestos* - pagos obligatorios a las administraciones públicas",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Las personas migran por necesidad ...* - ... y por esperanza de futuro\n*Los migrantes enriquecen la cultura ...* - ... con tradiciones y lenguas nuevas\n*La economía se fortalece ...* - ... gracias a la llegada de migrantes",
+                "textField": "Un viaje de vacaciones no se considera migración si no implica un cambio de *residencia habitual*.\nFamiliares y amistades en el país de destino pueden formar una *red de apoyo* que facilita información sobre vivienda y empleo.\nEl dinero que una persona migrante envía a su hogar de origen se conoce como *remesa*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Las leyes regulan la migración ...* - ... según decisiones políticas complejas\n*Los países deben cooperar ...* - ... para integrar a los migrantes\n*La migración cambia sociedades ...* - ... creando oportunidades y desafíos sociales",
+                "textField": "Cuando se reconocen titulaciones obtenidas en otro país, resulta más fácil ejercer un trabajo acorde con la *formación* de la persona migrante.\nLas normas de *inmigración* pueden determinar si los miembros de una familia pueden reunirse en otro país.\nMantener vínculos familiares o económicos en más de un país es un ejemplo de relaciones *transnacionales*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La migración ocurre por muchas razones.",
-                      "Los migrantes no pagan impuestos."
+                      "Un viaje de vacaciones no se considera migración si no implica un cambio de residencia habitual.",
+                      "Un viaje de vacaciones no se considera migración si no implica un cambio de itinerario."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La globalización fomenta el intercambio de ideas.",
-                      "La migración siempre causa conflictos."
+                      "El dinero que una persona migrante envía a su hogar de origen se conoce como remesa.",
+                      "El dinero que una persona migrante envía a su hogar de origen se conoce como arancel."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los migrantes traen nuevas perspectivas e innovaciones.",
-                      "Los migrantes no deben aprender nuevos idiomas."
+                      "Las normas de inmigración pueden determinar si los miembros de una familia pueden reunirse en otro país.",
+                      "Las normas de etiquetado comercial pueden determinar si los miembros de una familia pueden reunirse en otro país."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué significa migración?",
+                    "question": "Un viaje de vacaciones no se considera migración si no implica un cambio de ___.",
                     "answers": [
-                      "traslado de personas entre lugares",
-                      "intercambio de bienes entre países",
-                      "crecimiento económico mundial"
+                      "residencia habitual",
+                      "itinerario",
+                      "moneda"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Por qué migran las personas?",
+                    "question": "Familiares y amistades en el país de destino pueden formar una ___ que facilita información sobre vivienda y empleo.",
                     "answers": [
-                      "por mejores condiciones de vida",
-                      "por aburrimiento",
-                      "por vacaciones permanentes"
+                      "red de apoyo",
+                      "frontera",
+                      "barrera lingüística"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué aporta la migración a la economía?",
+                    "question": "El dinero que una persona migrante envía a su hogar de origen se conoce como ___.",
                     "answers": [
-                      "nueva mano de obra y talentos",
-                      "aumento de conflictos sociales",
-                      "reducción de diversidad cultural"
+                      "remesa",
+                      "arancel",
+                      "indemnización aduanera"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué es la globalización?",
+                    "question": "Cuando se reconocen titulaciones obtenidas en otro país, resulta más fácil ejercer un trabajo acorde con la ___ de la persona migrante.",
                     "answers": [
-                      "conexión creciente entre países",
-                      "separación de culturas nacionales",
-                      "viajes turísticos frecuentes"
+                      "formación",
+                      "fecha de llegada",
+                      "ruta seguida"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué efecto tiene la migración en la sociedad?",
+                    "question": "Las normas de ___ pueden determinar si los miembros de una familia pueden reunirse en otro país.",
                     "answers": [
-                      "crea una sociedad diversa",
-                      "evita el cambio cultural",
-                      "elimina las lenguas extranjeras"
+                      "inmigración",
+                      "etiquetado comercial",
+                      "transporte de mercancías"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué pueden hacer los países para regular la migración?",
+                    "question": "Mantener vínculos familiares o económicos en más de un país es un ejemplo de relaciones ___.",
                     "answers": [
-                      "aprobar leyes de inmigración",
-                      "prohibir todos los viajes",
-                      "cerrar fronteras permanentemente"
+                      "transnacionales",
+                      "exclusivamente locales",
+                      "sin intercambio"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

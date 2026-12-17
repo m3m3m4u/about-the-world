@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Cambio climático* - alteración del clima global\n*Temperaturas* - medida de calor ambiental\n*Biodiversidad* - variedad de especies vivas\n*Erosión* - desgaste de la capa superior del suelo",
+                "textField": "*Cambio climático* - alteración del clima global\n*Temperaturas* - medidas de lo frío o caliente que está el ambiente\n*Biodiversidad* - variedad de especies vivas\n*Erosión* - desgaste de la capa superior del suelo",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Monocultivos* - cultivo repetido de una sola planta\n*Fertilizantes orgánicos* - abonos naturales para plantas\n*Globalización* - integración de mercados internacionales\n*Agricultura sostenible* - cultivo respetuoso con el medio ambiente",
+                "textField": "*Monocultivos* - sistemas en los que predomina un solo cultivo en una superficie\n*Fertilizantes orgánicos* - materiales de origen vegetal o animal que aportan nutrientes al suelo\n*Globalización* - integración de mercados internacionales\n*Agricultura sostenible* - cultivo respetuoso con el medio ambiente",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El cambio climático ...* - ... dificulta el cultivo de plantas.\n*La población mundial ...* - ... exige más alimentos diariamente.\n*La erosión del suelo ...* - ... reduce la fertilidad natural.",
+                "textField": "Las olas de calor y la falta de agua pueden reducir el *rendimiento* de ciertos cultivos.\nLa demanda de alimentos depende del tamaño de la población, pero también de los hábitos de *consumo* y del desperdicio.\nEl viento y el agua pueden arrastrar la capa superficial del suelo en un proceso llamado *erosión*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La globalización ...* - ... aumenta el comercio agrícola global.\n*Los drones modernos ...* - ... ayudan a mejorar los rendimientos.\n*Los agricultores locales ...* - ... enfrentan competencia de grandes empresas.",
+                "textField": "Alternar especies cultivadas en una misma parcela es una *rotación* de cultivos.\nProteger setos y otros hábitats junto a los cultivos puede favorecer a los insectos *polinizadores*.\nLa sostenibilidad agrícola también tiene una dimensión social, como garantizar condiciones de *trabajo* dignas.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "El cambio climático afecta la agricultura.",
-                      "La agricultura intensiva mejora la biodiversidad."
+                      "Las olas de calor y la falta de agua pueden reducir el rendimiento de ciertos cultivos.",
+                      "Las olas de calor y la falta de agua pueden reducir el número de estaciones del año de ciertos cultivos."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La población mundial sigue aumentando.",
-                      "Los pesticidas limpian los cuerpos de agua."
+                      "El viento y el agua pueden arrastrar la capa superficial del suelo en un proceso llamado erosión.",
+                      "El viento y el agua pueden arrastrar la capa superficial del suelo en un proceso llamado polinización."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La biodiversidad disminuye en muchas regiones.",
-                      "Los salarios agrícolas son altos y justos."
+                      "Proteger setos y otros hábitats junto a los cultivos puede favorecer a los insectos polinizadores.",
+                      "Proteger setos y otros hábitats junto a los cultivos puede favorecer a los insectos exclusivamente perjudiciales en todos los casos."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Cuál es un efecto del cambio climático en la agricultura?",
+                    "question": "Las olas de calor y la falta de agua pueden reducir el ___ de ciertos cultivos.",
                     "answers": [
-                      "Dificulta el cultivo de plantas",
-                      "Aumenta la biodiversidad",
-                      "Disminuye la población mundial"
+                      "rendimiento",
+                      "número de estaciones del año",
+                      "precio de mercado en todos los casos"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Por qué crece la demanda de alimentos?",
+                    "question": "La demanda de alimentos depende del tamaño de la población, pero también de los hábitos de ___ y del desperdicio.",
                     "answers": [
-                      "Porque la población mundial aumenta",
-                      "Porque baja la calidad de alimentos",
-                      "Porque hay menos tierra agrícola"
+                      "consumo",
+                      "pronóstico meteorológico",
+                      "cartografía"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué contribuye a la pérdida de biodiversidad?",
+                    "question": "El viento y el agua pueden arrastrar la capa superficial del suelo en un proceso llamado ___.",
                     "answers": [
-                      "La agricultura y pérdida de hábitats",
-                      "La rotación de cultivos",
-                      "La contaminación del aire"
+                      "erosión",
+                      "polinización",
+                      "rotación de cultivos"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué causa la erosión del suelo?",
+                    "question": "Alternar especies cultivadas en una misma parcela es una ___ de cultivos.",
                     "answers": [
-                      "Viento y agua arrastran la capa superior",
-                      "El uso de drones",
-                      "La globalización agrícola"
+                      "rotación",
+                      "expansión del monocultivo",
+                      "cosecha simultánea de una sola especie"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Por qué es importante la agricultura sostenible?",
+                    "question": "Proteger setos y otros hábitats junto a los cultivos puede favorecer a los insectos ___.",
                     "answers": [
-                      "Protege el medio ambiente",
-                      "Produce más contaminantes",
-                      "Aumenta la erosión del suelo"
+                      "polinizadores",
+                      "exclusivamente perjudiciales en todos los casos",
+                      "ausentes por definición"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué problema enfrentan los trabajadores agrícolas?",
+                    "question": "La sostenibilidad agrícola también tiene una dimensión social, como garantizar condiciones de ___ dignas.",
                     "answers": [
-                      "Salarios bajos y pocas protecciones",
-                      "Sueldos altos y muchos derechos",
-                      "Falta de tecnologías"
+                      "trabajo",
+                      "almacenamiento de fertilizantes exclusivamente",
+                      "publicidad de productos"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

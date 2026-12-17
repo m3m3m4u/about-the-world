@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Todesstrafe* - gesetzlich erlaubte Hinrichtung von Verurteilten\n*Bundesstaat* - politisches Gebiet innerhalb der USA\n*Hinrichtung* - Vollstreckung eines Todesurteils\n*District of Columbia* - Gebiet der US-Hauptstadt",
+                "textField": "*Todesstrafe* - Strafe, bei der ein Staat das Leben einer verurteilten Person durch Hinrichtung beendet\n*Bundesstaat* - politisches Gebiet innerhalb der USA\n*Hinrichtung* - Vollstreckung eines Todesurteils\n*District of Columbia* - Gebiet der US-Hauptstadt",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Texas verwendet die Giftspritze ...* - ... am häufigsten in den USA.\n*Virginia führte die erste Hinrichtung ...* - ... im Jahr 1608 durch.\n*Der Oberste Gerichtshof ...* - ... entschied über die Todesstrafe für Jugendliche.",
+                "textField": "Für Straftaten nach bundesstaatlichem Recht ist die Rechtslage zur Todesstrafe *je nach Bundesstaat unterschiedlich*.\nFür eine Tat, die vor dem 18. Geburtstag begangen wurde, ist ein Todesurteil nach dem Urteil Roper v. Simmons *verfassungswidrig*.\nDas Bundesrecht sieht für die Entscheidung über die Strafe in einem Bundesverfahren mit beantragter Todesstrafe *eine gesonderte Anhörung* vor.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Manche Staaten verhängen Todesurteile ...* - ... aber führen keine Hinrichtungen aus.\n*Fehlurteile wurden ...* - ... oft durch DNA-Tests nachgewiesen.\n*Ausländer können verurteilt werden ...* - ... in manchen US-Bundesstaaten zum Tode.",
+                "textField": "Ein *Fehlurteil* kann bei der Todesstrafe nach der Vollstreckung nicht wiedergutgemacht werden.\nIm Fall Roper v. Simmons war das Alter zum Zeitpunkt der *Tat* entscheidend.\nDer *District of Columbia* ist kein Bundesstaat.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Die Todesstrafe ist in 23 Bundesstaaten abgeschafft.",
-                      "Virginia nutzt weiterhin die Todesstrafe."
+                      "Für Straftaten nach bundesstaatlichem Recht ist die Rechtslage zur Todesstrafe je nach Bundesstaat unterschiedlich.",
+                      "Für Straftaten nach bundesstaatlichem Recht ist die Rechtslage zur Todesstrafe in jeder Stadt ohne Gesetz frei wählbar."
                     ],
                     "subContentId": "59fcb685-5e32-4ca5-983b-1d65d0e7b157",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Texas führt regelmäßig Hinrichtungen durch.",
-                      "Hawaii führt regelmäßige Hinrichtungen durch."
+                      "Für eine Tat, die vor dem 18. Geburtstag begangen wurde, ist ein Todesurteil nach dem Urteil Roper v. Simmons verfassungswidrig.",
+                      "Für eine Tat, die vor dem 18. Geburtstag begangen wurde, ist ein Todesurteil nach dem Urteil Roper v. Simmons nur mit Zustimmung der Eltern zulässig."
                     ],
                     "subContentId": "7f3ff044-f927-47d8-b99e-a38f7f963be8",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "In Alaska gab es nie Todesstrafe.",
-                      "Alle Bundesstaaten erlauben Todesstrafe."
+                      "Das Bundesrecht sieht für die Entscheidung über die Strafe in einem Bundesverfahren mit beantragter Todesstrafe eine gesonderte Anhörung vor.",
+                      "Das Bundesrecht sieht für die Entscheidung über die Strafe in einem Bundesverfahren mit beantragter Todesstrafe eine Volksabstimmung vor."
                     ],
                     "subContentId": "d4f9b3ae-c905-456b-a377-981323a22279",
                     "tip": ""
@@ -697,56 +697,56 @@
                 },
                 "choices": [
                   {
-                    "question": "In wie vielen US-Bundesstaaten ist die Todesstrafe erlaubt?",
+                    "question": "Für Straftaten nach bundesstaatlichem Recht ist die Rechtslage zur Todesstrafe ___.",
                     "answers": [
-                      "27 Bundesstaaten",
-                      "23 Bundesstaaten",
-                      "50 Bundesstaaten"
+                      "je nach Bundesstaat unterschiedlich",
+                      "in jeder Stadt ohne Gesetz frei wählbar",
+                      "ausschließlich vom Kongress festgelegt"
                     ],
                     "subContentId": "17215af8-e326-408c-b022-812e7f9bafa0"
                   },
                   {
-                    "question": "Welche Hinrichtungsmethode ist am häufigsten?",
+                    "question": "Ein vollstrecktes Todesurteil lässt sich nach einem festgestellten Fehlurteil ___.",
                     "answers": [
-                      "Giftspritze",
-                      "Gaskammer",
-                      "Elektrischer Stuhl"
+                      "nicht rückgängig machen",
+                      "durch eine Berufung rückgängig machen",
+                      "durch einen Wechsel des Gerichts rückgängig machen"
                     ],
                     "subContentId": "e9c9f89b-01ae-4ab4-9086-515a8df44c14"
                   },
                   {
-                    "question": "Wann wurde die erste Hinrichtung in den USA durchgeführt?",
+                    "question": "Roper v. Simmons aus dem Jahr 2005 war eine Entscheidung des ___.",
                     "answers": [
-                      "1608",
-                      "1776",
-                      "1936"
+                      "Obersten Gerichtshofs der USA",
+                      "US-Senats",
+                      "Weißen Hauses"
                     ],
                     "subContentId": "51149368-c080-4767-ba92-95ce296d280e"
                   },
                   {
-                    "question": "Ab welchem Alter dürfen Jugendliche nicht hingerichtet werden?",
+                    "question": "Für eine Tat, die vor dem 18. Geburtstag begangen wurde, ist ein Todesurteil nach dem Urteil Roper v. Simmons ___.",
                     "answers": [
-                      "18 Jahre",
-                      "16 Jahre",
-                      "21 Jahre"
+                      "verfassungswidrig",
+                      "nur mit Zustimmung der Eltern zulässig",
+                      "bei einer Volljährigkeit während der Haft zwingend"
                     ],
                     "subContentId": "581f1880-efa1-49a3-87dd-ba84ebfa752d"
                   },
                   {
-                    "question": "In welchem Bundesstaat gibt es nie Todesstrafe?",
+                    "question": "Als Alaska die Todesstrafe abschaffte, war es noch ein ___.",
                     "answers": [
-                      "Alaska",
-                      "Texas",
-                      "Florida"
+                      "US-Territorium",
+                      "eigener Staat außerhalb der USA",
+                      "kanadisches Territorium"
                     ],
                     "subContentId": "ea62b401-7aef-4074-9ffc-3528433ca800"
                   },
                   {
-                    "question": "Wer entscheidet über Todesurteile auf Bundesebene?",
+                    "question": "Das Bundesrecht sieht für die Entscheidung über die Strafe in einem Bundesverfahren mit beantragter Todesstrafe ___ vor.",
                     "answers": [
-                      "Oberster Gerichtshof",
-                      "Staatsgouverneur",
-                      "Bundespräsident"
+                      "eine gesonderte Anhörung",
+                      "eine Volksabstimmung",
+                      "ein gesondertes Votum des Kongresses"
                     ],
                     "subContentId": "4bfd9079-81dc-4e74-9437-ad2f895e4c67"
                   }

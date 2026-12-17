@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Mangrovenwälder* - tropische Küstenwälder mit Salzwasser\n*Brackwasser* - leicht salziges Küstenwasser\n*Stelzwurzeln* - Wurzeln, die aus Boden ragen\n*Pneumatophore* - luftleitende Wurzeln für Sauerstoff",
+                "textField": "*Mangrovenwälder* - tropische Küstenwälder mit Salzwasser\n*Brackwasser* - Mischung aus Süß- und Salzwasser\n*Stelzwurzeln* - schräg vom Stamm zum Boden verlaufende Wurzeln, die Halt geben\n*Pneumatophore* - aus dem Boden ragende Atemwurzel zum Gasaustausch",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Keimlinge* - junge, schwimmfähige Pflanzen\n*Nipapalme* - bekannte Mangrovenpflanze in Ostregionen\n*Erosion* - Abtragung von Boden durch Wasser\n*Garnelenzuchten* - Zucht von Garnelen im Wasser",
+                "textField": "*Keimlinge* - junge Pflanzen, die sich aus einem Samen entwickeln\n*Nipapalme* - bekannte Mangrovenpflanze in Ostregionen\n*Erosion* - Abtragung von Boden durch Wasser\n*Garnelenzuchten* - Zucht von Garnelen im Wasser",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Mangrovenwälder wachsen an Küsten ...* - ... mit warmem Wasser.\n*Die Wurzeln ragen aus ...* - ... schlammigem Boden heraus.\n*Keimlinge treiben lange ...* - ... im Meerwasser schwimmend.",
+                "textField": "Die Bäume eines Mangrovenwaldes können in *salzhaltigen Küstenböden* wachsen.\nPneumatophoren dienen der Aufnahme von *Sauerstoff* aus der Luft.\nBei manchen Mangrovenarten werden keimfähige Jungpflanzen durch *das Wasser* verbreitet.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Fische und Krebse finden ...* - ... Schutz zwischen Wurzeln.\n*Nipapalmen sind typisch ...* - ... für Ostmangrovenregionen.\n*Mangrovenbäume speichern Salz ...* - ... in ihren grünen Blättern.",
+                "textField": "Mangroven wachsen vor allem an tropischen und subtropischen *Küsten*.\nMangrovenwurzeln können Sediment festhalten und *Erosion* bremsen.\n*Abholzung* gefährdet vielerorts den Bestand von Mangrovenwäldern.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Mangroven wachsen an tropischen Küsten.",
-                      "Mangroven wachsen nur in Wüstenregionen."
+                      "Die Bäume eines Mangrovenwaldes können in salzhaltigen Küstenböden wachsen.",
+                      "Die Bäume eines Mangrovenwaldes können in dauerhaft gefrorenen Böden wachsen."
                     ],
                     "subContentId": "95d9f28c-673c-4a3c-a284-4133e1975ce5",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Ostmangroven haben über 50 Baumarten.",
-                      "Westmangroven haben über 50 Baumarten."
+                      "Pneumatophoren dienen der Aufnahme von Sauerstoff aus der Luft.",
+                      "Pneumatophoren dienen der Aufnahme von Meersalz aus der Luft."
                     ],
                     "subContentId": "fcc92b01-40a9-47dc-b8b5-8da1a5eb8193",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Mangrovenwurzeln nehmen Sauerstoff aus Luft.",
-                      "Mangroven leben ausschließlich auf Bergen."
+                      "Bei manchen Mangrovenarten werden keimfähige Jungpflanzen durch das Wasser verbreitet.",
+                      "Bei manchen Mangrovenarten werden keimfähige Jungpflanzen durch trockenen Gebirgswind verbreitet."
                     ],
                     "subContentId": "0733f76d-f11e-4689-a8a5-73bbec4b669c",
                     "tip": ""
@@ -706,47 +706,47 @@
                     "subContentId": "46b64211-ff56-44f6-9c19-53899ca0ded8"
                   },
                   {
-                    "question": "Wie viele Baumarten haben Ostmangroven?",
+                    "question": "Die Bäume eines Mangrovenwaldes können in ___ wachsen.",
                     "answers": [
-                      "über 50 Arten",
-                      "acht Arten",
-                      "weniger als 20 Arten"
+                      "salzhaltigen Küstenböden",
+                      "dauerhaft gefrorenen Böden",
+                      "tiefen alpinen Seen"
                     ],
                     "subContentId": "bffca5bb-0d4d-4173-a565-7666fae1d7a7"
                   },
                   {
-                    "question": "Welche Funktion haben Pneumatophoren?",
+                    "question": "Pneumatophoren dienen der Aufnahme von ___ aus der Luft.",
                     "answers": [
-                      "Sauerstoffaufnahme aus Luft",
-                      "Salzspeicherung in Blättern",
-                      "Schutz vor Sturmfluten"
+                      "Sauerstoff",
+                      "Meersalz",
+                      "flüssigem Wasser"
                     ],
                     "subContentId": "f0960d28-19dc-4d26-9fe1-843bf1c78110"
                   },
                   {
-                    "question": "Wie schützen Mangroven die Küste?",
+                    "question": "Mangrovenwurzeln können die Küste schützen, indem sie ___.",
                     "answers": [
-                      "halten Boden fest",
-                      "produzieren Süßwasser",
-                      "erhöhen Meeresspiegel"
+                      "Sediment zurückhalten",
+                      "den Salzgehalt des Ozeans verdoppeln",
+                      "Gezeiten unterbinden"
                     ],
                     "subContentId": "ce7b11e5-779d-49b0-bc86-771206af3404"
                   },
                   {
-                    "question": "Welche Bedrohung betrifft Mangroven?",
+                    "question": "Für Mangrovenwälder ist die Entfernung der Bäume zur Anlage von Garnelenfarmen ein Beispiel für ___.",
                     "answers": [
-                      "Abholzung durch Menschen",
-                      "kältere Temperaturen",
-                      "Mangel an Sonnenlicht"
+                      "Lebensraumverlust",
+                      "natürliche Ausbreitung",
+                      "erfolgreiche Wiederbewaldung"
                     ],
                     "subContentId": "6bfce96e-ad33-454e-9041-0db080106257"
                   },
                   {
-                    "question": "Wie verbreiten sich Mangrovenbäume?",
+                    "question": "Bei manchen Mangrovenarten werden keimfähige Jungpflanzen durch ___ verbreitet.",
                     "answers": [
-                      "schwimmfähige Keimlinge",
-                      "Flug der Samen",
-                      "Tiere tragen Früchte"
+                      "das Wasser",
+                      "trockenen Gebirgswind",
+                      "Gletschereis"
                     ],
                     "subContentId": "91273e0e-1534-401d-ad3e-0cea7093c024"
                   }

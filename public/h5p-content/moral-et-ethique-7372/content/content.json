@@ -399,7 +399,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*L&#039;éthique questionne les raisons ...* - ... derrière nos actions morales.\n*Les dilemmes moraux impliquent souvent ...* - ... des décisions difficiles à prendre.\n*Les principes moraux unissent les individus ...* - ... autour de règles communes.",
+                "textField": "L’utilitarisme apprécie notamment une action en fonction de ses effets sur *le bien-être de toutes les personnes concernées*.\nUne distinction courante consiste à voir l’éthique comme *un examen argumenté des normes morales*.\nUn dilemme moral apparaît notamment lorsque deux exigences *morales s’opposent sans solution évidente*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*L&#039;éthique de la responsabilité demande ...* - ... de considérer les conséquences de nos actions.\n*Le développement moral se construit ...* - ... au fur et à mesure de la vie.\n*L&#039;utilitarisme favorise le bien-être ...* - ... du plus grand nombre.",
+                "textField": "La *responsabilité* implique de répondre de ses décisions et de leurs conséquences.\nLe développement moral concerne la façon dont les *jugements* moraux évoluent.\nUne action autorisée par la loi peut encore faire l’objet d’un *débat* éthique.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "L'éthique étudie les principes derrière les actions humaines.",
-                      "L'éthique se contente de décrire ce qui est juste."
+                      "L’utilitarisme apprécie notamment une action en fonction de ses effets sur le bien-être de toutes les personnes concernées.",
+                      "L’utilitarisme apprécie notamment une action en fonction du seul nombre de personnes qui approuvent l’action."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Les dilemmes moraux nécessitent un choix difficile entre options.",
-                      "La morale ne varie d'une culture à une autre."
+                      "Une distinction courante consiste à voir l’éthique comme un examen argumenté des normes morales.",
+                      "Une distinction courante consiste à voir l’éthique comme un synonyme obligatoire de règlement juridique."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Les principes moraux sont des règles sur le juste et le faux.",
-                      "Les lois sociales sont indépendantes des principes moraux."
+                      "Un dilemme moral apparaît notamment lorsque deux exigences morales s’opposent sans solution évidente.",
+                      "Un dilemme moral apparaît notamment lorsque la seule difficulté consiste à comprendre un mot."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,11 +712,11 @@
                 },
                 "choices": [
                   {
-                    "question": "Quel est le rôle principal de l'éthique ?",
+                    "question": "Lorsqu’une enquête décrit une norme et qu’un débat demande si elle est justifiée, le second travail relève ___.",
                     "answers": [
-                      "Étudier les principes derrière les actions humaines",
-                      "Expliquer ce qui est juste et faux",
-                      "Décrire les normes d'une culture"
+                      "de la réflexion éthique",
+                      "du seul relevé statistique des opinions",
+                      "d’une description des comportements sans les évaluer"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
@@ -730,29 +730,29 @@
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Qu'est-ce que l'utilitarisme ?",
+                    "question": "L’utilitarisme apprécie notamment une action en fonction ___.",
                     "answers": [
-                      "Évaluer les actions selon le plus grand bien",
-                      "Respecter des règles indépendamment des conséquences",
-                      "Prendre des décisions fondées sur la justice"
+                      "de ses effets sur le bien-être de toutes les personnes concernées",
+                      "du seul nombre de personnes qui approuvent l’action",
+                      "de la seule intention de la personne qui agit"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Quelle est la principale différence entre morale et éthique ?",
+                    "question": "Une distinction courante consiste à voir l’éthique comme ___.",
                     "answers": [
-                      "L'éthique réfléchit aux principes derrière la morale",
-                      "La morale s'intéresse aux théories éthiques",
-                      "L'éthique s'occupe des règles concrètes de la société"
+                      "un examen argumenté des normes morales",
+                      "un synonyme obligatoire de règlement juridique",
+                      "la description des mœurs sans les interroger"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Qu'est-ce qu'un dilemme moral ?",
+                    "question": "Un dilemme moral apparaît notamment lorsque ___.",
                     "answers": [
-                      "Un choix difficile entre deux options justes",
-                      "Une action qui suit des règles morales",
-                      "Une décision éthique facile à prendre"
+                      "deux exigences morales s’opposent sans solution évidente",
+                      "la seule difficulté consiste à comprendre un mot",
+                      "il n’y a aucun enjeu moral dans le choix"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },

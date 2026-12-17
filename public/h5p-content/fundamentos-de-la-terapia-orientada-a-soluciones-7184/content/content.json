@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Terapia orientada a soluciones* - Terapia centrada en soluciones rápidas.\n*Objetivos concretos* - Metas claras para alcanzar cambios.\n*Reflexión* - Pensar profundamente sobre experiencias pasadas.\n*Recursos* - Capacidades o fortalezas internas de una persona.",
+                "textField": "*Terapia orientada a soluciones* - enfoque que explora el futuro deseado y aprovecha recursos y avances para acordar pasos concretos\n*Objetivos concretos* - Metas claras para alcanzar cambios.\n*Reflexión* - Pensar profundamente sobre experiencias pasadas.\n*Recursos* - fortalezas, habilidades, apoyos y posibilidades disponibles para la persona",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Competente* - Persona capaz de generar cambios.\n*Ansiedad* - Sentimiento de preocupación o miedo.\n*Depresión* - Estado emocional negativo persistente.\n*Terapia breve* - Terapia de corta duración.",
+                "textField": "*Competente* - Persona capaz de generar cambios.\n*Ansiedad* - Sentimiento de preocupación o miedo.\n*Depresión* - trastorno del estado de ánimo que puede incluir tristeza persistente o pérdida de interés y afectar la vida cotidiana\n*Terapia breve* - enfoque centrado en metas acotadas, sin garantizar un número fijo de sesiones",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La terapia orientada a soluciones ...* - ... se enfoca en soluciones rápidas.\n*El terapeuta ayuda al paciente ...* - ... a encontrar soluciones realizables.\n*Los objetivos concretos ...* - ... permiten un cambio eficaz en la vida.",
+                "textField": "La terapia breve centrada en soluciones presta atención al futuro *preferido* que la persona quiere construir.\nIdentificar ocasiones en las que el problema aparece menos ayuda a reconocer *excepciones* al patrón habitual.\nDescribir qué ocurriría en un día un poco mejor convierte una esperanza general en una meta más *concreta*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Las preguntas fomentan reflexión ...* - ... y cambios en la forma de pensar.\n*Cada persona tiene recursos internos ...* - ... para resolver sus problemas.\n*La terapia breve ...* - ... se centra en lograr soluciones rápidamente.",
+                "textField": "Las preguntas de escala ayudan a hablar de avances percibidos y a identificar un próximo *paso*.\nReconocer capacidades y apoyos disponibles permite identificar *recursos* que faciliten el cambio.\nLa duración de este enfoque puede variar según la persona y las metas; que se llame breve no fija el número de *sesiones*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La terapia orientada a soluciones se enfoca en soluciones.",
-                      "En la terapia se analizan profundamente los problemas."
+                      "La terapia breve centrada en soluciones presta atención al futuro preferido que la persona quiere construir.",
+                      "La terapia breve centrada en soluciones presta atención al futuro impuesto por el profesional que la persona quiere construir."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El terapeuta ayuda a encontrar soluciones realizables.",
-                      "La terapia orientada a soluciones es larga y extensa."
+                      "Describir qué ocurriría en un día un poco mejor convierte una esperanza general en una meta más concreta.",
+                      "Describir qué ocurriría en un día un poco mejor convierte una esperanza general en una meta más ambigua."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El paciente es visto como experto en su vida.",
-                      "El terapeuta da consejos directos y constantes."
+                      "Reconocer capacidades y apoyos disponibles permite identificar recursos que faciliten el cambio.",
+                      "Reconocer capacidades y apoyos disponibles permite identificar garantías que faciliten el cambio."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué es la terapia orientada a soluciones?",
+                    "question": "La terapia breve centrada en soluciones presta atención al futuro ___ que la persona quiere construir.",
                     "answers": [
-                      "Es una terapia enfocada en soluciones (r)",
-                      "Es una terapia que analiza el pasado",
-                      "Es una terapia para tratar enfermedades físicas"
+                      "preferido",
+                      "impuesto por el profesional",
+                      "garantizado por el método"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Cómo se trabaja en la terapia orientada a soluciones?",
+                    "question": "Identificar ocasiones en las que el problema aparece menos ayuda a reconocer ___ al patrón habitual.",
                     "answers": [
-                      "El terapeuta ayuda a encontrar soluciones realizables (r)",
-                      "El terapeuta analiza profundamente los problemas",
-                      "El paciente debe encontrar solo las soluciones"
+                      "excepciones",
+                      "causas definitivas",
+                      "diagnósticos automáticos"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Quién puede beneficiarse de la terapia orientada a soluciones?",
+                    "question": "Describir qué ocurriría en un día un poco mejor convierte una esperanza general en una meta más ___.",
                     "answers": [
-                      "Personas que buscan soluciones rápidas (r)",
-                      "Personas que no quieren cambiar su vida",
-                      "Solo personas con problemas graves"
+                      "concreta",
+                      "ambigua",
+                      "inalcanzable por definición"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Cuál es la diferencia principal de la terapia orientada a soluciones?",
+                    "question": "Las preguntas de escala ayudan a hablar de avances percibidos y a identificar un próximo ___.",
                     "answers": [
-                      "No se profundiza en el pasado (r)",
-                      "El terapeuta se enfoca en el pasado",
-                      "El paciente solo habla de sus emociones"
+                      "paso",
+                      "veredicto",
+                      "rótulo diagnóstico"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué papel juegan las fortalezas del paciente en la terapia?",
+                    "question": "Reconocer capacidades y apoyos disponibles permite identificar ___ que faciliten el cambio.",
                     "answers": [
-                      "Son centrales para encontrar soluciones (r)",
-                      "Son irrelevantes para el proceso terapéutico",
-                      "Se mencionan solo al final de la terapia"
+                      "recursos",
+                      "garantías",
+                      "culpables"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Cuánto dura típicamente la terapia orientada a soluciones?",
+                    "question": "La duración de este enfoque puede variar según la persona y las metas; que se llame breve no fija el número de ___.",
                     "answers": [
-                      "Generalmente es más corta que otras terapias (r)",
-                      "Es más larga que otras terapias",
-                      "Dura al menos un año"
+                      "sesiones",
+                      "objetivos medibles",
+                      "recursos disponibles"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

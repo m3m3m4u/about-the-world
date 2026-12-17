@@ -11,7 +11,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:3em;\"><strong>Ludwig van Beethoven</strong></span></p>\n\n<p><strong><span style=\"font-size:1.5em;\">Informationen und Übungen</span></strong></p>\n"
+                "text": "<p><span style=\"font-size:2em;\"><strong>Ludwig van Beethoven</strong></span></p>\n<p><strong>Quellen:</strong> <a href=\"https://internet.beethoven.de/en/exhibition/beethovens-capital/\" target=\"_blank\" rel=\"noopener noreferrer\">Beethoven-Haus: Bonn and Vienna</a> · <a href=\"https://www.beethoven.de/en/work/view/5327609864912896\" target=\"_blank\" rel=\"noopener noreferrer\">Beethoven-Haus: Für Elise</a> · <a href=\"https://www.beethoven.de/en/media/view/5119968429473792/\" target=\"_blank\" rel=\"noopener noreferrer\">Beethoven-Haus: conversation book</a> · <a href=\"https://www.beethoven.de/en/g/zeittafel-beethoven-in-wien\" target=\"_blank\" rel=\"noopener noreferrer\">Beethoven-Haus: Ninth Symphony</a></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Klaviervirtuose* - Experte am Klavier  \n*Eroica-Sinfonie* - eine berühmte Sinfonie von Beethoven  \n*Schicksalslied* - musikalisches Werk über Schicksal  \n*Kammermusik* - kleine Ensemble-Musik",
+                "textField": "*Bonn* – In welcher Stadt wurde Beethoven geboren?\n*Joseph Haydn* – Wer unterrichtete Beethoven nach seinem Umzug nach Wien 1792?\n*Dritte Sinfonie* – Welche Sinfonie trägt den Beinamen Eroica?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Archduke Trio* - berühmtes Kammermusikwerk  \n*Spätwerk* - Werke aus den letzten Jahren eines Künstlers  \n*Vermächtnis* - nachhaltiger Einfluss nach dem Tod  \n*Klassik* - Musikära vor der Romantik",
+                "textField": "*eine Klavierbagatelle* – Zu welcher Gattung gehört Für Elise?\n*Konversationshefte* – Wie heißen die Hefte, in die Besucher schrieben, was sie sagen wollten?\n*1824* – Wann wurde die Neunte Sinfonie erstmals in Wien aufgeführt?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Beethoven wurde in ...* - ... Bonn im Jahr 1770 geboren.  \n*Er studierte zunächst bei ...* - ... Joseph Haydn in Wien.  \n*Sein Gehör begann zu ...* - ... verschlechtern in seinen späten Zwanzigern.",
+                "textField": "*Beethoven wurde 1770 in ...* – ... Bonn geboren.\n*In Wien erhielt er unter anderem Unterricht bei ...* – ... Joseph Haydn.\n*Die Eroica ist Beethovens ...* – ... Dritte Sinfonie.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die &quot;Ode an die Freude&quot; ist ...* - ... Teil der 9. Sinfonie.  \n*Neben Sinfonien schrieb er ...* - ... auch Kammermusik und Klaviersonaten.  \n*Beethoven zog sich in ...* - ... seinen späten Jahren zurück.  \n*Sein Einfluss auf die ...* - ... Musikgeschichte ist bis heute ungebrochen.",
+                "textField": "*Für Elise ist ...* – ... eine Klavierbagatelle in a-Moll.\n*Diese schriftlichen Gesprächszeugnisse heißen ...* – ... Konversationshefte.\n*Die Neunte wurde in Wien ...* – ... 1824 uraufgeführt; im Finale erklingen Verse von Friedrich Schiller.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -587,31 +587,31 @@
                   {
                     "summary": [
                       "Beethoven wurde 1770 in Bonn geboren.",
-                      "Beethoven wurde in Wien geboren."
+                      "Beethoven wurde 1770 in Wien geboren."
                     ],
                     "subContentId": "52f83cdf-9073-4e01-8b4c-546d5c6edce6",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Joseph Haydn war einer von Beethovens Lehrern.",
-                      "Antonio Salieri war sein einziger Lehrer."
+                      "In Wien erhielt er unter anderem Unterricht bei Joseph Haydn.",
+                      "In Wien erhielt er unter anderem Unterricht bei Christian Gottlob Neefe."
                     ],
                     "subContentId": "347a242a-b2d6-4767-bae7-762f0759a84d",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Beethoven begann in seinen späten Zwanzigern, sein Gehör zu verlieren.",
-                      "Beethoven hat keine Klaviersonaten komponiert."
+                      "Die Eroica ist Beethovens Dritte Sinfonie.",
+                      "Die Eroica ist Beethovens Fünfte Sinfonie."
                     ],
                     "subContentId": "aa9b5902-bd68-4c42-ac19-eee1f21d6fdc",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Beethoven komponierte insgesamt neun Sinfonien.",
-                      "Beethoven starb 1770 in Wien."
+                      "Für Elise ist eine Klavierbagatelle in a-Moll.",
+                      "Für Elise ist eine Klaviersonate in a-Moll."
                     ],
                     "subContentId": "dcd5c3d8-67c6-4b13-b862-f06f7ded73c9",
                     "tip": ""
@@ -705,62 +705,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Wann wurde Beethoven geboren?",
+                    "question": "In welcher Stadt wurde Beethoven geboren?",
                     "answers": [
-                      "1770",
-                      "1780",
-                      "1750",
-                      "1790"
+                      "Bonn",
+                      "Wien",
+                      "Leipzig"
                     ],
                     "subContentId": "0ab66d95-58e4-4419-9983-8065662fd85e"
                   },
                   {
-                    "question": "Wo wurde Beethoven geboren?",
+                    "question": "Wer unterrichtete Beethoven nach seinem Umzug nach Wien 1792?",
                     "answers": [
-                      "Bonn",
-                      "Wien",
-                      "Berlin",
-                      "München"
+                      "Joseph Haydn",
+                      "Christian Gottlob Neefe",
+                      "Franz Schubert"
                     ],
                     "subContentId": "3f1d96bc-a824-4985-ac0b-8029a6cae378"
                   },
                   {
-                    "question": "Wer war Beethovens erster Lehrer in Wien?",
+                    "question": "Welche Sinfonie trägt den Beinamen Eroica?",
                     "answers": [
-                      "Joseph Haydn",
-                      "Antonio Salieri",
-                      "Johann Sebastian Bach",
-                      "Wolfgang Amadeus Mozart"
+                      "Dritte Sinfonie",
+                      "Fünfte Sinfonie",
+                      "Neunte Sinfonie"
                     ],
                     "subContentId": "baaf75b7-3ef4-4539-85f0-4312a41f8626"
                   },
                   {
-                    "question": "Wieviele Sinfonien hat Beethoven komponiert?",
+                    "question": "Zu welcher Gattung gehört Für Elise?",
                     "answers": [
-                      "neun",
-                      "fünf",
-                      "zwölf",
-                      "sieben"
+                      "eine Klavierbagatelle",
+                      "eine Klaviersonate",
+                      "eine Sinfonie"
                     ],
                     "subContentId": "39378296-c912-418e-8798-b35b7c979fcb"
                   },
                   {
-                    "question": "In welchem Werk ist die \"Ode an die Freude\"?",
+                    "question": "Wie heißen die Hefte, in die Besucher schrieben, was sie sagen wollten?",
                     "answers": [
-                      "9. Sinfonie",
-                      "Eroica-Sinfonie",
-                      "Mondscheinsonate",
-                      "Archduke Trio"
+                      "Konversationshefte",
+                      "Konzertprogramme",
+                      "Orchesterstimmen"
                     ],
                     "subContentId": "33e90e8b-8196-46ce-a068-4d1c5f6e36e5"
                   },
                   {
-                    "question": "Was begann Beethoven in seinen späten Zwanzigern zu verlieren?",
+                    "question": "Wann wurde die Neunte Sinfonie erstmals in Wien aufgeführt?",
                     "answers": [
-                      "Gehör",
-                      "Gedächtnis",
-                      "Augenlicht",
-                      "Stimme"
+                      "1824",
+                      "1808",
+                      "1827"
                     ],
                     "subContentId": "dca035d7-94ca-4457-9848-0fc94e64fbd3"
                   }

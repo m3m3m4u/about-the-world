@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Crítica de la razón pura* - obra filosófica de Kant\n*Conocimiento empírico* - conocimiento basado en la experiencia sensorial\n*Conocimiento a priori* - conocimiento independiente de la experiencia\n*Categorías* - conceptos fundamentales para estructurar el mundo",
+                "textField": "*Crítica de la razón pura* - obra filosófica de Kant\n*Conocimiento empírico* - conocimiento basado en la experiencia sensorial\n*Conocimiento a priori* - conocimiento cuya justificación no depende de la experiencia particular\n*Categorías* - en Kant, conceptos a priori del entendimiento, como la causalidad",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Razón práctica* - razón orientada a decisiones morales\n*Estética trascendental* - estudio del espacio y tiempo como formas de percepción\n*Cosa en sí* - verdadera naturaleza de las cosas\n*Conocimiento* - adquisición de información sobre el mundo",
+                "textField": "*Razón práctica* - razón orientada a decisiones morales\n*Estética trascendental* - parte de la Crítica de la razón pura que examina el espacio y el tiempo como formas de la intuición sensible\n*Cosa en sí* - objeto considerado independientemente de las condiciones bajo las que se nos aparece\n*Conocimiento* - adquisición de información sobre el mundo",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La Crítica de la razón pura|es una obra filosófica de gran importancia. ...* - ... 0\n*Kant explicó cómo percibimos el mundo|y las limitaciones de nuestra mente. ...* - ... 0\n*La mente humana organiza las impresiones sensoriales|para construir nuestro conocimiento. ...* - ... 0",
+                "textField": "Si un juicio se justifica sin apelar a observaciones particulares, su justificación es a *priori*.\nEn la Crítica de la razón pura, Kant pregunta por las condiciones y los *límites* del conocimiento humano.\nEn la estética trascendental, el espacio y el tiempo son formas de la intuición *sensible*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La razón práctica nos ayuda a tomar decisiones|sobre lo que debemos hacer. ...* - ... 0\n*El espacio y el tiempo son formas de nuestra percepción|según Kant. ...* - ... 0\n*El conocimiento empírico depende de nuestra experiencia|y nuestras impresiones sensoriales. ...* - ... 0",
+                "textField": "En Kant, considerar un objeto en sí mismo es considerarlo independientemente de las condiciones de nuestra *experiencia*.\nPara Kant, la causalidad es un concepto a priori del *entendimiento*.\nLa razón práctica se ocupa de lo que debemos *hacer*, a diferencia de la razón teórica cuando pregunta qué podemos conocer.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La Crítica de la razón pura es una obra de Kant.",
-                      "Kant afirmó que solo podemos conocer la verdadera naturaleza de las cosas."
+                      "Si un juicio se justifica sin apelar a observaciones particulares, su justificación es a priori.",
+                      "Si un juicio se justifica sin apelar a observaciones particulares, su justificación es a posteriori."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Kant distingue entre conocimiento empírico y a priori.",
-                      "La razón práctica se ocupa del conocimiento del mundo."
+                      "En la estética trascendental, el espacio y el tiempo son formas de la intuición sensible.",
+                      "En la estética trascendental, el espacio y el tiempo son formas de la intuición moral."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La mente solo puede conocer las apariencias de las cosas.",
-                      "El conocimiento empírico no depende de la experiencia sensorial."
+                      "Para Kant, la causalidad es un concepto a priori del entendimiento.",
+                      "Para Kant, la causalidad es un concepto a priori del gusto."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué distingue el conocimiento a priori?",
+                    "question": "Si un juicio se justifica sin apelar a observaciones particulares, su justificación es a ___.",
                     "answers": [
-                      "Es conocimiento independiente de la experiencia (r)",
-                      "Es conocimiento obtenido por los sentidos",
-                      "Es conocimiento basado en la experiencia"
+                      "priori",
+                      "posteriori",
+                      "distancia"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Cuál es el objetivo de la teoría del conocimiento?",
+                    "question": "En la Crítica de la razón pura, Kant pregunta por las condiciones y los ___ del conocimiento humano.",
                     "answers": [
-                      "Investigar cómo adquirimos conocimiento (r)",
-                      "Estudiar la percepción de los sentidos",
-                      "Explicar la moralidad de las decisiones"
+                      "límites",
+                      "procedimientos electorales",
+                      "recuerdos personales"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué estudia la estética trascendental?",
+                    "question": "En la estética trascendental, el espacio y el tiempo son formas de la intuición ___.",
                     "answers": [
-                      "El espacio y el tiempo como formas de percepción (r)",
-                      "El conocimiento empírico de los sentidos",
-                      "La naturaleza de la mente humana"
+                      "sensible",
+                      "moral",
+                      "intelectual"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué es la cosa en sí según Kant?",
+                    "question": "En Kant, considerar un objeto en sí mismo es considerarlo independientemente de las condiciones de nuestra ___.",
                     "answers": [
-                      "La verdadera naturaleza de las cosas (r)",
-                      "El conocimiento que adquirimos por los sentidos",
-                      "La estructura del pensamiento humano"
+                      "experiencia",
+                      "gramática",
+                      "fecha de observación únicamente"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué afirma Kant sobre los sentidos?",
+                    "question": "Para Kant, la causalidad es un concepto a priori del ___.",
                     "answers": [
-                      "Son fundamentales para entender el mundo (r)",
-                      "Solo nos proporcionan un conocimiento limitado",
-                      "No tienen influencia sobre nuestro conocimiento"
+                      "entendimiento",
+                      "gusto",
+                      "oído"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Cuál es la razón práctica?",
+                    "question": "La razón práctica se ocupa de lo que debemos ___, a diferencia de la razón teórica cuando pregunta qué podemos conocer.",
                     "answers": [
-                      "Es la razón orientada a las decisiones morales (r)",
-                      "Es la razón que estudia la percepción del mundo",
-                      "Es la razón que explica el conocimiento a priori"
+                      "hacer",
+                      "percibir",
+                      "medir"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

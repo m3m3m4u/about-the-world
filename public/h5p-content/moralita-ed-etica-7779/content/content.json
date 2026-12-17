@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Responsabilità* - assumersi le conseguenze delle proprie azioni\n*Dilemmi morali* - situazioni difficili per scegliere l&#039;opzione giusta\n*Sviluppo morale* - cambiamento della comprensione di giusto e sbagliato\n*Equità* - trattare tutti allo stesso modo",
+                "textField": "*Responsabilità* - assumersi le conseguenze delle proprie azioni\n*Dilemmi morali* - situazioni in cui più ragioni morali in conflitto non si possono soddisfare pienamente insieme\n*Sviluppo morale* - cambiamento della comprensione di giusto e sbagliato\n*Equità* - trattamento giusto che tiene conto delle differenze rilevanti",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*La moralità si basa su principi universali ...* - ... che riguardano il giusto e lo sbagliato.\n*L’etica si differenzia dalla moralità ...* - ... perché esplora le motivazioni delle azioni.\n*L’utilitarismo valuta le azioni ...* - ... secondo il massimo beneficio per il maggior numero.",
+                "textField": "Trattare con equità significa considerare se differenze rilevanti giustifichino *interventi diversi*.\nUn dilemma morale sorge quando più obblighi risultano difficili o impossibili da soddisfare *insieme*.\nNell’utilitarismo classico, le azioni vengono valutate in base al loro contributo al *benessere complessivo*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Il principio di equità si basa su ...* - ... trattare ogni persona allo stesso modo.\n*I dilemmi morali pongono domande complesse ...* - ... su ciò che è moralmente giusto.\n*Lo sviluppo morale avviene con ...* - ... l’esperienza e l’apprendimento.",
+                "textField": "La filosofia morale chiede come *giustificare* principi, norme e giudizi.\nUn’azione può seguire una norma *sociale* senza essere moralmente giusta.\nLa responsabilità include rispondere degli effetti *prevedibili* delle proprie azioni.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "I principi morali determinano ciò che è giusto o sbagliato.",
-                      "L’etica non si occupa di motivazioni morali."
+                      "Trattare con equità significa considerare se differenze rilevanti giustifichino interventi diversi.",
+                      "Trattare con equità significa considerare se differenze rilevanti giustifichino un trattamento arbitrario."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "L’etica si occupa di indagare le motivazioni dietro le azioni.",
-                      "Il dilemmi morali sono sempre facili da risolvere."
+                      "Un dilemma morale sorge quando più obblighi risultano difficili o impossibili da soddisfare insieme.",
+                      "Un dilemma morale sorge quando più obblighi risultano difficili o impossibili da soddisfare per iscritto."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La moralità si riferisce a regole concrete in una società.",
-                      "I principi morali variano solo da persona a persona."
+                      "Nell’utilitarismo classico, le azioni vengono valutate in base al loro contributo al benessere complessivo.",
+                      "Nell’utilitarismo classico, le azioni vengono valutate in base al loro contributo al solo vantaggio della maggioranza."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -714,52 +714,52 @@
                   {
                     "question": "Che cos’è la moralità?",
                     "answers": [
-                      "Le idee di ciò che è giusto o sbagliato (r)",
+                      "Le idee di ciò che è giusto o sbagliato",
                       "Lo studio delle leggi",
                       "Un tipo di teoria etica"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Che cosa distingue l’etica dalla moralità?",
+                    "question": "L’etica filosofica riflette criticamente sulle norme morali e chiede come ___.",
                     "answers": [
-                      "Indaga le motivazioni delle azioni (r)",
-                      "Descrive ciò che è giusto e sbagliato",
-                      "Crea regole morali universali"
+                      "giustificarle",
+                      "ordinarle secondo la lunghezza",
+                      "evitare ogni obiezione"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Cos’è il principio dell’equità?",
+                    "question": "Trattare con equità significa considerare se differenze rilevanti giustifichino ___.",
                     "answers": [
-                      "Trattare tutti allo stesso modo (r)",
-                      "Seguire le regole senza eccezioni",
-                      "Valutare le conseguenze delle azioni"
+                      "interventi diversi",
+                      "un trattamento arbitrario",
+                      "lo stesso trattamento in ogni caso"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Cosa sono i dilemmi morali?",
+                    "question": "Un dilemma morale sorge quando più obblighi risultano difficili o impossibili da soddisfare ___.",
                     "answers": [
-                      "Situazioni con due opzioni difficili (r)",
-                      "Scelte facili tra buono e cattivo",
-                      "Domande sulla legge"
+                      "insieme",
+                      "per iscritto",
+                      "soltanto in isolamento"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Cos'è l’utilitarismo?",
+                    "question": "Nell’utilitarismo classico, le azioni vengono valutate in base al loro contributo al ___.",
                     "answers": [
-                      "Massimizzare il beneficio per la maggior parte (r)",
-                      "Seguire regole indipendentemente dalle conseguenze",
-                      "Focalizzarsi sulle motivazioni etiche"
+                      "benessere complessivo",
+                      "solo vantaggio della maggioranza",
+                      "numero di regole rispettate"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
                     "question": "Che cosa si intende per responsabilità nell’etica?",
                     "answers": [
-                      "Assumersi le conseguenze delle proprie azioni (r)",
+                      "Assumersi le conseguenze delle proprie azioni",
                       "Non fare mai errori",
                       "Seguire solo le regole morali"
                     ],

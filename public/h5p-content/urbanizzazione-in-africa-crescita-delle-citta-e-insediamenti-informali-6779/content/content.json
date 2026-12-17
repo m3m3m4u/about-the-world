@@ -177,7 +177,7 @@
             "action": {
               "library": "H5P.DragText 1.10",
               "params": {
-                "taskDescription": "<p>Trascina le parole nelle caselle corrette!</p>\n",
+                "taskDescription": "<p>Abbina ogni termine alla sua definizione.</p>\n",
                 "overallFeedback": [
                   {
                     "from": 0,
@@ -188,30 +188,30 @@
                 "submitAnswer": "Invia",
                 "tryAgain": "Riprova",
                 "showSolution": "Mostra la soluzione",
-                "dropZoneIndex": "Zona de colocación @index.",
-                "empty": "La zona de Colocación @index está vacía.",
-                "contains": "la zona de Colocación @index contiene elemento @draggable.",
-                "ariaDraggableIndex": "@index de @count elementos que se pueden colocar.",
-                "tipLabel": "Mostra l&#039;indizio",
+                "dropZoneIndex": "Casella @index.",
+                "empty": "La casella @index è vuota.",
+                "contains": "La casella @index contiene l’elemento @draggable.",
+                "ariaDraggableIndex": "Elemento trascinabile @index di @count.",
+                "tipLabel": "Mostra il suggerimento",
                 "correctText": "Corretto!",
-                "incorrectText": "Sbagliato!",
-                "resetDropTitle": "Restablecer colocación",
-                "resetDropDescription": "¿Seguro que quieres restablecer esta zona de colocación?",
-                "grabbed": "Has cogido el elemento a arrastrar.",
-                "cancelledDragging": "Arrastre cancelado.",
+                "incorrectText": "Non corretto.",
+                "resetDropTitle": "Svuota la casella",
+                "resetDropDescription": "Vuoi davvero svuotare questa casella?",
+                "grabbed": "Elemento da trascinare selezionato.",
+                "cancelledDragging": "Trascinamento annullato.",
                 "correctAnswer": "Risposta corretta:",
-                "feedbackHeader": "Feedback",
+                "feedbackHeader": "Risultato",
                 "behaviour": {
                   "enableRetry": true,
                   "enableSolutionsButton": true,
                   "enableCheckButton": true,
                   "instantFeedback": false
                 },
-                "scoreBarLabel": "Has obtenido :num de un total de :total puntos",
-                "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
-                "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
-                "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Urbanizzazione* - aumento persone che vivono in città\n*Infrastruttura* - strutture essenziali per la vita urbana\n*Insediamenti informali* - aree costruite senza pianificazione ufficiale\n*Natalità* - numero di nascite in una popolazione",
+                "scoreBarLabel": "Hai ottenuto :num punti su :total.",
+                "a11yCheck": "Verifica le risposte. Saranno indicate come corrette, non corrette o mancanti.",
+                "a11yShowSolution": "Mostra la soluzione. L’esercizio sarà completato con le risposte corrette.",
+                "a11yRetry": "Riprova. Tutte le risposte saranno cancellate e ricomincerai l’esercizio.",
+                "textField": "*Urbanizzazione* - aumento della quota di popolazione che vive in aree urbane\n*Infrastruttura* - strutture essenziali per la vita urbana\n*Insediamenti informali* - aree residenziali con titoli di occupazione insicuri o edifici non conformi a tutte le norme urbanistiche\n*Natalità* - numero di nascite in una popolazione",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -219,7 +219,7 @@
               "metadata": {
                 "contentType": "Drag the Words",
                 "license": "U",
-                "title": "Términos 1",
+                "title": "Vocabolario 1",
                 "defaultLanguage": "it"
               },
               "subContentId": "4a94ce62-c440-4215-bc76-32408bcec41d"
@@ -271,7 +271,7 @@
             "action": {
               "library": "H5P.DragText 1.10",
               "params": {
-                "taskDescription": "<p>Trascina le parole nelle caselle corrette!</p>\n",
+                "taskDescription": "<p>Abbina ogni termine alla sua definizione.</p>\n",
                 "overallFeedback": [
                   {
                     "from": 0,
@@ -282,29 +282,29 @@
                 "submitAnswer": "Invia",
                 "tryAgain": "Riprova",
                 "showSolution": "Mostra la soluzione",
-                "dropZoneIndex": "Zona de colocación @index.",
-                "empty": "La zona de Colocación @index está vacía.",
-                "contains": "la zona de Colocación @index contiene elemento @draggable.",
-                "ariaDraggableIndex": "@index de @count elementos que se pueden colocar.",
-                "tipLabel": "Mostra l&#039;indizio",
+                "dropZoneIndex": "Casella @index.",
+                "empty": "La casella @index è vuota.",
+                "contains": "La casella @index contiene l’elemento @draggable.",
+                "ariaDraggableIndex": "Elemento trascinabile @index di @count.",
+                "tipLabel": "Mostra il suggerimento",
                 "correctText": "Corretto!",
-                "incorrectText": "Sbagliato!",
-                "resetDropTitle": "Restablecer colocación",
-                "resetDropDescription": "¿Seguro que quieres restablecer esta zona de colocación?",
-                "grabbed": "Has cogido el elemento a arrastrar.",
-                "cancelledDragging": "Arrastre cancelado.",
+                "incorrectText": "Non corretto.",
+                "resetDropTitle": "Svuota la casella",
+                "resetDropDescription": "Vuoi davvero svuotare questa casella?",
+                "grabbed": "Elemento da trascinare selezionato.",
+                "cancelledDragging": "Trascinamento annullato.",
                 "correctAnswer": "Risposta corretta:",
-                "feedbackHeader": "Feedback",
+                "feedbackHeader": "Risultato",
                 "behaviour": {
                   "enableRetry": true,
                   "enableSolutionsButton": true,
                   "enableCheckButton": true,
                   "instantFeedback": false
                 },
-                "scoreBarLabel": "Has obtenido :num de un total de :total puntos",
-                "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
-                "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
-                "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
+                "scoreBarLabel": "Hai ottenuto :num punti su :total.",
+                "a11yCheck": "Verifica le risposte. Saranno indicate come corrette, non corrette o mancanti.",
+                "a11yShowSolution": "Mostra la soluzione. L’esercizio sarà completato con le risposte corrette.",
+                "a11yRetry": "Riprova. Tutte le risposte saranno cancellate e ricomincerai l’esercizio.",
                 "textField": "*Redditi* - guadagni derivanti dal lavoro o attività\n*Assistenza sanitaria* - servizi medici per la popolazione\n*Periferici* - aree ai margini di una città\n*Pianificazione urbana* - organizzazione dello sviluppo delle città",
                 "media": {
                   "disableImageZooming": false
@@ -313,7 +313,7 @@
               "metadata": {
                 "contentType": "Drag the Words",
                 "license": "U",
-                "title": "Términos 2",
+                "title": "Vocabolario 2",
                 "defaultLanguage": "it"
               },
               "subContentId": "b74a36f9-2aa3-417a-814c-50e58208f7b3"
@@ -365,7 +365,7 @@
             "action": {
               "library": "H5P.DragText 1.10",
               "params": {
-                "taskDescription": "<p>Completa le frasi!</p>\n",
+                "taskDescription": "<p>Completa le frasi.</p>\n",
                 "overallFeedback": [
                   {
                     "from": 0,
@@ -376,30 +376,30 @@
                 "submitAnswer": "Invia",
                 "tryAgain": "Riprova",
                 "showSolution": "Mostra la soluzione",
-                "dropZoneIndex": "Zona de colocación @index.",
-                "empty": "La zona de Colocación @index está vacía.",
-                "contains": "la zona de Colocación @index contiene elemento @draggable.",
-                "ariaDraggableIndex": "@index de @count elementos que se pueden colocar.",
-                "tipLabel": "Mostra l&#039;indizio",
+                "dropZoneIndex": "Casella @index.",
+                "empty": "La casella @index è vuota.",
+                "contains": "La casella @index contiene l’elemento @draggable.",
+                "ariaDraggableIndex": "Elemento trascinabile @index di @count.",
+                "tipLabel": "Mostra il suggerimento",
                 "correctText": "Corretto!",
-                "incorrectText": "Sbagliato!",
-                "resetDropTitle": "Restablecer colocación",
-                "resetDropDescription": "¿Seguro que quieres restablecer esta zona de colocación?",
-                "grabbed": "Has cogido el elemento a arrastrar.",
-                "cancelledDragging": "Arrastre cancelado.",
+                "incorrectText": "Non corretto.",
+                "resetDropTitle": "Svuota la casella",
+                "resetDropDescription": "Vuoi davvero svuotare questa casella?",
+                "grabbed": "Elemento da trascinare selezionato.",
+                "cancelledDragging": "Trascinamento annullato.",
                 "correctAnswer": "Risposta corretta:",
-                "feedbackHeader": "Feedback",
+                "feedbackHeader": "Risultato",
                 "behaviour": {
                   "enableRetry": true,
                   "enableSolutionsButton": true,
                   "enableCheckButton": true,
                   "instantFeedback": false
                 },
-                "scoreBarLabel": "Has obtenido :num de un total de :total puntos",
-                "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
-                "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
-                "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Le persone si trasferiscono in città ...* - ... per trovare lavoro migliore\n*Le infrastrutture non crescono ...* - ... alla stessa velocità delle città\n*Molti quartieri informali ...* - ... sorgono senza alcuna pianificazione",
+                "scoreBarLabel": "Hai ottenuto :num punti su :total.",
+                "a11yCheck": "Verifica le risposte. Saranno indicate come corrette, non corrette o mancanti.",
+                "a11yShowSolution": "Mostra la soluzione. L’esercizio sarà completato con le risposte corrette.",
+                "a11yRetry": "Riprova. Tutte le risposte saranno cancellate e ricomincerai l’esercizio.",
+                "textField": "La crescita urbana in Africa non dipende solo dalla migrazione: contano anche nascite e *decessi*.\nUn insediamento può essere informale per mancanza di titoli sicuri o perché alcuni edifici non rispettano le norme *urbanistiche*.\nPrima di intervenire sulla rete idrica di un quartiere, è utile confrontare i bisogni con gli *abitanti*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -407,7 +407,7 @@
               "metadata": {
                 "contentType": "Drag the Words",
                 "license": "U",
-                "title": "Registros",
+                "title": "Frasi da completare 1",
                 "defaultLanguage": "it"
               },
               "subContentId": "fc5741fc-cbfd-45c8-9433-cf39572a4b81"
@@ -459,7 +459,7 @@
             "action": {
               "library": "H5P.DragText 1.10",
               "params": {
-                "taskDescription": "<p>Completa le frasi!</p>\n",
+                "taskDescription": "<p>Completa le frasi.</p>\n",
                 "overallFeedback": [
                   {
                     "from": 0,
@@ -470,30 +470,30 @@
                 "submitAnswer": "Invia",
                 "tryAgain": "Riprova",
                 "showSolution": "Mostra la soluzione",
-                "dropZoneIndex": "Zona de colocación @index.",
-                "empty": "La zona de Colocación @index está vacía.",
-                "contains": "la zona de Colocación @index contiene elemento @draggable.",
-                "ariaDraggableIndex": "@index de @count elementos que se pueden colocar.",
-                "tipLabel": "Mostra l&#039;indizio",
+                "dropZoneIndex": "Casella @index.",
+                "empty": "La casella @index è vuota.",
+                "contains": "La casella @index contiene l’elemento @draggable.",
+                "ariaDraggableIndex": "Elemento trascinabile @index di @count.",
+                "tipLabel": "Mostra il suggerimento",
                 "correctText": "Corretto!",
-                "incorrectText": "Sbagliato!",
-                "resetDropTitle": "Restablecer colocación",
-                "resetDropDescription": "¿Seguro que quieres restablecer esta zona de colocación?",
-                "grabbed": "Has cogido el elemento a arrastrar.",
-                "cancelledDragging": "Arrastre cancelado.",
+                "incorrectText": "Non corretto.",
+                "resetDropTitle": "Svuota la casella",
+                "resetDropDescription": "Vuoi davvero svuotare questa casella?",
+                "grabbed": "Elemento da trascinare selezionato.",
+                "cancelledDragging": "Trascinamento annullato.",
                 "correctAnswer": "Risposta corretta:",
-                "feedbackHeader": "Feedback",
+                "feedbackHeader": "Risultato",
                 "behaviour": {
                   "enableRetry": true,
                   "enableSolutionsButton": true,
                   "enableCheckButton": true,
                   "instantFeedback": false
                 },
-                "scoreBarLabel": "Has obtenido :num de un total de :total puntos",
-                "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
-                "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
-                "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Le case nei quartieri informali ...* - ... sono costruite autonomamente dalle persone\n*Il governo africano ...* - ... deve migliorare le condizioni urbane\n*L’urbanizzazione in Africa ...* - ... provoca spesso problemi di povertà",
+                "scoreBarLabel": "Hai ottenuto :num punti su :total.",
+                "a11yCheck": "Verifica le risposte. Saranno indicate come corrette, non corrette o mancanti.",
+                "a11yShowSolution": "Mostra la soluzione. L’esercizio sarà completato con le risposte corrette.",
+                "a11yRetry": "Riprova. Tutte le risposte saranno cancellate e ricomincerai l’esercizio.",
+                "textField": "Realizzare fognature senza trasferire gli abitanti è un esempio di miglioramento sul *posto*.\nCollegare i quartieri con pochi servizi ai mezzi pubblici può migliorarne l’*accessibilità*.\nCase lontane dai posti di lavoro e poco servite possono aumentare i costi degli *spostamenti* quotidiani.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -501,7 +501,7 @@
               "metadata": {
                 "contentType": "Drag the Words",
                 "license": "U",
-                "title": "Registros",
+                "title": "Frasi da completare 2",
                 "defaultLanguage": "it"
               },
               "subContentId": "a8bdf3b3-dac7-40e5-bdfd-f199401a2c3e"
@@ -579,44 +579,44 @@
             "action": {
               "library": "H5P.Summary 1.10",
               "params": {
-                "intro": "<p>Scegli l'affermazione corretta</p>\n",
+                "intro": "<p>Scegli l’affermazione corretta.</p>\n",
                 "overallFeedback": [
                   {
                     "from": 0,
                     "to": 100
                   }
                 ],
-                "solvedLabel": "Progreso:",
-                "scoreLabel": "Respuestas incorrectas:",
-                "resultLabel": "Tu resultado",
-                "labelCorrect": "Correcte.",
-                "labelIncorrect": "Sbagliato! Por favor inténtalo otra vez.",
-                "alternativeIncorrectLabel": "Incorrecto",
+                "solvedLabel": "Avanzamento:",
+                "scoreLabel": "Risposte non corrette:",
+                "resultLabel": "Il tuo risultato",
+                "labelCorrect": "Risposta corretta.",
+                "labelIncorrect": "Risposta non corretta. Riprova.",
+                "alternativeIncorrectLabel": "Non corretto",
                 "labelCorrectAnswers": "Risposte corrette.",
-                "tipButtonLabel": "Mostra l&#039;indizio",
-                "scoreBarLabel": "Has conseguido :num de un total de :total puntos",
-                "progressText": "Progreso :num de :total",
+                "tipButtonLabel": "Mostra il suggerimento",
+                "scoreBarLabel": "Hai ottenuto :num punti su :total.",
+                "progressText": "Avanzamento: :num su :total",
                 "summaries": [
                   {
                     "summary": [
-                      "Le città africane crescono molto velocemente.",
-                      "Le città africane hanno tutte ottime infrastrutture."
+                      "La crescita urbana in Africa non dipende solo dalla migrazione: contano anche nascite e decessi.",
+                      "La crescita urbana in Africa non dipende solo dalla migrazione: contano anche nascite e orari di autobus."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Molte persone cercano lavoro nelle città.",
-                      "Tutti trovano lavoro nelle città africane."
+                      "Prima di intervenire sulla rete idrica di un quartiere, è utile confrontare i bisogni con gli abitanti.",
+                      "Prima di intervenire sulla rete idrica di un quartiere, è utile confrontare i bisogni con gli escursionisti di passaggio."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Gli insediamenti informali mancano di servizi adeguati.",
-                      "Gli insediamenti informali sono sempre ben pianificati."
+                      "Collegare i quartieri con pochi servizi ai mezzi pubblici può migliorarne l’accessibilità.",
+                      "Collegare i quartieri con pochi servizi ai mezzi pubblici può migliorarne l’altitudine."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -627,7 +627,7 @@
               "metadata": {
                 "contentType": "Summary",
                 "license": "U",
-                "title": "Vero o falso?",
+                "title": "Scegli l’affermazione corretta",
                 "defaultLanguage": "it"
               }
             },
@@ -697,71 +697,71 @@
                   "nextButtonLabel": "Domanda successiva",
                   "showSolutionButtonLabel": "Mostra la soluzione",
                   "retryButtonLabel": "Riprova",
-                  "solutionViewTitle": "Lista Solución",
+                  "solutionViewTitle": "Soluzioni",
                   "correctText": "Corretto!",
-                  "incorrectText": "Sbagliato!",
-                  "muteButtonLabel": "Silenciar sonido de retroalimentación",
-                  "closeButtonLabel": "Cerrar",
-                  "slideOfTotal": "Diapositiva :num de :total",
-                  "scoreBarLabel": "Has conseguido :num de un total de :total puntos",
-                  "solutionListQuestionNumber": "Pregunta :num",
-                  "a11yShowSolution": "Mostra la soluzione. Il compito sarà valutato con la risposta corretta.",
-                  "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                  "shouldSelect": "Debería haber sido seleccionada",
-                  "shouldNotSelect": "NO debería haber sido seleccionada"
+                  "incorrectText": "Non corretto.",
+                  "muteButtonLabel": "Disattiva i suoni delle risposte",
+                  "closeButtonLabel": "Chiudi",
+                  "slideOfTotal": "Domanda :num di :total",
+                  "scoreBarLabel": "Hai ottenuto :num punti su :total.",
+                  "solutionListQuestionNumber": "Domanda :num",
+                  "a11yShowSolution": "Mostra la soluzione. L’esercizio sarà completato con le risposte corrette.",
+                  "a11yRetry": "Riprova. Tutte le risposte saranno cancellate e ricomincerai l’esercizio.",
+                  "shouldSelect": "Risposta da selezionare",
+                  "shouldNotSelect": "Risposta da non selezionare"
                 },
                 "choices": [
                   {
-                    "question": "Qual è la causa principale dell’urbanizzazione in Africa?",
+                    "question": "La crescita urbana in Africa non dipende solo dalla migrazione: contano anche nascite e ___.",
                     "answers": [
-                      "Il desiderio di posti di lavoro migliori",
-                      "La presenza di foreste naturali",
-                      "La crescita del turismo"
+                      "decessi",
+                      "orari di autobus",
+                      "passi montani"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Che cosa manca spesso negli insediamenti informali?",
+                    "question": "Un insediamento può essere informale per mancanza di titoli sicuri o perché alcuni edifici non rispettano le norme ___.",
                     "answers": [
-                      "Infrastrutture adeguate",
-                      "Strade larghe",
-                      "Parchi pubblici"
+                      "urbanistiche",
+                      "navali",
+                      "di commercio estero"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Perché molte persone lasciano le aree rurali?",
+                    "question": "Prima di intervenire sulla rete idrica di un quartiere, è utile confrontare i bisogni con gli ___.",
                     "answers": [
-                      "Perché cercano istruzione migliore",
-                      "Perché non piace la natura",
-                      "Perché il clima è troppo caldo"
+                      "abitanti",
+                      "escursionisti di passaggio",
+                      "aeroporti"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Quale problema porta la rapida urbanizzazione?",
+                    "question": "Realizzare fognature senza trasferire gli abitanti è un esempio di miglioramento sul ___.",
                     "answers": [
-                      "Servizi sovraffollati",
-                      "Eccesso di spazi verdi",
-                      "Aumento dei salari"
+                      "posto",
+                      "mare",
+                      "fuso orario"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Che ruolo ha il governo?",
+                    "question": "Collegare i quartieri con pochi servizi ai mezzi pubblici può migliorarne l’___.",
                     "answers": [
-                      "Migliorare la pianificazione urbana",
-                      "Bloccare l’immigrazione",
-                      "Chiudere le scuole"
+                      "accessibilità",
+                      "altitudine",
+                      "autorità giuridica"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Come si può ridurre il flusso verso le città?",
+                    "question": "Case lontane dai posti di lavoro e poco servite possono aumentare i costi degli ___ quotidiani.",
                     "answers": [
-                      "Promuovendo le aree rurali",
-                      "Chiudendo i trasporti pubblici",
-                      "Abbassando i salari in città"
+                      "spostamenti",
+                      "scambi oceanici",
+                      "orari scolastici"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Psicología de la personalidad* - Estudio de características humanas.\n*Rasgos* - Características que definen la personalidad.\n*Extraversión* - Tendencia a buscar interacciones sociales.\n*Neuroticismo* - Tendencia a experimentar emociones negativas.",
+                "textField": "*Psicología de la personalidad* - Estudio de características humanas.\n*Rasgos* - tendencias relativamente estables de pensamiento, emoción o conducta\n*Extraversión* - dimensión que incluye sociabilidad, asertividad y tendencia a la actividad\n*Neuroticismo* - Tendencia a experimentar emociones negativas.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Apertura* - Disposición a nuevas experiencias.\n*Genes* - Factores heredados que influyen en la personalidad.\n*Teorías* - Explicaciones sobre el desarrollo de la personalidad.\n*Big Five* - Cinco rasgos básicos de la personalidad.",
+                "textField": "*Apertura* - Disposición a nuevas experiencias.\n*Genes* - unidades de información heredable cuya influencia interactúa con el ambiente\n*Teorías* - Explicaciones sobre el desarrollo de la personalidad.\n*Cinco Grandes* - modelo de cinco dimensiones: apertura, responsabilidad, extraversión, amabilidad y neuroticismo",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La personalidad influye en nuestra forma de actuar|y reaccionar en situaciones cotidianas. ...* - ... 0\n*La extraversión está relacionada con|una mayor necesidad de interacción social. ...* - ... 0\n*Los rasgos de personalidad son visibles|desde la infancia y cambian con el tiempo. ...* - ... 0",
+                "textField": "En los Cinco Grandes, cada rasgo se expresa en una *dimensión*, en vez de asignar a todas las personas uno de cinco tipos.\nLa dimensión que agrupa curiosidad e interés por experiencias nuevas suele llamarse *apertura* a la experiencia.\nEn el modelo de los Cinco Grandes, la tendencia a experimentar ansiedad y otras emociones negativas se relaciona con el *neuroticismo*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La psicología de la personalidad explora|cómo la genética afecta el comportamiento. ...* - ... 0\n*El neuroticismo puede determinar cómo|una persona maneja el estrés. ...* - ... 0\n*El comportamiento en el trabajo|depende en gran parte de la personalidad. ...* - ... 0",
+                "textField": "Un rasgo resume una tendencia, pero el comportamiento también cambia con la *situación*.\nEl entorno y la herencia pueden influir en la personalidad; ninguno determina por sí solo todos los *rasgos* de una persona.\nUn rasgo inusual no basta para diagnosticar un trastorno de la personalidad: se evalúan patrones persistentes y su *impacto* en la vida cotidiana.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La psicología de la personalidad estudia las características humanas.",
-                      "La personalidad no cambia a lo largo de la vida."
+                      "En los Cinco Grandes, cada rasgo se expresa en una dimensión, en vez de asignar a todas las personas uno de cinco tipos.",
+                      "En los Cinco Grandes, cada rasgo se expresa en una etiqueta fija, en vez de asignar a todas las personas uno de cinco tipos."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los genes influencian el desarrollo de la personalidad.",
-                      "Las teorías del desarrollo no consideran el entorno."
+                      "En el modelo de los Cinco Grandes, la tendencia a experimentar ansiedad y otras emociones negativas se relaciona con el neuroticismo.",
+                      "En el modelo de los Cinco Grandes, la tendencia a experimentar ansiedad y otras emociones negativas se relaciona con el responsabilidad."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los Big Five incluyen amabilidad y responsabilidad.",
-                      "El neuroticismo es un rasgo de la genética exclusivamente."
+                      "El entorno y la herencia pueden influir en la personalidad; ninguno determina por sí solo todos los rasgos de una persona.",
+                      "El entorno y la herencia pueden influir en la personalidad; ninguno determina por sí solo todos los nombres de una persona."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué son los Big Five?",
+                    "question": "En los Cinco Grandes, cada rasgo se expresa en una ___, en vez de asignar a todas las personas uno de cinco tipos.",
                     "answers": [
-                      "Cinco rasgos básicos de la personalidad (r)",
-                      "Cinco teorías del desarrollo de la personalidad.",
-                      "Cinco trastornos de la personalidad."
+                      "dimensión",
+                      "etiqueta fija",
+                      "clasificación clínica automática"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Cuál es el rol de los genes en la personalidad?",
+                    "question": "La dimensión que agrupa curiosidad e interés por experiencias nuevas suele llamarse ___ a la experiencia.",
                     "answers": [
-                      "Influyen en el desarrollo de la personalidad (r)",
-                      "Solo afectan el comportamiento social.",
-                      "Son responsables de los trastornos mentales."
+                      "apertura",
+                      "extraversión",
+                      "estabilidad emocional"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué rasgo no está incluido en los Big Five?",
+                    "question": "En el modelo de los Cinco Grandes, la tendencia a experimentar ansiedad y otras emociones negativas se relaciona con el ___.",
                     "answers": [
-                      "Ansiedad (r)",
-                      "Extraversión",
-                      "Neuroticismo"
+                      "neuroticismo",
+                      "responsabilidad",
+                      "amabilidad"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Cómo afecta la personalidad en el comportamiento?",
+                    "question": "Un rasgo resume una tendencia, pero el comportamiento también cambia con la ___.",
                     "answers": [
-                      "Influye en las reacciones en diversas situaciones (r)",
-                      "No tiene impacto en el comportamiento.",
-                      "Solo afecta la apariencia de las personas."
+                      "situación",
+                      "ortografía del rasgo",
+                      "puntuación fija en toda circunstancia"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué son los trastornos de la personalidad?",
+                    "question": "El entorno y la herencia pueden influir en la personalidad; ninguno determina por sí solo todos los ___ de una persona.",
                     "answers": [
-                      "Condiciones que afectan la vida diaria (r)",
-                      "Rasgos de personalidad inmutables.",
-                      "Modificaciones temporales en la personalidad."
+                      "rasgos",
+                      "nombres",
+                      "registros"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Dónde se utilizan los Big Five?",
+                    "question": "Un rasgo inusual no basta para diagnosticar un trastorno de la personalidad: se evalúan patrones persistentes y su ___ en la vida cotidiana.",
                     "answers": [
-                      "En la investigación psicológica (r)",
-                      "En estudios médicos.",
-                      "En el análisis de redes sociales."
+                      "impacto",
+                      "popularidad",
+                      "título"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Urbanismo* - diseño y desarrollo de ciudades\n*Planificación urbana* - organización de espacios urbanos\n*Urbanización* - aumento de población en ciudades\n*Infraestructura* - servicios básicos y estructuras urbanas",
+                "textField": "*Urbanismo* - diseño y desarrollo de ciudades\n*Planificación urbana* - organización de espacios urbanos\n*Urbanización* - aumento de la proporción de población que vive en áreas urbanas\n*Infraestructura* - servicios básicos y estructuras urbanas",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Industrialización* - desarrollo de industria en ciudades\n*Sostenibilidad* - respeto al medio ambiente\n*Espacios verdes* - áreas naturales en ciudades\n*Transporte público* - medios de movilidad colectiva",
+                "textField": "*Industrialización* - desarrollo de industria en ciudades\n*Sostenibilidad* - capacidad de mantener una actividad sin comprometer sus bases ambientales, económicas y sociales a largo plazo\n*Espacios verdes* - áreas con vegetación, como parques y jardines, de origen natural o planificado\n*Transporte público* - medios de movilidad colectiva",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El urbanismo planifica calles y edificios ...* - ... para mejorar vidas.\n*Las ciudades crecieron rápido ...* - ... desde la Revolución Industrial.\n*Los espacios verdes ofrecen descanso ...* - ... y aire más limpio.",
+                "textField": "Planificar viviendas y servicios cerca de las paradas puede facilitar los desplazamientos cotidianos en transporte *público*.\nMezclar viviendas, comercios y servicios en un barrio puede reducir la *distancia* de algunos viajes diarios.\nUna calle asfaltada desvía hacia los desagües parte de la lluvia que un suelo permeable permitiría *infiltrar*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Los transportes públicos conectan personas ...* - ... dentro de las ciudades.\n*La industrialización creó fábricas ...* - ... y más zonas residenciales.\n*La sostenibilidad cuida el ambiente ...* - ... y reduce emisiones contaminantes.",
+                "textField": "Para que una plaza sea más cómoda durante un episodio de calor se puede aumentar la *sombra* con arbolado.\nUn mapa de riesgos permite evitar nuevas viviendas en áreas donde aumenta la probabilidad de *inundación*.\nAl evaluar un nuevo servicio conviene medir cuántas personas pueden *acceder* a él a pie o en transporte público.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "El urbanismo mejora la calidad de vida.",
-                      "La urbanización reduce la población en ciudades."
+                      "Planificar viviendas y servicios cerca de las paradas puede facilitar los desplazamientos cotidianos en transporte público.",
+                      "Planificar viviendas y servicios cerca de las paradas puede facilitar los desplazamientos cotidianos en transporte marítimo de altura."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La industrialización impulsa crecimiento urbano.",
-                      "No hay problemas con la infraestructura urbana."
+                      "Una calle asfaltada desvía hacia los desagües parte de la lluvia que un suelo permeable permitiría infiltrar.",
+                      "Una calle asfaltada desvía hacia los desagües parte de la lluvia que un suelo permeable permitiría congelar en verano."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los espacios verdes mejoran la calidad del aire.",
-                      "La sostenibilidad no es necesaria en ciudades."
+                      "Un mapa de riesgos permite evitar nuevas viviendas en áreas donde aumenta la probabilidad de inundación.",
+                      "Un mapa de riesgos permite evitar nuevas viviendas en áreas donde aumenta la probabilidad de sombra del arbolado."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué significa urbanización?",
+                    "question": "Planificar viviendas y servicios cerca de las paradas puede facilitar los desplazamientos cotidianos en transporte ___.",
                     "answers": [
-                      "aumento de personas viviendo en ciudades",
-                      "disminución de edificios en el campo",
-                      "reducción del transporte público"
+                      "público",
+                      "marítimo de altura",
+                      "de carga internacional"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Cuál es un problema del crecimiento urbano?",
+                    "question": "Mezclar viviendas, comercios y servicios en un barrio puede reducir la ___ de algunos viajes diarios.",
                     "answers": [
-                      "falta de viviendas suficientes",
-                      "demasiados parques verdes",
-                      "exceso de energía renovable"
+                      "distancia",
+                      "profundidad",
+                      "altura"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Por qué son importantes los espacios verdes?",
+                    "question": "Una calle asfaltada desvía hacia los desagües parte de la lluvia que un suelo permeable permitiría ___.",
                     "answers": [
-                      "mejoran la calidad del aire",
-                      "aumentan el tráfico en la ciudad",
-                      "disminuyen la población urbana"
+                      "infiltrar",
+                      "congelar en verano",
+                      "convertir toda en vapor"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué se debe planificar para el tráfico urbano?",
+                    "question": "Para que una plaza sea más cómoda durante un episodio de calor se puede aumentar la ___ con arbolado.",
                     "answers": [
-                      "vías y transporte ecológico",
-                      "solo coches particulares",
-                      "menos autobuses y trenes"
+                      "sombra",
+                      "velocidad de paso de automóviles",
+                      "superficie expuesta al sol"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué implica la sostenibilidad en la ciudad?",
+                    "question": "Un mapa de riesgos permite evitar nuevas viviendas en áreas donde aumenta la probabilidad de ___.",
                     "answers": [
-                      "uso de energías renovables",
-                      "más fábricas contaminantes",
-                      "menos áreas verdes"
+                      "inundación",
+                      "sombra del arbolado",
+                      "acceso a bibliotecas"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Cuál es un desafío futuro para la planificación urbana?",
+                    "question": "Al evaluar un nuevo servicio conviene medir cuántas personas pueden ___ a él a pie o en transporte público.",
                     "answers": [
-                      "adaptarse al cambio climático",
-                      "ignorar la digitalización",
-                      "reducir espacios verdes"
+                      "acceder",
+                      "exportar",
+                      "cotizar"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

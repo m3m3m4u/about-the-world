@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Infraestructura de carga* - estaciones para recargar vehículos eléctricos\n*Emisiones* - gases o contaminantes liberados al ambiente\n*Ion de litio* - tipo común de batería para coches eléctricos\n*Subvenciones* - ayudas económicas para facilitar compras",
+                "textField": "*Infraestructura de carga* - estaciones para recargar vehículos eléctricos\n*Emisiones* - gases o contaminantes liberados al ambiente\n*Baterías de iones de litio* - baterías recargables que almacenan y liberan energía mediante el movimiento de iones de litio\n*Subvenciones* - ayudas económicas para facilitar compras",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La electromovilidad crece rápido ...* - ... y cambia el transporte.\n*Los coches eléctricos no emiten ...* - ... gases contaminantes directos.\n*La infraestructura de carga ...* - ... necesita expansión urgente.",
+                "textField": "Un coche eléctrico de batería no emite gases por el tubo de *escape* mientras circula.\nLas emisiones indirectas durante el uso dependen de cómo se genera la *electricidad* para recargar el vehículo.\nEl frenado *regenerativo* convierte parte de la energía del movimiento en electricidad que puede volver a la batería.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Las baterías almacenan energía ...* - ... para mover los vehículos.\n*La producción de baterías ...* - ... afecta al medio ambiente.\n*El frenado regenerativo ayuda ...* - ... a recuperar energía útil.",
+                "textField": "La distancia que un vehículo eléctrico puede recorrer con una carga se conoce como *autonomía*.\nRecuperar metales de baterías usadas es un objetivo del *reciclaje*.\nCambiar todos los coches por modelos eléctricos no elimina por sí solo la *congestión*, porque ocupan espacio vial.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Los coches eléctricos no emiten CO2 directamente.",
-                      "Los coches eléctricos emiten más contaminación que gasolina."
+                      "Un coche eléctrico de batería no emite gases por el tubo de escape mientras circula.",
+                      "Un coche eléctrico de batería no emite gases por el tubo de carga mientras circula."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Las baterías de ion de litio son comunes.",
-                      "La infraestructura de carga está completa en todas partes."
+                      "El frenado regenerativo convierte parte de la energía del movimiento en electricidad que puede volver a la batería.",
+                      "El frenado exclusivamente de fricción convierte parte de la energía del movimiento en electricidad que puede volver a la batería."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Las estaciones de carga públicas existen en muchas zonas.",
-                      "La autonomía de coches eléctricos es ilimitada."
+                      "Recuperar metales de baterías usadas es un objetivo del reciclaje.",
+                      "Recuperar metales de baterías usadas es un objetivo del estacionamiento."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué es la electromovilidad?",
+                    "question": "Un coche eléctrico de batería no emite gases por el tubo de ___ mientras circula.",
                     "answers": [
-                      "uso de vehículos eléctricos",
-                      "uso de vehículos de gasolina",
-                      "uso de vehículos diésel"
+                      "escape",
+                      "carga",
+                      "refrigeración"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Cuál es una ventaja de los coches eléctricos?",
+                    "question": "Las emisiones indirectas durante el uso dependen de cómo se genera la ___ para recargar el vehículo.",
                     "answers": [
-                      "reducen la contaminación del aire",
-                      "tienen más ruido ambiental",
-                      "usan gasolina para funcionar"
+                      "electricidad",
+                      "lluvia",
+                      "geometría de la vía"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué tipo de baterías se usan comúnmente?",
+                    "question": "El frenado ___ convierte parte de la energía del movimiento en electricidad que puede volver a la batería.",
                     "answers": [
-                      "ion de litio",
-                      "plomo-ácido",
-                      "níquel-cadmio"
+                      "regenerativo",
+                      "exclusivamente de fricción",
+                      "de estacionamiento"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué problema tiene la electromovilidad?",
+                    "question": "La distancia que un vehículo eléctrico puede recorrer con una carga se conoce como ___.",
                     "answers": [
-                      "infraestructura insuficiente",
-                      "demasiada autonomía",
-                      "no usan electricidad"
+                      "autonomía",
+                      "velocidad máxima",
+                      "potencia de carga"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Por qué las baterías pueden ser dañinas?",
+                    "question": "Recuperar metales de baterías usadas es un objetivo del ___.",
                     "answers": [
-                      "por su fabricación contaminante",
-                      "por su tamaño pequeño",
-                      "porque no almacenan energía"
+                      "reciclaje",
+                      "estacionamiento",
+                      "frenado de emergencia"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué aspecto económico favorece los coches eléctricos?",
+                    "question": "Cambiar todos los coches por modelos eléctricos no elimina por sí solo la ___, porque ocupan espacio vial.",
                     "answers": [
-                      "menor mantenimiento",
-                      "mayor costo de energía",
-                      "mayor precio de compra siempre"
+                      "congestión",
+                      "emisión directa por su tubo de escape",
+                      "quema de gasolina en su motor eléctrico"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Infraestructura* - instalaciones básicas para la sociedad\n*Desarrollo sostenible* - satisfacer necesidades sin dañar futuro\n*Impacto ambiental* - efecto causado al medio ambiente\n*Recursos naturales* - materiales obtenidos de la naturaleza",
+                "textField": "*Infraestructura* - instalaciones básicas para la sociedad\n*Desarrollo sostenible* - satisfacer las necesidades presentes sin comprometer las de las generaciones futuras\n*Impacto ambiental* - efecto causado al medio ambiente\n*Recursos naturales* - materiales obtenidos de la naturaleza",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La infraestructura mejora la calidad de vida ...* - ... y el desarrollo social.\n*El desarrollo sostenible protege el planeta ...* - ... y las futuras generaciones.\n*Las innovaciones tecnológicas reducen ...* - ... las emisiones de CO2.",
+                "textField": "Evaluar una infraestructura durante todo su ciclo de vida incluye la construcción, el uso, el mantenimiento y el *retiro*.\nEl coste inicial de una obra no basta para decidir qué opción es más económica: también importa cuánto cuesta *mantenerla*.\nComparar un trazado con una alternativa ayuda a detectar cuál afecta menos a un hábitat antes de *aprobar* la obra.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La planificación considera el medio ambiente ...* - ... y las necesidades sociales.\n*Los proyectos generan empleo ...* - ... y fomentan la economía local.\n*El uso eficiente de recursos ...* - ... alivia la carga ambiental.",
+                "textField": "Consultar a las personas que usarán un servicio permite conocer barreras de *acceso* que no se ven en el plano.\nSi el proyecto está en una zona inundable, su diseño debe tener en cuenta el *riesgo* de interrupción por crecidas.\nMedir indicadores una vez que la obra entra en servicio permite comprobar si cumple los *objetivos* previstos.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Los proyectos incluyen carreteras y puentes.",
-                      "Los proyectos solo buscan beneficios económicos."
+                      "Evaluar una infraestructura durante todo su ciclo de vida incluye la construcción, el uso, el mantenimiento y el retiro.",
+                      "Evaluar una infraestructura durante todo su ciclo de vida incluye la construcción, el uso, el mantenimiento y el anuncio electoral."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El desarrollo sostenible protege generaciones futuras.",
-                      "No se usan tecnologías en infraestructuras modernas."
+                      "Comparar un trazado con una alternativa ayuda a detectar cuál afecta menos a un hábitat antes de aprobar la obra.",
+                      "Comparar un trazado con una alternativa ayuda a detectar cuál afecta menos a un hábitat antes de demoler la obra."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La contaminación se debe prevenir en infraestructura.",
-                      "Los recursos naturales se usan sin control."
+                      "Si el proyecto está en una zona inundable, su diseño debe tener en cuenta el riesgo de interrupción por crecidas.",
+                      "Si el proyecto está en una zona inundable, su diseño debe tener en cuenta el beneficio automático de interrupción por crecidas."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué incluyen los proyectos de infraestructura?",
+                    "question": "Evaluar una infraestructura durante todo su ciclo de vida incluye la construcción, el uso, el mantenimiento y el ___.",
                     "answers": [
-                      "carreteras, puentes y abastecimiento de agua",
-                      "solo puentes",
-                      "solo edificios públicos"
+                      "retiro",
+                      "anuncio electoral",
+                      "concurso de diseño solamente"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué significa desarrollo sostenible?",
+                    "question": "El coste inicial de una obra no basta para decidir qué opción es más económica: también importa cuánto cuesta ___.",
                     "answers": [
-                      "satisfacer necesidades sin afectar futuro",
-                      "usar recursos sin límites",
-                      "centrarse en beneficios económicos"
+                      "mantenerla",
+                      "anunciar su nombre",
+                      "publicar la inauguración"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Por qué es importante el medio ambiente?",
+                    "question": "Comparar un trazado con una alternativa ayuda a detectar cuál afecta menos a un hábitat antes de ___ la obra.",
                     "answers": [
-                      "para evitar daños y proteger hábitats",
-                      "para aumentar construcción rápida",
-                      "para usar materiales más caros"
+                      "aprobar",
+                      "demoler",
+                      "inaugurar"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué aspecto es clave en conservación?",
+                    "question": "Consultar a las personas que usarán un servicio permite conocer barreras de ___ que no se ven en el plano.",
                     "answers": [
-                      "uso eficiente y reutilización",
-                      "usar recursos una sola vez",
-                      "descartar materiales reciclables"
+                      "acceso",
+                      "fusión de metales",
+                      "presión atmosférica"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué caracteriza la viabilidad social?",
+                    "question": "Si el proyecto está en una zona inundable, su diseño debe tener en cuenta el ___ de interrupción por crecidas.",
                     "answers": [
-                      "beneficiar comunidad local",
-                      "aumentar solo el tráfico",
-                      "ignorar opiniones sociales"
+                      "riesgo",
+                      "beneficio automático",
+                      "horario comercial"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Cuál es un beneficio económico sostenible?",
+                    "question": "Medir indicadores una vez que la obra entra en servicio permite comprobar si cumple los ___ previstos.",
                     "answers": [
-                      "ahorros y creación de empleo",
-                      "costos elevados sin beneficios",
-                      "uso excesivo de recursos"
+                      "objetivos",
+                      "apodos",
+                      "dibujos iniciales"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Infraestructura* - instalaciones necesarias para transporte\n*Combustible* - energía para mover vehículos\n*Trayectos* - recorridos entre dos puntos\n*Contaminantes* - sustancias que dañan el ambiente",
+                "textField": "*Infraestructura* - instalaciones necesarias para transporte\n*Combustible* - material que se usa como fuente de energía, por ejemplo al quemarlo\n*Trayectos* - recorridos entre dos puntos\n*Contaminantes* - sustancias que dañan el ambiente",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Los coches ofrecen flexibilidad ...* - ... para viajar cómodamente.\n*Los trenes transportan mercancías ...* - ... y muchas personas también.\n*Los aviones recorren grandes distancias ...* - ... en poco tiempo.",
+                "textField": "Un vehículo de carretera puede ofrecer entrega de puerta a puerta sin que la carga pase necesariamente por una *terminal ferroviaria o portuaria*.\nPara desplazamientos de pasajeros de muy larga distancia, el *avión* suele tener mayor velocidad de viaje que el ferrocarril, aunque el tiempo total depende del acceso y las esperas.\nEl *buque de carga* permite transportar grandes volúmenes de carga por mar.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Los barcos tardan más tiempo ...* - ... en viajes largos.\n*La infraestructura determina ...* - ... la ruta de transporte.\n*Los aviones son seguros ...* - ... en condiciones meteorológicas buenas.",
+                "textField": "Transportar un mismo contenedor en camión y tren sin descargar su contenido es un ejemplo de transporte *intermodal*.\nPara comparar emisiones de distintos medios que llevan pasajeros, se puede usar la unidad por *pasajero-kilómetro*.\nLos trenes eléctricos no tienen escape propio, pero las emisiones de su funcionamiento dependen de cómo se genera la *electricidad*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Los trenes son más rápidos en trayectos largos.",
-                      "Los trenes pueden circular por cualquier lugar."
+                      "Un vehículo de carretera puede ofrecer entrega de puerta a puerta sin que la carga pase necesariamente por una terminal ferroviaria o portuaria.",
+                      "Un vehículo de carretera puede ofrecer entrega de puerta a puerta sin que la carga pase necesariamente por una carretera transitable."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los barcos transportan principalmente mercancías.",
-                      "Los barcos son los medios más rápidos."
+                      "El buque de carga permite transportar grandes volúmenes de carga por mar.",
+                      "El tren de mercancías permite transportar grandes volúmenes de carga por mar."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los coches pueden ir casi a cualquier lugar.",
-                      "Los coches no tienen costos de mantenimiento."
+                      "Para comparar emisiones de distintos medios que llevan pasajeros, se puede usar la unidad por pasajero-kilómetro.",
+                      "Para comparar emisiones de distintos medios que llevan pasajeros, se puede usar la unidad por tonelada de mercancía."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Cuál es una ventaja de los coches?",
+                    "question": "Un vehículo de carretera puede ofrecer entrega de puerta a puerta sin que la carga pase necesariamente por una ___.",
                     "answers": [
-                      "Pueden ir casi a cualquier lugar",
-                      "Son los medios más rápidos",
-                      "No necesitan combustible"
+                      "terminal ferroviaria o portuaria",
+                      "carretera transitable",
+                      "ruta terrestre"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué transporte es más rápido en trayectos largos?",
+                    "question": "Para desplazamientos de pasajeros de muy larga distancia, el ___ suele tener mayor velocidad de viaje que el ferrocarril, aunque el tiempo total depende del acceso y las esperas.",
                     "answers": [
-                      "Trenes",
-                      "Barcos",
-                      "Coches"
+                      "avión",
+                      "barco de carga",
+                      "autobús urbano"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Dónde operan principalmente los barcos?",
+                    "question": "El ___ permite transportar grandes volúmenes de carga por mar.",
                     "answers": [
-                      "En el agua",
-                      "En carreteras",
-                      "En vías férreas"
+                      "buque de carga",
+                      "tren de mercancías",
+                      "avión de pasajeros"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué requieren los aviones para funcionar?",
+                    "question": "Transportar un mismo contenedor en camión y tren sin descargar su contenido es un ejemplo de transporte ___.",
                     "answers": [
-                      "Aeropuertos especializados",
-                      "Carreteras amplias",
-                      "Vías de tren"
+                      "intermodal",
+                      "exclusivamente aéreo",
+                      "de un solo modo"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Cuál es el medio más seguro según el texto?",
+                    "question": "Para comparar emisiones de distintos medios que llevan pasajeros, se puede usar la unidad por ___.",
                     "answers": [
-                      "Aviones",
-                      "Barcos",
-                      "Coches"
+                      "pasajero-kilómetro",
+                      "tonelada de mercancía",
+                      "kilómetro de carretera construida"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Por qué los trenes son más ecológicos?",
+                    "question": "Los trenes eléctricos no tienen escape propio, pero las emisiones de su funcionamiento dependen de cómo se genera la ___.",
                     "answers": [
-                      "Operan eléctricamente",
-                      "No usan vías",
-                      "Son muy rápidos"
+                      "electricidad",
+                      "carga que transportan",
+                      "geometría de la vía"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

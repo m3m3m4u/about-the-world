@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Limits of knowledge* - things humans cannot fully understand or know\n*Perception* - the way we interpret information through senses\n*Phenomena* - events or occurrences that are not fully explained\n*Technology* - tools or systems developed to improve understanding",
+                "textField": "*Limits of knowledge* - constraints on what we can know or justify, including limitations of evidence and methods\n*Perception* - the way we interpret information through senses\n*Phenomena* - events, processes or experiences that can be observed or investigated\n*Technology* - tools or systems developed to improve understanding",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Language* - a system of communication, often limited in precision\n*Culture* - shared beliefs, practices, and values in a group\n*Society* - a community of people interacting with each other\n*Philosophy* - the study of fundamental questions about knowledge",
+                "textField": "*Language* - a system of communication, often limited in precision\n*Culture* - shared beliefs, practices, and values in a group\n*Society* - a community of people interacting with each other\n*Philosophy* - systematic inquiry into fundamental questions, including what can count as knowledge",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*The limits of knowledge ...* - ... show us our human restrictions.\n*Science can answer many questions ...* - ... but not all of them.\n*We often can’t explain phenomena ...* - ... due to lacking theories.",
+                "textField": "An unanswered question is not necessarily *unanswerable*; it may lack evidence that could be found later.\nMagnification and other instruments can extend what unaided senses can *detect*.\nWhen the same evidence fits several incompatible explanations, it may not *determine* which is correct.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Culture shapes knowledge ...* - ... by influencing our perspectives.\n*Technology expands understanding ...* - ... but it has its limits.\n*Philosophy questions what we truly know  ...* - ...  about the world.",
+                "textField": "Clarifying an ambiguous term can remove a verbal disagreement without settling the underlying *substantive* question.\nAsking which beliefs we can justify and by what means is a question in *epistemology*.\nA measuring instrument can introduce errors, so its results still need to be *evaluated* rather than accepted blindly.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Science helps us learn more about the world.",
-                      "Language can always explain everything precisely."
+                      "An unanswered question is not necessarily unanswerable; it may lack evidence that could be found later.",
+                      "An unanswered question is not necessarily unresolved; it may lack evidence that could be found later."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Our senses are limited in grasping reality.",
-                      "Our senses give us complete knowledge of reality."
+                      "When the same evidence fits several incompatible explanations, it may not determine which is correct.",
+                      "When the same evidence fits several incompatible explanations, it may not raise the question of which is correct."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Culture influences how we understand the world.",
-                      "Philosophy has no theories on knowledge."
+                      "Asking which beliefs we can justify and by what means is a question in epistemology.",
+                      "Asking which beliefs we can justify and by what means is a question in aesthetics."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What does the limits of knowledge mean?",
+                    "question": "An unanswered question is not necessarily ___; it may lack evidence that could be found later.",
                     "answers": [
-                      "Things humans cannot fully understand or know",
-                      "The way we perceive reality",
-                      "A scientific theory"
+                      "unanswerable",
+                      "unresolved",
+                      "open"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What can hinder our perception of reality?",
+                    "question": "Magnification and other instruments can extend what unaided senses can ___.",
                     "answers": [
-                      "Our limited senses",
-                      "The influence of culture",
-                      "Technological advancements"
+                      "detect",
+                      "assume",
+                      "justify without evidence"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What are unsolved mysteries?",
+                    "question": "When the same evidence fits several incompatible explanations, it may not ___ which is correct.",
                     "answers": [
-                      "Phenomena that remain unexplained",
-                      "Technological breakthroughs",
-                      "Cultural perspectives"
+                      "determine",
+                      "raise the question of",
+                      "leave open"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What role does language play in knowledge?",
+                    "question": "Clarifying an ambiguous term can remove a verbal disagreement without settling the underlying ___ question.",
                     "answers": [
-                      "It limits precise descriptions",
-                      "It expands understanding",
-                      "It provides all answers"
+                      "substantive",
+                      "typographical",
+                      "grammatical"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What does technology do for knowledge?",
+                    "question": "Asking which beliefs we can justify and by what means is a question in ___.",
                     "answers": [
-                      "It helps us understand the world better",
-                      "It explains all phenomena",
-                      "It limits our perception"
+                      "epistemology",
+                      "aesthetics",
+                      "syntax"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What is the philosophy of knowledge concerned with?",
+                    "question": "A measuring instrument can introduce errors, so its results still need to be ___ rather than accepted blindly.",
                     "answers": [
-                      "What we can truly know",
-                      "How we use language",
-                      "The limits of technology"
+                      "evaluated",
+                      "ignored in every case",
+                      "treated as infallible"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

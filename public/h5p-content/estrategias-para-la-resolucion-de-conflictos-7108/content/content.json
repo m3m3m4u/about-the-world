@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Conflicto* - desacuerdo o choque de intereses\n*Estrategia de comunicación* - método para resolver desacuerdos\n*Compromiso* - acuerdo donde ambas partes ceden algo\n*Situación ganar-ganar* - solución beneficiosa para ambos",
+                "textField": "*Conflicto* - desacuerdo o choque de intereses\n*Estrategia de comunicación* - método para resolver desacuerdos\n*Compromiso* - acuerdo en que las partes aceptan ajustar algunas de sus demandas\n*Situación ganar-ganar* - solución beneficiosa para ambos",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Neutralidad* - no tomar partido en un conflicto\n*Mediación* - intervención de un tercero para resolver el conflicto\n*Atención plena* - estar consciente de los sentimientos ajenos\n*Empatía* - ponerse en el lugar del otro",
+                "textField": "*Neutralidad* - no tomar partido en un conflicto\n*Mediación* - proceso en el que una tercera persona facilita el diálogo sin imponer una decisión\n*Atención plena* - atención a la experiencia presente sin juzgarla de inmediato\n*Empatía* - esfuerzo por comprender los sentimientos o puntos de vista de otra persona",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El conflicto ocurre cuando las personas tienen ...* - ... opiniones o intereses diferentes.\n*Una estrategia importante es una ...* - ... comunicación abierta y respetuosa.\n*El compromiso es una solución que ...* - ... requiere que ambas partes cedan algo.",
+                "textField": "En un conflicto, una posición dice qué se pide y un *interés* explica por qué importa.\nParafrasear lo que dijo la otra parte permite comprobar que se la entendió antes de *responder*.\nLa persona mediadora facilita la conversación; la decisión final corresponde a las *partes*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Una situación ganar-ganar es ideal ...* - ... cuando ambos se benefician igualmente.\n*La neutralidad ayuda a resolver conflictos ...* - ... sin tomar partido entre las partes.\n*La mediación puede ser útil ...* - ... cuando las partes no llegan a un acuerdo.",
+                "textField": "Una solución puede beneficiar a ambas partes si atiende intereses *compartidos*, más allá de las posiciones iniciales.\nPrecisar quién hará qué y en qué plazo ayuda a hacer verificable un *acuerdo*.\nSi hay amenazas o coacción, la primera preocupación es la *seguridad*, no forzar un acuerdo.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "El conflicto ocurre cuando las personas tienen opiniones diferentes.",
-                      "La neutralidad implica tomar partido en un conflicto."
+                      "En un conflicto, una posición dice qué se pide y un interés explica por qué importa.",
+                      "En un conflicto, una posición dice qué se pide y un castigo explica por qué importa."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La mediación es un método para resolver conflictos.",
-                      "El compromiso es una solución en la que una parte gana todo."
+                      "La persona mediadora facilita la conversación; la decisión final corresponde a las partes.",
+                      "La persona mediadora facilita la conversación; la decisión final corresponde a las personas que observan sin participar."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Una situación ganar-ganar beneficia a ambas partes.",
-                      "Evitar conflictos no tiene impacto positivo."
+                      "Precisar quién hará qué y en qué plazo ayuda a hacer verificable un acuerdo.",
+                      "Precisar quién hará qué y en qué plazo ayuda a hacer verificable un rumor."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué es un conflicto?",
+                    "question": "En un conflicto, una posición dice qué se pide y un ___ explica por qué importa.",
                     "answers": [
-                      "Es un desacuerdo entre personas (r)",
-                      "Es una forma de negociación",
-                      "Es una solución para una pelea"
+                      "interés",
+                      "castigo",
+                      "veredicto"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Cuál es una estrategia importante para resolver conflictos?",
+                    "question": "Parafrasear lo que dijo la otra parte permite comprobar que se la entendió antes de ___.",
                     "answers": [
-                      "Comunicación abierta (r)",
-                      "Evitar el conflicto",
-                      "Ser agresivo"
+                      "responder",
+                      "escucharla por primera vez",
+                      "darle siempre la razón"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué implica un compromiso?",
+                    "question": "La persona mediadora facilita la conversación; la decisión final corresponde a las ___.",
                     "answers": [
-                      "Ambas partes ceden algo (r)",
-                      "Una parte obtiene todo lo que quiere",
-                      "Un acuerdo unilateral"
+                      "partes",
+                      "personas que observan sin participar",
+                      "autoridades de otro caso"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué significa una situación ganar-ganar?",
+                    "question": "Una solución puede beneficiar a ambas partes si atiende intereses ___, más allá de las posiciones iniciales.",
                     "answers": [
-                      "Ambas partes se benefician (r)",
-                      "Solo una parte gana",
-                      "Es un conflicto sin solución"
+                      "compartidos",
+                      "imposibles de conciliar por definición",
+                      "que nadie expresó ni examinó"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué es la mediación?",
+                    "question": "Precisar quién hará qué y en qué plazo ayuda a hacer verificable un ___.",
                     "answers": [
-                      "Intervención de un tercero neutral (r)",
-                      "Un acuerdo entre las partes",
-                      "Tomar partido en el conflicto"
+                      "acuerdo",
+                      "rumor",
+                      "prejuicio"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué ayuda a resolver un conflicto?",
+                    "question": "Si hay amenazas o coacción, la primera preocupación es la ___, no forzar un acuerdo.",
                     "answers": [
-                      "La empatía y la atención plena (r)",
-                      "Ignorar los sentimientos ajenos",
-                      "El no intervenir en el conflicto"
+                      "seguridad",
+                      "simetría del horario",
+                      "duración de la reunión"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

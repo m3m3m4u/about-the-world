@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Oberbefehlshaber* - höchster Kommandant einer Armee\n*Kolonien* - von einem fremden Land kontrollierte Gebiete\n*Stützpunkte* - militärische Einrichtungen in fremden Ländern\n*Truppenstärke* - Anzahl der Soldaten einer Armee",
+                "textField": "*Oberbefehlshaber* - höchster Kommandant einer Armee\n*Kolonien* - von einem fremden Land kontrollierte Gebiete\n*Stützpunkte* - dauerhaft genutzte militärische Einrichtungen im In- oder Ausland\n*Truppenstärke* - Anzahl der Soldaten einer Armee",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Berufsheer* - Vollzeitsoldaten der Hauptstreitkraft\n*Nationalgarde* - Reservekräfte einzelner Bundesstaaten\n*Infanterie* - Fußsoldaten der Armee\n*Artillerie* - schwere Waffen zur Kampfunterstützung",
+                "textField": "*Berufsheer* - Heer, dessen Soldatinnen und Soldaten freiwillig Berufsdienst leisten\n*Nationalgarde* - Militäreinheiten der Bundesstaaten, die auch unter Bundesbefehl gestellt werden können\n*Infanterie* - Fußsoldaten der Armee\n*Artillerie* - schwere Waffen zur Kampfunterstützung",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Army trainiert Soldaten ...* - ... für weltweite Einsätze.\n*George Washington führte ...* - ... die Army erfolgreich.\n*Soldaten tragen Helme ...* - ... und kugelsichere Westen.",
+                "textField": "Die United States Army ist vor allem für *militärische Aufgaben an Land* zuständig.\nNeben der regulären Army gibt es für die Landstreitkräfte die Army Reserve und die *Army National Guard*.\nDer verfassungsmäßige Oberbefehl über die US-Streitkräfte liegt bei *der Person im Präsidentenamt*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Reserve unterstützt ...* - ... bei militärischen Notfällen.\n*Der Bradley transportiert ...* - ... Ausrüstung und Soldaten sicher.\n*Hubschrauber fliegen Soldaten ...* - ... in gefährliche Regionen.",
+                "textField": "Der *Kontinentalkongress* stellte 1775 die Continental Army auf.\n*George Washington* übernahm den Oberbefehl über die Continental Army.\nDas Wort *Infanterie* bezeichnet traditionell die zu Fuß kämpfende Truppe.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Die US Army wurde 1775 gegründet.",
-                      "Die Army wurde 1800 gegründet."
+                      "Die United States Army ist vor allem für militärische Aufgaben an Land zuständig.",
+                      "Die United States Army ist vor allem für die Verwaltung der US-Botschaften zuständig."
                     ],
                     "subContentId": "4344a3bd-ab28-40d0-8200-fcf12aab5717",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "George Washington war erster Oberbefehlshaber.",
-                      "George Washington war Soldat ohne Rang."
+                      "Neben der regulären Army gibt es für die Landstreitkräfte die Army Reserve und die Army National Guard.",
+                      "Neben der regulären Army gibt es für die Landstreitkräfte die Army Reserve und die Coast Guard."
                     ],
                     "subContentId": "f442ea8f-2acc-462f-8029-c675a4e824d5",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die Army schützt weltweit US-Interessen.",
-                      "Die Army kämpft nur in Europa."
+                      "Der verfassungsmäßige Oberbefehl über die US-Streitkräfte liegt bei der Person im Präsidentenamt.",
+                      "Der verfassungsmäßige Oberbefehl über die US-Streitkräfte liegt bei dem Vorsitz des Obersten Gerichtshofs."
                     ],
                     "subContentId": "b2f504c6-92bc-4fb0-b6f0-9b03ba1185b0",
                     "tip": ""
@@ -706,47 +706,47 @@
                     "subContentId": "49394179-dded-4ef3-b9a9-adb19d3b8ec8"
                   },
                   {
-                    "question": "Wer war erster Oberbefehlshaber?",
+                    "question": "Der Kontinentalkongress ernannte ___ zum Oberbefehlshaber der Continental Army.",
                     "answers": [
                       "George Washington",
                       "Abraham Lincoln",
-                      "Thomas Jefferson"
+                      "Ulysses S. Grant"
                     ],
                     "subContentId": "86365848-b6ab-4728-bef9-a477a5ca17aa"
                   },
                   {
-                    "question": "Wie viele aktive Soldaten hatte die Army 2020?",
+                    "question": "Die United States Army ist vor allem für ___ zuständig.",
                     "answers": [
-                      "480.000",
-                      "1 Million",
-                      "252"
+                      "militärische Aufgaben an Land",
+                      "die Verwaltung der US-Botschaften",
+                      "die Zulassung ziviler Fluggesellschaften"
                     ],
                     "subContentId": "a98dafc2-cb93-466c-9ba6-bbbac9ecedf8"
                   },
                   {
-                    "question": "Welche Fahrzeuge nutzt die Army?",
+                    "question": "Neben der regulären Army gibt es für die Landstreitkräfte die Army Reserve und die ___.",
                     "answers": [
-                      "Bradley und Stryker",
-                      "Tiger und Leopard",
-                      "M1 Abrams und Challenger"
+                      "Army National Guard",
+                      "Coast Guard",
+                      "Federal Aviation Administration"
                     ],
                     "subContentId": "adcc0754-6b6a-476a-a50a-3abcf75c0caa"
                   },
                   {
-                    "question": "Wann begann die Heeresfliegerei?",
+                    "question": "George Washington führte im Unabhängigkeitskrieg die ___.",
                     "answers": [
-                      "1907",
-                      "1775",
-                      "1945"
+                      "Continental Army",
+                      "britische Armee",
+                      "französische Royal Navy"
                     ],
                     "subContentId": "10d4039b-ea6a-4f72-a9a6-582d939da72d"
                   },
                   {
-                    "question": "Wie hoch war das Budget 2021?",
+                    "question": "Der verfassungsmäßige Oberbefehl über die US-Streitkräfte liegt bei ___.",
                     "answers": [
-                      "178 Milliarden Dollar",
-                      "200 Milliarden Dollar",
-                      "100 Milliarden Dollar"
+                      "der Person im Präsidentenamt",
+                      "dem Vorsitz des Obersten Gerichtshofs",
+                      "dem Bürgermeister von Washington"
                     ],
                     "subContentId": "6d8599ad-cd4f-46ab-9085-5afc50d4c5a6"
                   }

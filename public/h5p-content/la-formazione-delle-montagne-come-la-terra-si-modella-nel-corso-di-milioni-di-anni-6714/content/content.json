@@ -177,7 +177,7 @@
             "action": {
               "library": "H5P.DragText 1.10",
               "params": {
-                "taskDescription": "<p>Trascina le parole nelle caselle corrette!</p>\n",
+                "taskDescription": "<p>Abbina ogni termine alla sua definizione.</p>\n",
                 "overallFeedback": [
                   {
                     "from": 0,
@@ -188,30 +188,30 @@
                 "submitAnswer": "Invia",
                 "tryAgain": "Riprova",
                 "showSolution": "Mostra la soluzione",
-                "dropZoneIndex": "Zona de colocación @index.",
-                "empty": "La zona de Colocación @index está vacía.",
-                "contains": "la zona de Colocación @index contiene elemento @draggable.",
-                "ariaDraggableIndex": "@index de @count elementos que se pueden colocar.",
-                "tipLabel": "Mostra l&#039;indizio",
+                "dropZoneIndex": "Casella @index.",
+                "empty": "La casella @index è vuota.",
+                "contains": "La casella @index contiene l’elemento @draggable.",
+                "ariaDraggableIndex": "Elemento trascinabile @index di @count.",
+                "tipLabel": "Mostra il suggerimento",
                 "correctText": "Corretto!",
-                "incorrectText": "Sbagliato!",
-                "resetDropTitle": "Restablecer colocación",
-                "resetDropDescription": "¿Seguro que quieres restablecer esta zona de colocación?",
-                "grabbed": "Has cogido el elemento a arrastrar.",
-                "cancelledDragging": "Arrastre cancelado.",
+                "incorrectText": "Non corretto.",
+                "resetDropTitle": "Svuota la casella",
+                "resetDropDescription": "Vuoi davvero svuotare questa casella?",
+                "grabbed": "Elemento da trascinare selezionato.",
+                "cancelledDragging": "Trascinamento annullato.",
                 "correctAnswer": "Risposta corretta:",
-                "feedbackHeader": "Feedback",
+                "feedbackHeader": "Risultato",
                 "behaviour": {
                   "enableRetry": true,
                   "enableSolutionsButton": true,
                   "enableCheckButton": true,
                   "instantFeedback": false
                 },
-                "scoreBarLabel": "Has obtenido :num de un total de :total puntos",
-                "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
-                "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
-                "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Crosta* - strato solido esterno della Terra\n*Placche* - grandi pezzi di crosta terrestre mobile\n*Tettonica a placche* - movimento delle placche terrestri\n*Subduzione* - una placca scivola sotto un&#039;altra",
+                "scoreBarLabel": "Hai ottenuto :num punti su :total.",
+                "a11yCheck": "Verifica le risposte. Saranno indicate come corrette, non corrette o mancanti.",
+                "a11yShowSolution": "Mostra la soluzione. L’esercizio sarà completato con le risposte corrette.",
+                "a11yRetry": "Riprova. Tutte le risposte saranno cancellate e ricomincerai l’esercizio.",
+                "textField": "*Crosta* - strato solido esterno della Terra\n*Placche tettoniche* - grandi blocchi rigidi della litosfera in lento movimento\n*Tettonica a placche* - teoria che spiega lo spostamento delle placche e le loro interazioni\n*Subduzione* - una placca scivola sotto un&#039;altra",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -219,7 +219,7 @@
               "metadata": {
                 "contentType": "Drag the Words",
                 "license": "U",
-                "title": "Términos 1",
+                "title": "Vocabolario 1",
                 "defaultLanguage": "it"
               },
               "subContentId": "4a94ce62-c440-4215-bc76-32408bcec41d"
@@ -271,7 +271,7 @@
             "action": {
               "library": "H5P.DragText 1.10",
               "params": {
-                "taskDescription": "<p>Trascina le parole nelle caselle corrette!</p>\n",
+                "taskDescription": "<p>Abbina ogni termine alla sua definizione.</p>\n",
                 "overallFeedback": [
                   {
                     "from": 0,
@@ -282,29 +282,29 @@
                 "submitAnswer": "Invia",
                 "tryAgain": "Riprova",
                 "showSolution": "Mostra la soluzione",
-                "dropZoneIndex": "Zona de colocación @index.",
-                "empty": "La zona de Colocación @index está vacía.",
-                "contains": "la zona de Colocación @index contiene elemento @draggable.",
-                "ariaDraggableIndex": "@index de @count elementos que se pueden colocar.",
-                "tipLabel": "Mostra l&#039;indizio",
+                "dropZoneIndex": "Casella @index.",
+                "empty": "La casella @index è vuota.",
+                "contains": "La casella @index contiene l’elemento @draggable.",
+                "ariaDraggableIndex": "Elemento trascinabile @index di @count.",
+                "tipLabel": "Mostra il suggerimento",
                 "correctText": "Corretto!",
-                "incorrectText": "Sbagliato!",
-                "resetDropTitle": "Restablecer colocación",
-                "resetDropDescription": "¿Seguro que quieres restablecer esta zona de colocación?",
-                "grabbed": "Has cogido el elemento a arrastrar.",
-                "cancelledDragging": "Arrastre cancelado.",
+                "incorrectText": "Non corretto.",
+                "resetDropTitle": "Svuota la casella",
+                "resetDropDescription": "Vuoi davvero svuotare questa casella?",
+                "grabbed": "Elemento da trascinare selezionato.",
+                "cancelledDragging": "Trascinamento annullato.",
                 "correctAnswer": "Risposta corretta:",
-                "feedbackHeader": "Feedback",
+                "feedbackHeader": "Risultato",
                 "behaviour": {
                   "enableRetry": true,
                   "enableSolutionsButton": true,
                   "enableCheckButton": true,
                   "instantFeedback": false
                 },
-                "scoreBarLabel": "Has obtenido :num de un total de :total puntos",
-                "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
-                "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
-                "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
+                "scoreBarLabel": "Hai ottenuto :num punti su :total.",
+                "a11yCheck": "Verifica le risposte. Saranno indicate come corrette, non corrette o mancanti.",
+                "a11yShowSolution": "Mostra la soluzione. L’esercizio sarà completato con le risposte corrette.",
+                "a11yRetry": "Riprova. Tutte le risposte saranno cancellate e ricomincerai l’esercizio.",
                 "textField": "*Erosione* - usura di rocce da agenti naturali\n*Magma* - roccia fusa all’interno della Terra\n*Catena montuosa* - gruppo di montagne collegate\n*Collisione* - scontro tra due placche continentali",
                 "media": {
                   "disableImageZooming": false
@@ -313,7 +313,7 @@
               "metadata": {
                 "contentType": "Drag the Words",
                 "license": "U",
-                "title": "Términos 2",
+                "title": "Vocabolario 2",
                 "defaultLanguage": "it"
               },
               "subContentId": "b74a36f9-2aa3-417a-814c-50e58208f7b3"
@@ -365,7 +365,7 @@
             "action": {
               "library": "H5P.DragText 1.10",
               "params": {
-                "taskDescription": "<p>Completa le frasi!</p>\n",
+                "taskDescription": "<p>Completa le frasi.</p>\n",
                 "overallFeedback": [
                   {
                     "from": 0,
@@ -376,30 +376,30 @@
                 "submitAnswer": "Invia",
                 "tryAgain": "Riprova",
                 "showSolution": "Mostra la soluzione",
-                "dropZoneIndex": "Zona de colocación @index.",
-                "empty": "La zona de Colocación @index está vacía.",
-                "contains": "la zona de Colocación @index contiene elemento @draggable.",
-                "ariaDraggableIndex": "@index de @count elementos que se pueden colocar.",
-                "tipLabel": "Mostra l&#039;indizio",
+                "dropZoneIndex": "Casella @index.",
+                "empty": "La casella @index è vuota.",
+                "contains": "La casella @index contiene l’elemento @draggable.",
+                "ariaDraggableIndex": "Elemento trascinabile @index di @count.",
+                "tipLabel": "Mostra il suggerimento",
                 "correctText": "Corretto!",
-                "incorrectText": "Sbagliato!",
-                "resetDropTitle": "Restablecer colocación",
-                "resetDropDescription": "¿Seguro que quieres restablecer esta zona de colocación?",
-                "grabbed": "Has cogido el elemento a arrastrar.",
-                "cancelledDragging": "Arrastre cancelado.",
+                "incorrectText": "Non corretto.",
+                "resetDropTitle": "Svuota la casella",
+                "resetDropDescription": "Vuoi davvero svuotare questa casella?",
+                "grabbed": "Elemento da trascinare selezionato.",
+                "cancelledDragging": "Trascinamento annullato.",
                 "correctAnswer": "Risposta corretta:",
-                "feedbackHeader": "Feedback",
+                "feedbackHeader": "Risultato",
                 "behaviour": {
                   "enableRetry": true,
                   "enableSolutionsButton": true,
                   "enableCheckButton": true,
                   "instantFeedback": false
                 },
-                "scoreBarLabel": "Has obtenido :num de un total de :total puntos",
-                "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
-                "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
-                "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*La crosta terrestre si muove continuamente ...* - ... formando placche attive\n*Le placche continentali si spingono ...* - ... creando catene montuose alte\n*Il magma raggiunge la superficie ...* - ... formando montagne vulcaniche nuove",
+                "scoreBarLabel": "Hai ottenuto :num punti su :total.",
+                "a11yCheck": "Verifica le risposte. Saranno indicate come corrette, non corrette o mancanti.",
+                "a11yShowSolution": "Mostra la soluzione. L’esercizio sarà completato con le risposte corrette.",
+                "a11yRetry": "Riprova. Tutte le risposte saranno cancellate e ricomincerai l’esercizio.",
+                "textField": "L’involucro rigido esterno della Terra, suddiviso in placche, è la *litosfera*.\nLa formazione di una catena montuosa è chiamata *orogenesi*.\nL’Himalaya è legato alla convergenza della placca indiana con quella *eurasiatica*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -407,7 +407,7 @@
               "metadata": {
                 "contentType": "Drag the Words",
                 "license": "U",
-                "title": "Registros",
+                "title": "Frasi da completare 1",
                 "defaultLanguage": "it"
               },
               "subContentId": "fc5741fc-cbfd-45c8-9433-cf39572a4b81"
@@ -459,7 +459,7 @@
             "action": {
               "library": "H5P.DragText 1.10",
               "params": {
-                "taskDescription": "<p>Completa le frasi!</p>\n",
+                "taskDescription": "<p>Completa le frasi.</p>\n",
                 "overallFeedback": [
                   {
                     "from": 0,
@@ -470,30 +470,30 @@
                 "submitAnswer": "Invia",
                 "tryAgain": "Riprova",
                 "showSolution": "Mostra la soluzione",
-                "dropZoneIndex": "Zona de colocación @index.",
-                "empty": "La zona de Colocación @index está vacía.",
-                "contains": "la zona de Colocación @index contiene elemento @draggable.",
-                "ariaDraggableIndex": "@index de @count elementos que se pueden colocar.",
-                "tipLabel": "Mostra l&#039;indizio",
+                "dropZoneIndex": "Casella @index.",
+                "empty": "La casella @index è vuota.",
+                "contains": "La casella @index contiene l’elemento @draggable.",
+                "ariaDraggableIndex": "Elemento trascinabile @index di @count.",
+                "tipLabel": "Mostra il suggerimento",
                 "correctText": "Corretto!",
-                "incorrectText": "Sbagliato!",
-                "resetDropTitle": "Restablecer colocación",
-                "resetDropDescription": "¿Seguro que quieres restablecer esta zona de colocación?",
-                "grabbed": "Has cogido el elemento a arrastrar.",
-                "cancelledDragging": "Arrastre cancelado.",
+                "incorrectText": "Non corretto.",
+                "resetDropTitle": "Svuota la casella",
+                "resetDropDescription": "Vuoi davvero svuotare questa casella?",
+                "grabbed": "Elemento da trascinare selezionato.",
+                "cancelledDragging": "Trascinamento annullato.",
                 "correctAnswer": "Risposta corretta:",
-                "feedbackHeader": "Feedback",
+                "feedbackHeader": "Risultato",
                 "behaviour": {
                   "enableRetry": true,
                   "enableSolutionsButton": true,
                   "enableCheckButton": true,
                   "instantFeedback": false
                 },
-                "scoreBarLabel": "Has obtenido :num de un total de :total puntos",
-                "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
-                "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
-                "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*L’erosione riduce l’altezza ...* - ... delle montagne nel corso del tempo\n*Le montagne giovani sono ...* - ... più alte e meno erose\n*Le Ande si formano ...* - ... grazie alla subduzione oceanica",
+                "scoreBarLabel": "Hai ottenuto :num punti su :total.",
+                "a11yCheck": "Verifica le risposte. Saranno indicate come corrette, non corrette o mancanti.",
+                "a11yShowSolution": "Mostra la soluzione. L’esercizio sarà completato con le risposte corrette.",
+                "a11yRetry": "Riprova. Tutte le risposte saranno cancellate e ricomincerai l’esercizio.",
+                "textField": "Quando una placca sprofonda sotto un’altra si parla di *subduzione*.\nIl rilievo di una montagna cambia anche dopo il sollevamento perché l’acqua può *erodere* le rocce nel tempo.\nQuando aria umida sale lungo un versante, può raffreddarsi e produrre *precipitazioni*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -501,7 +501,7 @@
               "metadata": {
                 "contentType": "Drag the Words",
                 "license": "U",
-                "title": "Registros",
+                "title": "Frasi da completare 2",
                 "defaultLanguage": "it"
               },
               "subContentId": "a8bdf3b3-dac7-40e5-bdfd-f199401a2c3e"
@@ -579,44 +579,44 @@
             "action": {
               "library": "H5P.Summary 1.10",
               "params": {
-                "intro": "<p>Scegli l'affermazione corretta</p>\n",
+                "intro": "<p>Scegli l’affermazione corretta.</p>\n",
                 "overallFeedback": [
                   {
                     "from": 0,
                     "to": 100
                   }
                 ],
-                "solvedLabel": "Progreso:",
-                "scoreLabel": "Respuestas incorrectas:",
-                "resultLabel": "Tu resultado",
-                "labelCorrect": "Correcte.",
-                "labelIncorrect": "Sbagliato! Por favor inténtalo otra vez.",
-                "alternativeIncorrectLabel": "Incorrecto",
+                "solvedLabel": "Avanzamento:",
+                "scoreLabel": "Risposte non corrette:",
+                "resultLabel": "Il tuo risultato",
+                "labelCorrect": "Risposta corretta.",
+                "labelIncorrect": "Risposta non corretta. Riprova.",
+                "alternativeIncorrectLabel": "Non corretto",
                 "labelCorrectAnswers": "Risposte corrette.",
-                "tipButtonLabel": "Mostra l&#039;indizio",
-                "scoreBarLabel": "Has conseguido :num de un total de :total puntos",
-                "progressText": "Progreso :num de :total",
+                "tipButtonLabel": "Mostra il suggerimento",
+                "scoreBarLabel": "Hai ottenuto :num punti su :total.",
+                "progressText": "Avanzamento: :num su :total",
                 "summaries": [
                   {
                     "summary": [
-                      "La Terra si è formata 4,5 miliardi di anni fa.",
-                      "Le montagne sono tutte della stessa età."
+                      "L’involucro rigido esterno della Terra, suddiviso in placche, è la litosfera.",
+                      "L’involucro rigido esterno della Terra, suddiviso in placche, è la stratosfera."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Le placche si muovono sulla parte morbida del mantello.",
-                      "La subduzione crea catene montuose vulcaniche solo in Europa."
+                      "L’Himalaya è legato alla convergenza della placca indiana con quella eurasiatica.",
+                      "L’Himalaya è legato alla convergenza della placca indiana con quella africana."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "L'Himalaya si è formato per collisione di placche.",
-                      "Le montagne non influenzano il clima e la natura."
+                      "Il rilievo di una montagna cambia anche dopo il sollevamento perché l’acqua può erodere le rocce nel tempo.",
+                      "Il rilievo di una montagna cambia anche dopo il sollevamento perché l’acqua può trasformare tutte in lava le rocce nel tempo."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -627,7 +627,7 @@
               "metadata": {
                 "contentType": "Summary",
                 "license": "U",
-                "title": "Vero o falso?",
+                "title": "Scegli l’affermazione corretta",
                 "defaultLanguage": "it"
               }
             },
@@ -697,71 +697,71 @@
                   "nextButtonLabel": "Domanda successiva",
                   "showSolutionButtonLabel": "Mostra la soluzione",
                   "retryButtonLabel": "Riprova",
-                  "solutionViewTitle": "Lista Solución",
+                  "solutionViewTitle": "Soluzioni",
                   "correctText": "Corretto!",
-                  "incorrectText": "Sbagliato!",
-                  "muteButtonLabel": "Silenciar sonido de retroalimentación",
-                  "closeButtonLabel": "Cerrar",
-                  "slideOfTotal": "Diapositiva :num de :total",
-                  "scoreBarLabel": "Has conseguido :num de un total de :total puntos",
-                  "solutionListQuestionNumber": "Pregunta :num",
-                  "a11yShowSolution": "Mostra la soluzione. Il compito sarà valutato con la risposta corretta.",
-                  "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                  "shouldSelect": "Debería haber sido seleccionada",
-                  "shouldNotSelect": "NO debería haber sido seleccionada"
+                  "incorrectText": "Non corretto.",
+                  "muteButtonLabel": "Disattiva i suoni delle risposte",
+                  "closeButtonLabel": "Chiudi",
+                  "slideOfTotal": "Domanda :num di :total",
+                  "scoreBarLabel": "Hai ottenuto :num punti su :total.",
+                  "solutionListQuestionNumber": "Domanda :num",
+                  "a11yShowSolution": "Mostra la soluzione. L’esercizio sarà completato con le risposte corrette.",
+                  "a11yRetry": "Riprova. Tutte le risposte saranno cancellate e ricomincerai l’esercizio.",
+                  "shouldSelect": "Risposta da selezionare",
+                  "shouldNotSelect": "Risposta da non selezionare"
                 },
                 "choices": [
                   {
-                    "question": "Quando si è formata la Terra?",
+                    "question": "L’involucro rigido esterno della Terra, suddiviso in placche, è la ___.",
                     "answers": [
-                      "circa 4,5 miliardi di anni fa",
-                      "circa 2 miliardi di anni fa",
-                      "circa 500 milioni di anni fa"
+                      "litosfera",
+                      "stratosfera",
+                      "parte liquida del nucleo"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Che cosa si muove nella tettonica a placche?",
+                    "question": "La formazione di una catena montuosa è chiamata ___.",
                     "answers": [
-                      "la crosta terrestre",
-                      "il nucleo della Terra",
-                      "l’atmosfera terrestre"
+                      "orogenesi",
+                      "evaporazione",
+                      "sedimentazione soltanto"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Come si formano le montagne dell’Himalaya?",
+                    "question": "L’Himalaya è legato alla convergenza della placca indiana con quella ___.",
                     "answers": [
-                      "collisione di placche continentali",
-                      "allungamento della crosta terrestre",
-                      "subduzione di una placca oceanica"
+                      "eurasiatica",
+                      "africana",
+                      "pacifica"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Qual è l’effetto della subduzione?",
+                    "question": "Quando una placca sprofonda sotto un’altra si parla di ___.",
                     "answers": [
-                      "catene montuose vulcaniche",
-                      "catene montuose formate da allungamento",
-                      "montagne formate da collisione"
+                      "subduzione",
+                      "allontanamento a una dorsale",
+                      "evaporazione oceanica"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Che cosa provoca l’erosione?",
+                    "question": "Il rilievo di una montagna cambia anche dopo il sollevamento perché l’acqua può ___ le rocce nel tempo.",
                     "answers": [
-                      "vento, acqua e ghiaccio",
-                      "movimento delle placche",
-                      "formazione di magma"
+                      "erodere",
+                      "trasformare tutte in lava",
+                      "sospendere senza gravità"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Qual è l’importanza dei sistemi montuosi?",
+                    "question": "Quando aria umida sale lungo un versante, può raffreddarsi e produrre ___.",
                     "answers": [
-                      "influenzano il clima e l’habitat",
-                      "non hanno influenza sul clima",
-                      "sono solo roccia senza vita"
+                      "precipitazioni",
+                      "scosse sismiche",
+                      "colate di lava"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

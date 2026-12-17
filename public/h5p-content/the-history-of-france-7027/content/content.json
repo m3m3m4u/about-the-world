@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Celts* - ancient farmers and warriors in Gaul\n*Druids* - priests and teachers among Celts\n*Gaul* - ancient region, now modern France\n*Aqueducts* - structures transporting water over distances",
+                "textField": "*Celts* - ancient farmers and warriors in Gaul\n*Druids* - priests and teachers among Celts\n*Gaul* - ancient region that included modern France and neighbouring territories\n*Aqueducts* - structures transporting water over distances",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Frankish kingdom* - territory ruled by the Franks\n*Edict of Nantes* - law granting Huguenots religious freedom\n*Capetians* - dynasty that ruled France for centuries\n*Enlightenment* - intellectual movement promoting freedom and justice",
+                "textField": "*Frankish kingdom* - territory ruled by the Franks\n*Edict of Nantes* - Henry IV's 1598 decree granting French Protestants specified rights and limited freedom of worship\n*Capetians* - dynasty that ruled France for centuries\n*Enlightenment* - an intellectual movement that stressed inquiry, reason and criticism of received authority",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*The Celts lived ...* - ... as farmers and warriors.\n*Julius Caesar conquered Gaul ...* - ... starting in fifty-eight BC.\n*King Clovis united ...* - ... the Frankish tribes in France.",
+                "textField": "Roman campaigns in Gaul starting in 58 BCE were led by Julius *Caesar*.\nThe Frankish king Clovis converted to *Nicene* Christianity.\nHugh Capet gave his name to the *Capetian* dynasty.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Joan of Arc ...* - ... led the French to victory.\n*Louis XIV ruled ...* - ... France for over seventy years.\n*The Enlightenment thinkers ...* - ... inspired freedom and justice ideas.",
+                "textField": "Henry IV issued the Edict of Nantes in 1598, granting certain rights to French *Protestants*.\nLouis-Napoléon Bonaparte became Emperor Napoleon III in *1852*.\nAfter the 1940 defeat, the French government under Pétain was based at *Vichy*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Julius Caesar conquered Gaul for Rome.",
-                      "The Celts lived in modern Germany."
+                      "Roman campaigns in Gaul starting in 58 BCE were led by Julius Caesar.",
+                      "Roman campaigns in Gaul starting in 58 BCE were led by Julius Augustus."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "King Clovis united the Franks around 500 AD.",
-                      "Napoleon was never defeated or exiled."
+                      "Hugh Capet gave his name to the Capetian dynasty.",
+                      "Hugh Capet gave his name to the Carolingian dynasty."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Louis XIV built the Palace of Versailles.",
-                      "The Vichy regime fought against the Nazis."
+                      "Louis-Napoléon Bonaparte became Emperor Napoleon III in 1852.",
+                      "Louis-Napoléon Bonaparte became Emperor Napoleon III in 1804."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,7 +712,7 @@
                 },
                 "choices": [
                   {
-                    "question": "Who conquered Gaul in fifty-eight BC?",
+                    "question": "Which Roman general began his campaigns in Gaul in 58 BCE?",
                     "answers": [
                       "Julius Caesar",
                       "King Clovis",
@@ -721,11 +721,11 @@
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What was the main religion after Clovis?",
+                    "question": "The Frankish king Clovis converted to ___ Christianity.",
                     "answers": [
-                      "Christianity",
-                      "Islam",
-                      "Judaism"
+                      "Nicene",
+                      "Arian",
+                      "Eastern Orthodox"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
@@ -739,29 +739,29 @@
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What ended the Wars of Religion?",
+                    "question": "Henry IV issued the Edict of Nantes in 1598, granting certain rights to French ___.",
                     "answers": [
-                      "Edict of Nantes",
-                      "Treaty of Versailles",
-                      "Peace of Westphalia"
+                      "Protestants",
+                      "Roman governors",
+                      "Frankish kings"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "When did Napoleon declare himself emperor?",
+                    "question": "In which year did Louis-Napoléon Bonaparte become Emperor Napoleon III?",
                     "answers": [
-                      "In eighteen fifty-two",
-                      "In seventeen eighty-nine",
-                      "In nineteen eighteen"
+                      "1852",
+                      "1804",
+                      "1789"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What happened in nineteen forty in France?",
+                    "question": "What happened to France after its defeat in June 1940?",
                     "answers": [
-                      "Nazi Germany occupied France",
-                      "France joined the EU",
-                      "The Third Republic began"
+                      "Germany occupied northern and western France while the Vichy government administered the unoccupied zone",
+                      "France joined the European Economic Community",
+                      "The French Third Republic was founded"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Attachment* - emotional bond with close individuals\n*Upbringing* - influence of caregivers on behavior\n*Developmental disorders* - delays in developmental areas\n*Genetic predispositions* - inherited traits affecting development",
+                "textField": "*Attachment* - emotional bond with close individuals\n*Upbringing* - influence of caregivers on behavior\n*Developmental disorders* - conditions that arise during development and can affect areas such as learning, communication or movement\n*Genetic predispositions* - inherited differences that influence the likelihood of an outcome without determining it",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Children develop basic emotions in childhood ...* - ... like joy and anger.\n*Cognitive development improves over the years ...* - ... including memory abilities.\n*In adulthood we handle challenges better ...* - ... like work or family.",
+                "textField": "Developmental psychology studies change and continuity across the *lifespan*.\nA longitudinal study follows the same *people* repeatedly over time.\nA cross-sectional study compares groups at one time, so differences can reflect age or *cohort*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Adolescents gain more social skills ...* - ... and understand others better.\n*Genetic factors influence development strongly ...* - ... and shape our growth.\n*Upbringing shapes social behavior ...* - ... through norms and guidance.",
+                "textField": "Genes and environments can *interact* in shaping development.\nDevelopment in one area, such as language, does not imply the same rate of change in every *domain*.\nSupportive relationships are one influence on development, not a *guarantee* of identical outcomes for all children.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Developmental psychology includes old age.",
-                      "Developmental psychology only studies babies."
+                      "Developmental psychology studies change and continuity across the lifespan.",
+                      "Developmental psychology studies change and continuity across the school years only."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Social development involves building relationships.",
-                      "Upbringing has no effect on values."
+                      "A cross-sectional study compares groups at one time, so differences can reflect age or cohort.",
+                      "A cross-sectional study compares groups at one time, so differences can reflect age or the same person's change over years."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Adolescence includes social and cognitive changes.",
-                      "Attachment is unimportant in childhood."
+                      "Development in one area, such as language, does not imply the same rate of change in every domain.",
+                      "Development in one area, such as language, does not imply the same rate of change in every hour."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What does developmental psychology study?",
+                    "question": "Developmental psychology studies change and continuity across the ___.",
                     "answers": [
-                      "changes over a person’s lifetime",
-                      "changes in climate",
-                      "animal behavior development"
+                      "lifespan",
+                      "school years only",
+                      "first year exclusively"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What influences human development?",
+                    "question": "A longitudinal study follows the same ___ repeatedly over time.",
                     "answers": [
-                      "genetics, environment, and upbringing",
-                      "weather, food, and luck",
-                      "movies, music, and color"
+                      "people",
+                      "age categories with new participants",
+                      "book titles"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What changes in old age?",
+                    "question": "A cross-sectional study compares groups at one time, so differences can reflect age or ___.",
                     "answers": [
-                      "physical condition and memory",
-                      "school routines and games",
-                      "infant motor skills"
+                      "cohort",
+                      "the same person's change over years",
+                      "random assignment by definition"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What is cognitive development?",
+                    "question": "Genes and environments can ___ in shaping development.",
                     "answers": [
-                      "thinking abilities changing with age",
-                      "muscle strength increasing",
-                      "mood changes in groups"
+                      "interact",
+                      "be separated entirely in every case",
+                      "cancel each other by definition"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "Why is attachment important?",
+                    "question": "Development in one area, such as language, does not imply the same rate of change in every ___.",
                     "answers": [
-                      "it builds trust and safety",
-                      "it teaches math and reading",
-                      "it controls emotions"
+                      "domain",
+                      "hour",
+                      "postcode"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "Who influences upbringing?",
+                    "question": "Supportive relationships are one influence on development, not a ___ of identical outcomes for all children.",
                     "answers": [
-                      "parents, teachers, and caregivers",
-                      "strangers, animals, and toys",
-                      "computers and robots"
+                      "guarantee",
+                      "source",
+                      "factor"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*County* - regionale Verwaltungseinheit in den USA\n*County Seat* - Verwaltungszentrum eines Countys\n*County Commission* - gewähltes Leitungsgremium eines Countys\n*Sheriff* - gewählter Polizeibeamter im County",
+                "textField": "*County* - regionale Verwaltungseinheit in den USA\n*County Seat* - Verwaltungszentrum eines Countys\n*County Commission* - gewähltes Leitungsgremium eines Countys\n*Sheriff* - Amt der örtlichen Strafverfolgung mit Aufgaben, die regional unterschiedlich geregelt sind",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Parish* - Verwaltungseinheit in Louisiana\n*Borough* - Verwaltungseinheit in Alaska\n*Census Area* - Unterteilung unorganisierter Bezirke in Alaska\n*unabhängige Stadt* - Stadt wie ein County verwaltet",
+                "textField": "*Parish* - Verwaltungseinheit in Louisiana\n*Borough* - Verwaltungseinheit in Alaska\n*Census Area* - statistischer Teil des Unorganized Borough in Alaska\n*unabhängige Stadt* - Stadt, die nicht Teil eines Countys ist und statistisch wie eines behandelt werden kann",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Das County hat einen Sheriff ...* - ... der alle Polizeiaufgaben übernimmt.\n*In Alaska gibt es Boroughs ...* - ... und einen unorganisierten Bezirk.\n*Manhattan ist zugleich ...* - ... ein eigenständiges County in New York.",
+                "textField": "Bei der Zahl der US-Countys muss geklärt sein, ob auch *statistisch gleichgestellte Gebietseinheiten* mitgezählt werden.\nWie ein County verwaltet wird, hängt unter anderem ab von *dem Recht des jeweiligen Bundesstaates*.\nBei Vergleichen zwischen Countys sollten Einwohnerzahlen jeweils mit demselben *Bezugsjahr und Gebietsstand verglichen werden*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die durchschnittliche Fläche ...* - ... eines Countys beträgt 1611 Quadratkilometer.\n*Los Angeles County hat ...* - ... fast zehn Millionen Einwohner insgesamt.\n*Ein County kann Städte ...* - ... oder Townships als Untergliederungen besitzen.",
+                "textField": "In Louisiana heißen die County-Äquivalente *Parishes*.\nIn Alaska gibt es unter anderem *Boroughs* als County-Äquivalente.\nDie Grenzen von New York County decken sich mit dem New Yorker Stadtbezirk *Manhattan*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Ein County hat meistens einen County Seat.",
-                      "Alle Countys sind gleich groß."
+                      "Bei der Zahl der US-Countys muss geklärt sein, ob auch statistisch gleichgestellte Gebietseinheiten mitgezählt werden.",
+                      "Bei der Zahl der US-Countys muss geklärt sein, ob auch alle ausländischen Bundesstaaten mitgezählt werden."
                     ],
                     "subContentId": "9b6b7e2c-62e1-4918-951b-105214dfd606",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Countys unterscheiden sich in jedem Bundesstaat.",
-                      "Louisiana hat Boroughs statt Countys."
+                      "Wie ein County verwaltet wird, hängt unter anderem ab von dem Recht des jeweiligen Bundesstaates.",
+                      "Wie ein County verwaltet wird, hängt unter anderem ab von einer einheitlichen Vorgabe für alle Sheriffbüros."
                     ],
                     "subContentId": "aa3b469a-50b1-4639-a636-445cbbba3e87",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "New York County ist das kleinste County.",
-                      "Countys haben keine Verwaltungszentren."
+                      "Bei Vergleichen zwischen Countys sollten Einwohnerzahlen jeweils mit demselben Bezugsjahr und Gebietsstand verglichen werden.",
+                      "Bei Vergleichen zwischen Countys sollten Einwohnerzahlen jeweils aus beliebigen Jahren ohne Kennzeichnung kombiniert werden."
                     ],
                     "subContentId": "9eebd961-2d7e-4d35-971f-47b8e01f9695",
                     "tip": ""
@@ -697,11 +697,11 @@
                 },
                 "choices": [
                   {
-                    "question": "Wie viele Countys gibt es in den USA?",
+                    "question": "Bei der Zahl der US-Countys muss geklärt sein, ob auch ___ mitgezählt werden.",
                     "answers": [
-                      "3144",
-                      "48",
-                      "19"
+                      "statistisch gleichgestellte Gebietseinheiten",
+                      "alle ausländischen Bundesstaaten",
+                      "alle Postleitzahlen"
                     ],
                     "subContentId": "3e8983c2-1185-4c35-8634-a2d122b25aa2"
                   },
@@ -715,38 +715,38 @@
                     "subContentId": "9d6a60c0-dce6-4fab-9e6f-4c2ad005d6d1"
                   },
                   {
-                    "question": "Wer leitet ein County?",
+                    "question": "Wie ein County verwaltet wird, hängt unter anderem ab von ___.",
                     "answers": [
-                      "County Commission",
-                      "Sheriff",
-                      "Parish"
+                      "dem Recht des jeweiligen Bundesstaates",
+                      "einer einheitlichen Vorgabe für alle Sheriffbüros",
+                      "dem Namen der größten Stadt allein"
                     ],
                     "subContentId": "7915649b-f88e-49e7-918d-625f5cc414af"
                   },
                   {
-                    "question": "Welche Fläche hat das größte County der 48 Kernstaaten?",
+                    "question": "Wenn beim größten County die Landesfläche gemeint ist, muss man in der Statistik besonders ___.",
                     "answers": [
-                      "52073 Quadratkilometer",
-                      "245435 Quadratkilometer",
-                      "1611 Quadratkilometer"
+                      "Land- von Wasserfläche unterscheiden",
+                      "die Einwohnerzahl anstelle der Fläche heranziehen",
+                      "Ortsnamen alphabetisch sortieren"
                     ],
                     "subContentId": "96fc3091-9353-41f1-962b-197c44d1d9a9"
                   },
                   {
-                    "question": "Welches County hat die meisten Einwohner?",
+                    "question": "Los Angeles County liegt im Bundesstaat ___.",
                     "answers": [
-                      "Los Angeles County",
-                      "New York County",
-                      "Loving County"
+                      "Kalifornien",
+                      "Nevada",
+                      "Arizona"
                     ],
                     "subContentId": "2871ffd9-a2d7-49be-8f4c-7ed16630ffea"
                   },
                   {
-                    "question": "Wie viele Countys haben mehr als 100000 Einwohner?",
+                    "question": "Bei Vergleichen zwischen Countys sollten Einwohnerzahlen jeweils ___.",
                     "answers": [
-                      "16,1 Prozent",
-                      "48 Prozent",
-                      "50 Prozent"
+                      "mit demselben Bezugsjahr und Gebietsstand verglichen werden",
+                      "aus beliebigen Jahren ohne Kennzeichnung kombiniert werden",
+                      "allein aus der Fläche geschätzt werden"
                     ],
                     "subContentId": "55ca0f8d-2b7a-4e03-b871-4712525b1439"
                   }

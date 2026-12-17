@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Self-reflection* - thinking about one’s behavior and thoughts\n*Conscious thinking* - deliberate consideration of thoughts and feelings\n*Meaning* - the importance or purpose of something\n*Criticism* - the act of expressing disapproval or judgment",
+                "textField": "*Self-reflection* - deliberate examination of one's experiences, assumptions, feelings or choices\n*Conscious thinking* - deliberate consideration of thoughts and feelings\n*Meaning* - the importance or purpose of something\n*Criticism* - evaluation that may identify strengths as well as weaknesses",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Self-reflection helps you ...* - ... learn from your experiences.\n*You can ask yourself ...* - ... important questions every day.\n*Goals help you stay ...* - ... on the right path in life.",
+                "textField": "Self-reflection examines one's thoughts, choices and the *reasons* behind them.\nA journal entry that compares an expected result with what happened can help a person learn from *experience*.\nAsking which of two competing priorities should guide a decision makes one's *values* explicit.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Through reflection, you ...* - ... understand your strengths and weaknesses.\n*Reflecting regularly helps you ...* - ... become more self-aware.\n*Self-reflection makes you  ...* - ...  a better decision-maker over time.",
+                "textField": "Replaying the same thought without gaining insight or making a plan can be closer to *rumination* than constructive reflection.\nOne way to make reflection actionable is to name one change to *try* next time.\nChanging a plan after examining its effects can support a clearer sense of what *matters*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Self-reflection helps you understand your strengths.",
-                      "Self-reflection leads to negative thoughts."
+                      "Self-reflection examines one's thoughts, choices and the reasons behind them.",
+                      "Self-reflection examines one's thoughts, choices and the calendar dates alone behind them."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Goals provide direction for self-reflection.",
-                      "Self-criticism is the same as self-reflection."
+                      "Asking which of two competing priorities should guide a decision makes one's values explicit.",
+                      "Asking which of two competing priorities should guide a decision makes one's schedule explicit."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Self-reflection helps you make conscious decisions.",
-                      "You can only reflect on your mistakes."
+                      "One way to make reflection actionable is to name one change to try next time.",
+                      "One way to make reflection actionable is to name one change to guarantee next time."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What is self-reflection?",
+                    "question": "Self-reflection examines one's thoughts, choices and the ___ behind them.",
                     "answers": [
-                      "thinking about your behavior and thoughts",
-                      "a form of self-criticism",
-                      "the act of blaming yourself"
+                      "reasons",
+                      "calendar dates alone",
+                      "people's opinions alone"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "Why is self-reflection important?",
+                    "question": "A journal entry that compares an expected result with what happened can help a person learn from ___.",
                     "answers": [
-                      "it helps you learn from your experiences",
-                      "it makes you focus on your mistakes",
-                      "it causes you to judge yourself harshly"
+                      "experience",
+                      "guesswork alone",
+                      "a fixed personality label"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "How does self-reflection help with decision-making?",
+                    "question": "Asking which of two competing priorities should guide a decision makes one's ___ explicit.",
                     "answers": [
-                      "it helps you think clearly about your values",
-                      "it only focuses on past mistakes",
-                      "it makes decisions based on emotions"
+                      "values",
+                      "schedule",
+                      "location"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What is the difference between self-reflection and self-criticism?",
+                    "question": "Replaying the same thought without gaining insight or making a plan can be closer to ___ than constructive reflection.",
                     "answers": [
-                      "self-reflection helps you grow positively",
-                      "self-criticism is a helpful practice",
-                      "self-criticism builds self-awareness"
+                      "rumination",
+                      "problem-solving",
+                      "an experiment"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "How can self-reflection be integrated into daily life?",
+                    "question": "One way to make reflection actionable is to name one change to ___ next time.",
                     "answers": [
-                      "through regular journaling or thinking",
-                      "only at the start of the day",
-                      "through deep analysis of others"
+                      "try",
+                      "guarantee",
+                      "hide"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What can you learn through self-reflection?",
+                    "question": "Changing a plan after examining its effects can support a clearer sense of what ___.",
                     "answers": [
-                      "your values and motivations",
-                      "how to ignore mistakes",
-                      "how to criticize others"
+                      "matters",
+                      "was written first",
+                      "cannot be questioned"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

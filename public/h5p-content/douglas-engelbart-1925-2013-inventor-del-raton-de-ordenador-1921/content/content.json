@@ -247,7 +247,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "a7:a10\n*Fauvismo - Estilo artístico con énfasis en colores puros y vívidos* - \n*Cubismo - Tendencia artística que rompe con la perspectiva tradicional* - \n*Textura - Característica táctil y visual de una superficie en el arte* - \n*Simbolismo - Uso de símbolos para representar ideas o cualidades* -",
+                "textField": "*Portland* - ¿En qué ciudad de Oregón nació Engelbart?\n*ratón* - ¿Qué dispositivo de interacción con la computadora lo hizo conocido?\n*Augmentation Research Center* - ¿Qué centro fundó y dirigió en el Stanford Research Institute?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -341,7 +341,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Abstracto - Arte que no representa objetos de la realidad de manera directa* - \n*Cerámica - Arte de crear objetos de arcilla endurecida por el calor* - \n*Constelaciones - Serie famosa de obras de Joan Miró* - \n*Folklore - Tradición y cultura popular de una comunidad* -",
+                "textField": "*1968* - ¿En qué año tuvo lugar su demostración histórica?\n*hipertexto* - ¿Qué concepto de información enlazada figura entre sus aportaciones?\n*2013* - ¿En qué año falleció Engelbart?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -435,7 +435,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Joan Miró nació en Barcelona ...* - ... el 20 de abril de 1893.\n*Estudió en la Escuela de Bellas ...* - ... Artes de Barcelona.\n*Miró fue influido por el surrealismo ...* - ... y el cubismo.",
+                "textField": "Engelbart nació en *Portland*.\nEngelbart es conocido por la invención del *ratón*.\nEngelbart dirigió el *Augmentation Research Center*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -529,7 +529,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Sus obras incluyen texturas ...* - ... y materiales no convencionales.\n*Miró expandió los límites ...* - ... del surrealismo.\n*Recibió reconocimientos y ...* - ... exposiciones internacionales.\n*Su legado sigue inspirando ...* - ... a artistas contemporáneos.",
+                "textField": "La histórica demostración de Engelbart se realizó en *1968*.\nEntre los conceptos que exploró se encuentra el *hipertexto*.\nEngelbart falleció en *2013*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -635,32 +635,32 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Miró es conocido por su estilo surrealista y abstracto.",
-                      "Joan Miró nunca experimentó con técnicas no convencionales."
+                      "Engelbart nació en Portland.",
+                      "Engelbart nació en Seattle."
                     ],
                     "subContentId": "ab4d0177-a123-4ca9-b01a-8b2df031f882",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Contribuyó al arte con pinturas, esculturas y cerámicas.",
-                      "Su estilo se mantuvo constante a lo largo de su carrera."
+                      "Engelbart es conocido por la invención del ratón.",
+                      "Engelbart es conocido por la invención del procesador."
                     ],
                     "subContentId": "8cc15550-a6b0-443b-a406-29d07450df64",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Su primera exposición individual fue en Barcelona en 1918.",
-                      "Miró no tuvo influencia en la cultura popular."
+                      "Engelbart dirigió el Augmentation Research Center.",
+                      "Engelbart dirigió el Lincoln Laboratory."
                     ],
                     "subContentId": "bdb5f030-578a-42c2-8f54-2e463659521f",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Incorporó elementos de la cultura catalana en su obra.",
-                      "Rechazó la abstracción y el simbolismo en su arte."
+                      "La histórica demostración de Engelbart se realizó en 1968.",
+                      "La histórica demostración de Engelbart se realizó en 1958."
                     ],
                     "subContentId": "332589a3-01d9-471a-8db9-7df3b21c285f",
                     "tip": ""
@@ -756,62 +756,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿En qué ciudad nació Joan Miró?",
+                    "question": "¿En qué ciudad de Oregón nació Engelbart?",
                     "answers": [
-                      "Barcelona",
-                      "Madrid",
-                      "París",
-                      "Roma"
+                      "Portland",
+                      "Seattle",
+                      "San José"
                     ],
                     "subContentId": "95fbb660-fb0e-40c6-8694-42c5eb803f69"
                   },
                   {
-                    "question": "¿Qué movimiento artístico influenció fuertemente a Miró?",
+                    "question": "¿Qué dispositivo de interacción con la computadora lo hizo conocido?",
                     "answers": [
-                      "Surrealismo",
-                      "Impresionismo",
-                      "Realismo",
-                      "Expresionismo"
+                      "ratón",
+                      "procesador",
+                      "escáner"
                     ],
                     "subContentId": "a453d7c1-1060-4491-9271-6d4fe708b860"
                   },
                   {
-                    "question": "¿Cuál es una serie famosa de Miró?",
+                    "question": "¿Qué centro fundó y dirigió en el Stanford Research Institute?",
                     "answers": [
-                      "Constelaciones",
-                      "Naturalezas muertas",
-                      "Paisajes urbanos",
-                      "Retratos"
+                      "Augmentation Research Center",
+                      "Lincoln Laboratory",
+                      "Palo Alto Research Center"
                     ],
                     "subContentId": "c3131991-2a14-415f-9d50-fa33d73a4dc4"
                   },
                   {
-                    "question": "¿Qué técnica es notable en la obra de Miró?",
+                    "question": "¿En qué año tuvo lugar su demostración histórica?",
                     "answers": [
-                      "Uso de texturas y materiales inusuales",
-                      "Pinceladas gruesas",
-                      "Dibujo detallado",
-                      "Pintura al óleo tradicional"
+                      "1968",
+                      "1958",
+                      "1978"
                     ],
                     "subContentId": "fdefaed1-d184-48e2-8e8b-61d3ed34b3c8"
                   },
                   {
-                    "question": "¿Dónde se encuentra la Fundación Joan Miró?",
+                    "question": "¿Qué concepto de información enlazada figura entre sus aportaciones?",
                     "answers": [
-                      "Barcelona",
-                      "Madrid",
-                      "Londres",
-                      "Nueva York"
+                      "hipertexto",
+                      "correo postal",
+                      "telegrama"
                     ],
                     "subContentId": "9137e348-bef8-40ce-ae1f-ad26e835fc9f"
                   },
                   {
-                    "question": "¿En qué se destacó Miró además de la pintura?",
+                    "question": "¿En qué año falleció Engelbart?",
                     "answers": [
-                      "Escultura y cerámica",
-                      "Fotografía",
-                      "Arquitectura",
-                      "Música"
+                      "2013",
+                      "2003",
+                      "1993"
                     ],
                     "subContentId": "abf8971c-ec02-4939-beb0-761ae571f9d2"
                   }

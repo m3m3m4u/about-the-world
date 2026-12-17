@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Niagarafälle* - große Wasserfälle an der US-Kanada-Grenze\n*Niagara River* - Fluss verbindet Eriesee und Ontariosee\n*American Falls* - Teil der Niagarafälle in den USA\n*Bridal Veil Falls* - kleiner Wasserfall in den USA",
+                "textField": "*Niagarafälle* - große Wasserfälle an der US-Kanada-Grenze\n*Niagara River* - Fluss vom Eriesee zum Ontariosee\n*American Falls* - Teil der Niagarafälle in den USA\n*Bridal Veil Falls* - kleiner Wasserfall in den USA",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Horseshoe Falls* - Wasserfall an der Grenze beider Länder\n*Erosion* - Abtragung von Gestein durch Wasser\n*Whirlpool* - Strudel im Fluss unterhalb der Fälle\n*Gletscher* - große Eismassen der Eiszeit",
+                "textField": "*Horseshoe Falls* - Wasserfall an der Grenze beider Länder\n*Erosion* - Abtragung durch Wasser, Wind, Eis oder Schwerkraft\n*Whirlpool* - Strudel im Fluss unterhalb der Fälle\n*Gletscher* - große Eismassen der Eiszeit",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Niagarafälle stürzen hinunter ...* - ... mit großem Wasserdruck.\n*Touristen fahren Boote ...* - ... um die Wasserfälle zu sehen.\n*Der Niagara River fließt stark ...* - ... durch die Schlucht.",
+                "textField": "Der hufeisenförmige Teil der Niagarafälle heißt *Horseshoe Falls*.\nDer Niagara River fließt vom Eriesee in den *Ontariosee*.\nIm März 1848 wurde der Zufluss zu den Wasserfällen zeitweise durch *aufgestautes Eis* gehemmt.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Gletscher schmolzen vor 12000 Jahren ...* - ... und bildeten Flüsse.\n*Kraftwerke nutzen das Wasser ...* - ... um Strom zu erzeugen.\n*Die Erosion bewegt die Fälle ...* - ... jährlich etwa einen Meter.",
+                "textField": "Zu den Niagarafällen gehören *drei* Wasserfälle.\nDie *Bridal Veil Falls* liegen auf US-amerikanischer Seite.\nDie Kraft des Niagara River wird zur *Stromerzeugung* genutzt.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Die Niagarafälle liegen an der US-Kanada-Grenze.",
-                      "Die Niagarafälle liegen nur in den USA."
+                      "Der hufeisenförmige Teil der Niagarafälle heißt Horseshoe Falls.",
+                      "Der hufeisenförmige Teil der Niagarafälle heißt American Falls."
                     ],
                     "subContentId": "474d1cc2-efa2-4828-82e3-37a51ed5b193",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die Horseshoe Falls liegen teilweise in Kanada.",
-                      "Der Whirlpool liegt direkt an den American Falls."
+                      "Der Niagara River fließt vom Eriesee in den Ontariosee.",
+                      "Der Niagara River fließt vom Eriesee in den Michigansee."
                     ],
                     "subContentId": "dd5eb3fa-1e0f-44c2-96f1-59ab63946bd2",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Niagara River entstand durch schmelzende Gletscher.",
-                      "Die American Falls sind höher als die Horseshoe Falls."
+                      "Im März 1848 wurde der Zufluss zu den Wasserfällen zeitweise durch aufgestautes Eis gehemmt.",
+                      "Im März 1848 wurde der Zufluss zu den Wasserfällen zeitweise durch einen Vulkanausbruch gehemmt."
                     ],
                     "subContentId": "06b176d5-046e-48cc-8ee2-349bf40853ee",
                     "tip": ""
@@ -715,38 +715,38 @@
                     "subContentId": "3545603e-c62a-48ca-ba6e-8ef0d095ace0"
                   },
                   {
-                    "question": "Wie hoch sind die Horseshoe Falls?",
+                    "question": "Der hufeisenförmige Teil der Niagarafälle heißt ___.",
                     "answers": [
-                      "57 Meter",
-                      "34 Meter",
-                      "21 Meter"
+                      "Horseshoe Falls",
+                      "American Falls",
+                      "Bridal Veil Falls"
                     ],
                     "subContentId": "b3ba8e35-8199-4a6d-ac3e-ef0201afbbec"
                   },
                   {
-                    "question": "Wie viel Wasser fließt durchschnittlich pro Sekunde?",
+                    "question": "Der Niagara River fließt vom Eriesee in den ___.",
                     "answers": [
-                      "27 Tonnen",
-                      "12 Tonnen",
-                      "10 Tonnen"
+                      "Ontariosee",
+                      "Michigansee",
+                      "Oberen See"
                     ],
                     "subContentId": "207a31e4-9caa-4a63-8922-c453b1f6cd6b"
                   },
                   {
-                    "question": "Wann waren die Niagarafälle kurz trocken?",
+                    "question": "Im März 1848 wurde der Zufluss zu den Wasserfällen zeitweise durch ___ gehemmt.",
                     "answers": [
-                      "1848",
-                      "1969",
-                      "1800"
+                      "aufgestautes Eis",
+                      "einen Vulkanausbruch",
+                      "eine Sanddüne"
                     ],
                     "subContentId": "ec5221e8-ea31-4a69-bdcf-20986dc1e07d"
                   },
                   {
-                    "question": "Welche Kraftwerksanlage liefert Strom für viele Menschen?",
+                    "question": "Die Anlage Robert Moses Niagara Power Plant erzeugt Strom aus ___.",
                     "answers": [
-                      "Robert Moses Power Plant",
-                      "Niagara Falls Mill",
-                      "Horseshoe Plant"
+                      "Wasserkraft",
+                      "Windkraft",
+                      "Sonnenenergie"
                     ],
                     "subContentId": "b55c71e0-14e5-45ee-ad47-6b881552c50d"
                   }

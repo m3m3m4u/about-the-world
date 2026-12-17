@@ -743,8 +743,8 @@
         19,
         20,
         21,
-        22,
-        23
+        23,
+        22
       ],
       "presidents": [
         {
@@ -895,14 +895,14 @@
             "de": 4002,
             "en": 3950,
             "fr": 4053,
-            "es": null,
+            "es": 4104,
             "it": 4155
           },
           "h5p_folders": {
             "de": "rutherford-b-hayes-1877-1882-4002",
             "en": "rutherford-b-hayes-1877-1881-3950",
             "fr": "rutherford-b-hayes-1877-1883-4053",
-            "es": "rutherford-b-hayes-1877-1881-3950",
+            "es": "rutherford-b-hayes-1877-1884-4104",
             "it": "rutherford-b-hayes-1877-1885-4155"
           },
           "youtube": "https://youtu.be/9JhqLmHtTeY",
@@ -1012,51 +1012,11 @@
           }
         },
         {
-          "number": 22,
-          "name": "Benjamin Harrison",
-          "period": "1889–1893",
-          "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/Benjamin-Harrison.jpg",
-          "slugs": {
-            "de": "benjamin-harrison_de",
-            "en": "benjamin-harrison_en",
-            "fr": "benjamin-harrison_fr",
-            "es": "benjamin-harrison_es",
-            "it": "benjamin-harrison_it"
-          },
-          "h5p_ids": {
-            "de": 4005,
-            "en": 3953,
-            "fr": 4056,
-            "es": null,
-            "it": 4158
-          },
-          "h5p_folders": {
-            "de": "benjamin-harrison-1889-1894-4005",
-            "en": "benjamin-harrison-1889-1893-3953",
-            "fr": "benjamin-harrison-1889-1895-4056",
-            "es": "benjamin-harrison-1889-1893-3953",
-            "it": "benjamin-harrison-1889-1897-4158"
-          },
-          "youtube": "https://youtu.be/TZaJbv_qaeo",
-          "local_img": "/images/presidents/benjamin_harrison.jpg",
-          "party": {
-            "de": "Republikanische Partei",
-            "en": "Republican Party",
-            "fr": "Parti républicain",
-            "es": "Partido Republicano",
-            "it": "Partito Repubblicano"
-          },
-          "epoch_id": "buergerkrieg_gilded_age",
-          "epoch_title": {
-            "de": "3. Bürgerkrieg, Reconstruction & Gilded Age (1861–1897)",
-            "en": "3. Civil War, Reconstruction & Gilded Age (1861–1897)",
-            "fr": "3. Guerre de Sécession & Gilded Age (1861–1897)",
-            "es": "3. Guerra Civil, Reconstrucción y Gilded Age (1861–1897)",
-            "it": "3. Guerra Civile, Ricostruzione e Gilded Age (1861–1897)"
-          }
-        },
-        {
           "number": 23,
+          "office_numbers": [
+            22,
+            24
+          ],
           "name": "Grover Cleveland",
           "period": "1885–1889, 1893–1897",
           "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/Grover-Cleveland.jpg",
@@ -1089,6 +1049,53 @@
             "fr": "Parti démocrate",
             "es": "Partido Demócrata",
             "it": "Partito Democratico"
+          },
+          "epoch_id": "buergerkrieg_gilded_age",
+          "epoch_title": {
+            "de": "3. Bürgerkrieg, Reconstruction & Gilded Age (1861–1897)",
+            "en": "3. Civil War, Reconstruction & Gilded Age (1861–1897)",
+            "fr": "3. Guerre de Sécession & Gilded Age (1861–1897)",
+            "es": "3. Guerra Civil, Reconstrucción y Gilded Age (1861–1897)",
+            "it": "3. Guerra Civile, Ricostruzione e Gilded Age (1861–1897)"
+          }
+        },
+        {
+          "number": 22,
+          "office_numbers": [
+            23
+          ],
+          "name": "Benjamin Harrison",
+          "period": "1889–1893",
+          "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/Benjamin-Harrison.jpg",
+          "slugs": {
+            "de": "benjamin-harrison_de",
+            "en": "benjamin-harrison_en",
+            "fr": "benjamin-harrison_fr",
+            "es": "benjamin-harrison_es",
+            "it": "benjamin-harrison_it"
+          },
+          "h5p_ids": {
+            "de": 4005,
+            "en": 3953,
+            "fr": 4056,
+            "es": 4107,
+            "it": 4158
+          },
+          "h5p_folders": {
+            "de": "benjamin-harrison-1889-1894-4005",
+            "en": "benjamin-harrison-1889-1893-3953",
+            "fr": "benjamin-harrison-1889-1895-4056",
+            "es": "benjamin-harrison-1889-1896-4107",
+            "it": "benjamin-harrison-1889-1897-4158"
+          },
+          "youtube": "https://youtu.be/TZaJbv_qaeo",
+          "local_img": "/images/presidents/benjamin_harrison.jpg",
+          "party": {
+            "de": "Republikanische Partei",
+            "en": "Republican Party",
+            "fr": "Parti républicain",
+            "es": "Partido Republicano",
+            "it": "Partito Repubblicano"
           },
           "epoch_id": "buergerkrieg_gilded_age",
           "epoch_title": {
@@ -1131,6 +1138,9 @@
       "presidents": [
         {
           "number": 24,
+          "office_numbers": [
+            25
+          ],
           "name": "William McKinley",
           "period": "1897–1901",
           "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/William-McKinley.jpg",
@@ -1142,14 +1152,14 @@
             "it": "william-mckinley_it"
           },
           "h5p_ids": {
-            "de": 3955,
+            "de": 4007,
             "en": 3955,
             "fr": 4058,
             "es": 4109,
             "it": 4160
           },
           "h5p_folders": {
-            "de": "william-mckinley-1897-1901-3955",
+            "de": "william-mckinley-1897-1902-4007",
             "en": "william-mckinley-1897-1901-3955",
             "fr": "william-mckinley-1897-1903-4058",
             "es": "william-mckinley-1897-1904-4109",
@@ -1175,6 +1185,9 @@
         },
         {
           "number": 25,
+          "office_numbers": [
+            26
+          ],
           "name": "Theodore Roosevelt",
           "period": "1901–1909",
           "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/Theodore-Roosevelt.jpg",
@@ -1189,14 +1202,14 @@
             "de": 4008,
             "en": 3956,
             "fr": 4059,
-            "es": null,
+            "es": 4110,
             "it": 4161
           },
           "h5p_folders": {
             "de": "theodore-roosevelt-1901-1910-4008",
             "en": "theodore-roosevelt-1901-1909-3956",
             "fr": "theodore-roosevelt-1901-1911-4059",
-            "es": "theodore-roosevelt-1901-1909-3956",
+            "es": "theodore-roosevelt-1901-1912-4110",
             "it": "theodore-roosevelt-1901-1913-4161"
           },
           "youtube": "https://youtu.be/6tbqLEzF9x4",
@@ -1219,6 +1232,9 @@
         },
         {
           "number": 26,
+          "office_numbers": [
+            27
+          ],
           "name": "William Howard Taft",
           "period": "1909–1913",
           "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/William-Howard-Taft.jpg",
@@ -1233,14 +1249,14 @@
             "de": 4009,
             "en": 3957,
             "fr": 4060,
-            "es": null,
+            "es": 4111,
             "it": 4162
           },
           "h5p_folders": {
             "de": "william-howard-taft-1909-1914-4009",
             "en": "william-howard-taft-1909-1913-3957",
             "fr": "william-howard-taft-1909-1915-4060",
-            "es": "william-howard-taft-1909-1913-3957",
+            "es": "william-howard-taft-1909-1916-4111",
             "it": "william-howard-taft-1909-1917-4162"
           },
           "youtube": "https://youtu.be/qERlWVSlVHQ",
@@ -1263,6 +1279,9 @@
         },
         {
           "number": 27,
+          "office_numbers": [
+            28
+          ],
           "name": "Woodrow Wilson",
           "period": "1913–1921",
           "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/Woodrow-Wilson.jpg",
@@ -1307,6 +1326,9 @@
         },
         {
           "number": 28,
+          "office_numbers": [
+            29
+          ],
           "name": "Warren G. Harding",
           "period": "1921–1923",
           "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/Warren-G.-Harding.jpg",
@@ -1321,14 +1343,14 @@
             "de": 4011,
             "en": 3959,
             "fr": 4062,
-            "es": null,
+            "es": 4113,
             "it": 4164
           },
           "h5p_folders": {
             "de": "warren-g-harding-1921-1924-4011",
             "en": "warren-g-harding-1921-1923-3959",
             "fr": "warren-g-harding-1921-1925-4062",
-            "es": "warren-g-harding-1921-1923-3959",
+            "es": "warren-g-harding-1921-1926-4113",
             "it": "warren-g-harding-1921-1927-4164"
           },
           "youtube": "https://youtu.be/ClnpxZ0G9gc",
@@ -1351,6 +1373,9 @@
         },
         {
           "number": 29,
+          "office_numbers": [
+            30
+          ],
           "name": "Calvin Coolidge",
           "period": "1923–1929",
           "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/Calvin-Coolidge.jpg",
@@ -1395,6 +1420,9 @@
         },
         {
           "number": 30,
+          "office_numbers": [
+            31
+          ],
           "name": "Herbert Hoover",
           "period": "1929–1933",
           "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/Herbert-Hoover.jpg",
@@ -1439,6 +1467,9 @@
         },
         {
           "number": 31,
+          "office_numbers": [
+            32
+          ],
           "name": "Franklin D. Roosevelt",
           "period": "1933–1945",
           "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/Franklin-D.-Roosevelt.jpg",
@@ -1453,14 +1484,14 @@
             "de": 4014,
             "en": 3962,
             "fr": 4065,
-            "es": null,
+            "es": 4116,
             "it": 4167
           },
           "h5p_folders": {
             "de": "franklin-d-roosevelt-1933-1946-4014",
             "en": "franklin-d-roosevelt-1933-1945-3962",
             "fr": "franklin-d-roosevelt-1933-1947-4065",
-            "es": "franklin-d-roosevelt-1882-1945-presidente-degli-stati-uniti-d-039-america-2527",
+            "es": "franklin-d-roosevelt-1933-1948-4116",
             "it": "franklin-d-roosevelt-1933-1949-4167"
           },
           "youtube": "https://youtu.be/JtADg2m5MtA",
@@ -1513,6 +1544,9 @@
       "presidents": [
         {
           "number": 32,
+          "office_numbers": [
+            33
+          ],
           "name": "Harry S. Truman",
           "period": "1945–1953",
           "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/Harry-S.-Truman.jpg",
@@ -1557,6 +1591,9 @@
         },
         {
           "number": 33,
+          "office_numbers": [
+            34
+          ],
           "name": "Dwight D. Eisenhower",
           "period": "1953–1961",
           "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/Dwight-D.-Eisenhower.jpg",
@@ -1571,14 +1608,14 @@
             "de": 4016,
             "en": 3964,
             "fr": 4067,
-            "es": null,
+            "es": 4118,
             "it": 4169
           },
           "h5p_folders": {
             "de": "dwight-d-eisenhower-1953-1962-4016",
             "en": "dwight-d-eisenhower-1953-1961-3964",
             "fr": "dwight-d-eisenhower-1953-1963-4067",
-            "es": "dwight-d-eisenhower-1890-1969-president-des-tats-unis-1352",
+            "es": "dwight-d-eisenhower-1953-1964-4118",
             "it": "dwight-d-eisenhower-1953-1965-4169"
           },
           "youtube": "https://youtu.be/v0S1wI5ClJw",
@@ -1601,6 +1638,9 @@
         },
         {
           "number": 34,
+          "office_numbers": [
+            35
+          ],
           "name": "John F. Kennedy",
           "period": "1961–1963",
           "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/John-F.-Kennedy.jpg",
@@ -1645,6 +1685,9 @@
         },
         {
           "number": 35,
+          "office_numbers": [
+            36
+          ],
           "name": "Lyndon B. Johnson",
           "period": "1963–1969",
           "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/Lyndon-B.-Johnson.jpg",
@@ -1659,14 +1702,14 @@
             "de": 4018,
             "en": 3966,
             "fr": 4069,
-            "es": null,
+            "es": 4120,
             "it": 4171
           },
           "h5p_folders": {
             "de": "lyndon-b-johnson-1963-1970-4018",
             "en": "lyndon-b-johnson-1963-1969-3966",
             "fr": "lyndon-b-johnson-1963-1971-4069",
-            "es": "lyndon-b-johnson-1016",
+            "es": "lyndon-b-johnson-1963-1972-4120",
             "it": "lyndon-b-johnson-1963-1973-4171"
           },
           "youtube": "https://youtu.be/p19jfs8dac8",
@@ -1689,6 +1732,9 @@
         },
         {
           "number": 36,
+          "office_numbers": [
+            37
+          ],
           "name": "Richard Nixon",
           "period": "1969–1974",
           "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/Richard-Nixon.jpg",
@@ -1733,6 +1779,9 @@
         },
         {
           "number": 37,
+          "office_numbers": [
+            38
+          ],
           "name": "Gerald Ford",
           "period": "1974–1977",
           "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/Gerald-Ford.jpg",
@@ -1777,6 +1826,9 @@
         },
         {
           "number": 38,
+          "office_numbers": [
+            39
+          ],
           "name": "Jimmy Carter",
           "period": "1977–1981",
           "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/Jimmy-Carter.jpg",
@@ -1821,6 +1873,9 @@
         },
         {
           "number": 39,
+          "office_numbers": [
+            40
+          ],
           "name": "Ronald Reagan",
           "period": "1981–1989",
           "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/Ronald-Reagan.jpg",
@@ -1893,6 +1948,9 @@
       "presidents": [
         {
           "number": 40,
+          "office_numbers": [
+            41
+          ],
           "name": "George H. W. Bush",
           "period": "1989–1993",
           "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/George-H.-W.-Bush.jpg",
@@ -1907,14 +1965,14 @@
             "de": 4023,
             "en": 3971,
             "fr": 4074,
-            "es": null,
+            "es": 4125,
             "it": 4176
           },
           "h5p_folders": {
             "de": "george-h-w-bush-1989-1994-4023",
             "en": "george-h-w-bush-1989-1993-3971",
             "fr": "george-h-w-bush-1989-1995-4074",
-            "es": "george-h-w-bush-1924-2018-president-des-tats-unis-1787",
+            "es": "george-h-w-bush-1989-1996-4125",
             "it": "george-h-w-bush-1989-1997-4176"
           },
           "youtube": "https://youtu.be/t6as5FYmvWQ",
@@ -1937,6 +1995,9 @@
         },
         {
           "number": 41,
+          "office_numbers": [
+            42
+          ],
           "name": "Bill Clinton",
           "period": "1993–2001",
           "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/Bill-Clinton.jpg",
@@ -1981,6 +2042,9 @@
         },
         {
           "number": 42,
+          "office_numbers": [
+            43
+          ],
           "name": "George W. Bush",
           "period": "2001–2009",
           "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/George-W.-Bush.jpg",
@@ -2025,6 +2089,9 @@
         },
         {
           "number": 43,
+          "office_numbers": [
+            44
+          ],
           "name": "Barack Obama",
           "period": "2009–2017",
           "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/Barack-Obama.jpg",
@@ -2069,8 +2136,13 @@
         },
         {
           "number": 44,
+          "office_numbers": [
+            45,
+            47
+          ],
           "name": "Donald Trump",
-          "period": "2017–2021",
+          "period": "2017–2021, 2025–",
+          "lesson_period": "2017–2021",
           "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/Donald-Trump.jpg",
           "slugs": {
             "de": "donald-trump_de",
@@ -2113,6 +2185,9 @@
         },
         {
           "number": 45,
+          "office_numbers": [
+            46
+          ],
           "name": "Joe Biden",
           "period": "2021–2025",
           "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/Joe-Biden.jpg",
@@ -3119,14 +3194,14 @@
         "de": 4002,
         "en": 3950,
         "fr": 4053,
-        "es": null,
+        "es": 4104,
         "it": 4155
       },
       "h5p_folders": {
         "de": "rutherford-b-hayes-1877-1882-4002",
         "en": "rutherford-b-hayes-1877-1881-3950",
         "fr": "rutherford-b-hayes-1877-1883-4053",
-        "es": "rutherford-b-hayes-1877-1881-3950",
+        "es": "rutherford-b-hayes-1877-1884-4104",
         "it": "rutherford-b-hayes-1877-1885-4155"
       },
       "youtube": "https://youtu.be/9JhqLmHtTeY",
@@ -3236,51 +3311,11 @@
       }
     },
     {
-      "number": 22,
-      "name": "Benjamin Harrison",
-      "period": "1889–1893",
-      "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/Benjamin-Harrison.jpg",
-      "slugs": {
-        "de": "benjamin-harrison_de",
-        "en": "benjamin-harrison_en",
-        "fr": "benjamin-harrison_fr",
-        "es": "benjamin-harrison_es",
-        "it": "benjamin-harrison_it"
-      },
-      "h5p_ids": {
-        "de": 4005,
-        "en": 3953,
-        "fr": 4056,
-        "es": null,
-        "it": 4158
-      },
-      "h5p_folders": {
-        "de": "benjamin-harrison-1889-1894-4005",
-        "en": "benjamin-harrison-1889-1893-3953",
-        "fr": "benjamin-harrison-1889-1895-4056",
-        "es": "benjamin-harrison-1889-1893-3953",
-        "it": "benjamin-harrison-1889-1897-4158"
-      },
-      "youtube": "https://youtu.be/TZaJbv_qaeo",
-      "local_img": "/images/presidents/benjamin_harrison.jpg",
-      "party": {
-        "de": "Republikanische Partei",
-        "en": "Republican Party",
-        "fr": "Parti républicain",
-        "es": "Partido Republicano",
-        "it": "Partito Repubblicano"
-      },
-      "epoch_id": "buergerkrieg_gilded_age",
-      "epoch_title": {
-        "de": "3. Bürgerkrieg, Reconstruction & Gilded Age (1861–1897)",
-        "en": "3. Civil War, Reconstruction & Gilded Age (1861–1897)",
-        "fr": "3. Guerre de Sécession & Gilded Age (1861–1897)",
-        "es": "3. Guerra Civil, Reconstrucción y Gilded Age (1861–1897)",
-        "it": "3. Guerra Civile, Ricostruzione e Gilded Age (1861–1897)"
-      }
-    },
-    {
       "number": 23,
+      "office_numbers": [
+        22,
+        24
+      ],
       "name": "Grover Cleveland",
       "period": "1885–1889, 1893–1897",
       "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/Grover-Cleveland.jpg",
@@ -3324,7 +3359,57 @@
       }
     },
     {
+      "number": 22,
+      "office_numbers": [
+        23
+      ],
+      "name": "Benjamin Harrison",
+      "period": "1889–1893",
+      "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/Benjamin-Harrison.jpg",
+      "slugs": {
+        "de": "benjamin-harrison_de",
+        "en": "benjamin-harrison_en",
+        "fr": "benjamin-harrison_fr",
+        "es": "benjamin-harrison_es",
+        "it": "benjamin-harrison_it"
+      },
+      "h5p_ids": {
+        "de": 4005,
+        "en": 3953,
+        "fr": 4056,
+        "es": 4107,
+        "it": 4158
+      },
+      "h5p_folders": {
+        "de": "benjamin-harrison-1889-1894-4005",
+        "en": "benjamin-harrison-1889-1893-3953",
+        "fr": "benjamin-harrison-1889-1895-4056",
+        "es": "benjamin-harrison-1889-1896-4107",
+        "it": "benjamin-harrison-1889-1897-4158"
+      },
+      "youtube": "https://youtu.be/TZaJbv_qaeo",
+      "local_img": "/images/presidents/benjamin_harrison.jpg",
+      "party": {
+        "de": "Republikanische Partei",
+        "en": "Republican Party",
+        "fr": "Parti républicain",
+        "es": "Partido Republicano",
+        "it": "Partito Repubblicano"
+      },
+      "epoch_id": "buergerkrieg_gilded_age",
+      "epoch_title": {
+        "de": "3. Bürgerkrieg, Reconstruction & Gilded Age (1861–1897)",
+        "en": "3. Civil War, Reconstruction & Gilded Age (1861–1897)",
+        "fr": "3. Guerre de Sécession & Gilded Age (1861–1897)",
+        "es": "3. Guerra Civil, Reconstrucción y Gilded Age (1861–1897)",
+        "it": "3. Guerra Civile, Ricostruzione e Gilded Age (1861–1897)"
+      }
+    },
+    {
       "number": 24,
+      "office_numbers": [
+        25
+      ],
       "name": "William McKinley",
       "period": "1897–1901",
       "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/William-McKinley.jpg",
@@ -3336,14 +3421,14 @@
         "it": "william-mckinley_it"
       },
       "h5p_ids": {
-        "de": 3955,
+        "de": 4007,
         "en": 3955,
         "fr": 4058,
         "es": 4109,
         "it": 4160
       },
       "h5p_folders": {
-        "de": "william-mckinley-1897-1901-3955",
+        "de": "william-mckinley-1897-1902-4007",
         "en": "william-mckinley-1897-1901-3955",
         "fr": "william-mckinley-1897-1903-4058",
         "es": "william-mckinley-1897-1904-4109",
@@ -3369,6 +3454,9 @@
     },
     {
       "number": 25,
+      "office_numbers": [
+        26
+      ],
       "name": "Theodore Roosevelt",
       "period": "1901–1909",
       "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/Theodore-Roosevelt.jpg",
@@ -3383,14 +3471,14 @@
         "de": 4008,
         "en": 3956,
         "fr": 4059,
-        "es": null,
+        "es": 4110,
         "it": 4161
       },
       "h5p_folders": {
         "de": "theodore-roosevelt-1901-1910-4008",
         "en": "theodore-roosevelt-1901-1909-3956",
         "fr": "theodore-roosevelt-1901-1911-4059",
-        "es": "theodore-roosevelt-1901-1909-3956",
+        "es": "theodore-roosevelt-1901-1912-4110",
         "it": "theodore-roosevelt-1901-1913-4161"
       },
       "youtube": "https://youtu.be/6tbqLEzF9x4",
@@ -3413,6 +3501,9 @@
     },
     {
       "number": 26,
+      "office_numbers": [
+        27
+      ],
       "name": "William Howard Taft",
       "period": "1909–1913",
       "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/William-Howard-Taft.jpg",
@@ -3427,14 +3518,14 @@
         "de": 4009,
         "en": 3957,
         "fr": 4060,
-        "es": null,
+        "es": 4111,
         "it": 4162
       },
       "h5p_folders": {
         "de": "william-howard-taft-1909-1914-4009",
         "en": "william-howard-taft-1909-1913-3957",
         "fr": "william-howard-taft-1909-1915-4060",
-        "es": "william-howard-taft-1909-1913-3957",
+        "es": "william-howard-taft-1909-1916-4111",
         "it": "william-howard-taft-1909-1917-4162"
       },
       "youtube": "https://youtu.be/qERlWVSlVHQ",
@@ -3457,6 +3548,9 @@
     },
     {
       "number": 27,
+      "office_numbers": [
+        28
+      ],
       "name": "Woodrow Wilson",
       "period": "1913–1921",
       "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/Woodrow-Wilson.jpg",
@@ -3501,6 +3595,9 @@
     },
     {
       "number": 28,
+      "office_numbers": [
+        29
+      ],
       "name": "Warren G. Harding",
       "period": "1921–1923",
       "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/Warren-G.-Harding.jpg",
@@ -3515,14 +3612,14 @@
         "de": 4011,
         "en": 3959,
         "fr": 4062,
-        "es": null,
+        "es": 4113,
         "it": 4164
       },
       "h5p_folders": {
         "de": "warren-g-harding-1921-1924-4011",
         "en": "warren-g-harding-1921-1923-3959",
         "fr": "warren-g-harding-1921-1925-4062",
-        "es": "warren-g-harding-1921-1923-3959",
+        "es": "warren-g-harding-1921-1926-4113",
         "it": "warren-g-harding-1921-1927-4164"
       },
       "youtube": "https://youtu.be/ClnpxZ0G9gc",
@@ -3545,6 +3642,9 @@
     },
     {
       "number": 29,
+      "office_numbers": [
+        30
+      ],
       "name": "Calvin Coolidge",
       "period": "1923–1929",
       "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/Calvin-Coolidge.jpg",
@@ -3589,6 +3689,9 @@
     },
     {
       "number": 30,
+      "office_numbers": [
+        31
+      ],
       "name": "Herbert Hoover",
       "period": "1929–1933",
       "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/Herbert-Hoover.jpg",
@@ -3633,6 +3736,9 @@
     },
     {
       "number": 31,
+      "office_numbers": [
+        32
+      ],
       "name": "Franklin D. Roosevelt",
       "period": "1933–1945",
       "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/Franklin-D.-Roosevelt.jpg",
@@ -3647,14 +3753,14 @@
         "de": 4014,
         "en": 3962,
         "fr": 4065,
-        "es": null,
+        "es": 4116,
         "it": 4167
       },
       "h5p_folders": {
         "de": "franklin-d-roosevelt-1933-1946-4014",
         "en": "franklin-d-roosevelt-1933-1945-3962",
         "fr": "franklin-d-roosevelt-1933-1947-4065",
-        "es": "franklin-d-roosevelt-1882-1945-presidente-degli-stati-uniti-d-039-america-2527",
+        "es": "franklin-d-roosevelt-1933-1948-4116",
         "it": "franklin-d-roosevelt-1933-1949-4167"
       },
       "youtube": "https://youtu.be/JtADg2m5MtA",
@@ -3677,6 +3783,9 @@
     },
     {
       "number": 32,
+      "office_numbers": [
+        33
+      ],
       "name": "Harry S. Truman",
       "period": "1945–1953",
       "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/Harry-S.-Truman.jpg",
@@ -3721,6 +3830,9 @@
     },
     {
       "number": 33,
+      "office_numbers": [
+        34
+      ],
       "name": "Dwight D. Eisenhower",
       "period": "1953–1961",
       "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/Dwight-D.-Eisenhower.jpg",
@@ -3735,14 +3847,14 @@
         "de": 4016,
         "en": 3964,
         "fr": 4067,
-        "es": null,
+        "es": 4118,
         "it": 4169
       },
       "h5p_folders": {
         "de": "dwight-d-eisenhower-1953-1962-4016",
         "en": "dwight-d-eisenhower-1953-1961-3964",
         "fr": "dwight-d-eisenhower-1953-1963-4067",
-        "es": "dwight-d-eisenhower-1890-1969-president-des-tats-unis-1352",
+        "es": "dwight-d-eisenhower-1953-1964-4118",
         "it": "dwight-d-eisenhower-1953-1965-4169"
       },
       "youtube": "https://youtu.be/v0S1wI5ClJw",
@@ -3765,6 +3877,9 @@
     },
     {
       "number": 34,
+      "office_numbers": [
+        35
+      ],
       "name": "John F. Kennedy",
       "period": "1961–1963",
       "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/John-F.-Kennedy.jpg",
@@ -3809,6 +3924,9 @@
     },
     {
       "number": 35,
+      "office_numbers": [
+        36
+      ],
       "name": "Lyndon B. Johnson",
       "period": "1963–1969",
       "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/Lyndon-B.-Johnson.jpg",
@@ -3823,14 +3941,14 @@
         "de": 4018,
         "en": 3966,
         "fr": 4069,
-        "es": null,
+        "es": 4120,
         "it": 4171
       },
       "h5p_folders": {
         "de": "lyndon-b-johnson-1963-1970-4018",
         "en": "lyndon-b-johnson-1963-1969-3966",
         "fr": "lyndon-b-johnson-1963-1971-4069",
-        "es": "lyndon-b-johnson-1016",
+        "es": "lyndon-b-johnson-1963-1972-4120",
         "it": "lyndon-b-johnson-1963-1973-4171"
       },
       "youtube": "https://youtu.be/p19jfs8dac8",
@@ -3853,6 +3971,9 @@
     },
     {
       "number": 36,
+      "office_numbers": [
+        37
+      ],
       "name": "Richard Nixon",
       "period": "1969–1974",
       "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/Richard-Nixon.jpg",
@@ -3897,6 +4018,9 @@
     },
     {
       "number": 37,
+      "office_numbers": [
+        38
+      ],
       "name": "Gerald Ford",
       "period": "1974–1977",
       "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/Gerald-Ford.jpg",
@@ -3941,6 +4065,9 @@
     },
     {
       "number": 38,
+      "office_numbers": [
+        39
+      ],
       "name": "Jimmy Carter",
       "period": "1977–1981",
       "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/Jimmy-Carter.jpg",
@@ -3985,6 +4112,9 @@
     },
     {
       "number": 39,
+      "office_numbers": [
+        40
+      ],
       "name": "Ronald Reagan",
       "period": "1981–1989",
       "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/Ronald-Reagan.jpg",
@@ -4029,6 +4159,9 @@
     },
     {
       "number": 40,
+      "office_numbers": [
+        41
+      ],
       "name": "George H. W. Bush",
       "period": "1989–1993",
       "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/George-H.-W.-Bush.jpg",
@@ -4043,14 +4176,14 @@
         "de": 4023,
         "en": 3971,
         "fr": 4074,
-        "es": null,
+        "es": 4125,
         "it": 4176
       },
       "h5p_folders": {
         "de": "george-h-w-bush-1989-1994-4023",
         "en": "george-h-w-bush-1989-1993-3971",
         "fr": "george-h-w-bush-1989-1995-4074",
-        "es": "george-h-w-bush-1924-2018-president-des-tats-unis-1787",
+        "es": "george-h-w-bush-1989-1996-4125",
         "it": "george-h-w-bush-1989-1997-4176"
       },
       "youtube": "https://youtu.be/t6as5FYmvWQ",
@@ -4073,6 +4206,9 @@
     },
     {
       "number": 41,
+      "office_numbers": [
+        42
+      ],
       "name": "Bill Clinton",
       "period": "1993–2001",
       "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/Bill-Clinton.jpg",
@@ -4117,6 +4253,9 @@
     },
     {
       "number": 42,
+      "office_numbers": [
+        43
+      ],
       "name": "George W. Bush",
       "period": "2001–2009",
       "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/George-W.-Bush.jpg",
@@ -4161,6 +4300,9 @@
     },
     {
       "number": 43,
+      "office_numbers": [
+        44
+      ],
       "name": "Barack Obama",
       "period": "2009–2017",
       "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/Barack-Obama.jpg",
@@ -4205,8 +4347,13 @@
     },
     {
       "number": 44,
+      "office_numbers": [
+        45,
+        47
+      ],
       "name": "Donald Trump",
-      "period": "2017–2021",
+      "period": "2017–2021, 2025–",
+      "lesson_period": "2017–2021",
       "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/Donald-Trump.jpg",
       "slugs": {
         "de": "donald-trump_de",
@@ -4249,6 +4396,9 @@
     },
     {
       "number": 45,
+      "office_numbers": [
+        46
+      ],
       "name": "Joe Biden",
       "period": "2021–2025",
       "img": "https://www.about-the-world.org/wp-content/uploads/2024/09/Joe-Biden.jpg",

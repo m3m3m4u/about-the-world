@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Trauma therapy* - treatment for effects of trauma\n*Trauma* - distressing experience harming psyche\n*Cognitive behavioral therapy* - method changing thought patterns\n*EMDR* - therapy using eye movements",
+                "textField": "*Trauma therapy* - treatment for effects of trauma\n*Trauma* - experience of serious threat or harm, or its lasting psychological effects, depending on context\n*Cognitive behavioral therapy* - method changing thought patterns\n*EMDR* - eye movement desensitisation and reprocessing, a structured psychotherapy with evidence for PTSD",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*The therapist ...* - ... supports patients with care.\n*Trauma therapy ...* - ... uses various effective methods.\n*Patients ...* - ... learn to change thought patterns.",
+                "textField": "Trauma-focused psychotherapy addresses reactions and difficulties linked to a traumatic *experience*.\nEMDR is one evidence-based therapy for *PTSD*, but suitability depends on individual assessment.\nA therapist should discuss goals and obtain *informed consent* before starting therapeutic work.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Therapy ...* - ... helps reduce anxiety and depression.\n*Trauma memories ...* - ... are processed in safe settings.\n*Sessions ...* - ... provide emotional control and progress.",
+                "textField": "Not everyone exposed to trauma needs the same care or the same *duration* of treatment.\nThe ability to pause a difficult discussion helps the person take part in choices about the session's *pace*.\nImproved sleep or daily functioning can indicate progress without requiring a person to recall every *detail* of the event.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Trauma therapy helps process traumatic experiences.",
-                      "Therapy cures trauma immediately and permanently."
+                      "Trauma-focused psychotherapy addresses reactions and difficulties linked to a traumatic experience.",
+                      "Trauma-focused psychotherapy addresses reactions and difficulties linked to a traumatic grade report."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "EMDR is used in trauma therapy.",
-                      "All traumas cause only physical problems."
+                      "A therapist should discuss goals and obtain informed consent before starting therapeutic work.",
+                      "A therapist should discuss goals and obtain proof of perfect recall before starting therapeutic work."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Therapy improves patient’s quality of life.",
-                      "Patients work alone without therapist support."
+                      "The ability to pause a difficult discussion helps the person take part in choices about the session's pace.",
+                      "The ability to pause a difficult discussion helps the person take part in choices about the session's billing code."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What is the main aim of trauma therapy?",
+                    "question": "Trauma-focused psychotherapy addresses reactions and difficulties linked to a traumatic ___.",
                     "answers": [
-                      "To help process traumatic experiences safely",
-                      "To diagnose physical injuries only",
-                      "To avoid discussing traumatic memories"
+                      "experience",
+                      "grade report",
+                      "favourite hobby"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "Which method helps change thought patterns?",
+                    "question": "EMDR is one evidence-based therapy for ___, but suitability depends on individual assessment.",
                     "answers": [
-                      "Cognitive behavioral therapy",
-                      "EMDR therapy",
-                      "Medication therapy"
+                      "PTSD",
+                      "every form of distress",
+                      "all persistent physical symptoms"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "Who can benefit from trauma therapy?",
+                    "question": "A therapist should discuss goals and obtain ___ before starting therapeutic work.",
                     "answers": [
-                      "Victims of accidents or abuse",
-                      "Only children under 10 years",
-                      "People without trauma history"
+                      "informed consent",
+                      "proof of perfect recall",
+                      "agreement to a fixed outcome"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "How long does trauma therapy usually last?",
+                    "question": "Not everyone exposed to trauma needs the same care or the same ___ of treatment.",
                     "answers": [
-                      "Several weeks to months",
-                      "One day only",
-                      "Several years always"
+                      "duration",
+                      "name of their therapist",
+                      "postcode"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What does EMDR stand for?",
+                    "question": "The ability to pause a difficult discussion helps the person take part in choices about the session's ___.",
                     "answers": [
-                      "Eye Movement Desensitization and Reprocessing",
-                      "Emotional Memory Destruction and Repair",
-                      "Early Mind Development Routine"
+                      "pace",
+                      "billing code",
+                      "room temperature"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What is a common effect of trauma?",
+                    "question": "Improved sleep or daily functioning can indicate progress without requiring a person to recall every ___ of the event.",
                     "answers": [
-                      "Anxiety or depression",
-                      "Improved memory",
-                      "Increased physical strength"
+                      "detail",
+                      "appointment",
+                      "treatment option"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

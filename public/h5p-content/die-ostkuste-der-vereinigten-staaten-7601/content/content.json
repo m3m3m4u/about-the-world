@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Ostküste* - Küste am Atlantischen Ozean\n*Kolonien* - frühe Siedlungen europäischer Einwanderer\n*Unabhängigkeitserklärung* - Dokument für politische Freiheit\n*Breitengrad* - geografische Linie auf der Erde",
+                "textField": "*Ostküste* - Küste am Atlantischen Ozean\n*Kolonien* - Gebiete, die von einer auswärtigen Macht beherrscht werden\n*Unabhängigkeitserklärung* - Dokument von 1776, mit dem sich dreizehn Kolonien von Großbritannien lossagten\n*Breitengrad* - geografische Linie auf der Erde",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Küstenstaaten* - Staaten an der Küste gelegen\n*Boswash-Korridor* - dicht besiedelte Städtezone an Ostküste\n*Ivy League* - berühmte alte Universitäten in USA\n*Hip-Hop* - Musikstil mit einfachen Beats",
+                "textField": "*Küstenstaaten* - Staaten an der Küste gelegen\n*Boswash-Korridor* - dicht besiedelte Städtezone an Ostküste\n*Ivy League* - Zusammenschluss von acht Hochschulen im Nordosten der USA für Sportwettbewerbe\n*Hip-Hop* - Kultur mit Ausdrucksformen wie Rap, DJing, Breakdance und Graffiti",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Ostküste erstreckt sich ...* - ... von Maine bis Florida.\n*New York ist berühmt ...* - ... für seine vielen Wolkenkratzer.\n*Washington, D.C. liegt ...* - ... an der amerikanischen Ostküste.",
+                "textField": "Die US-Ostküste grenzt an den *Atlantik*.\nDer Kontinentalkongress verabschiedete am 4. Juli 1776 die *Unabhängigkeitserklärung*.\nHip-Hop entwickelte sich ab den 1970er-Jahren unter anderem in der *Bronx*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Boston beherbergt alte Universitäten ...* - ... wie Harvard und MIT.\n*Der Boswash-Korridor hat ...* - ... etwa 45 Millionen Einwohner.\n*Philadelphia zeigt ...* - ... viele historische Museen der USA.",
+                "textField": "Der dicht besiedelte Boswash-Korridor reicht von *Boston* bis Washington, D.C.\nNew York ist ein wichtiges *Finanzzentrum* an der Ostküste.\nDie Harvard University liegt in *Massachusetts*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Die Ostküste liegt am Atlantischen Ozean.",
-                      "Die Ostküste liegt am Pazifischen Ozean."
+                      "Die US-Ostküste grenzt an den Atlantik.",
+                      "Die US-Ostküste grenzt an den Pazifik."
                     ],
                     "subContentId": "554680e3-f44e-45a1-b8ea-30e069e433a1",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "New York ist ein Finanzzentrum.",
-                      "Florida ist nördlich von Maine."
+                      "Der Kontinentalkongress verabschiedete am 4. Juli 1776 die Unabhängigkeitserklärung.",
+                      "Der Kontinentalkongress verabschiedete am 4. Juli 1776 die Bill of Rights."
                     ],
                     "subContentId": "add4aaf0-7b4e-40fe-a0fe-176d4af8f0fd",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Washington, D.C. ist die Hauptstadt.",
-                      "Philadelphia ist die Hauptstadt der USA."
+                      "Hip-Hop entwickelte sich ab den 1970er-Jahren unter anderem in der Bronx.",
+                      "Hip-Hop entwickelte sich ab den 1970er-Jahren unter anderem in der Bucht von San Francisco."
                     ],
                     "subContentId": "dc4df6ce-f44c-4f9f-b76c-2fc680d34203",
                     "tip": ""
@@ -697,47 +697,47 @@
                 },
                 "choices": [
                   {
-                    "question": "Welche Küste liegt am Atlantischen Ozean?",
+                    "question": "Die US-Ostküste grenzt an den ___.",
                     "answers": [
-                      "Ostküste",
-                      "Westküste",
-                      "Golfküste"
+                      "Atlantik",
+                      "Pazifik",
+                      "Indischen Ozean"
                     ],
                     "subContentId": "85bd2f90-1b27-47fc-8692-c7447933bd25"
                   },
                   {
-                    "question": "Welche Stadt ist ein Finanzzentrum?",
+                    "question": "Die Börsen NYSE und Nasdaq haben ihren Sitz im Finanzzentrum ___.",
                     "answers": [
-                      "New York",
+                      "New York City",
                       "Boston",
                       "Philadelphia"
                     ],
                     "subContentId": "d2a0d92c-7fe2-4d66-9dab-8e5878ed8de3"
                   },
                   {
-                    "question": "Welche historische Erklärung wurde 1776 unterzeichnet?",
+                    "question": "Der Kontinentalkongress verabschiedete am 4. Juli 1776 die ___.",
                     "answers": [
                       "Unabhängigkeitserklärung",
-                      "Verfassung",
-                      "Bill of Rights"
+                      "Bill of Rights",
+                      "US-Verfassung"
                     ],
                     "subContentId": "cea42efb-d031-43f2-bba3-735c3e5b5009"
                   },
                   {
-                    "question": "Welche Region liegt zwischen Boston und Washington, D.C.?",
+                    "question": "Der Name Boswash verweist auf die Städte Boston und ___.",
                     "answers": [
-                      "Boswash-Korridor",
-                      "Ivy-League-Korridor",
-                      "Finanzmeile"
+                      "Washington, D.C.",
+                      "Philadelphia",
+                      "Miami"
                     ],
                     "subContentId": "83611c84-773f-404c-a411-efd42cda2c51"
                   },
                   {
-                    "question": "Welche Musikrichtung entstand an der Ostküste?",
+                    "question": "Hip-Hop entwickelte sich ab den 1970er-Jahren unter anderem in der ___.",
                     "answers": [
-                      "Hip-Hop",
-                      "Jazz",
-                      "Country"
+                      "Bronx",
+                      "Bucht von San Francisco",
+                      "Innenstadt von Seattle"
                     ],
                     "subContentId": "2b4d657e-f565-4612-bf7e-aa35fd7ce4d9"
                   },

@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Metaphor* - a figure of speech explaining abstract ideas\n*Linguistic* - related to language or its structure\n*Epistemology* - study of knowledge and perception\n*Allegory* - symbolic narrative to explain complex ideas",
+                "textField": "*Metaphor* - use of language from one area to describe or illuminate something in another\n*Linguistic* - related to language or its structure\n*Epistemology* - philosophical study of knowledge, its sources and its justification\n*Allegory* - a narrative in which characters or events can represent ideas beyond their literal roles",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Metaphors make complex thoughts easier to grasp ...* - ... by turning abstract ideas into concrete images.\n*Philosophers use metaphors to present ideas clearly ...* - ... and to explore complex philosophical questions.\n*In ancient philosophy, metaphors were important ...* - ... in helping people understand philosophical concepts.",
+                "textField": "A metaphor illuminates one idea using language from another *domain* of experience.\nIn Plato's cave allegory, the prisoners initially treat the *shadows* on the wall as reality.\nAn analogy can suggest a similarity without showing that it extends to every relevant *respect*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*The metaphor of the mirror shows how knowledge reflects reality ...* - ... and how perception affects our understanding.\n*Metaphors in epistemology help clarify concepts ...* - ... like the difference between knowledge and perception.\n*Metaphors are often used to express ideas creatively  ...* - ...  and to convey deeper meanings in philosophy.",
+                "textField": "When a metaphor seems persuasive, ask which part of the comparison actually supports the *conclusion*.\nCalling memory a storehouse may highlight retention while obscuring how memories are *reconstructed*.\nRestating a comparison in literal terms can reveal which features of the example are actually being *compared*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Metaphors help make abstract concepts understandable.",
-                      "Metaphors have no role in modern philosophy."
+                      "A metaphor illuminates one idea using language from another domain of experience.",
+                      "A metaphor illuminates one idea using language from another spelling system of experience."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Philosophers use metaphors to clarify complex theories.",
-                      "Metaphors only make things more confusing."
+                      "An analogy can suggest a similarity without showing that it extends to every relevant respect.",
+                      "An analogy can suggest a similarity without showing that it extends to every relevant page."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "The Allegory of the Cave is a metaphor.",
-                      "Epistemology does not use metaphors for clarity."
+                      "Calling memory a storehouse may highlight retention while obscuring how memories are reconstructed.",
+                      "Calling memory a storehouse may highlight retention while obscuring how memories are stored in the metaphor."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What is the role of metaphors in philosophy?",
+                    "question": "A metaphor illuminates one idea using language from another ___ of experience.",
                     "answers": [
-                      "They help make complex ideas understandable",
-                      "They are used to mislead people",
-                      "They only describe physical objects"
+                      "domain",
+                      "spelling system",
+                      "publication date"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What is the Allegory of the Cave about?",
+                    "question": "In Plato's cave allegory, the prisoners initially treat the ___ on the wall as reality.",
                     "answers": [
-                      "It shows the difference between illusion and reality",
-                      "It describes a cave in Greece",
-                      "It explains ancient philosophy in simple terms"
+                      "shadows",
+                      "sunlight outside the cave",
+                      "freed prisoners"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "Why are metaphors used in epistemology?",
+                    "question": "An analogy can suggest a similarity without showing that it extends to every relevant ___.",
                     "answers": [
-                      "To clarify the difference between knowledge and perception",
-                      "To make knowledge sound more complicated",
-                      "To describe the world without perception"
+                      "respect",
+                      "page",
+                      "letter"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What is a critical view of metaphors in philosophy?",
+                    "question": "When a metaphor seems persuasive, ask which part of the comparison actually supports the ___.",
                     "answers": [
-                      "They could impair the clarity of arguments",
-                      "They help to clarify all philosophical theories",
-                      "They make philosophy easier to understand"
+                      "conclusion",
+                      "title",
+                      "image placement"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "How do metaphors influence philosophical thinking?",
+                    "question": "Calling memory a storehouse may highlight retention while obscuring how memories are ___.",
                     "answers": [
-                      "They transform abstract concepts into concrete images",
-                      "They are rarely used by philosophers",
-                      "They make complex thoughts even harder to grasp"
+                      "reconstructed",
+                      "stored in the metaphor",
+                      "given grammatical gender"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What is a common metaphor used in epistemology?",
+                    "question": "Restating a comparison in literal terms can reveal which features of the example are actually being ___.",
                     "answers": [
-                      "The mirror metaphor",
-                      "The light metaphor",
-                      "The water metaphor"
+                      "compared",
+                      "measured by a dedicated instrument",
+                      "quoted word for word"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

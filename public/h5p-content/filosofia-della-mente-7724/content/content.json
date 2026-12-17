@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Filosofia della mente* - studio dei processi mentali umani\n*Coscienza* - consapevolezza dei propri pensieri e sentimenti\n*Percezione* - esperienza del mondo tramite i sensi\n*Dualismo* - separazione tra mente e corpo",
+                "textField": "*Filosofia della mente* - studio dei processi mentali umani\n*Coscienza* - consapevolezza dei propri pensieri e sentimenti\n*Percezione* - esperienza del mondo tramite i sensi\n*Dualismo* - tesi secondo cui il mentale e il fisico non si riducono a un unico tipo di realtà",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Monismo* - unione di mente e corpo\n*Libero arbitrio* - libertà di scelta nelle decisioni\n*Etica* - studio delle azioni morali e comportamenti\n*Intelligenza artificiale* - macchine che simulano funzioni cognitive",
+                "textField": "*Monismo* - famiglia di teorie che riconducono la realtà a un solo tipo fondamentale\n*Libero arbitrio* - libertà di scelta nelle decisioni\n*Etica* - studio delle azioni morali e comportamenti\n*Intelligenza artificiale* - sistemi informatici che svolgono compiti associati a capacità come apprendimento o produzione di linguaggio",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*La filosofia della mente si occupa di ...* - ... come funziona la mente umana.\n*Il dualismo separa mente e corpo, ...* - ... mentre il monismo li unisce.\n*I filosofi discutono su come mente e corpo ...* - ... lavorano insieme o separatamente.",
+                "textField": "La filosofia della mente indaga la relazione tra esperienze mentali e *processi fisici*.\nNel dualismo cartesiano, mente e corpo sono considerati *sostanze di natura distinta*.\nLe teorie moniste spiegano il rapporto tra mente e corpo facendo riferimento a *un solo tipo fondamentale di realtà*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*La coscienza riguarda la consapevolezza ...* - ... dei propri pensieri e sentimenti.\n*L&#039;intelligenza artificiale solleva domande ...* - ... sullo sviluppo della coscienza nelle macchine.\n*La percezione è legata alla coscienza, ...* - ... poiché sperimentiamo il mondo attraverso i sensi.",
+                "textField": "La *coscienza* riguarda tra l’altro l’esperienza in prima persona.\nIl *fisicalismo* considera la realtà mentale in rapporto alla realtà fisica.\nIl problema mente-corpo è discusso da *teorie* filosofiche diverse.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La filosofia della mente esplora i processi mentali umani.",
-                      "Il monismo separa mente e corpo."
+                      "La filosofia della mente indaga la relazione tra esperienze mentali e processi fisici.",
+                      "La filosofia della mente indaga la relazione tra esperienze mentali e stili tipografici."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Il libero arbitrio riguarda la possibilità di scegliere.",
-                      "La percezione è indipendente dalla coscienza."
+                      "Nel dualismo cartesiano, mente e corpo sono considerati sostanze di natura distinta.",
+                      "Nel dualismo cartesiano, mente e corpo sono considerati due nomi dello stesso organo."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Il dualismo considera separati mente e corpo.",
-                      "Le neuroscienze non influiscono sulla filosofia della mente."
+                      "Le teorie moniste spiegano il rapporto tra mente e corpo facendo riferimento a un solo tipo fondamentale di realtà.",
+                      "Le teorie moniste spiegano il rapporto tra mente e corpo facendo riferimento a due sostanze irriducibili."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Che cosa studia la filosofia della mente?",
+                    "question": "La filosofia della mente indaga la relazione tra esperienze mentali e ___.",
                     "answers": [
-                      "I processi mentali umani (r)",
-                      "Il comportamento umano",
-                      "Le scienze naturali"
+                      "processi fisici",
+                      "stili tipografici",
+                      "procedure elettorali"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Qual è il tema centrale nella filosofia della mente?",
+                    "question": "Chiedersi che cosa si provi a vedere il rosso è un modo per introdurre il problema della ___.",
                     "answers": [
-                      "La coscienza (r)",
-                      "Il comportamento animale",
-                      "La percezione"
+                      "coscienza fenomenica",
+                      "sintassi formale",
+                      "giustizia distributiva"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Cos'è il dualismo?",
+                    "question": "Nel dualismo cartesiano, mente e corpo sono considerati ___.",
                     "answers": [
-                      "Separazione tra mente e corpo (r)",
-                      "Unione di mente e corpo",
-                      "Studio della coscienza"
+                      "sostanze di natura distinta",
+                      "due nomi dello stesso organo",
+                      "proprietà identiche di una stessa sostanza"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Cosa significa monismo?",
+                    "question": "Le teorie moniste spiegano il rapporto tra mente e corpo facendo riferimento a ___.",
                     "answers": [
-                      "Unione di mente e corpo (r)",
-                      "Separazione tra mente e corpo",
-                      "Coscienza e percezione"
+                      "un solo tipo fondamentale di realtà",
+                      "due sostanze irriducibili",
+                      "due universi senza legami"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Qual è la relazione tra mente e cervello?",
+                    "question": "Studiare i processi cerebrali associati a un’esperienza non risolve da solo la questione filosofica del rapporto fra ___.",
                     "answers": [
-                      "Alcuni pensano che la mente derivi dal cervello (r)",
-                      "Mente e cervello sono separati",
-                      "La mente non ha alcuna relazione col cervello"
+                      "cervello e mente",
+                      "simboli e numeri",
+                      "territorio e confini"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Cosa esplora la filosofia della mente riguardo l’etica?",
+                    "question": "La possibilità che una macchina abbia esperienze coscienti è una domanda sul rapporto tra coscienza e ___.",
                     "answers": [
-                      "Come la coscienza influenza le decisioni morali (r)",
-                      "Il comportamento animale e morale",
-                      "Le neuroscienze nel comportamento umano"
+                      "intelligenza artificiale",
+                      "storia delle istituzioni",
+                      "retorica politica"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

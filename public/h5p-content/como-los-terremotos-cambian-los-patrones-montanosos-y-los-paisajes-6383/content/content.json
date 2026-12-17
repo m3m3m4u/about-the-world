@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Terremoto* - sacudida por liberación de energía\n*Corteza terrestre* - capa externa de la Tierra\n*Ondas* - vibraciones que se propagan\n*Placas tectónicas* - bloques móviles de la corteza",
+                "textField": "*Terremoto* - sacudida por liberación de energía\n*Corteza terrestre* - capa externa de la Tierra\n*Ondas* - vibraciones que se propagan\n*Placas tectónicas* - fragmentos móviles de la litosfera",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Pliegues* - dobleces en la corteza terrestre\n*Grietas* - rupturas profundas en el suelo\n*Erupción volcánica* - salida de magma al exterior\n*Deslizamientos de tierra* - caída de masas de tierra",
+                "textField": "*Pliegues* - dobleces en la corteza terrestre\n*Grietas* - aberturas en el terreno que pueden tener distintas profundidades y orígenes\n*Erupción volcánica* - salida de magma al exterior\n*Deslizamientos de tierra* - caída de masas de tierra",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Los terremotos alteran el paisaje de forma permanente ...* - ... provocan cambios visibles en la Tierra\n*Las montañas se elevan lentamente con el tiempo ...* - ... por movimientos tectónicos constantes\n*Las placas se deslizan bajo otras en subducción ...* - ... generando volcanes y terremotos",
+                "textField": "En un terremoto, el movimiento a lo largo de una *falla* libera energía acumulada.\nUn sismo puede desplazar el terreno, pero una gran cordillera suele resultar de procesos acumulados durante *largos períodos geológicos*.\nEl desplazamiento de un lado de la falla respecto del otro puede dejar un escalón llamado *escarpe* de falla.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Las grietas profundas aparecen tras sismos fuertes ...* - ... afectando la forma del terreno\n*Los valles pueden formarse por hundimientos ...* - ... tras sucesivos movimientos sísmicos\n*Las erupciones cambian la superficie terrestre ...* - ... creando nuevas formas montañosas",
+                "textField": "La sacudida puede desestabilizar laderas y provocar *deslizamientos* de tierra.\nSi un deslizamiento bloquea un río, puede formarse un *lago* aguas arriba.\nEntre los terremotos, la *erosión* sigue desgastando y remodelando el relieve.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Los terremotos provocan sacudidas en la Tierra.",
-                      "Los terremotos sólo ocurren en el océano."
+                      "En un terremoto, el movimiento a lo largo de una falla libera energía acumulada.",
+                      "En un terremoto, el movimiento a lo largo de una duna libera energía acumulada."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Las placas tectónicas pueden chocar entre sí.",
-                      "Los volcanes no afectan el paisaje."
+                      "El desplazamiento de un lado de la falla respecto del otro puede dejar un escalón llamado escarpe de falla.",
+                      "El desplazamiento de un lado de la falla respecto del otro puede dejar un escalón llamado fiordo de falla."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los terremotos modifican patrones montañosos.",
-                      "Las placas tectónicas están quietas."
+                      "Si un deslizamiento bloquea un río, puede formarse un lago aguas arriba.",
+                      "Si un deslizamiento bloquea un río, puede formarse un arrecife marino aguas arriba."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué causa un terremoto?",
+                    "question": "En un terremoto, el movimiento a lo largo de una ___ libera energía acumulada.",
                     "answers": [
-                      "liberación de tensiones en la corteza terrestre",
-                      "viento fuerte bajo la tierra",
-                      "gravedad de la luna"
+                      "falla",
+                      "duna",
+                      "corriente de aire"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Cómo se forman montañas?",
+                    "question": "Un sismo puede desplazar el terreno, pero una gran cordillera suele resultar de procesos acumulados durante ___.",
                     "answers": [
-                      "por choque de placas tectónicas",
-                      "por caída de meteoritos",
-                      "por lluvias intensas"
+                      "largos períodos geológicos",
+                      "un único temblor universal",
+                      "una estación del año"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué producen los terremotos fuertes?",
+                    "question": "El desplazamiento de un lado de la falla respecto del otro puede dejar un escalón llamado ___ de falla.",
                     "answers": [
-                      "grietas profundas en el suelo",
-                      "auroras boreales",
-                      "olas de calor"
+                      "escarpe",
+                      "fiordo",
+                      "delta"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Con qué se relacionan los volcanes?",
+                    "question": "La sacudida puede desestabilizar laderas y provocar ___ de tierra.",
                     "answers": [
-                      "con movimientos de placas tectónicas",
-                      "con incendios forestales",
-                      "con clima tropical"
+                      "deslizamientos",
+                      "rotaciones de toda la cordillera",
+                      "cambios de huso horario"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué pueden causar los terremotos en valles?",
+                    "question": "Si un deslizamiento bloquea un río, puede formarse un ___ aguas arriba.",
                     "answers": [
-                      "hundimiento del terreno",
-                      "acumulación de nieve",
-                      "crecimiento de árboles"
+                      "lago",
+                      "arrecife marino",
+                      "glaciar instantáneo"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué sucede en regiones montañosas?",
+                    "question": "Entre los terremotos, la ___ sigue desgastando y remodelando el relieve.",
                     "answers": [
-                      "hay más movimientos tectónicos",
-                      "los terremotos nunca ocurren",
-                      "la corteza es inactiva"
+                      "erosión",
+                      "rotación de la Tierra como causa directa",
+                      "actividad sísmica obligatoria en todo momento"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

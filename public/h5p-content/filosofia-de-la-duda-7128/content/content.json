@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Filosofía de la duda* - corriente filosófica centrada en cuestionar la certeza\n*René Descartes* - filósofo que introdujo la duda como método\n*Escepticismo* - actitud filosófica que duda de la verdad\n*Certeza* - conocimiento completamente seguro",
+                "textField": "*Filosofía de la duda* - reflexión sobre el papel de la duda, la evidencia y la certeza en el conocimiento\n*René Descartes* - filósofo que introdujo la duda como método\n*Escepticismo* - enfoque que examina si están justificadas las pretensiones de conocimiento\n*Certeza* - conocimiento completamente seguro",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Hipótesis* - suposición que debe ser verificada\n*Ética* - rama de la filosofía que estudia la moral\n*Teoría* - explicación que aún no ha sido comprobada\n*Reflexión crítica* - análisis profundo de un tema",
+                "textField": "*Hipótesis* - suposición que debe ser verificada\n*Ética* - rama de la filosofía que estudia la moral\n*Teoría* - sistema de ideas o marco explicativo que puede estar respaldado por evidencia\n*Reflexión crítica* - análisis profundo de un tema",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La duda nos invita a cuestionar nuestras creencias ...* - ... y nos hace más sabios.\n*Descartes dejó un legado importante ...* - ... que influyó en toda la filosofía moderna.\n*El escepticismo es clave para el pensamiento crítico ...* - ... y cuestionar nuestras certezas.",
+                "textField": "Descartes emplea la duda metódica para buscar una creencia suficientemente *segura*.\nSi dudo, al menos estoy *pensando* mientras dudo: esa idea es central en el razonamiento cartesiano.\nNo poder descartar una posibilidad no equivale a aportar *pruebas* de que sea real.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La duda en la ciencia impulsa el progreso ...* - ... al desafiar lo establecido.\n*Las dudas nos ayudan a tomar mejores decisiones ...* - ... y a entender mejor el mundo.\n*La duda en la ética nos lleva a reflexionar ...* - ... sobre nuestras acciones y valores.",
+                "textField": "En ciencia, admitir que una explicación puede revisarse no significa que carezca de *apoyo* en los datos actuales.\nSuspender el juicio por falta de datos deja la afirmación *sin resolver*.\nUna duda puede orientar la investigación cuando ayuda a precisar qué información hace *falta*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La filosofía de la duda busca alcanzar conocimiento seguro.",
-                      "La duda siempre lleva a la confusión."
+                      "Descartes emplea la duda metódica para buscar una creencia suficientemente segura.",
+                      "Descartes emplea la duda metódica para buscar una creencia suficientemente popular."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Descartes fue el principal impulsor de la duda en filosofía.",
-                      "El escepticismo se basa en no aceptar ninguna verdad."
+                      "No poder descartar una posibilidad no equivale a aportar pruebas de que sea real.",
+                      "No poder descartar una posibilidad no equivale a aportar una hipótesis de que sea real."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El escepticismo cuestiona todo lo que se sabe.",
-                      "La duda no juega ningún papel en la ciencia."
+                      "Suspender el juicio por falta de datos deja la afirmación sin resolver.",
+                      "Suspender el juicio por falta de datos deja la afirmación refutada."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué significa la famosa frase Pienso, luego existo?",
+                    "question": "Descartes emplea la duda metódica para buscar una creencia suficientemente ___.",
                     "answers": [
-                      "Es una prueba de la existencia a través de la duda (r)",
-                      "Es una afirmación sobre la fe religiosa",
-                      "Es un cuestionamiento sobre el conocimiento científico"
+                      "segura",
+                      "popular",
+                      "antigua"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Cómo se aplica la duda en la ciencia?",
+                    "question": "Si dudo, al menos estoy ___ mientras dudo: esa idea es central en el razonamiento cartesiano.",
                     "answers": [
-                      "Cuestionando teorías y buscando mejores explicaciones (r)",
-                      "Rechazando todas las investigaciones previas",
-                      "Manteniendo las mismas teorías sin cambios"
+                      "pensando",
+                      "observando el mundo exterior sin error",
+                      "durmiendo por definición"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué busca la filosofía de la duda?",
+                    "question": "No poder descartar una posibilidad no equivale a aportar ___ de que sea real.",
                     "answers": [
-                      "Encontrar certeza a través del cuestionamiento (r)",
-                      "Rechazar todos los sistemas de conocimiento",
-                      "Confirmar lo que ya se sabe"
+                      "pruebas",
+                      "una hipótesis",
+                      "una formulación"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué diferencia a la duda saludable de la no saludable?",
+                    "question": "En ciencia, admitir que una explicación puede revisarse no significa que carezca de ___ en los datos actuales.",
                     "answers": [
-                      "La duda saludable conduce a una reflexión productiva (r)",
-                      "La duda saludable nos hace rechazar toda información",
-                      "La duda no saludable ayuda a tomar decisiones acertadas"
+                      "apoyo",
+                      "autor",
+                      "lugar"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué tema central trató Descartes con su duda?",
+                    "question": "Suspender el juicio por falta de datos deja la afirmación ___.",
                     "answers": [
-                      "La duda es prueba de nuestra existencia (r)",
-                      "La duda es una forma de negación",
-                      "La duda nos aleja del conocimiento verdadero"
+                      "sin resolver",
+                      "refutada",
+                      "confirmada"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Cuál es la relación de la duda con la ética?",
+                    "question": "Una duda puede orientar la investigación cuando ayuda a precisar qué información hace ___.",
                     "answers": [
-                      "La duda permite reflexionar sobre las decisiones morales (r)",
-                      "La duda hace que ignoremos las decisiones éticas",
-                      "La duda no afecta la toma de decisiones éticas"
+                      "falta",
+                      "ruido por sí sola",
+                      "publicidad"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

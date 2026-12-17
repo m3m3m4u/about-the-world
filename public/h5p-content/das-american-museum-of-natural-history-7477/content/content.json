@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Das Museum zeigt ...* - ... die Geschichte der Menschheit umfassend.\n*Ein lebensgroßer Blauwal ...* - ... hängt in der Ausstellungshalle.\n*Das Rose Center ...* - ... wird oft Glaskasten genannt.",
+                "textField": "Das American Museum of Natural History wurde *1869* gegründet.\nDas Rose Center for Earth and Space umfasst das *Hayden Planetarium*.\nDas 2023 eröffnete Richard Gilder Center dient unter anderem *Wissenschaft, Bildung und Ausstellungen*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Viele Besucher kommen ...* - ... jedes Jahr aus aller Welt.\n*Im Museum arbeiten ...* - ... über 200 Wissenschaftler aktiv zusammen.\n*Ein riesiges Kriegskanu ...* - ... stammt von den Haida-Indianern.",
+                "textField": "Das Museum liegt an der *Westseite* des Central Park.\nDas große *Blauwalmodell* hängt in der Milstein Hall of Ocean Life.\nDer Star of India in der Sammlung ist ein *Saphir*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Das Museum wurde 1869 gegründet.",
-                      "Das Museum liegt in Los Angeles."
+                      "Das American Museum of Natural History wurde 1869 gegründet.",
+                      "Das American Museum of Natural History wurde 1931 gegründet."
                     ],
                     "subContentId": "9f5bf03f-fdfd-413d-9fdb-7ca878f5135c",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Es hat über 30 Millionen Exponate.",
-                      "Der Stern von Indien ist ein Diamant."
+                      "Das Rose Center for Earth and Space umfasst das Hayden Planetarium.",
+                      "Das Rose Center for Earth and Space umfasst das Guggenheim Museum."
                     ],
                     "subContentId": "e3096811-c652-406d-8ca1-5ca29a93c4c2",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Das Hayden Planetarium liegt im Rose Center.",
-                      "Der Haupteingang ehrt George Washington."
+                      "Das 2023 eröffnete Richard Gilder Center dient unter anderem Wissenschaft, Bildung und Ausstellungen.",
+                      "Das 2023 eröffnete Richard Gilder Center dient unter anderem dem Umstieg zwischen U-Bahn-Linien."
                     ],
                     "subContentId": "8cacda5a-17c6-4dec-8826-d2cff4981e84",
                     "tip": ""
@@ -697,29 +697,29 @@
                 },
                 "choices": [
                   {
-                    "question": "Wann wurde das Museum gegründet?",
+                    "question": "Das American Museum of Natural History wurde ___ gegründet.",
                     "answers": [
                       "1869",
-                      "1776",
-                      "1900"
+                      "1931",
+                      "2023"
                     ],
                     "subContentId": "3ba939d6-30a8-4c95-b1bd-ecaa8d64b6d6"
                   },
                   {
-                    "question": "Wo befindet sich das Museum?",
+                    "question": "Das American Museum of Natural History liegt ___.",
                     "answers": [
-                      "An der Central Park West",
-                      "Am Times Square",
-                      "In Los Angeles"
+                      "am Central Park West",
+                      "am Times Square",
+                      "am Rockefeller Center"
                     ],
                     "subContentId": "7accd685-0dc4-49ac-869e-988097b5aae2"
                   },
                   {
-                    "question": "Wer entwarf das Rose Center?",
+                    "question": "Das Rose Center for Earth and Space umfasst das ___.",
                     "answers": [
-                      "James Stewart Polshek",
-                      "Calvert Vaux",
-                      "Jeanne Gang"
+                      "Hayden Planetarium",
+                      "Guggenheim Museum",
+                      "Museum of Modern Art"
                     ],
                     "subContentId": "481f4d2f-904d-4020-b2d3-c278621d7c60"
                   },
@@ -742,11 +742,11 @@
                     "subContentId": "5fd5210a-3513-475f-8cf2-a18d3bb45d0d"
                   },
                   {
-                    "question": "Was wurde 2023 eröffnet?",
+                    "question": "Das 2023 eröffnete Richard Gilder Center dient unter anderem ___.",
                     "answers": [
-                      "Das Richard Gilder Center",
-                      "Das IMAX-Kino",
-                      "Die U-Bahn-Station"
+                      "Wissenschaft, Bildung und Ausstellungen",
+                      "dem Umstieg zwischen U-Bahn-Linien",
+                      "der Verwaltung der öffentlichen Gerichte"
                     ],
                     "subContentId": "e188b3e5-4811-461f-bf60-b6c26cc79b38"
                   }

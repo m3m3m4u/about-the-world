@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Mesozoic* - era when dinosaurs lived\n*Fossils* - petrified remains of animals\n*Cretaceous* - last period of the Mesozoic\n*Omnivores* - animals that eat plants and meat",
+                "textField": "*Mesozoic* - the geological era spanning the Triassic, Jurassic and Cretaceous periods\n*Fossils* - preserved remains or traces of past life, including bones, shells and footprints\n*Cretaceous* - last period of the Mesozoic\n*Omnivores* - animals that eat plants and meat",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Velociraptor* - fast, smart, feathered dinosaur\n*Spinosaurus* - large dinosaur that hunted in water\n*Pterodactyl* - flying reptile, not a dinosaur\n*Ornithomimus* - very fast-running dinosaur",
+                "textField": "*Velociraptor* - a small feathered theropod dinosaur from the Late Cretaceous\n*Spinosaurus* - a large theropod with adaptations associated with life or feeding near water\n*Pterodactyl* - an informal name for a pterosaur, a flying reptile distinct from dinosaurs\n*Ornithomimus* - very fast-running dinosaur",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Dinosaurs lived long ago ...* - ... before humans ever existed.\n*T. rex had huge teeth ...* - ... used for crushing bones.\n*Some dinosaurs had feathers ...* - ... and looked like big birds.",
+                "textField": "The end-Cretaceous mass extinction eliminated all *non-avian* dinosaurs; birds survived.\nIn the name Tyrannosaurus rex, the word rex means *king*.\nDinosaur fossils have been found on every *continent*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*The Earth looked different ...* - ... when dinosaurs roamed around.\n*Dinosaurs could be tiny ...* - ... or as large as houses.\n*Spinosaurus hunted in water ...* - ... using its strong jaws.",
+                "textField": "Argentinosaurus is one of the largest known *sauropod* dinosaurs, though incomplete fossils make exact rankings difficult.\nA preserved footprint is a trace *fossil* even when no bones are present.\nSpinosaurus had adaptations associated with habitats near *water*, though how it moved and hunted is debated.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Dinosaurs lived millions of years ago.",
-                      "Dinosaurs lived with humans in cities."
+                      "The end-Cretaceous mass extinction eliminated all non-avian dinosaurs; birds survived.",
+                      "The end-Cretaceous mass extinction eliminated all avian dinosaurs; birds survived."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "T. rex had strong jaws and sharp teeth.",
-                      "All dinosaurs could fly like birds."
+                      "Dinosaur fossils have been found on every continent.",
+                      "Dinosaur fossils have been found on every island."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Some dinosaurs had feathers like birds.",
-                      "Dinosaurs had smooth skin like dolphins."
+                      "A preserved footprint is a trace fossil even when no bones are present.",
+                      "A preserved footprint is a trace skeleton even when no bones are present."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,20 +712,20 @@
                 },
                 "choices": [
                   {
-                    "question": "When did dinosaurs live?",
+                    "question": "The end-Cretaceous mass extinction eliminated all ___ dinosaurs; birds survived.",
                     "answers": [
-                      "about two hundred thirty to sixty-six million years ago",
-                      "two hundred to fifty million years ago",
-                      "three hundred million years ago"
+                      "non-avian",
+                      "avian",
+                      "modern"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What does “Tyrannosaurus” mean?",
+                    "question": "In the name Tyrannosaurus rex, the word rex means ___.",
                     "answers": [
-                      "tyrant lizard king",
-                      "ancient bird hunter",
-                      "fast meat eater"
+                      "king",
+                      "lizard",
+                      "tyrant"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
@@ -739,29 +739,29 @@
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What was the biggest dinosaur?",
+                    "question": "Argentinosaurus is one of the largest known ___ dinosaurs, though incomplete fossils make exact rankings difficult.",
                     "answers": [
-                      "Argentinosaurus",
-                      "Velociraptor",
-                      "Stegosaurus"
+                      "sauropod",
+                      "armoured ankylosaur",
+                      "horned ceratopsian"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What is a fossil?",
+                    "question": "A preserved footprint is a trace ___ even when no bones are present.",
                     "answers": [
-                      "petrified remains of animals",
-                      "a live dinosaur egg",
-                      "a dinosaur statue"
+                      "fossil",
+                      "skeleton",
+                      "living tissue"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "Which dinosaur could swim?",
+                    "question": "Spinosaurus had adaptations associated with habitats near ___, though how it moved and hunted is debated.",
                     "answers": [
-                      "Spinosaurus",
-                      "T. rex",
-                      "Stegosaurus"
+                      "water",
+                      "alpine glaciers",
+                      "tree canopies"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

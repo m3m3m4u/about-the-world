@@ -211,7 +211,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*psychologie pédagogique* - étude appliquée de la psychologie à l&#039;éducation\n*processus d&#039;apprentissage* - mécanismes d&#039;acquisition des connaissances\n*motivation intrinsèque* - désir d&#039;apprendre par intérêt personnel\n*motivation extrinsèque* - apprentissage motivé par récompenses extérieures",
+                "textField": "*psychologie pédagogique* - étude appliquée de la psychologie à l&#039;éducation\n*processus d&#039;apprentissage* - mécanismes d&#039;acquisition des connaissances\n*motivation intrinsèque* - désir d&#039;apprendre par intérêt personnel\n*motivation extrinsèque* - engagement lié à un résultat distinct de l’activité, comme une note",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*développement cognitif* - évolution de la pensée et compréhension\n*style d&#039;apprentissage* - manière individuelle d&#039;apprendre\n*émotions* - sentiments influençant mémoire et attention\n*socialisation* - apprentissage par interaction en groupe",
+                "textField": "*développement cognitif* - évolution de la pensée et compréhension\n*préférence d’apprentissage* - manière de travailler qu’une personne préfère; ce n’est pas un type fixe qui impose un seul format\n*émotions* - sentiments influençant mémoire et attention\n*socialisation* - apprentissage de rôles, de normes et de pratiques au contact d’autres personnes",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*La psychologie pédagogique étudie ...* - ... comment apprendre efficacement.\n*La motivation intrinsèque pousse ...* - ... les élèves à apprendre seuls.\n*Les émotions positives facilitent ...* - ... la mémorisation et l&#039;attention.",
+                "textField": "Une motivation intrinsèque correspond à *l’intérêt pour l’activité elle-même*.\nUn travail en groupe peut soutenir l’apprentissage quand *chacun participe à une tâche bien définie*.\nPour mémoriser une notion, on peut s’entraîner à *la retrouver de mémoire à plusieurs moments*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*Chaque élève a ...* - ... un style d&#039;apprentissage unique.\n*Le travail en groupe développe ...* - ... aussi les compétences sociales.\n*Les médias numériques offrent ...* - ... de nouvelles méthodes pédagogiques.",
+                "textField": "Adapter les *supports* aux besoins ne suppose pas de classer les élèves par styles fixes.\nL’*attention* disponible influence ce que l’on retient d’une explication.\nUn outil numérique est choisi en fonction de l’*objectif* d’apprentissage.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La psychologie pédagogique étudie l'apprentissage.",
-                      "Tous les élèves ont le même style d'apprentissage."
+                      "Une motivation intrinsèque correspond à l’intérêt pour l’activité elle-même.",
+                      "Une motivation intrinsèque correspond à l’attente d’une récompense extérieure."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La motivation influence la qualité de l'apprentissage.",
-                      "La motivation extrinsèque est toujours négative."
+                      "Un travail en groupe peut soutenir l’apprentissage quand chacun participe à une tâche bien définie.",
+                      "Un travail en groupe peut soutenir l’apprentissage quand une seule personne fait tout le travail."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Les émotions contrôlent la mémoire et l'attention.",
-                      "L'apprentissage en groupe n'aide pas les compétences sociales."
+                      "Pour mémoriser une notion, on peut s’entraîner à la retrouver de mémoire à plusieurs moments.",
+                      "Pour mémoriser une notion, on peut s’entraîner à relire sans jamais essayer de s’en rappeler."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -721,11 +721,11 @@
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Quel rôle joue la motivation ?",
+                    "question": "Une motivation intrinsèque correspond à ___.",
                     "answers": [
-                      "Elle influence la qualité d'apprentissage",
-                      "Elle est sans importance",
-                      "Elle diminue l'intérêt"
+                      "l’intérêt pour l’activité elle-même",
+                      "l’attente d’une récompense extérieure",
+                      "la crainte d’une sanction"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
@@ -739,11 +739,11 @@
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Que favorise l'apprentissage en groupe ?",
+                    "question": "Un travail en groupe peut soutenir l’apprentissage quand ___.",
                     "answers": [
-                      "Les compétences sociales",
-                      "L'isolement scolaire",
-                      "La compétition agressive"
+                      "chacun participe à une tâche bien définie",
+                      "une seule personne fait tout le travail",
+                      "le groupe se forme sans objectif commun"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
@@ -757,11 +757,11 @@
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Que sont les stratégies d'apprentissage ?",
+                    "question": "Pour mémoriser une notion, on peut s’entraîner à ___.",
                     "answers": [
-                      "Techniques pour apprendre efficacement",
-                      "Moyens de punir les élèves",
-                      "Distractions en classe"
+                      "la retrouver de mémoire à plusieurs moments",
+                      "relire sans jamais essayer de s’en rappeler",
+                      "choisir un format d’après un style supposé et fixe"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

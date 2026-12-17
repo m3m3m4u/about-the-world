@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*CNN* - Nachrichtensender rund um die Uhr\n*Ted Turner* - Gründer von CNN 1980\n*Atlanta* - Hauptsitzstadt von CNN\n*Studio* - Ort der Nachrichtenproduktion",
+                "textField": "*CNN* - Nachrichtensender rund um die Uhr\n*Ted Turner* - Gründer von CNN 1980\n*Atlanta* - Stadt im US-Bundesstaat Georgia, in der CNN 1980 startete\n*Studio* - Ort der Nachrichtenproduktion",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*CNN sendet Nachrichten ...* - ... aus Atlanta und weltweit.\n*Ted Turner gründete ...* - ... CNN im Jahr 1980.\n*Das CNN Center ...* - ... befindet sich in Atlanta, Georgia.",
+                "textField": "Der 1980 gestartete Nachrichtensender CNN wurde mit aufgebaut von *Ted Turner*.\nWer herausfinden möchte, welche CNN-Sendung an einem bestimmten Morgen läuft, prüft den Programmplan *für den betreffenden Tag und Empfangsweg*.\nDie CNN-Berichte aus Bagdad im Golfkrieg 1991 stehen für den frühen *Einsatz fortlaufender Live-Berichterstattung*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Büros von CNN ...* - ... gibt es in Afrika und Asien.\n*„Anderson Cooper 360°“ ...* - ... behandelt täglich politische Themen.\n*CNN International ...* - ... erreicht Zuschauer in 212 Ländern.",
+                "textField": "CNN steht für *Cable News Network*.\nCNN ging 1980 mit einem auf Nachrichten ausgerichteten *Kabelprogramm* an den Start.\nCNN International richtet sich an ein *Publikum* außerhalb der Vereinigten Staaten.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "CNN wurde 1980 gegründet.",
-                      "CNN startete in New York."
+                      "Der 1980 gestartete Nachrichtensender CNN wurde mit aufgebaut von Ted Turner.",
+                      "Der 1980 gestartete Nachrichtensender CNN wurde mit aufgebaut von Walter Cronkite."
                     ],
                     "subContentId": "baa6b33d-2e40-4c14-861d-615092e3db4a",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "CNN sendet rund um die Uhr Nachrichten.",
-                      "CNN hat keine Fernsehsendungen am Wochenende."
+                      "Wer herausfinden möchte, welche CNN-Sendung an einem bestimmten Morgen läuft, prüft den Programmplan für den betreffenden Tag und Empfangsweg.",
+                      "Wer herausfinden möchte, welche CNN-Sendung an einem bestimmten Morgen läuft, prüft die Sendergeschichte von 1980."
                     ],
                     "subContentId": "300c83ad-a858-476f-9683-f28c95a19197",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "CNN hat Büros in London, Berlin, Paris.",
-                      "CNN ist Marktführer in Deutschland."
+                      "Die CNN-Berichte aus Bagdad im Golfkrieg 1991 stehen für den frühen Einsatz fortlaufender Live-Berichterstattung.",
+                      "Die CNN-Berichte aus Bagdad im Golfkrieg 1991 stehen für den Start der ersten Zeitung in Atlanta."
                     ],
                     "subContentId": "bc6c6851-5f3c-4440-8254-2388895c2ce7",
                     "tip": ""
@@ -706,47 +706,47 @@
                     "subContentId": "6bd5ef9a-fee6-4939-85db-656e7c9cc973"
                   },
                   {
-                    "question": "Wer gründete CNN?",
+                    "question": "Der 1980 gestartete Nachrichtensender CNN wurde mit aufgebaut von ___.",
                     "answers": [
                       "Ted Turner",
-                      "Jake Tapper",
-                      "Phil Mattingly"
+                      "Walter Cronkite",
+                      "William Randolph Hearst"
                     ],
                     "subContentId": "c0585589-67bb-4e01-b757-496ecfb6f288"
                   },
                   {
-                    "question": "Welche Sendung läuft morgens unter der Woche?",
+                    "question": "Wer herausfinden möchte, welche CNN-Sendung an einem bestimmten Morgen läuft, prüft ___.",
                     "answers": [
-                      "CNN This Morning",
-                      "The Lead",
-                      "Anderson Cooper 360°"
+                      "den Programmplan für den betreffenden Tag und Empfangsweg",
+                      "die Sendergeschichte von 1980",
+                      "nur die Tageszeit am eigenen Wohnort"
                     ],
                     "subContentId": "14fd074f-11e1-4c02-940a-ed10454991f7"
                   },
                   {
-                    "question": "Wie wird CNN in Europa empfangen?",
+                    "question": "Für den Empfang von CNN International in Europa sollte man nachsehen, ___.",
                     "answers": [
-                      "Über Satellit Astra",
-                      "Nur Kabel",
-                      "Radioübertragung"
+                      "welche Verbreitungswege der Anbieter am eigenen Standort tatsächlich unterstützt",
+                      "ob jeder Satellit dasselbe Programm ausstrahlt",
+                      "an welchem Tag der Sender im Jahr 1980 startete"
                     ],
                     "subContentId": "9dccdc17-97dc-47c7-8fba-51d56c68eb5c"
                   },
                   {
-                    "question": "Welche Berichterstattung machte CNN bekannt?",
+                    "question": "Die CNN-Berichte aus Bagdad im Golfkrieg 1991 stehen für ___.",
                     "answers": [
-                      "Challenger-Katastrophe",
-                      "Olympische Spiele",
-                      "Mondlandung"
+                      "den frühen Einsatz fortlaufender Live-Berichterstattung",
+                      "den Start der ersten Zeitung in Atlanta",
+                      "den Beginn des Rundfunks in den USA"
                     ],
                     "subContentId": "0a4f84c8-3033-4f59-bc63-7d9f2b274585"
                   },
                   {
-                    "question": "Wer moderiert „GPS“ am Sonntag?",
+                    "question": "Ein Kennzeichen eines internationalen Nachrichtensenders ist ___.",
                     "answers": [
-                      "Fareed Zakaria",
-                      "Dana Bash",
-                      "Phil Mattingly"
+                      "Berichterstattung für ein Publikum in verschiedenen Ländern",
+                      "die Beschränkung auf Meldungen eines Stadtviertels",
+                      "die gesetzliche Pflicht zur Ausstrahlung nur in einer Stadt"
                     ],
                     "subContentId": "5f67129f-0476-4389-8646-f78194cfee82"
                   }

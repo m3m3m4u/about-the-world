@@ -247,7 +247,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "a7:a10\n*Fauvismo - Estilo artístico con énfasis en colores puros y vívidos* - \n*Cubismo - Tendencia artística que rompe con la perspectiva tradicional* - \n*Textura - Característica táctil y visual de una superficie en el arte* - \n*Simbolismo - Uso de símbolos para representar ideas o cualidades* -",
+                "textField": "*radio* - ¿En qué medio empezó su carrera en el entretenimiento?\n*California* - ¿De qué estado fue gobernador?\n*1981* - ¿En qué año comenzó su presidencia?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -341,7 +341,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Abstracto - Arte que no representa objetos de la realidad de manera directa* - \n*Cerámica - Arte de crear objetos de arcilla endurecida por el calor* - \n*Constelaciones - Serie famosa de obras de Joan Miró* - \n*Folklore - Tradición y cultura popular de una comunidad* -",
+                "textField": "*Reaganomics* - ¿Con qué término se conoce su programa económico?\n*Guerra Fría* - ¿En qué etapa se enmarca su relación con la Unión Soviética?\n*Irán-Contra* - ¿Qué escándalo afectó a su segundo mandato?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -435,7 +435,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Joan Miró nació en Barcelona ...* - ... el 20 de abril de 1893.\n*Estudió en la Escuela de Bellas ...* - ... Artes de Barcelona.\n*Miró fue influido por el surrealismo ...* - ... y el cubismo.",
+                "textField": "Reagan comenzó su carrera en la *radio*.\nReagan fue gobernador de *California*.\nReagan inició su presidencia en *1981*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -529,7 +529,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Sus obras incluyen texturas ...* - ... y materiales no convencionales.\n*Miró expandió los límites ...* - ... del surrealismo.\n*Recibió reconocimientos y ...* - ... exposiciones internacionales.\n*Su legado sigue inspirando ...* - ... a artistas contemporáneos.",
+                "textField": "La política económica de su gobierno se conoce como *Reaganomics*.\nLa relación de Reagan con la Unión Soviética se enmarca en la *Guerra Fría*.\nDurante su segundo mandato estalló el escándalo *Irán-Contra*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -635,32 +635,32 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Miró es conocido por su estilo surrealista y abstracto.",
-                      "Joan Miró nunca experimentó con técnicas no convencionales."
+                      "Reagan comenzó su carrera en la radio.",
+                      "Reagan comenzó su carrera en la televisión por cable."
                     ],
                     "subContentId": "f32cd629-c6bc-4287-82fe-2750b041eb02",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Contribuyó al arte con pinturas, esculturas y cerámicas.",
-                      "Su estilo se mantuvo constante a lo largo de su carrera."
+                      "Reagan fue gobernador de California.",
+                      "Reagan fue gobernador de Texas."
                     ],
                     "subContentId": "b1825806-a1ee-49d3-9926-b65a78eac7b5",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Su primera exposición individual fue en Barcelona en 1918.",
-                      "Miró no tuvo influencia en la cultura popular."
+                      "Reagan inició su presidencia en 1981.",
+                      "Reagan inició su presidencia en 1971."
                     ],
                     "subContentId": "f71c6482-4f69-41ea-824d-12f5bac3535f",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Incorporó elementos de la cultura catalana en su obra.",
-                      "Rechazó la abstracción y el simbolismo en su arte."
+                      "La política económica de su gobierno se conoce como Reaganomics.",
+                      "La política económica de su gobierno se conoce como New Deal."
                     ],
                     "subContentId": "aa85f35d-35f5-4aa9-b85c-5cc4b5be488e",
                     "tip": ""
@@ -756,62 +756,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿En qué ciudad nació Joan Miró?",
+                    "question": "¿En qué medio empezó su carrera en el entretenimiento?",
                     "answers": [
-                      "Barcelona",
-                      "Madrid",
-                      "París",
-                      "Roma"
+                      "radio",
+                      "televisión por cable",
+                      "prensa deportiva"
                     ],
                     "subContentId": "07d6697d-f1cc-475d-8521-14215f04e5d5"
                   },
                   {
-                    "question": "¿Qué movimiento artístico influenció fuertemente a Miró?",
+                    "question": "¿De qué estado fue gobernador?",
                     "answers": [
-                      "Surrealismo",
-                      "Impresionismo",
-                      "Realismo",
-                      "Expresionismo"
+                      "California",
+                      "Texas",
+                      "Florida"
                     ],
                     "subContentId": "5775b386-ac46-41d4-8931-277910a7daa8"
                   },
                   {
-                    "question": "¿Cuál es una serie famosa de Miró?",
+                    "question": "¿En qué año comenzó su presidencia?",
                     "answers": [
-                      "Constelaciones",
-                      "Naturalezas muertas",
-                      "Paisajes urbanos",
-                      "Retratos"
+                      "1981",
+                      "1971",
+                      "1991"
                     ],
                     "subContentId": "0c5fb959-6ad6-4954-b600-8395f9e37858"
                   },
                   {
-                    "question": "¿Qué técnica es notable en la obra de Miró?",
+                    "question": "¿Con qué término se conoce su programa económico?",
                     "answers": [
-                      "Uso de texturas y materiales inusuales",
-                      "Pinceladas gruesas",
-                      "Dibujo detallado",
-                      "Pintura al óleo tradicional"
+                      "Reaganomics",
+                      "New Deal",
+                      "Great Society"
                     ],
                     "subContentId": "5708e06a-8f4f-4b33-805e-e0bf6c3ff05f"
                   },
                   {
-                    "question": "¿Dónde se encuentra la Fundación Joan Miró?",
+                    "question": "¿En qué etapa se enmarca su relación con la Unión Soviética?",
                     "answers": [
-                      "Barcelona",
-                      "Madrid",
-                      "Londres",
-                      "Nueva York"
+                      "Guerra Fría",
+                      "Primera Guerra Mundial",
+                      "Guerra de Crimea"
                     ],
                     "subContentId": "2369f52b-dc4c-4500-af07-87958068b41d"
                   },
                   {
-                    "question": "¿En qué se destacó Miró además de la pintura?",
+                    "question": "¿Qué escándalo afectó a su segundo mandato?",
                     "answers": [
-                      "Escultura y cerámica",
-                      "Fotografía",
-                      "Arquitectura",
-                      "Música"
+                      "Irán-Contra",
+                      "Watergate",
+                      "Teapot Dome"
                     ],
                     "subContentId": "8240931f-3655-4c36-b4fc-e6113ca58c5c"
                   }

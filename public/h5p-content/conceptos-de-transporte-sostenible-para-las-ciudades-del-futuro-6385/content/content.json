@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Transporte sostenible* - movilidad que cuida el medio ambiente\n*Emisiones de CO2* - gases contaminantes liberados a la atmósfera\n*Movilidad ecológica* - transporte que protege la naturaleza\n*Carsharing* - uso compartido de un solo automóvil",
+                "textField": "*Transporte sostenible* - movilidad que cuida el medio ambiente\n*Emisiones de CO2* - liberación de dióxido de carbono a la atmósfera\n*Movilidad ecológica* - transporte que protege la naturaleza\n*Carsharing* - servicio que permite a distintos usuarios reservar un vehículo para utilizarlo en diferentes momentos",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Urbanismo verde* - diseño urbano con áreas verdes\n*Zonas peatonales* - espacios seguros para caminar sin coches\n*Tecnologías innovadoras* - nuevos métodos para mejorar transporte\n*Sistemas multimodales* - combinación de varios medios de transporte",
+                "textField": "*Urbanismo verde* - diseño urbano con áreas verdes\n*Zonas peatonales* - espacios donde el tráfico motorizado está restringido para dar prioridad a las personas a pie\n*Tecnologías innovadoras* - nuevos métodos para mejorar transporte\n*Sistemas multimodales* - combinación de varios medios de transporte",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El transporte público ...* - ... reduce la contaminación ambiental.\n*Las bicicletas son ...* - ... rápidas y ecológicas.\n*Los vehículos eléctricos ...* - ... no emiten gases contaminantes.",
+                "textField": "El transporte sostenible busca un acceso seguro y asequible a los destinos con menores *impactos* ambientales.\nEl transporte público puede reducir el número de coches necesarios si atrae suficientes *pasajeros*.\nCaminar y pedalear son ejemplos de movilidad *activa*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Las zonas peatonales ...* - ... mejoran la calidad de vida.\n*El carsharing ayuda ...* - ... a disminuir el tráfico urbano.\n*El urbanismo verde ...* - ... crea espacios de recreo.",
+                "textField": "Un autobús eléctrico no emite gases por el tubo de escape; sus emisiones indirectas dependen en parte de la *electricidad* utilizada.\nEl servicio que permite a distintas personas reservar un mismo coche para usarlo en diferentes momentos se llama *carsharing*.\nUn intercambiador que conecta autobús, tren y bicicleta facilita los viajes *multimodales*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "El transporte público reduce emisiones de CO2.",
-                      "El transporte público aumenta el consumo de energía."
+                      "El transporte sostenible busca un acceso seguro y asequible a los destinos con menores impactos ambientales.",
+                      "El transporte sostenible busca un acceso seguro y asequible a los destinos con menores objetivos ambientales."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Las bicicletas ayudan a mejorar la calidad del aire.",
-                      "Los coches eléctricos producen muchas emisiones directas."
+                      "Caminar y pedalear son ejemplos de movilidad activa.",
+                      "Caminar y pedalear son ejemplos de movilidad aérea."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los vehículos eléctricos son más silenciosos que coches convencionales.",
-                      "El carsharing incrementa el número de coches en la ciudad."
+                      "El servicio que permite a distintas personas reservar un mismo coche para usarlo en diferentes momentos se llama carsharing.",
+                      "El servicio que permite a distintas personas reservar un mismo coche para usarlo en diferentes momentos se llama viaje compartido entre pasajeros en un mismo trayecto."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Cuál es el objetivo del transporte sostenible?",
+                    "question": "El transporte sostenible busca un acceso seguro y asequible a los destinos con menores ___ ambientales.",
                     "answers": [
-                      "Reducir emisiones de CO2",
-                      "Aumentar el consumo energético",
-                      "Incrementar el uso de automóviles"
+                      "impactos",
+                      "objetivos",
+                      "mejoras"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué medio reduce el tráfico y la contaminación?",
+                    "question": "El transporte público puede reducir el número de coches necesarios si atrae suficientes ___.",
                     "answers": [
-                      "Transporte público",
-                      "Automóvil privado",
-                      "Avión"
+                      "pasajeros",
+                      "vehículos de uso particular a la misma vía",
+                      "viajes en automóvil de una sola persona"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué ofrecen las ciudades amigables con bicicletas?",
+                    "question": "Caminar y pedalear son ejemplos de movilidad ___.",
                     "answers": [
-                      "Carriles bici seguros",
-                      "Más coches en calles",
-                      "Zonas peatonales prohibidas"
+                      "activa",
+                      "aérea",
+                      "motorizada en todos los casos"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Por qué son importantes los vehículos eléctricos?",
+                    "question": "Un autobús eléctrico no emite gases por el tubo de escape; sus emisiones indirectas dependen en parte de la ___ utilizada.",
                     "answers": [
-                      "No producen emisiones directas",
-                      "Son más contaminantes que diésel",
-                      "Son más ruidosos que coches normales"
+                      "electricidad",
+                      "pintura exterior",
+                      "forma del billete"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué es el carsharing?",
+                    "question": "El servicio que permite a distintas personas reservar un mismo coche para usarlo en diferentes momentos se llama ___.",
                     "answers": [
-                      "Compartir un coche entre personas",
-                      "Uso exclusivo de bicicletas",
-                      "Uso privado de coches"
+                      "carsharing",
+                      "viaje compartido entre pasajeros en un mismo trayecto",
+                      "uso privado exclusivo"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué caracteriza al urbanismo verde?",
+                    "question": "Un intercambiador que conecta autobús, tren y bicicleta facilita los viajes ___.",
                     "answers": [
-                      "Creación de áreas verdes",
-                      "Construcción de autopistas",
-                      "Reducción de parques"
+                      "multimodales",
+                      "de un solo modo",
+                      "sin ningún medio de movilidad"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

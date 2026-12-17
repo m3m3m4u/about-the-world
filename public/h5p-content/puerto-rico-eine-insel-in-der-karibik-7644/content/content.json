@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Karibik* - Meer zwischen Amerika und Inseln\n*Hurrikan* - starker tropischer Wirbelsturm\n*Taíno* - indigene Ureinwohner Puerto Ricos\n*Hauptinsel* - größte Insel einer Inselgruppe",
+                "textField": "*Karibik* - Region aus dem Karibischen Meer, den umliegenden Inseln und benachbarten Küsten\n*Hurrikan* - starker tropischer Wirbelsturm\n*Taíno* - indigenes Volk der Inselkaribik mit historischer Präsenz auch auf Puerto Rico\n*US-Außengebiet* - Puerto Rico gehört zu den USA, ist aber kein Bundesstaat",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Puerto Rico ist eine Insel ...* - ... in der Karibik.\n*Die Hauptstadt San Juan ...* - ... hat dreihunderttausend Einwohner.\n*Der Cerro La Punta ...* - ... ist der höchste Berg der Insel.",
+                "textField": "Puerto Rico ist eine Insel der *Großen Antillen*.\nDer Cerro La Punta ist der höchste Berg von *Puerto Rico*.\nEin Coquí ist ein *kleiner Frosch*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Río de la Plata ...* - ... ist neunundsiebzig Kilometer lang.\n*Die Menschen sprechen Spanisch ...* - ... als ihre Muttersprache.\n*Der Tourismus ist bedeutend ...* - ... besonders für US-Amerikaner.",
+                "textField": "*San Juan* ist der Regierungssitz von Puerto Rico.\nDie am weitesten verbreitete Alltagssprache auf Puerto Rico ist *Spanisch*.\nPuerto Rico ist ein *US-Außengebiet* und kein Bundesstaat.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Puerto Rico liegt in der Karibik.",
-                      "Puerto Rico liegt im Pazifik."
+                      "Puerto Rico ist eine Insel der Großen Antillen.",
+                      "Puerto Rico ist eine Insel der Kleinen Antillen."
                     ],
                     "subContentId": "bc707633-f51d-4a49-b588-a58923033041",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die Hauptinsel ist gebirgig.",
-                      "Die Hauptinsel ist völlig flach."
+                      "Der Cerro La Punta ist der höchste Berg von Puerto Rico.",
+                      "Der Cerro La Punta ist der höchste Berg von Jamaika."
                     ],
                     "subContentId": "36b75cd6-dd78-411d-b1ac-a740bc310a7b",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "San Juan ist die Hauptstadt.",
-                      "San Juan ist klein und unbedeutend."
+                      "Ein Coquí ist ein kleiner Frosch.",
+                      "Ein Coquí ist ein flügelloser Vogel."
                     ],
                     "subContentId": "eb16c4e7-63a1-4050-987a-ae59f1f1f297",
                     "tip": ""
@@ -697,7 +697,7 @@
                 },
                 "choices": [
                   {
-                    "question": "Welche Inselgruppe gehört Puerto Rico an?",
+                    "question": "Zu welcher Inselgruppe gehört Puerto Rico?",
                     "answers": [
                       "Große Antillen",
                       "Kleine Antillen",
@@ -706,16 +706,16 @@
                     "subContentId": "6190785f-810c-43c8-b4a2-fe1144459193"
                   },
                   {
-                    "question": "Wie viele Menschen leben auf Puerto Rico?",
+                    "question": "Welche Stadt ist der Regierungssitz von Puerto Rico?",
                     "answers": [
-                      "3,2 Millionen",
-                      "1 Million",
-                      "5 Millionen"
+                      "San Juan",
+                      "Ponce",
+                      "Mayagüez"
                     ],
                     "subContentId": "9d074c6d-97a5-4836-b236-2e54739c0e83"
                   },
                   {
-                    "question": "Welche Sprache sprechen die meisten Einwohner?",
+                    "question": "Welche Sprache sprechen die meisten Einwohner Puerto Ricos?",
                     "answers": [
                       "Spanisch",
                       "Englisch",
@@ -724,29 +724,29 @@
                     "subContentId": "85a20582-458e-4ddd-be1e-10464bb4a203"
                   },
                   {
-                    "question": "Was ist der höchste Berg der Insel?",
+                    "question": "Der Cerro La Punta ist der höchste Berg von ___.",
                     "answers": [
-                      "Cerro La Punta",
-                      "El Yunque",
-                      "Pico Duarte"
+                      "Puerto Rico",
+                      "Jamaika",
+                      "Kuba"
                     ],
                     "subContentId": "253f1e24-7804-4ee5-aed2-3513d5a280df"
                   },
                   {
-                    "question": "Welche Tiere leben nur auf Puerto Rico?",
+                    "question": "Welches für Puerto Rico typische Tier heißt Coquí?",
                     "answers": [
-                      "Coquí-Frosch",
-                      "Delfine",
-                      "Seekühe"
+                      "Ein kleiner Frosch",
+                      "Eine Meeresschildkröte",
+                      "Ein Papagei"
                     ],
                     "subContentId": "2463e4e7-1485-45f3-87a8-b90bcf32986d"
                   },
                   {
-                    "question": "Welche Sportart ist am beliebtesten?",
+                    "question": "Welchen politischen Status hat Puerto Rico?",
                     "answers": [
-                      "Baseball",
-                      "Basketball",
-                      "Fußball"
+                      "Es ist ein US-Außengebiet und kein Bundesstaat.",
+                      "Es ist ein US-Bundesstaat.",
+                      "Es ist ein eigener souveräner Staat."
                     ],
                     "subContentId": "18a2bf6b-418c-486a-a3dc-de92e76acc64"
                   }

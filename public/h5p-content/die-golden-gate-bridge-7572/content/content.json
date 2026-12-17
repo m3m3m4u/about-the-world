@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Hauptstützweite* - Abstand zwischen Brückenpylonen\n*International Orange* - spezieller rostschützender Farbton\n*Maut* - Gebühr für Straßenbenutzung\n*FasTrak* - elektronisches Mautsystem",
+                "textField": "*Hauptspannweite* - Abstand zwischen den Hauptpylonen einer Brücke\n*International Orange* - charakteristischer orangefarbener Farbton des Brückenanstrichs\n*Maut* - Gebühr für Straßenbenutzung\n*FasTrak* - elektronisches Mautsystem",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*San Francisco liegt ...* - ... am Eingang zur Bucht.\n*Die Brücke überspannt ...* - ... die Meerenge Golden Gate.\n*Zwei große Pylone tragen ...* - ... die Fahrbahn sicher.",
+                "textField": "Die Gesamtbreite der Golden Gate Bridge beträgt rund 27 Meter; die Fahrbahn zwischen den Bordsteinen misst etwa *19 Meter*.\nDer Verkehr auf der Brücke lässt sich sinnvoll vergleichen, wenn Verkehrszahl, Erhebungsjahr und *Art des Durchschnitts oder Stichtags* zusammen angegeben sind.\nDie Brücke ist in International Orange gestrichen. Korrosionsschutz entsteht vor allem durch *das Schutzbeschichtungssystem auf dem Stahl*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Gesamtlänge der Brücke beträgt ...* - ... 2737 Meter genau.\n*FasTrak erleichtert ...* - ... die Mautzahlung für Fahrzeuge.\n*Der Orangeton schützt ...* - ... den Stahl vor Rost.",
+                "textField": "Die Golden Gate Bridge wurde *1937* eröffnet.\nSie verbindet San Francisco mit *Marin County*.\nDie Golden Gate Bridge ist eine *Hängebrücke*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Die Golden Gate Bridge verbindet San Francisco und Marin County.",
-                      "Die Brücke liegt in New York."
+                      "Die Gesamtbreite der Golden Gate Bridge beträgt rund 27 Meter; die Fahrbahn zwischen den Bordsteinen misst etwa 19 Meter.",
+                      "Die Gesamtbreite der Golden Gate Bridge beträgt rund 27 Meter; die Fahrbahn zwischen den Bordsteinen misst etwa 27 Meter."
                     ],
                     "subContentId": "2e4d4af2-1bda-49b9-87e2-bbaf9ba65a00",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die Brücke wurde 1937 fertiggestellt.",
-                      "Die Pylone sind 100 Meter hoch."
+                      "Der Verkehr auf der Brücke lässt sich sinnvoll vergleichen, wenn Verkehrszahl, Erhebungsjahr und Art des Durchschnitts oder Stichtags zusammen angegeben sind.",
+                      "Der Verkehr auf der Brücke lässt sich sinnvoll vergleichen, wenn Verkehrszahl, Erhebungsjahr und Farbton der Brücke zusammen angegeben sind."
                     ],
                     "subContentId": "d0e007c7-1270-414e-9614-4d0f34a55629",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die Fahrbahn ist 27 Meter breit.",
-                      "Die Brücke hat nur zwei Fahrstreifen."
+                      "Die Brücke ist in International Orange gestrichen. Korrosionsschutz entsteht vor allem durch das Schutzbeschichtungssystem auf dem Stahl.",
+                      "Die Brücke ist in International Orange gestrichen. Korrosionsschutz entsteht vor allem durch den orangenen Farbton an sich."
                     ],
                     "subContentId": "e98677dd-5cf9-4172-a904-8d8b4a2a3734",
                     "tip": ""
@@ -706,11 +706,11 @@
                     "subContentId": "d01e5340-997c-42ef-9968-37747e7afbdd"
                   },
                   {
-                    "question": "Wie breit ist die Fahrbahn der Brücke?",
+                    "question": "Die Gesamtbreite der Golden Gate Bridge beträgt rund 27 Meter; die Fahrbahn zwischen den Bordsteinen misst etwa ___.",
                     "answers": [
+                      "19 Meter",
                       "27 Meter",
-                      "15 Meter",
-                      "30 Meter"
+                      "45 Meter"
                     ],
                     "subContentId": "ce6258f3-2e19-489d-b425-5afa5bf188b8"
                   },
@@ -724,20 +724,20 @@
                     "subContentId": "256524e6-a75e-4518-a167-aecf1df3604b"
                   },
                   {
-                    "question": "Wie viele Fahrzeuge fahren täglich über die Brücke?",
+                    "question": "Der Verkehr auf der Brücke lässt sich sinnvoll vergleichen, wenn Verkehrszahl, Erhebungsjahr und ___ zusammen angegeben sind.",
                     "answers": [
-                      "120.000",
-                      "50",
-                      "200"
+                      "Art des Durchschnitts oder Stichtags",
+                      "Farbton der Brücke",
+                      "Zahl der Baujahre"
                     ],
                     "subContentId": "d98de87d-29d2-4238-9ece-e0e41fa72fd0"
                   },
                   {
-                    "question": "Welche Farbe schützt die Brücke vor Rost?",
+                    "question": "Die Brücke ist in International Orange gestrichen. Korrosionsschutz entsteht vor allem durch ___.",
                     "answers": [
-                      "International Orange",
-                      "Rot",
-                      "Blau"
+                      "das Schutzbeschichtungssystem auf dem Stahl",
+                      "den orangenen Farbton an sich",
+                      "die Salzwasserluft an der Meerenge"
                     ],
                     "subContentId": "43e719c8-3aae-4b54-85e2-3fdc85e8c412"
                   },

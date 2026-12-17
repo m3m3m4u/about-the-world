@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Progreso tecnológico* - avances en ciencia y tecnología\n*Trabajo automatizado* - reemplazo de trabajos por máquinas\n*Inseguridad laboral* - falta de estabilidad en el empleo\n*Sostenibilidad* - capacidad de mantenerse sin agotar recursos",
+                "textField": "*Progreso tecnológico* - avances en ciencia y tecnología\n*Trabajo automatizado* - tareas realizadas por máquinas o programas con menos intervención humana directa\n*Inseguridad laboral* - falta de estabilidad en el empleo\n*Sostenibilidad* - capacidad de mantenerse sin agotar recursos",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Cambio climático* - alteración de los patrones climáticos naturales\n*Materialismo* - enfoque excesivo en las posesiones materiales\n*Desigualdad social* - diferencias entre clases sociales\n*Estatus social* - posición o jerarquía dentro de la sociedad",
+                "textField": "*Cambio climático* - cambio prolongado en los patrones del clima; el calentamiento actual se debe principalmente a actividades humanas\n*Materialismo* - en este contexto, prioridad dada a las posesiones materiales, distinta del materialismo como teoría filosófica\n*Desigualdad social* - distribución desigual de recursos, derechos, oportunidades o poder entre grupos\n*Estatus social* - posición o jerarquía dentro de la sociedad",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El progreso tecnológico ha mejorado muchas ...* - ... de las actividades cotidianas de las personas.\n*El mundo laboral está cambiando con ...* - ... la automatización de muchos empleos.\n*El consumo excesivo afecta negativamente ...* - ... la vida de muchas personas.",
+                "textField": "Preguntar quién obtiene los beneficios de una tecnología y quién asume sus costos pone el foco en su *distribución*.\nLa inseguridad sobre la duración del empleo o la estabilidad del ingreso puede ser una forma de *precariedad* laboral.\nExaminar si el lugar de nacimiento influye en el acceso a la educación plantea una cuestión de igualdad de *oportunidades*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La educación es clave para asegurar ...* - ... la igualdad de oportunidades en la sociedad.\n*Los medios de comunicación influyen profundamente ...* - ... en la opinión pública de las personas.\n*La digitalización ha transformado la manera ...* - ... en que nos comunicamos hoy en día.",
+                "textField": "Si un medio da más espacio a unos temas que a otros, sus decisiones influyen en la *agenda* pública.\nCuando una actividad deja costos ambientales a personas que no eligieron realizarla, estos pueden describirse como *externalidades*.\nLa autonomía personal puede coexistir con la *cooperación* mutua, como muestra el apoyo entre vecinos.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "El progreso tecnológico ha cambiado la vida de muchas personas.",
-                      "El trabajo automatizado no afecta a las personas."
+                      "Preguntar quién obtiene los beneficios de una tecnología y quién asume sus costos pone el foco en su distribución.",
+                      "Preguntar quién obtiene los beneficios de una tecnología y quién asume sus costos pone el foco en su velocidad de cálculo."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El consumo es central en la sociedad moderna.",
-                      "Las relaciones personales han mejorado gracias a la digitalización."
+                      "Examinar si el lugar de nacimiento influye en el acceso a la educación plantea una cuestión de igualdad de oportunidades.",
+                      "Examinar si el lugar de nacimiento influye en el acceso a la educación plantea una cuestión de igualdad de preferencias."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La educación depende del origen social.",
-                      "El cambio climático no es un problema grave."
+                      "Cuando una actividad deja costos ambientales a personas que no eligieron realizarla, estos pueden describirse como externalidades.",
+                      "Cuando una actividad deja costos ambientales a personas que no eligieron realizarla, estos pueden describirse como beneficios privados."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué ha causado el progreso tecnológico?",
+                    "question": "Preguntar quién obtiene los beneficios de una tecnología y quién asume sus costos pone el foco en su ___.",
                     "answers": [
-                      "Ha cambiado la vida de las personas (r)",
-                      "Ha reducido la productividad en muchos sectores",
-                      "Ha empeorado la calidad de vida"
+                      "distribución",
+                      "velocidad de cálculo",
+                      "fecha de fabricación"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué preocupa sobre el mundo laboral?",
+                    "question": "La inseguridad sobre la duración del empleo o la estabilidad del ingreso puede ser una forma de ___ laboral.",
                     "answers": [
-                      "La inseguridad y los contratos temporales (r)",
-                      "El aumento de sueldos para todos",
-                      "El aumento de empleo fijo y estable"
+                      "precariedad",
+                      "seguridad",
+                      "especialización"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué tema es importante en la sociedad moderna?",
+                    "question": "Examinar si el lugar de nacimiento influye en el acceso a la educación plantea una cuestión de igualdad de ___.",
                     "answers": [
-                      "El cambio climático y la destrucción de la naturaleza (r)",
-                      "El consumo de alimentos orgánicos",
-                      "El avance de las redes sociales"
+                      "oportunidades",
+                      "preferencias",
+                      "resultados garantizados"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué crítica se hace sobre la educación?",
+                    "question": "Si un medio da más espacio a unos temas que a otros, sus decisiones influyen en la ___ pública.",
                     "answers": [
-                      "Depende del origen social y económico (r)",
-                      "Garantiza igualdad de oportunidades a todos",
-                      "Es accesible para todas las clases sociales"
+                      "agenda",
+                      "temperatura",
+                      "anatomía"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué preocupa acerca de los medios de comunicación?",
+                    "question": "Cuando una actividad deja costos ambientales a personas que no eligieron realizarla, estos pueden describirse como ___.",
                     "answers": [
-                      "Muestran una imagen distorsionada de la realidad (r)",
-                      "Son imparciales y objetivos en su contenido",
-                      "Son la principal fuente de conocimiento"
+                      "externalidades",
+                      "beneficios privados",
+                      "costos ya compensados"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué efecto tiene el individualismo en la sociedad?",
+                    "question": "La autonomía personal puede coexistir con la ___ mutua, como muestra el apoyo entre vecinos.",
                     "answers": [
-                      "Pierde cohesión y apoyo mutuo (r)",
-                      "Hace que las personas se unan más",
-                      "Fortalece el sentido de comunidad"
+                      "cooperación",
+                      "indiferencia",
+                      "exclusión"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

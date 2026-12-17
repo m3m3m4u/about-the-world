@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Desertificación* - proceso de tierra que pierde fertilidad\n*Deforestación* - tala masiva de bosques\n*Escasez* - falta o insuficiencia de un recurso\n*Sequía* - período largo sin lluvia",
+                "textField": "*Desertificación* - degradación de la tierra en zonas áridas, semiáridas o subhúmedas secas\n*Deforestación* - conversión de un bosque a un uso no forestal del suelo\n*Escasez* - falta o insuficiencia de un recurso\n*Sequía* - período anormalmente seco, que puede producir escasez de agua",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Hábitat* - lugar donde vive un organismo\n*Erosión* - desgaste del suelo por agentes naturales\n*CO2* - dióxido de carbono, gas atmosférico\n*Embalse* - construcción para almacenar agua",
+                "textField": "*Hábitat* - lugar donde vive un organismo\n*Erosión* - desgaste del suelo por agentes naturales\n*CO2* - dióxido de carbono, gas atmosférico\n*Embalse* - masa de agua retenida, por ejemplo, mediante una presa",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La desertificación avanza ...* - ... y daña los suelos fértiles.\n*Los bosques se talan ...* - ... para obtener madera valiosa.\n*La sequía prolongada ...* - ... causa graves pérdidas agrícolas.",
+                "textField": "La desertificación es la degradación de la tierra en zonas *secas*.\nEl sobrepastoreo puede aumentar el riesgo de erosión al reducir la *cubierta vegetal* que protege el suelo.\nSi se extrae de un acuífero más agua de la que se repone, su nivel tiende a *descender*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Las personas recorren distancias ...* - ... para conseguir agua potable.\n*El cambio climático ...* - ... genera lluvias irregulares frecuentes.\n*Los animales pierden ...* - ... sus hábitats naturales esenciales.",
+                "textField": "La conversión de un bosque en tierra de cultivo es un ejemplo de *deforestación*.\nPara restaurar un pastizal natural degradado, conviene favorecer la recuperación de la *vegetación nativa* propia de ese ecosistema.\nComparar la erosión antes y después de una medida ayuda a evaluar su *efecto* en el terreno.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La desertificación es causada por lluvia irregular.",
-                      "Los bosques aumentan con la deforestación."
+                      "La desertificación es la degradación de la tierra en zonas secas.",
+                      "La desertificación es la degradación de la tierra en zonas polares únicamente."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La deforestación afecta la calidad del aire.",
-                      "La sequía mejora las cosechas."
+                      "Si se extrae de un acuífero más agua de la que se repone, su nivel tiende a descender.",
+                      "Si se extrae de un acuífero más agua de la que se repone, su nivel tiende a subir de forma sostenida."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La escasez de agua afecta la agricultura.",
-                      "La economía africana mejora con la desertificación."
+                      "Para restaurar un pastizal natural degradado, conviene favorecer la recuperación de la vegetación nativa propia de ese ecosistema.",
+                      "Para restaurar un pastizal natural degradado, conviene favorecer la recuperación de la superficie asfaltada propia de ese ecosistema."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué causa la desertificación en África?",
+                    "question": "La desertificación es la degradación de la tierra en zonas ___.",
                     "answers": [
-                      "lluvia irregular y uso incorrecto",
-                      "exceso de lluvia constante",
-                      "sobrepoblación en ciudades"
+                      "secas",
+                      "polares únicamente",
+                      "siempre inundadas"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Por qué empeora la calidad del aire?",
+                    "question": "El sobrepastoreo puede aumentar el riesgo de erosión al reducir la ___ que protege el suelo.",
                     "answers": [
-                      "por la deforestación",
-                      "por el aumento de ríos",
-                      "por contaminación industrial"
+                      "cubierta vegetal",
+                      "presión atmosférica",
+                      "salinidad del océano"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué afecta la escasez de agua?",
+                    "question": "Si se extrae de un acuífero más agua de la que se repone, su nivel tiende a ___.",
                     "answers": [
-                      "la agricultura y vida diaria",
-                      "solo la vida diaria",
-                      "solo la agricultura"
+                      "descender",
+                      "subir de forma sostenida",
+                      "quedar siempre igual"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué consecuencias tienen las sequías?",
+                    "question": "La conversión de un bosque en tierra de cultivo es un ejemplo de ___.",
                     "answers": [
-                      "fallos en cosechas y pobreza",
-                      "crecimiento económico rápido",
-                      "mayor producción agrícola"
+                      "deforestación",
+                      "regeneración forestal",
+                      "infiltración"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Cómo afecta el cambio climático?",
+                    "question": "Para restaurar un pastizal natural degradado, conviene favorecer la recuperación de la ___ propia de ese ecosistema.",
                     "answers": [
-                      "provoca lluvias extremas y sequías",
-                      "disminuye temperaturas y lluvias",
-                      "elimina desastres naturales"
+                      "vegetación nativa",
+                      "superficie asfaltada",
+                      "especie arbórea invasora"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Cuál es una solución ambiental?",
+                    "question": "Comparar la erosión antes y después de una medida ayuda a evaluar su ___ en el terreno.",
                     "answers": [
-                      "proyectos de reforestación",
-                      "incrementar la tala de árboles",
-                      "descuidar el manejo del agua"
+                      "efecto",
+                      "publicidad",
+                      "nombre oficial"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

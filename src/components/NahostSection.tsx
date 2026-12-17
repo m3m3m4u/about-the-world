@@ -76,7 +76,7 @@ export function NahostSection({ initialChapterId }: NahostSectionProps = {}) {
           },
           h5pSlug: {
             de: 'nao-wurz-29',
-            en: 'nao-wurz-en-153',
+            en: 'nao-roots-en',
             fr: 'nao-wurz-2-88',
             it: 'nao-wurz-3-119',
             es: 'nao-wurz-4-150',
@@ -141,7 +141,7 @@ export function NahostSection({ initialChapterId }: NahostSectionProps = {}) {
             en: 'nao-balfour-2-33',
             fr: 'nao-balfour-3-63',
             it: 'nao-balfour-4-94',
-            es: 'nao-balfour-4-94',
+            es: 'nao-balfour-es',
           },
           text: {
             de: 'Mit der Balfour-Deklaration von 1917 erklärte sich Großbritannien mit der Schaffung einer nationalen Heimstätte für das jüdische Volk in Palästina einverstanden, was zu zunehmenden Spannungen mit der arabischen Bevölkerung führte.',
@@ -538,11 +538,11 @@ export function NahostSection({ initialChapterId }: NahostSectionProps = {}) {
             it: 'Posti di blocco, barriere e condizioni umanitarie.',
           },
           h5pSlug: {
-            de: 'nao-gaza-10',
-            en: 'nao-gaza-2-11',
-            fr: 'nao-gaza-3-39',
-            it: 'nao-gaza-4-69',
-            es: 'nao-gaza-5-100',
+            de: 'nao-gaza-2-11',
+            en: 'nao-gaza-3-39',
+            fr: 'nao-gaza-4-69',
+            it: 'nao-gaza-5-100',
+            es: 'nao-gaza-6-131',
           },
           text: {
             de: 'Im Westjordanland regelt ein System von Checkpoints, Sperranlagen und getrennten Straßen den Alltag der Palästinenser. Der Gazastreifen leidet unter wiederkehrenden Kriegsausbrüchen und schwerer Blockade mit dramatischen humanitären Folgen.',
@@ -734,10 +734,10 @@ export function NahostSection({ initialChapterId }: NahostSectionProps = {}) {
           },
           h5pSlug: {
             de: 'nao-123staaten-2',
-            en: 'nao-123staaten-2-5',
-            fr: 'nao-123staaten-3-6',
-            it: 'nao-123staaten-4-31',
-            es: 'nao-123staaten-5-92',
+            en: 'nao-123staaten-4-31',
+            fr: 'nao-wurz-en-153',
+            it: 'nao-123staaten-5-92',
+            es: 'nao-123staaten-6-123',
           },
           text: {
             de: 'Die internationale Gemeinschaft befürwortet überwiegend die Zweistaatenlösung mit einem unabhängigen Palästina neben Israel. Alternative Modelle diskutieren einen gemeinsamen demokratischen binationalen Staat (Einstaatenlösung) oder Föderationsmodelle.',

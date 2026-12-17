@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*ADHD* - neurobiological disorder with attention issues\n*Inattention* - difficulty focusing on tasks\n*Impulsivity* - acting without thinking first\n*Hyperactivity* - excessive physical or mental activity",
+                "textField": "*ADHD* - neurodevelopmental condition involving persistent inattention, hyperactivity or impulsivity, or a combination\n*Inattention* - difficulty focusing on tasks\n*Impulsivity* - acting without thinking first\n*Hyperactivity* - unusually high activity or restlessness relative to the person's age and circumstances",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Neurotransmitters* - brain chemicals affecting mood and behavior\n*Stimulants* - medications increasing brain activity\n*Behavioral therapy* - treatment improving self-control and skills\n*Diagnosis* - identifying a disease by symptoms",
+                "textField": "*Neurotransmitters* - chemical messengers that carry signals between nerve cells or from a nerve cell to another cell\n*Stimulant medications* - a class of medicines that can be used to reduce some ADHD symptoms under clinical supervision\n*Behavioral therapy* - treatment improving self-control and skills\n*Diagnosis* - identifying a condition based on clinical assessment and consideration of other possible explanations",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*ADHD causes problems in various ...* - ... areas of life.\n*Doctors observe behavior over ...* - ... a longer period carefully.\n*People with ADHD often ...* - ... have trouble focusing or staying calm.",
+                "textField": "ADHD is a *neurodevelopmental* condition that can involve inattention, hyperactivity or impulsivity.\nAn ADHD assessment considers whether symptoms interfere with daily life in more than one *setting*.\nSomeone can have ADHD without noticeable hyperactivity if their presentation is predominantly *inattentive*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Behavioral therapy helps improve ...* - ... social skills and self-control.\n*Medication dosage must be ...* - ... carefully adjusted to avoid side effects.\n*Genetic factors play a  ...* - ...  major role in causing ADHD.",
+                "textField": "Sleep problems can resemble ADHD symptoms, so assessment considers other possible *explanations*.\nA treatment plan may include medication, behavioural support or both, depending on individual *needs*.\nADHD can persist into *adulthood* even though its symptoms may look different over time.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "ADHD appears mainly in children and adolescents.",
-                      "ADHD is fully understood by researchers."
+                      "ADHD is a neurodevelopmental condition that can involve inattention, hyperactivity or impulsivity.",
+                      "ADHD is a short-lived infection condition that can involve inattention, hyperactivity or impulsivity."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Impulsivity causes problems at school and life.",
-                      "Single tests can definitively prove ADHD."
+                      "Someone can have ADHD without noticeable hyperactivity if their presentation is predominantly inattentive.",
+                      "Someone can have ADHD without noticeable hyperactivity if their presentation is predominantly infectious."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Medication helps improve concentration and reduce hyperactivity.",
-                      "ADHD only affects adults in everyday life."
+                      "A treatment plan may include medication, behavioural support or both, depending on individual needs.",
+                      "A treatment plan may include medication, behavioural support or both, depending on individual grades alone."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What is ADHD?",
+                    "question": "ADHD is a ___ condition that can involve inattention, hyperactivity or impulsivity.",
                     "answers": [
-                      "A neurobiological disorder affecting attention",
-                      "A temporary mood disorder",
-                      "A type of physical injury"
+                      "neurodevelopmental",
+                      "short-lived infection",
+                      "vision disorder only"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "Who usually diagnoses ADHD?",
+                    "question": "An ADHD assessment considers whether symptoms interfere with daily life in more than one ___.",
                     "answers": [
-                      "Doctors or psychologists",
-                      "Only teachers",
-                      "Only parents"
+                      "setting",
+                      "test question",
+                      "room in the same visit"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What is a common symptom of ADHD?",
+                    "question": "Someone can have ADHD without noticeable hyperactivity if their presentation is predominantly ___.",
                     "answers": [
-                      "Impulsivity",
-                      "High intelligence",
-                      "Memory loss"
+                      "inattentive",
+                      "infectious",
+                      "temporary after one late night"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What do stimulants do for ADHD?",
+                    "question": "Sleep problems can resemble ADHD symptoms, so assessment considers other possible ___.",
                     "answers": [
-                      "Improve concentration and reduce hyperactivity",
-                      "Cause hyperactivity",
-                      "Reduce intelligence"
+                      "explanations",
+                      "medications taken by friends",
+                      "school timetables alone"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What can behavioral therapy improve?",
+                    "question": "A treatment plan may include medication, behavioural support or both, depending on individual ___.",
                     "answers": [
-                      "Impulse control and social skills",
-                      "Vision and hearing",
-                      "Muscle strength"
+                      "needs",
+                      "grades alone",
+                      "handwriting"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "Which factor increases the risk of ADHD?",
+                    "question": "ADHD can persist into ___ even though its symptoms may look different over time.",
                     "answers": [
-                      "Stress or unfavorable living conditions",
-                      "Excessive exercise",
-                      "High sugar diet"
+                      "adulthood",
+                      "one short lesson only",
+                      "a single afternoon"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

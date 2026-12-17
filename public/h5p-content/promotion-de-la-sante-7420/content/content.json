@@ -399,7 +399,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*L&#039;alimentation saine améliore notre énergie ...* - ... et renforce notre système immunitaire.\n*Les fruits et légumes apportent des nutriments essentiels ...* - ... et aident à garder la forme.\n*Marcher tous les jours est bénéfique ...* - ... pour le système cardiovasculaire.",
+                "textField": "Un repas équilibré s’inscrit dans une alimentation qui privilégie *la variété des aliments nutritifs*.\nLes recommandations sur la durée du sommeil varient notamment selon *l’âge et les besoins individuels*.\nUn exercice de respiration peut aider à se détendre, mais ne remplace pas un *suivi si le stress perturbe durablement la vie*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*Le stress peut causer des problèmes physiques ...* - ... s&#039;il n&#039;est pas géré correctement.\n*Le sommeil aide à récupérer ...* - ... et à se sentir plus énergique le matin.\n*L&#039;eau élimine les déchets du corps ...* - ... et améliore la digestion.",
+                "textField": "Une *activité physique* régulière peut soutenir la santé cardiovasculaire.\nDes horaires réguliers peuvent aider à préserver le *sommeil*.\nÉviter le *tabac* contribue à réduire certains risques pour la santé.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Un repas équilibré comprend des fruits et légumes.",
-                      "Le stress est toujours mauvais pour la santé."
+                      "Un repas équilibré s’inscrit dans une alimentation qui privilégie la variété des aliments nutritifs.",
+                      "Un repas équilibré s’inscrit dans une alimentation qui privilégie le même aliment à tous les repas."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Le sport régulier améliore le système cardiovasculaire.",
-                      "Il n'est pas important de boire de l'eau chaque jour."
+                      "Les recommandations sur la durée du sommeil varient notamment selon l’âge et les besoins individuels.",
+                      "Les recommandations sur la durée du sommeil varient notamment selon la date du calendrier."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Le sommeil réparateur aide à récupérer de l'énergie.",
-                      "La méditation est inutile pour réduire le stress."
+                      "Un exercice de respiration peut aider à se détendre, mais ne remplace pas un suivi si le stress perturbe durablement la vie.",
+                      "Un exercice de respiration peut aider à se détendre, mais élimine nécessairement la cause du stress."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,11 +712,11 @@
                 },
                 "choices": [
                   {
-                    "question": "Que permet une alimentation saine ?",
+                    "question": "Un repas équilibré s’inscrit dans une alimentation qui privilégie ___.",
                     "answers": [
-                      "De soutenir notre système immunitaire",
-                      "De réduire le stress",
-                      "De nous rendre plus fatigués"
+                      "la variété des aliments nutritifs",
+                      "le même aliment à tous les repas",
+                      "l’exclusion de tous les groupes sauf un"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
@@ -739,20 +739,20 @@
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Combien d'heures les adultes devraient-ils dormir ?",
+                    "question": "Les recommandations sur la durée du sommeil varient notamment selon ___.",
                     "answers": [
-                      "Entre sept et neuf heures",
-                      "Moins de six heures",
-                      "Plus de dix heures"
+                      "l’âge et les besoins individuels",
+                      "la date du calendrier",
+                      "une règle uniforme pour tous les âges"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Quels moyens peuvent réduire le stress ?",
+                    "question": "Un exercice de respiration peut aider à se détendre, mais ___.",
                     "answers": [
-                      "La respiration profonde et la méditation",
-                      "Faire du sport uniquement",
-                      "Prendre des médicaments tous les jours"
+                      "ne remplace pas un suivi si le stress perturbe durablement la vie",
+                      "élimine nécessairement la cause du stress",
+                      "a toujours le même effet sur tout le monde"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },

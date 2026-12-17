@@ -177,7 +177,7 @@
             "action": {
               "library": "H5P.DragText 1.10",
               "params": {
-                "taskDescription": "<p>Trascina le parole nelle caselle corrette!</p>\n",
+                "taskDescription": "<p>Abbina ogni termine alla sua definizione.</p>\n",
                 "overallFeedback": [
                   {
                     "from": 0,
@@ -188,30 +188,30 @@
                 "submitAnswer": "Invia",
                 "tryAgain": "Riprova",
                 "showSolution": "Mostra la soluzione",
-                "dropZoneIndex": "Zona de colocación @index.",
-                "empty": "La zona de Colocación @index está vacía.",
-                "contains": "la zona de Colocación @index contiene elemento @draggable.",
-                "ariaDraggableIndex": "@index de @count elementos que se pueden colocar.",
-                "tipLabel": "Mostra l&#039;indizio",
+                "dropZoneIndex": "Casella @index.",
+                "empty": "La casella @index è vuota.",
+                "contains": "La casella @index contiene l’elemento @draggable.",
+                "ariaDraggableIndex": "Elemento trascinabile @index di @count.",
+                "tipLabel": "Mostra il suggerimento",
                 "correctText": "Corretto!",
-                "incorrectText": "Sbagliato!",
-                "resetDropTitle": "Restablecer colocación",
-                "resetDropDescription": "¿Seguro que quieres restablecer esta zona de colocación?",
-                "grabbed": "Has cogido el elemento a arrastrar.",
-                "cancelledDragging": "Arrastre cancelado.",
+                "incorrectText": "Non corretto.",
+                "resetDropTitle": "Svuota la casella",
+                "resetDropDescription": "Vuoi davvero svuotare questa casella?",
+                "grabbed": "Elemento da trascinare selezionato.",
+                "cancelledDragging": "Trascinamento annullato.",
                 "correctAnswer": "Risposta corretta:",
-                "feedbackHeader": "Feedback",
+                "feedbackHeader": "Risultato",
                 "behaviour": {
                   "enableRetry": true,
                   "enableSolutionsButton": true,
                   "enableCheckButton": true,
                   "instantFeedback": false
                 },
-                "scoreBarLabel": "Has obtenido :num de un total de :total puntos",
-                "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
-                "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
-                "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*trasporto pubblico* - mezzi usati da molte persone\n*emissioni* - gas rilasciati nell&#039;ambiente\n*sostenibilità* - uso responsabile delle risorse\n*decongestione* - riduzione del traffico intenso",
+                "scoreBarLabel": "Hai ottenuto :num punti su :total.",
+                "a11yCheck": "Verifica le risposte. Saranno indicate come corrette, non corrette o mancanti.",
+                "a11yShowSolution": "Mostra la soluzione. L’esercizio sarà completato con le risposte corrette.",
+                "a11yRetry": "Riprova. Tutte le risposte saranno cancellate e ricomincerai l’esercizio.",
+                "textField": "*trasporto pubblico* - servizi di trasporto aperti al pubblico, come autobus, tram e treni\n*emissioni* - rilascio di gas o particelle da una fonte nell’ambiente\n*sostenibilità* - uso responsabile delle risorse\n*decongestione* - riduzione del traffico intenso",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -219,7 +219,7 @@
               "metadata": {
                 "contentType": "Drag the Words",
                 "license": "U",
-                "title": "Términos 1",
+                "title": "Vocabolario 1",
                 "defaultLanguage": "it"
               },
               "subContentId": "4a94ce62-c440-4215-bc76-32408bcec41d"
@@ -271,7 +271,7 @@
             "action": {
               "library": "H5P.DragText 1.10",
               "params": {
-                "taskDescription": "<p>Trascina le parole nelle caselle corrette!</p>\n",
+                "taskDescription": "<p>Abbina ogni termine alla sua definizione.</p>\n",
                 "overallFeedback": [
                   {
                     "from": 0,
@@ -282,29 +282,29 @@
                 "submitAnswer": "Invia",
                 "tryAgain": "Riprova",
                 "showSolution": "Mostra la soluzione",
-                "dropZoneIndex": "Zona de colocación @index.",
-                "empty": "La zona de Colocación @index está vacía.",
-                "contains": "la zona de Colocación @index contiene elemento @draggable.",
-                "ariaDraggableIndex": "@index de @count elementos que se pueden colocar.",
-                "tipLabel": "Mostra l&#039;indizio",
+                "dropZoneIndex": "Casella @index.",
+                "empty": "La casella @index è vuota.",
+                "contains": "La casella @index contiene l’elemento @draggable.",
+                "ariaDraggableIndex": "Elemento trascinabile @index di @count.",
+                "tipLabel": "Mostra il suggerimento",
                 "correctText": "Corretto!",
-                "incorrectText": "Sbagliato!",
-                "resetDropTitle": "Restablecer colocación",
-                "resetDropDescription": "¿Seguro que quieres restablecer esta zona de colocación?",
-                "grabbed": "Has cogido el elemento a arrastrar.",
-                "cancelledDragging": "Arrastre cancelado.",
+                "incorrectText": "Non corretto.",
+                "resetDropTitle": "Svuota la casella",
+                "resetDropDescription": "Vuoi davvero svuotare questa casella?",
+                "grabbed": "Elemento da trascinare selezionato.",
+                "cancelledDragging": "Trascinamento annullato.",
                 "correctAnswer": "Risposta corretta:",
-                "feedbackHeader": "Feedback",
+                "feedbackHeader": "Risultato",
                 "behaviour": {
                   "enableRetry": true,
                   "enableSolutionsButton": true,
                   "enableCheckButton": true,
                   "instantFeedback": false
                 },
-                "scoreBarLabel": "Has obtenido :num de un total de :total puntos",
-                "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
-                "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
-                "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
+                "scoreBarLabel": "Hai ottenuto :num punti su :total.",
+                "a11yCheck": "Verifica le risposte. Saranno indicate come corrette, non corrette o mancanti.",
+                "a11yShowSolution": "Mostra la soluzione. L’esercizio sarà completato con le risposte corrette.",
+                "a11yRetry": "Riprova. Tutte le risposte saranno cancellate e ricomincerai l’esercizio.",
                 "textField": "*pianificazione urbana* - organizzazione degli spazi cittadini\n*rete* - sistema collegato di mezzi o infrastrutture\n*inquinamento* - contaminazione dell&#039;ambiente\n*giustizia sociale* - equità tra diverse classi sociali",
                 "media": {
                   "disableImageZooming": false
@@ -313,7 +313,7 @@
               "metadata": {
                 "contentType": "Drag the Words",
                 "license": "U",
-                "title": "Términos 2",
+                "title": "Vocabolario 2",
                 "defaultLanguage": "it"
               },
               "subContentId": "b74a36f9-2aa3-417a-814c-50e58208f7b3"
@@ -365,7 +365,7 @@
             "action": {
               "library": "H5P.DragText 1.10",
               "params": {
-                "taskDescription": "<p>Completa le frasi!</p>\n",
+                "taskDescription": "<p>Completa le frasi.</p>\n",
                 "overallFeedback": [
                   {
                     "from": 0,
@@ -376,30 +376,30 @@
                 "submitAnswer": "Invia",
                 "tryAgain": "Riprova",
                 "showSolution": "Mostra la soluzione",
-                "dropZoneIndex": "Zona de colocación @index.",
-                "empty": "La zona de Colocación @index está vacía.",
-                "contains": "la zona de Colocación @index contiene elemento @draggable.",
-                "ariaDraggableIndex": "@index de @count elementos que se pueden colocar.",
-                "tipLabel": "Mostra l&#039;indizio",
+                "dropZoneIndex": "Casella @index.",
+                "empty": "La casella @index è vuota.",
+                "contains": "La casella @index contiene l’elemento @draggable.",
+                "ariaDraggableIndex": "Elemento trascinabile @index di @count.",
+                "tipLabel": "Mostra il suggerimento",
                 "correctText": "Corretto!",
-                "incorrectText": "Sbagliato!",
-                "resetDropTitle": "Restablecer colocación",
-                "resetDropDescription": "¿Seguro que quieres restablecer esta zona de colocación?",
-                "grabbed": "Has cogido el elemento a arrastrar.",
-                "cancelledDragging": "Arrastre cancelado.",
+                "incorrectText": "Non corretto.",
+                "resetDropTitle": "Svuota la casella",
+                "resetDropDescription": "Vuoi davvero svuotare questa casella?",
+                "grabbed": "Elemento da trascinare selezionato.",
+                "cancelledDragging": "Trascinamento annullato.",
                 "correctAnswer": "Risposta corretta:",
-                "feedbackHeader": "Feedback",
+                "feedbackHeader": "Risultato",
                 "behaviour": {
                   "enableRetry": true,
                   "enableSolutionsButton": true,
                   "enableCheckButton": true,
                   "instantFeedback": false
                 },
-                "scoreBarLabel": "Has obtenido :num de un total de :total puntos",
-                "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
-                "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
-                "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Il trasporto pubblico riduce il traffico urbano ...* - ... migliorando la qualità della vita.\n*Molte persone usano autobus e treni ...* - ... per muoversi in città facilmente.\n*Le emissioni di CO2 diminuiscono ...* - ... grazie a un uso maggiore del trasporto pubblico.",
+                "scoreBarLabel": "Hai ottenuto :num punti su :total.",
+                "a11yCheck": "Verifica le risposte. Saranno indicate come corrette, non corrette o mancanti.",
+                "a11yShowSolution": "Mostra la soluzione. L’esercizio sarà completato con le risposte corrette.",
+                "a11yRetry": "Riprova. Tutte le risposte saranno cancellate e ricomincerai l’esercizio.",
+                "textField": "A percorso e consumo invariati, un autobus più pieno usa meno energia per *passeggero*.\nUn servizio più frequente di solito riduce il tempo di *attesa* alla fermata.\nUn marciapiede continuo verso la fermata agevola chi raggiunge il bus a *piedi*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -407,7 +407,7 @@
               "metadata": {
                 "contentType": "Drag the Words",
                 "license": "U",
-                "title": "Registros",
+                "title": "Frasi da completare 1",
                 "defaultLanguage": "it"
               },
               "subContentId": "fc5741fc-cbfd-45c8-9433-cf39572a4b81"
@@ -459,7 +459,7 @@
             "action": {
               "library": "H5P.DragText 1.10",
               "params": {
-                "taskDescription": "<p>Completa le frasi!</p>\n",
+                "taskDescription": "<p>Completa le frasi.</p>\n",
                 "overallFeedback": [
                   {
                     "from": 0,
@@ -470,30 +470,30 @@
                 "submitAnswer": "Invia",
                 "tryAgain": "Riprova",
                 "showSolution": "Mostra la soluzione",
-                "dropZoneIndex": "Zona de colocación @index.",
-                "empty": "La zona de Colocación @index está vacía.",
-                "contains": "la zona de Colocación @index contiene elemento @draggable.",
-                "ariaDraggableIndex": "@index de @count elementos que se pueden colocar.",
-                "tipLabel": "Mostra l&#039;indizio",
+                "dropZoneIndex": "Casella @index.",
+                "empty": "La casella @index è vuota.",
+                "contains": "La casella @index contiene l’elemento @draggable.",
+                "ariaDraggableIndex": "Elemento trascinabile @index di @count.",
+                "tipLabel": "Mostra il suggerimento",
                 "correctText": "Corretto!",
-                "incorrectText": "Sbagliato!",
-                "resetDropTitle": "Restablecer colocación",
-                "resetDropDescription": "¿Seguro que quieres restablecer esta zona de colocación?",
-                "grabbed": "Has cogido el elemento a arrastrar.",
-                "cancelledDragging": "Arrastre cancelado.",
+                "incorrectText": "Non corretto.",
+                "resetDropTitle": "Svuota la casella",
+                "resetDropDescription": "Vuoi davvero svuotare questa casella?",
+                "grabbed": "Elemento da trascinare selezionato.",
+                "cancelledDragging": "Trascinamento annullato.",
                 "correctAnswer": "Risposta corretta:",
-                "feedbackHeader": "Feedback",
+                "feedbackHeader": "Risultato",
                 "behaviour": {
                   "enableRetry": true,
                   "enableSolutionsButton": true,
                   "enableCheckButton": true,
                   "instantFeedback": false
                 },
-                "scoreBarLabel": "Has obtenido :num de un total de :total puntos",
-                "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
-                "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
-                "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*La pianificazione urbana organizza ...* - ... le reti di trasporto pubblico esistenti.\n*Le città con trasporto pubblico ...* - ... offrono più spazio ai pedoni.\n*Nuove tecnologie rendono ...* - ... il trasporto pubblico più ecologico.",
+                "scoreBarLabel": "Hai ottenuto :num punti su :total.",
+                "a11yCheck": "Verifica le risposte. Saranno indicate come corrette, non corrette o mancanti.",
+                "a11yShowSolution": "Mostra la soluzione. L’esercizio sarà completato con le risposte corrette.",
+                "a11yRetry": "Riprova. Tutte le risposte saranno cancellate e ricomincerai l’esercizio.",
+                "textField": "Orari coordinati e biglietti integrati rendono più facili le *coincidenze* fra linee.\nLe emissioni indirette di un tram dipendono anche da come viene prodotta l’*elettricità* che usa.\nServire i quartieri con poche auto può migliorare l’*accesso* a lavoro e servizi.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -501,7 +501,7 @@
               "metadata": {
                 "contentType": "Drag the Words",
                 "license": "U",
-                "title": "Registros",
+                "title": "Frasi da completare 2",
                 "defaultLanguage": "it"
               },
               "subContentId": "a8bdf3b3-dac7-40e5-bdfd-f199401a2c3e"
@@ -579,44 +579,44 @@
             "action": {
               "library": "H5P.Summary 1.10",
               "params": {
-                "intro": "<p>Scegli l'affermazione corretta</p>\n",
+                "intro": "<p>Scegli l’affermazione corretta.</p>\n",
                 "overallFeedback": [
                   {
                     "from": 0,
                     "to": 100
                   }
                 ],
-                "solvedLabel": "Progreso:",
-                "scoreLabel": "Respuestas incorrectas:",
-                "resultLabel": "Tu resultado",
-                "labelCorrect": "Correcte.",
-                "labelIncorrect": "Sbagliato! Por favor inténtalo otra vez.",
-                "alternativeIncorrectLabel": "Incorrecto",
+                "solvedLabel": "Avanzamento:",
+                "scoreLabel": "Risposte non corrette:",
+                "resultLabel": "Il tuo risultato",
+                "labelCorrect": "Risposta corretta.",
+                "labelIncorrect": "Risposta non corretta. Riprova.",
+                "alternativeIncorrectLabel": "Non corretto",
                 "labelCorrectAnswers": "Risposte corrette.",
-                "tipButtonLabel": "Mostra l&#039;indizio",
-                "scoreBarLabel": "Has conseguido :num de un total de :total puntos",
-                "progressText": "Progreso :num de :total",
+                "tipButtonLabel": "Mostra il suggerimento",
+                "scoreBarLabel": "Hai ottenuto :num punti su :total.",
+                "progressText": "Avanzamento: :num su :total",
                 "summaries": [
                   {
                     "summary": [
-                      "Il trasporto pubblico riduce le emissioni di CO2.",
-                      "Il trasporto pubblico aumenta il rumore cittadino."
+                      "A percorso e consumo invariati, un autobus più pieno usa meno energia per passeggero.",
+                      "A percorso e consumo invariati, un autobus più pieno usa meno energia per autobus."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Le città con trasporto pubblico hanno meno traffico.",
-                      "Le auto aumentano quando c’è trasporto pubblico."
+                      "Un marciapiede continuo verso la fermata agevola chi raggiunge il bus a piedi.",
+                      "Un marciapiede continuo verso la fermata agevola chi raggiunge il bus a bordo di una nave."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Il trasporto pubblico aiuta la sostenibilità urbana.",
-                      "Il trasporto pubblico non influenza la qualità della vita."
+                      "Le emissioni indirette di un tram dipendono anche da come viene prodotta l’elettricità che usa.",
+                      "Le emissioni indirette di un tram dipendono anche da come viene prodotta l’acqua piovana che usa."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -627,7 +627,7 @@
               "metadata": {
                 "contentType": "Summary",
                 "license": "U",
-                "title": "Vero o falso?",
+                "title": "Scegli l’affermazione corretta",
                 "defaultLanguage": "it"
               }
             },
@@ -697,71 +697,71 @@
                   "nextButtonLabel": "Domanda successiva",
                   "showSolutionButtonLabel": "Mostra la soluzione",
                   "retryButtonLabel": "Riprova",
-                  "solutionViewTitle": "Lista Solución",
+                  "solutionViewTitle": "Soluzioni",
                   "correctText": "Corretto!",
-                  "incorrectText": "Sbagliato!",
-                  "muteButtonLabel": "Silenciar sonido de retroalimentación",
-                  "closeButtonLabel": "Cerrar",
-                  "slideOfTotal": "Diapositiva :num de :total",
-                  "scoreBarLabel": "Has conseguido :num de un total de :total puntos",
-                  "solutionListQuestionNumber": "Pregunta :num",
-                  "a11yShowSolution": "Mostra la soluzione. Il compito sarà valutato con la risposta corretta.",
-                  "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                  "shouldSelect": "Debería haber sido seleccionada",
-                  "shouldNotSelect": "NO debería haber sido seleccionada"
+                  "incorrectText": "Non corretto.",
+                  "muteButtonLabel": "Disattiva i suoni delle risposte",
+                  "closeButtonLabel": "Chiudi",
+                  "slideOfTotal": "Domanda :num di :total",
+                  "scoreBarLabel": "Hai ottenuto :num punti su :total.",
+                  "solutionListQuestionNumber": "Domanda :num",
+                  "a11yShowSolution": "Mostra la soluzione. L’esercizio sarà completato con le risposte corrette.",
+                  "a11yRetry": "Riprova. Tutte le risposte saranno cancellate e ricomincerai l’esercizio.",
+                  "shouldSelect": "Risposta da selezionare",
+                  "shouldNotSelect": "Risposta da non selezionare"
                 },
                 "choices": [
                   {
-                    "question": "Qual è lo scopo principale del trasporto pubblico?",
+                    "question": "A percorso e consumo invariati, un autobus più pieno usa meno energia per ___.",
                     "answers": [
-                      "ridurre il traffico e le emissioni",
-                      "aumentare il numero di auto",
-                      "creare più inquinamento"
+                      "passeggero",
+                      "autobus",
+                      "chilometro percorso dal mezzo"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Come influisce il trasporto pubblico sulla qualità della vita?",
+                    "question": "Un servizio più frequente di solito riduce il tempo di ___ alla fermata.",
                     "answers": [
-                      "permette spostamenti più veloci e comodi",
-                      "rende gli spostamenti più lenti",
-                      "aumenta lo stress cittadino"
+                      "attesa",
+                      "immatricolazione",
+                      "apertura delle scuole"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Quale mezzo NON fa parte del trasporto pubblico?",
+                    "question": "Un marciapiede continuo verso la fermata agevola chi raggiunge il bus a ___.",
                     "answers": [
-                      "auto privata",
-                      "autobus",
-                      "tram"
+                      "piedi",
+                      "bordo di una nave",
+                      "valle del fiume"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Cosa favorisce la riduzione del traffico nelle città?",
+                    "question": "Orari coordinati e biglietti integrati rendono più facili le ___ fra linee.",
                     "answers": [
-                      "meno persone che usano l’auto",
-                      "più auto in circolazione",
-                      "aumento dell’inquinamento"
+                      "coincidenze",
+                      "interruzioni",
+                      "separazioni"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Cosa rende il trasporto pubblico più sostenibile nel futuro?",
+                    "question": "Le emissioni indirette di un tram dipendono anche da come viene prodotta l’___ che usa.",
                     "answers": [
-                      "autobus elettrici e treni a idrogeno",
-                      "più auto in strada",
-                      "meno mezzi pubblici"
+                      "elettricità",
+                      "acqua piovana",
+                      "orientazione dei binari"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Quale ruolo ha il trasporto pubblico nella giustizia sociale?",
+                    "question": "Servire i quartieri con poche auto può migliorare l’___ a lavoro e servizi.",
                     "answers": [
-                      "permette a tutti di viaggiare facilmente",
-                      "limita i viaggi dei poveri",
-                      "favorisce solo i ricchi"
+                      "accesso",
+                      "altitudine",
+                      "ora amministrativa"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

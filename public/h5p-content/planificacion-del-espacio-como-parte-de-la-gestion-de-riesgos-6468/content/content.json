@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Planificación del espacio* - uso y diseño de áreas\n*Gestión de riesgos* - identificar y evitar peligros\n*Infraestructura* - instalaciones necesarias para la sociedad\n*Desastres naturales* - fenómenos dañinos de la naturaleza",
+                "textField": "*Planificación del espacio* - uso y diseño de áreas\n*Gestión de riesgos* - proceso de identificar, evaluar y reducir los riesgos y prepararse ante ellos\n*Infraestructura* - instalaciones necesarias para la sociedad\n*Desastres naturales* - alteraciones graves cuando una comunidad vulnerable se ve afectada por una amenaza natural",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Medidas de protección* - acciones para reducir riesgos\n*Análisis de riesgos* - evaluación de áreas vulnerables\n*Cambio climático* - alteraciones ambientales globales\n*Zonas vulnerables* - áreas propensas a peligros",
+                "textField": "*Medidas de protección* - acciones para reducir riesgos\n*Análisis de riesgos* - estudio de amenazas, exposición, vulnerabilidad y posibles efectos\n*Cambio climático* - modificación duradera de las condiciones del clima\n*Zonas vulnerables* - áreas que pueden sufrir daños con facilidad cuando se manifiesta una amenaza",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La planificación del espacio ...* - ... protege a la sociedad.\n*Las autoridades regulan el uso ...* - ... del terreno.\n*El análisis de riesgos ...* - ... es fundamental para seguridad.",
+                "textField": "En un mapa de riesgo de inundación, localizar viviendas dentro de la zona inundable permite saber qué población está *expuesta*.\nDos edificios igualmente expuestos pueden sufrir daños distintos por diferencias de *vulnerabilidad*.\nReservar suelo inundable para un parque en vez de construir viviendas puede reducir el número de *personas* expuestas.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Las medidas de protección ...* - ... incluyen diques y refugios.\n*El cambio climático genera ...* - ... nuevos desafíos ambientales.\n*La gestión de riesgos ...* - ... reduce daños naturales.",
+                "textField": "Las normas que establecen cómo construir edificios resistentes actúan sobre la calidad de la *construcción*, no sobre la frecuencia de los sismos.\nTras urbanizar una zona, conviene *actualizar* los mapas de riesgo para reflejar los cambios en el terreno y la población.\nUn sistema de aviso oportuno ayuda a que la población actúe antes de sufrir el impacto, pero no elimina la *amenaza* natural.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La planificación del espacio evita daños por desastres.",
-                      "La planificación del espacio no incluye infraestructura."
+                      "En un mapa de riesgo de inundación, localizar viviendas dentro de la zona inundable permite saber qué población está expuesta.",
+                      "En un mapa de riesgo de inundación, localizar viviendas dentro de la zona inundable permite saber qué población está ya evacuada."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Las autoridades crean leyes para regular el suelo.",
-                      "Los desastres naturales son causados por humanos."
+                      "Reservar suelo inundable para un parque en vez de construir viviendas puede reducir el número de personas expuestas.",
+                      "Reservar suelo inundable para un parque en vez de construir viviendas puede reducir el número de precipitaciones expuestas."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El análisis de riesgos identifica áreas vulnerables.",
-                      "Las medidas de protección no reducen riesgos."
+                      "Tras urbanizar una zona, conviene actualizar los mapas de riesgo para reflejar los cambios en el terreno y la población.",
+                      "Tras urbanizar una zona, conviene archivar sin revisar los mapas de riesgo para reflejar los cambios en el terreno y la población."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué asegura la planificación del espacio?",
+                    "question": "En un mapa de riesgo de inundación, localizar viviendas dentro de la zona inundable permite saber qué población está ___.",
                     "answers": [
-                      "Ubicación lógica de personas y edificios",
-                      "Construcción sin regulaciones",
-                      "Uso sin considerar riesgos"
+                      "expuesta",
+                      "ya evacuada",
+                      "fuera de peligro"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué ayuda a identificar la gestión de riesgos?",
+                    "question": "Dos edificios igualmente expuestos pueden sufrir daños distintos por diferencias de ___.",
                     "answers": [
-                      "Áreas vulnerables",
-                      "Zonas de confort",
-                      "Nuevos edificios"
+                      "vulnerabilidad",
+                      "hora de emisión del pronóstico",
+                      "caudal del río que los separa"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué incluyen las medidas de protección?",
+                    "question": "Reservar suelo inundable para un parque en vez de construir viviendas puede reducir el número de ___ expuestas.",
                     "answers": [
-                      "Diques y rutas de evacuación",
-                      "Solo edificios altos",
-                      "Parques y zonas recreativas"
+                      "personas",
+                      "precipitaciones",
+                      "fases de la crecida"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Cuándo se revisa la planificación del espacio?",
+                    "question": "Las normas que establecen cómo construir edificios resistentes actúan sobre la calidad de la ___, no sobre la frecuencia de los sismos.",
                     "answers": [
-                      "Regularmente",
-                      "Una vez al año",
-                      "Nunca"
+                      "construcción",
+                      "alerta meteorológica",
+                      "evacuación vial"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué papel tienen las autoridades?",
+                    "question": "Tras urbanizar una zona, conviene ___ los mapas de riesgo para reflejar los cambios en el terreno y la población.",
                     "answers": [
-                      "Elaborar leyes",
-                      "Ignorar riesgos",
-                      "Construir edificios"
+                      "actualizar",
+                      "archivar sin revisar",
+                      "sustituir por mapas turísticos"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Por qué es importante adaptar la planificación?",
+                    "question": "Un sistema de aviso oportuno ayuda a que la población actúe antes de sufrir el impacto, pero no elimina la ___ natural.",
                     "answers": [
-                      "Cambio climático y nuevos riesgos",
-                      "Para ahorrar dinero",
-                      "Por moda arquitectónica"
+                      "amenaza",
+                      "respuesta",
+                      "medición"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

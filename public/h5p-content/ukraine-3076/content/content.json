@@ -11,7 +11,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:3em;\"><strong>Ukraine</strong></span></p>\n\n<p><strong><span style=\"font-size:1.5em;\">Informationen und Übungen</span></strong></p>\n"
+                "text": "<p><span style=\"font-size:2em;\"><strong>Ukraine</strong></span></p>\n<p><strong>Quellen:</strong> <a href=\"https://mfa.gov.ua/en/about-ukraine/general-facts\" target=\"_blank\" rel=\"noopener noreferrer\">Ukrainian Ministry of Foreign Affairs: General facts</a> · <a href=\"https://president.gov.ua/documents/constitution/konstituciya-ukrayini-rozdil-i\" target=\"_blank\" rel=\"noopener noreferrer\">Constitution of Ukraine</a> · <a href=\"https://bank.gov.ua/en/uah\" target=\"_blank\" rel=\"noopener noreferrer\">National Bank of Ukraine: Hryvnia</a></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -136,7 +136,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Osteuropa* - geografische Region, liegt im östlichen Teil Europas\n*gemäßigt kontinental* - Klima, warme Sommer und kalte Winter\n*Sowjetrepublik* - politische Einheit, Teil der ehemaligen Sowjetunion\n*Maidan-Aufstand* - politisches Ereignis, Wendepunkt in Ukraine 2014",
+                "textField": "*Kyjiw (Kiew)* – Wie heißt die Hauptstadt?\n*Dnipro (Dnepr)* – Welcher Fluss fließt durch Kyjiw?\n*am Schwarzen Meer* – An welchem Meer oder Ozean liegt die Küste des Landes?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -228,7 +228,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Dnipro* - Fluss, fließt durch Hauptstadt Kiew\n*gemischte Wirtschaft* - Wirtschaftsform, Landwirtschaft und Industrie vorhanden\n*Bandura* - Musikinstrument, traditionell ukrainisch\n*Borschtsch* - Essen, Rote-Bete-Suppe aus Ukraine",
+                "textField": "*Ukrainisch* – Welche Sprache hat amtlichen Status?\n*Hrywnja* – Welche Währung wird verwendet?\n*1991* – In welchem Jahr erklärte das Land seine Unabhängigkeit?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -320,7 +320,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Ukraine liegt in ...* - ... Osteuropa.\n*Das Klima der Ukraine ist ...* - ... gemäßigt kontinental.\n*Die Hauptstadt der Ukraine ist ...* - ... Kiew.",
+                "textField": "Die Hauptstadt heißt *Kyjiw (Kiew)*.\nDurch Kyjiw fließt der Fluss *Dnipro (Dnepr)*.\nDas Land hat eine Küste *am Schwarzen Meer*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -412,7 +412,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Maidan-Aufstand war ein ...* - ... wichtiger Wendepunkt.\n*Das Land ist ein großer Produzent von ...* - ... Weizen, Mais und Sonnenblumenöl.\n*Die Bandura ist ein ...* - ... traditionelles Musikinstrument.\n*Borschtsch ist eine ...* - ... bekannte Rote-Bete-Suppe.",
+                "textField": "Amtssprache ist *Ukrainisch*.\nDie Währung heißt *Hrywnja*.\nDas Land erklärte im Jahr *1991* seine Unabhängigkeit.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -470,7 +470,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:1.5em;\"><strong>Wahr oder falsch?</strong></span></p>\n"
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Richtig oder falsch?</strong></span></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -515,32 +515,32 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Die Ukraine hat eine Küste am Schwarzen Meer.",
-                      "Die Ukraine grenzt an Schweden."
+                      "Die Hauptstadt heißt Kyjiw (Kiew).",
+                      "Die Hauptstadt heißt Lwiw."
                     ],
                     "subContentId": "59dc479f-fe4d-4e21-b5fd-ae62aa261971",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Kiew liegt am Fluss Dnipro.",
-                      "Das Klima in der Ukraine ist tropisch."
+                      "Durch Kyjiw fließt der Fluss Dnipro (Dnepr).",
+                      "Durch Kyjiw fließt der Fluss Dnister."
                     ],
                     "subContentId": "7742d344-4e91-45d1-9bdc-1b9ff996c2f6",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die Amtssprache in der Ukraine ist Ukrainisch.",
-                      "Die Mehrheit der Bevölkerung sind ethnische Russen."
+                      "Das Land hat eine Küste am Schwarzen Meer.",
+                      "Das Land hat eine Küste an der Ostsee."
                     ],
                     "subContentId": "762c22e4-f8c0-4c18-8d6b-565c230ba83e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die Ukraine war im 20. Jahrhundert eine Sowjetrepublik.",
-                      "Masleniza ist ein traditionelles chinesisches Fest."
+                      "Amtssprache ist Ukrainisch.",
+                      "Amtssprache ist Polnisch."
                     ],
                     "subContentId": "ac56eb40-a9b0-4de2-b364-d46013e94ab2",
                     "tip": ""
@@ -634,62 +634,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Welches Meer grenzt an die Ukraine?",
+                    "question": "Wie heißt die Hauptstadt?",
                     "answers": [
-                      "Schwarzes Meer",
-                      "Nordsee",
-                      "Mittelmeer",
-                      "Atlantik"
+                      "Kyjiw (Kiew)",
+                      "Lwiw",
+                      "Odesa"
                     ],
                     "subContentId": "91100334-6624-42c2-9e62-44ba6fb53108"
                   },
                   {
-                    "question": "Was ist die Hauptstadt der Ukraine?",
+                    "question": "Welcher Fluss fließt durch Kyjiw?",
                     "answers": [
-                      "Kiew",
-                      "Moskau",
-                      "Budapest",
-                      "Warschau"
+                      "Dnipro (Dnepr)",
+                      "Dnister",
+                      "Donau"
                     ],
                     "subContentId": "224e6bbb-65f3-4c0b-af2e-aee7ede3bf59"
                   },
                   {
-                    "question": "Welches Klima herrscht in der Ukraine?",
+                    "question": "An welchem Meer oder Ozean liegt die Küste des Landes?",
                     "answers": [
-                      "gemäßigt kontinental",
-                      "tropisch",
-                      "polar",
-                      "mediterran"
+                      "am Schwarzen Meer",
+                      "an der Ostsee",
+                      "an der Nordsee"
                     ],
                     "subContentId": "afb2cfa5-aff5-44aa-bc58-120787a6157e"
                   },
                   {
-                    "question": "Was ist ein bekanntes ukrainisches Gericht?",
+                    "question": "Welche Sprache hat amtlichen Status?",
                     "answers": [
-                      "Borschtsch",
-                      "Sushi",
-                      "Tacos",
-                      "Spaghetti"
+                      "Ukrainisch",
+                      "Polnisch",
+                      "Rumänisch"
                     ],
                     "subContentId": "4db2b91e-07bc-41ad-a2fb-ae7b453b220b"
                   },
                   {
-                    "question": "Welcher Fluss fließt durch Kiew?",
+                    "question": "Welche Währung wird verwendet?",
                     "answers": [
-                      "Dnipro",
-                      "Donau",
-                      "Rhein",
-                      "Themse"
+                      "Hrywnja",
+                      "Euro",
+                      "Złoty"
                     ],
                     "subContentId": "babb153d-1e8e-4251-b0c1-c8b73699e6b9"
                   },
                   {
-                    "question": "Welches traditionelle ukrainische Fest ist bei den Menschen beliebt?",
+                    "question": "In welchem Jahr erklärte das Land seine Unabhängigkeit?",
                     "answers": [
-                      "Masleniza",
-                      "Oktoberfest",
-                      "Karneval",
-                      "Diwali"
+                      "1991",
+                      "1981",
+                      "2001"
                     ],
                     "subContentId": "fbfc0ae3-a295-49f1-915f-73228d6d4b38"
                   }

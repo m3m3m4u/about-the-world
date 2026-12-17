@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Psicología social* - estudio de cómo el entorno social influye en pensamientos y comportamientos.\n*Influencia* - acción de modificar el comportamiento o pensamientos de alguien.\n*Conformidad* - adaptación a las opiniones o comportamientos de la mayoría.\n*Obediencia* - seguir instrucciones, aunque no se estén de acuerdo.",
+                "textField": "*Psicología social* - estudio de cómo el entorno social influye en pensamientos y comportamientos.\n*Influencia* - acción de modificar el comportamiento o pensamientos de alguien.\n*Conformidad* - ajuste de opiniones o conductas a normas o expectativas del grupo\n*Obediencia* - seguir instrucciones, aunque no se estén de acuerdo.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Prejuicio* - juicio apresurado sobre otros basado en su grupo.\n*Discriminación* - trato injusto hacia personas de grupos diferentes.\n*Identidad grupal* - pertenencia y asociación con un grupo determinado.\n*In-Group* - grupo al que una persona se siente perteneciente.",
+                "textField": "*Prejuicio* - actitud preconcebida hacia personas por pertenecer real o aparentemente a un grupo\n*Discriminación* - trato injusto basado en una característica real o percibida o en la pertenencia a un grupo\n*Identidad grupal* - pertenencia y asociación con un grupo determinado.\n*Endogrupo* - grupo con el que una persona se identifica en un contexto",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La psicología social estudia el comportamiento humano ...* - ... dentro de un entorno social.\n*La conformidad influye en nuestras decisiones diarias ...* - ... en situaciones de grupo.\n*La agresión puede surgir por factores sociales ...* - ... como el estrés o la frustración.",
+                "textField": "La psicología social estudia cómo la presencia real, esperada o imaginada de otras personas puede influir en la *conducta*.\nAdaptarse a una opinión para evitar el rechazo es un caso de influencia *normativa*.\nBuscar la opinión de un grupo cuando la evidencia no está clara es un ejemplo de influencia *informativa*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La obediencia se manifiesta cuando seguimos órdenes ...* - ... aunque no estemos de acuerdo.\n*Los prejuicios afectan nuestras relaciones sociales ...* - ... de manera negativa y muchas veces inconsciente.\n*La identidad grupal nos define dentro de un grupo ...* - ... y nos diferencia de otros.",
+                "textField": "Un estereotipo es una creencia generalizada; un trato injusto basado en la pertenencia a un grupo es *discriminación*.\nSi una persona llega tarde porque se canceló su tren, atribuirlo solo a su carácter ignora la explicación *situacional*.\nLa identificación con un grupo puede formar parte de la identidad *social*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La psicología social estudia cómo los grupos nos afectan.",
-                      "La psicología social estudia solo el comportamiento individual."
+                      "La psicología social estudia cómo la presencia real, esperada o imaginada de otras personas puede influir en la conducta.",
+                      "La psicología social estudia cómo la presencia real, esperada o imaginada de otras personas puede influir en la masa corporal al nacer."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El comportamiento de grupo influye en la conducta de los individuos.",
-                      "La conformidad significa rechazar la opinión de la mayoría."
+                      "Buscar la opinión de un grupo cuando la evidencia no está clara es un ejemplo de influencia informativa.",
+                      "Buscar la opinión de un grupo cuando la evidencia no está clara es un ejemplo de influencia normativa para encajar."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los prejuicios pueden llevar a la discriminación de otros grupos.",
-                      "La obediencia implica actuar según lo que uno cree correcto."
+                      "Si una persona llega tarde porque se canceló su tren, atribuirlo solo a su carácter ignora la explicación situacional.",
+                      "Si una persona llega tarde porque se canceló su tren, atribuirlo solo a su carácter ignora la explicación disposicional."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿De qué se ocupa la psicología social?",
+                    "question": "La psicología social estudia cómo la presencia real, esperada o imaginada de otras personas puede influir en la ___.",
                     "answers": [
-                      "De cómo el entorno social influye en las personas (r)",
-                      "De las emociones de las personas",
-                      "Del estudio de los individuos en soledad"
+                      "conducta",
+                      "masa corporal al nacer",
+                      "ortografía normativa"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué significa la conformidad?",
+                    "question": "Adaptarse a una opinión para evitar el rechazo es un caso de influencia ___.",
                     "answers": [
-                      "Adaptarse a la mayoría de las opiniones (r)",
-                      "Rechazar la opinión del grupo",
-                      "Ignorar las normas sociales"
+                      "normativa",
+                      "informativa basada en evidencia",
+                      "aleatoria"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué es la identidad grupal?",
+                    "question": "Buscar la opinión de un grupo cuando la evidencia no está clara es un ejemplo de influencia ___.",
                     "answers": [
-                      "Pertenecer a un grupo con el que te identificas (r)",
-                      "No tener ningún vínculo con un grupo",
-                      "Perder la conexión con tu propio grupo"
+                      "informativa",
+                      "normativa para encajar",
+                      "ausente"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué papel juegan los prejuicios en la psicología social?",
+                    "question": "Un estereotipo es una creencia generalizada; un trato injusto basado en la pertenencia a un grupo es ___.",
                     "answers": [
-                      "Pueden causar discriminación e injusticia social (r)",
-                      "Ayudan a mejorar la relación entre grupos",
-                      "Fortalecen la identidad grupal de manera positiva"
+                      "discriminación",
+                      "clasificación neutral",
+                      "cooperación"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué influencia tienen los medios en el comportamiento humano?",
+                    "question": "Si una persona llega tarde porque se canceló su tren, atribuirlo solo a su carácter ignora la explicación ___.",
                     "answers": [
-                      "Moldean nuestras actitudes y comportamientos (r)",
-                      "No afectan el comportamiento en absoluto",
-                      "Solo afectan a las personas jóvenes"
+                      "situacional",
+                      "disposicional",
+                      "genética"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Cómo se relacionan los grupos con el comportamiento humano?",
+                    "question": "La identificación con un grupo puede formar parte de la identidad ___.",
                     "answers": [
-                      "Los grupos influyen fuertemente en las decisiones de los miembros (r)",
-                      "Los grupos no tienen ninguna influencia en el comportamiento",
-                      "Cada miembro es completamente autónomo dentro de un grupo"
+                      "social",
+                      "genética por definición",
+                      "territorial necesariamente"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*NASA* - US-Behörde für Raumfahrt\n*Raumfahrt* - Erforschung des Weltraums\n*Mission* - Geplante Weltraumreise oder Forschung\n*Raumsonde* - Unbemanntes Forschungsgerät im All",
+                "textField": "*NASA* - US-Behörde für Raumfahrt\n*Raumfahrt* - Reisen und technische Aktivitäten außerhalb der Erdatmosphäre\n*Mission* - Geplante Weltraumreise oder Forschung\n*Raumsonde* - Unbemanntes Forschungsgerät im All",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Space Shuttle* - Wiederverwendbares Raumschiff\n*Orion-Raumschiff* - NASA-Schiff für Marsmissionen\n*Artemis-Programm* - Mondmission der NASA\n*Hubble-Teleskop* - Weltraumteleskop für Universum-Bilder",
+                "textField": "*Space Shuttle* - Wiederverwendbares Raumschiff\n*Orion-Raumschiff* - bemanntes Raumfahrzeug für die Artemis-Missionen zum Mond\n*Artemis-Programm* - NASA-Programm für bemannte Mondmissionen\n*Hubble-Teleskop* - Weltraumteleskop für Universum-Bilder",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die NASA entwickelt neue Technologien ...* - ... für die Raumfahrt.\n*Neil Armstrong betrat den Mond ...* - ... während der Apollo-Mission.\n*Das Johnson Space Center steuert ...* - ... zahlreiche Raumfahrtmissionen.",
+                "textField": "Mit dem Mercury-Programm wollten die USA erstmals *Menschen ins All bringen*.\nDas Orion-Raumschiff befördert bei Artemis-Missionen die Besatzung *in die Nähe des Mondes und zurück*.\nHubble beobachtet das Weltall von *einer Umlaufbahn um die Erde* aus.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Unbemannte Sonden sammeln ...* - ... wichtige Daten über Planeten.\n*Das Hubble-Teleskop liefert ...* - ... Bilder aus dem Weltall.\n*Die NASA plant ...* - ... eine Mondbasis in den 2020er Jahren.",
+                "textField": "Die NASA wurde *1958* als zivile Raumfahrtbehörde gegründet.\nMit *Apollo 11* landeten erstmals Menschen auf dem Mond.\n*Raumsonden* können Himmelskörper ohne Besatzung erforschen.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Die NASA wurde 1958 gegründet.",
-                      "Die NASA hat ihren Hauptsitz in Texas."
+                      "Mit dem Mercury-Programm wollten die USA erstmals Menschen ins All bringen.",
+                      "Mit dem Mercury-Programm wollten die USA erstmals Menschen auf dem Mond landen."
                     ],
                     "subContentId": "a490f87e-f0af-4898-9351-3aa689f80a5d",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Alan Shepard flog 1961 ins All.",
-                      "Die erste Mission zum Mars war bemannt."
+                      "Das Orion-Raumschiff befördert bei Artemis-Missionen die Besatzung in die Nähe des Mondes und zurück.",
+                      "Das Orion-Raumschiff befördert bei Artemis-Missionen die Besatzung zur Oberfläche des Mars."
                     ],
                     "subContentId": "55bfbfb3-c682-40d6-a351-3508dd55a5c1",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die NASA erforscht das Klima der Erde.",
-                      "Das Space Shuttle startete 1958."
+                      "Hubble beobachtet das Weltall von einer Umlaufbahn um die Erde aus.",
+                      "Hubble beobachtet das Weltall von der Mondoberfläche aus."
                     ],
                     "subContentId": "1e1a762f-da4c-4377-9ea8-d835a8fe2c8e",
                     "tip": ""
@@ -706,47 +706,47 @@
                     "subContentId": "046c1135-e804-4d69-a988-262c6dd69c02"
                   },
                   {
-                    "question": "Wer war der erste NASA-Chef?",
+                    "question": "Der erste Leiter der NASA war ___.",
                     "answers": [
                       "Thomas Keith Glennan",
-                      "Alan Shepard",
-                      "Neil Armstrong"
+                      "Neil Armstrong",
+                      "John Glenn"
                     ],
                     "subContentId": "e56ab30c-6d4c-4e99-b482-669cbce28650"
                   },
                   {
-                    "question": "Wo startete das Mercury-Programm?",
+                    "question": "Mit dem Mercury-Programm wollten die USA erstmals ___.",
                     "answers": [
-                      "USA",
-                      "Russland",
-                      "China"
+                      "Menschen ins All bringen",
+                      "Menschen auf dem Mond landen",
+                      "einen Rover auf dem Mars absetzen"
                     ],
                     "subContentId": "c4ba7389-4243-4146-b7ca-84e826a6edf1"
                   },
                   {
-                    "question": "Welches Raumschiff soll Menschen zum Mars bringen?",
+                    "question": "Das Orion-Raumschiff befördert bei Artemis-Missionen die Besatzung ___.",
                     "answers": [
-                      "Orion-Raumschiff",
-                      "Mercury",
-                      "Apollo"
+                      "in die Nähe des Mondes und zurück",
+                      "zur Oberfläche des Mars",
+                      "zur Internationalen Raumstation"
                     ],
                     "subContentId": "fcb614ab-ecb3-4fe4-8b59-c9fc7da68bed"
                   },
                   {
-                    "question": "Welche Mission landete zuerst auf dem Mond?",
+                    "question": "Die erste bemannte Mondlandung gelang mit ___.",
                     "answers": [
                       "Apollo 11",
-                      "Artemis 1",
-                      "Voyager 2"
+                      "Apollo 8",
+                      "Gemini 4"
                     ],
                     "subContentId": "35b5991d-bc4a-4e68-a92d-5426b50ea523"
                   },
                   {
-                    "question": "Welches Teleskop macht Bilder vom Universum?",
+                    "question": "Hubble beobachtet das Weltall von ___ aus.",
                     "answers": [
-                      "Hubble-Teleskop",
-                      "James Webb",
-                      "Chandra"
+                      "einer Umlaufbahn um die Erde",
+                      "der Mondoberfläche",
+                      "einer Sternwarte in den Anden"
                     ],
                     "subContentId": "a7ccca30-ffa8-46bd-98ca-c55907a09a77"
                   }

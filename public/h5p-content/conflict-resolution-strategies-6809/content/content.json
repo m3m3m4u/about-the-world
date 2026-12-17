@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Neutrality* - not taking any side\n*Mediation* - neutral person helps resolve conflict\n*Mindfulness* - awareness of others’ feelings\n*Empathy* - understanding others’ feelings deeply",
+                "textField": "*Neutrality* - not taking any side\n*Mediation* - process in which an impartial person helps parties discuss a conflict without deciding the outcome for them\n*Mindfulness* - paying attention to present experience without immediately judging it\n*Empathy* - understanding others’ feelings deeply",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Conflicts often arise ...* - ... when opinions differ strongly.\n*Open communication ...* - ... helps solve conflicts calmly.\n*A compromise ...* - ... requires both sides to adjust.",
+                "textField": "A position is what someone asks for; an interest is the underlying *need* behind that request.\nBefore replying, summarising what the other person said helps verify that you *understood* it.\nTwo people who each make a concession to reach an agreement have made a *compromise*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Win-win solutions ...* - ... benefit everyone involved equally.\n*Neutrality helps ...* - ... prevent conflicts from escalating.\n*Mediation brings  ...* - ...  a neutral helper to negotiate.",
+                "textField": "A mediator helps people talk without imposing the final *decision*.\nSeparating the problem from personal blame can help parties identify shared *goals*.\nA workable agreement identifies actions and a way to check whether they were *completed*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Conflicts arise from different opinions or interests.",
-                      "Conflicts always have a perfect solution."
+                      "A position is what someone asks for; an interest is the underlying need behind that request.",
+                      "A position is what someone asks for; an interest is the underlying deadline in every case behind that request."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Open communication helps clear up misunderstandings.",
-                      "Win-win means one side loses completely."
+                      "Two people who each make a concession to reach an agreement have made a compromise.",
+                      "Two people who each make a concession to reach an agreement have made a unilateral order."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "A compromise means both sides give up something.",
-                      "Neutrality means favoring one party."
+                      "Separating the problem from personal blame can help parties identify shared goals.",
+                      "Separating the problem from personal blame can help parties identify shared insults."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What is a conflict?",
+                    "question": "A position is what someone asks for; an interest is the underlying ___ behind that request.",
                     "answers": [
-                      "A disagreement between people or groups",
-                      "A friendly conversation between friends",
-                      "A type of school subject"
+                      "need",
+                      "deadline in every case",
+                      "exact wording"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What helps clear up misunderstandings?",
+                    "question": "Before replying, summarising what the other person said helps verify that you ___ it.",
                     "answers": [
-                      "Open communication",
-                      "Ignoring the problem",
-                      "Strong arguments"
+                      "understood",
+                      "accepted unconditionally",
+                      "forgot"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What is a compromise?",
+                    "question": "Two people who each make a concession to reach an agreement have made a ___.",
                     "answers": [
-                      "Both sides give up something",
-                      "One side wins everything",
-                      "Ignoring the other side"
+                      "compromise",
+                      "unilateral order",
+                      "threat"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What is neutrality?",
+                    "question": "A mediator helps people talk without imposing the final ___.",
                     "answers": [
-                      "Not favoring any party",
-                      "Taking one side strongly",
-                      "Winning the conflict"
+                      "decision",
+                      "room temperature",
+                      "volume of background music"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "Who helps in mediation?",
+                    "question": "Separating the problem from personal blame can help parties identify shared ___.",
                     "answers": [
-                      "A neutral person",
-                      "One of the conflicting parties",
-                      "A judge in court"
+                      "goals",
+                      "insults",
+                      "punishments"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What does empathy mean?",
+                    "question": "A workable agreement identifies actions and a way to check whether they were ___.",
                     "answers": [
-                      "Understanding others’ feelings deeply",
-                      "Ignoring others’ opinions",
-                      "Winning the argument"
+                      "completed",
+                      "ignored",
+                      "unrecorded"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

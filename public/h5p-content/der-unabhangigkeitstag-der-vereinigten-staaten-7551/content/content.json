@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Hauptstadt* - wichtigste Stadt eines Landes\n*Patriotisch* - die Heimat liebend oder feiernd\n*Parade* - öffentliche Festumzug mit Musik\n*Feuerwerk* - pyrotechnische Licht- und Klangshow",
+                "textField": "*Hauptstadt* - Sitz der zentralen politischen Institutionen eines Staates oder Gliedstaates\n*Patriotisch* - die Heimat liebend oder feiernd\n*Parade* - öffentlicher Festumzug\n*Feuerwerk* - pyrotechnische Licht- und Klangshow",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die USA feiern den Unabhängigkeitstag ...* - ... jedes Jahr am vierten Juli.\n*Washington, D.C. wurde ...* - ... im Jahr 1800 gegründet.\n*Philadelphia hatte Paraden ...* - ... mit Musik und Feuerwerk.",
+                "textField": "Der Kontinentalkongress verabschiedete die amerikanische Unabhängigkeitserklärung am *4. Juli 1776*.\nDer 2. Juli 1776 war der Tag, an dem der Kontinentalkongress *die Resolution für die Unabhängigkeit annahm*.\nAm 4. Juli 1826, fünfzig Jahre nach der Unabhängigkeitserklärung, starben *John Adams und Thomas Jefferson*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*New York City ist ...* - ... ein wichtiges Finanzzentrum der USA.\n*Los Angeles veranstaltet ...* - ... viele Film- und Hollywood-Events.\n*Atlanta organisiert ...* - ... das Peachtree Road Race am 4. Juli.",
+                "textField": "In *Philadelphia* wurde der Unabhängigkeitstag bereits 1777 gefeiert.\nThe Star-Spangled Banner wurde erst 1931 offiziell zur *Nationalhymne*.\nDie Unabhängigkeitserklärung sagte die Loslösung von *Großbritannien* an.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Der Unabhängigkeitstag ist am 4. Juli.",
-                      "Der Unabhängigkeitstag wird im Mai gefeiert."
+                      "Der Kontinentalkongress verabschiedete die amerikanische Unabhängigkeitserklärung am 4. Juli 1776.",
+                      "Der Kontinentalkongress verabschiedete die amerikanische Unabhängigkeitserklärung am 2. Juli 1776."
                     ],
                     "subContentId": "48324ca0-d8d0-47d1-b3c7-49ad8d3ff6aa",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Washington, D.C. liegt an der Ostküste.",
-                      "Washington, D.C. ist Teil eines Bundesstaates."
+                      "Der 2. Juli 1776 war der Tag, an dem der Kontinentalkongress die Resolution für die Unabhängigkeit annahm.",
+                      "Der 2. Juli 1776 war der Tag, an dem der Kontinentalkongress die erste US-Verfassung in Kraft setzte."
                     ],
                     "subContentId": "37636ef1-1150-43fd-b32e-e03bfa112bca",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die USA haben 50 Bundesstaaten.",
-                      "New York City liegt im Süden."
+                      "Am 4. Juli 1826, fünfzig Jahre nach der Unabhängigkeitserklärung, starben John Adams und Thomas Jefferson.",
+                      "Am 4. Juli 1826, fünfzig Jahre nach der Unabhängigkeitserklärung, starben George Washington und James Madison."
                     ],
                     "subContentId": "c28ca92e-0b98-421d-a890-e0d3500fed52",
                     "tip": ""
@@ -697,56 +697,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Wann wurde die Unabhängigkeitserklärung verabschiedet?",
+                    "question": "Der Kontinentalkongress verabschiedete die amerikanische Unabhängigkeitserklärung am ___.",
                     "answers": [
-                      "1776",
-                      "1777",
-                      "1783"
+                      "4. Juli 1776",
+                      "2. Juli 1776",
+                      "4. Juli 1787"
                     ],
                     "subContentId": "3d4e01cb-8578-47cb-b2ae-abe58f460649"
                   },
                   {
-                    "question": "Welche Küsten hat die USA?",
+                    "question": "Der 2. Juli 1776 war der Tag, an dem der Kontinentalkongress ___.",
                     "answers": [
-                      "Atlantik und Pazifik",
-                      "Indischer Ozean",
-                      "Atlantik und Indik"
+                      "die Resolution für die Unabhängigkeit annahm",
+                      "die erste US-Verfassung in Kraft setzte",
+                      "die endgültige Fassung der Erklärung verabschiedete"
                     ],
                     "subContentId": "07ae9739-f612-4b0c-8e74-8ccf789daa4d"
                   },
                   {
-                    "question": "Wo liegt Washington, D.C.?",
+                    "question": "Eine Unterscheidung ist für den 4. Juli wichtig: Er erinnert an die Erklärung der Unabhängigkeit, nicht ___.",
                     "answers": [
-                      "An der Ostküste",
-                      "Im Westen",
-                      "Im Norden"
+                      "an die spätere Unterzeichnung der US-Verfassung",
+                      "an die Trennung von Großbritannien",
+                      "an die Entscheidung eines Kontinentalkongresses"
                     ],
                     "subContentId": "5f389ebc-9b36-493d-b083-bd02665eeb89"
                   },
                   {
-                    "question": "Welcher Präsident starb am Juli 1826?",
+                    "question": "Am 4. Juli 1826, fünfzig Jahre nach der Unabhängigkeitserklärung, starben ___.",
                     "answers": [
-                      "John Adams",
-                      "George Washington",
-                      "Calvin Coolidge"
+                      "John Adams und Thomas Jefferson",
+                      "George Washington und James Madison",
+                      "Benjamin Franklin und Alexander Hamilton"
                     ],
                     "subContentId": "bf82b9df-dccc-4a26-86b5-b49c8483b591"
                   },
                   {
-                    "question": "Welches Lied ist patriotisch?",
+                    "question": "Die heutige US-Nationalhymne heißt ___.",
                     "answers": [
                       "The Star-Spangled Banner",
-                      "Happy Birthday",
-                      "Silent Night"
+                      "America the Beautiful",
+                      "My Country, ’Tis of Thee"
                     ],
                     "subContentId": "0d75264c-a528-47e3-9b37-6c01fb41e1a3"
                   },
                   {
-                    "question": "Wann fand die erste Feier des Unabhängigkeitstags statt?",
+                    "question": "In Philadelphia gab es eine öffentliche Feier am ersten Jahrestag der Erklärung im Jahr ___.",
                     "answers": [
                       "1777",
                       "1776",
-                      "1783"
+                      "1787"
                     ],
                     "subContentId": "1fc47ffc-3a14-430e-a164-29236e9aa59f"
                   }

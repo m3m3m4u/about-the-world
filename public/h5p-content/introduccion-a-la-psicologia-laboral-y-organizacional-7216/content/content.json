@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Psicología laboral y organizacional* - estudio del comportamiento laboral y organizacional\n*Bienestar* - estado de salud física y emocional\n*Motivación* - impulso que lleva a la acción\n*Liderazgo* - habilidad para dirigir y motivar a otros",
+                "textField": "*Psicología laboral y organizacional* - estudio de la conducta en el trabajo y de su relación con tareas, personas e instituciones\n*Bienestar* - estado de salud física y emocional\n*Motivación* - impulso que lleva a la acción\n*Liderazgo* - habilidad para dirigir y motivar a otros",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Comunicación* - intercambio de información de manera efectiva\n*Trabajo en equipo* - colaboración entre individuos para un fin común\n*Estrés laboral* - tensión y ansiedad causada por el trabajo\n*Ergonomía* - adaptación del trabajo al cuerpo humano",
+                "textField": "*Comunicación* - intercambio de información de manera efectiva\n*Trabajo en equipo* - colaboración entre individuos para un fin común\n*Estrés laboral* - respuesta física o psicológica ante demandas laborales que se perciben como difíciles de afrontar\n*Ergonomía* - adaptación de tareas, herramientas y entornos a las capacidades y necesidades de quienes los usan",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El trabajo en equipo mejora la eficiencia en las tareas ...* - ... y fomenta la colaboración entre compañeros.\n*La satisfacción laboral aumenta cuando las personas ...* - ... disfrutan de sus tareas diarias en el trabajo.\n*La psicología laboral busca mejorar el bienestar ...* - ... de los trabajadores en su entorno laboral.",
+                "textField": "La psicología laboral y organizacional estudia cómo interactúan personas, tareas e *instituciones* en el trabajo.\nUna selección de personal justa aplica criterios comunes relacionados con el *puesto*.\nAdaptar la altura de una mesa de trabajo a quien la usa es un ejemplo de *ergonomía*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Los psicólogos diseñan estrategias de liderazgo ...* - ... para motivar a los empleados de manera efectiva.\n*El diseño de las oficinas afecta directamente ...* - ... el desempeño y comodidad de los empleados.\n*El estrés laboral puede ser prevenido con ...* - ... un adecuado manejo de la carga de trabajo.",
+                "textField": "Ajustar una carga excesiva de trabajo actúa sobre una causa *organizacional* del estrés, no solo sobre la respuesta individual.\nLos roles claros y el intercambio de información pueden facilitar la *coordinación* entre integrantes de un equipo.\nUna asociación entre carga laboral y agotamiento no establece por sí sola su relación *causal*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La psicología laboral estudia el comportamiento en el entorno laboral.",
-                      "El estrés laboral siempre se resuelve sin ayuda."
+                      "La psicología laboral y organizacional estudia cómo interactúan personas, tareas e instituciones en el trabajo.",
+                      "La psicología laboral y organizacional estudia cómo interactúan personas, tareas e constelaciones en el trabajo."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los psicólogos ayudan a reducir el estrés laboral.",
-                      "La psicología laboral no se preocupa por la salud."
+                      "Adaptar la altura de una mesa de trabajo a quien la usa es un ejemplo de ergonomía.",
+                      "Adaptar la altura de una mesa de trabajo a quien la usa es un ejemplo de evaluación salarial."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El trabajo en equipo mejora el rendimiento.",
-                      "El diseño de oficinas no impacta en la productividad."
+                      "Los roles claros y el intercambio de información pueden facilitar la coordinación entre integrantes de un equipo.",
+                      "Los roles claros y el intercambio de información pueden facilitar la competencia obligatoria entre integrantes de un equipo."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué estudia la psicología laboral y organizacional?",
+                    "question": "La psicología laboral y organizacional estudia cómo interactúan personas, tareas e ___ en el trabajo.",
                     "answers": [
-                      "El comportamiento en el entorno laboral (r)",
-                      "La psicología clínica",
-                      "La evolución humana"
+                      "instituciones",
+                      "constelaciones",
+                      "gramáticas"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué tema es clave en la psicología laboral?",
+                    "question": "Una selección de personal justa aplica criterios comunes relacionados con el ___.",
                     "answers": [
-                      "La motivación y satisfacción laboral (r)",
-                      "La salud mental",
-                      "La evolución organizacional"
+                      "puesto",
+                      "gusto del entrevistador",
+                      "aspecto por sí solo"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué analizan los psicólogos en el trabajo en equipo?",
+                    "question": "Adaptar la altura de una mesa de trabajo a quien la usa es un ejemplo de ___.",
                     "answers": [
-                      "La colaboración entre los individuos (r)",
-                      "La competitividad dentro del equipo",
-                      "La jerarquía de los empleados"
+                      "ergonomía",
+                      "evaluación salarial",
+                      "rotación de turnos"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué aspecto es importante para reducir el estrés laboral?",
+                    "question": "Ajustar una carga excesiva de trabajo actúa sobre una causa ___ del estrés, no solo sobre la respuesta individual.",
                     "answers": [
-                      "Distribuir adecuadamente la carga de trabajo (r)",
-                      "Aumentar las horas laborales",
-                      "Eliminar descansos durante el día"
+                      "organizacional",
+                      "genética",
+                      "ortográfica"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué analizan los psicólogos en el diseño del lugar de trabajo?",
+                    "question": "Los roles claros y el intercambio de información pueden facilitar la ___ entre integrantes de un equipo.",
                     "answers": [
-                      "La disposición de muebles y la iluminación (r)",
-                      "La cantidad de empleados en el lugar",
-                      "El salario de los trabajadores"
+                      "coordinación",
+                      "competencia obligatoria",
+                      "confusión"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué tema ético es importante en psicología laboral?",
+                    "question": "Una asociación entre carga laboral y agotamiento no establece por sí sola su relación ___.",
                     "answers": [
-                      "El trato justo a los empleados (r)",
-                      "El salario de los empleados",
-                      "El tiempo de vacaciones"
+                      "causal",
+                      "observada",
+                      "estadística"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Filosofía del tiempo* - estudio del concepto y naturaleza del tiempo\n*Antigüedad* - período histórico antes de la Edad Media\n*Cíclico* - repetición constante de un ciclo\n*Renacimiento* - vuelta a la vida o al comienzo",
+                "textField": "*Filosofía del tiempo* - estudio del concepto y naturaleza del tiempo\n*Antigüedad* - período histórico antes de la Edad Media\n*Cíclico* - que se organiza en periodos o patrones que vuelven a repetirse\n*Renacimiento* - periodo de renovación cultural y de relectura de textos clásicos en Europa",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Lineal* - movimiento del tiempo de principio a fin\n*Percepción* - manera de experimentar la realidad\n*Revolución industrial* - cambio significativo en la economía y producción\n*Magnitud* - cantidad que puede medirse o calcularse",
+                "textField": "*Lineal* - que concibe los acontecimientos como una sucesión en determinada dirección, no como un ciclo que se repite\n*Percepción* - manera de experimentar la realidad\n*Revolución industrial* - transformación de la producción y el trabajo que incluyó la mecanización y la expansión de las fábricas\n*Magnitud* - cantidad que puede medirse o calcularse",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El tiempo como concepto filosófico ...* - ... ha sido debatido desde la Antigüedad.\n*Los filósofos griegos consideraban el tiempo ...* - ... como algo que fluye constantemente.\n*Immanuel Kant definió el tiempo ...* - ... como una forma de percepción humana.",
+                "textField": "Representar el paso del tiempo mediante estaciones que vuelven cada año es una concepción *cíclica*.\nKant considera el tiempo una forma de la intuición *sensible*.\nUn relato que sitúa la creación al comienzo y el juicio final al final refleja una concepción histórica *lineal*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El tiempo lineal es una concepción ...* - ... vinculada a la religión cristiana.\n*La revolución industrial cambió el enfoque ...* - ... hacia la productividad y el trabajo.\n*El reloj atómico permitió medir el tiempo ...* - ... de manera más precisa en el siglo XVII.",
+                "textField": "La duración que registra un reloj puede diferir de cuánto tiempo *sentimos* que ha pasado.\nEl trabajo fabril dio importancia a las jornadas reguladas por *horarios*.\nEn el siglo XVII, el reloj de *péndulo* permitió mejorar la precisión mucho antes de los relojes atómicos.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "El tiempo en la Antigüedad se veía como cíclico.",
-                      "El tiempo en la Edad Media se veía como cíclico."
+                      "Representar el paso del tiempo mediante estaciones que vuelven cada año es una concepción cíclica.",
+                      "Representar el paso del tiempo mediante estaciones que vuelven cada año es una concepción lineal sin repetición."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La revolución industrial cambió la forma de entender el tiempo.",
-                      "Los filósofos griegos pensaban que el tiempo era lineal."
+                      "Un relato que sitúa la creación al comienzo y el juicio final al final refleja una concepción histórica lineal.",
+                      "Un relato que sitúa la creación al comienzo y el juicio final al final refleja una concepción histórica puramente cíclica."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Immanuel Kant consideraba el tiempo como percepción humana.",
-                      "La digitalización no ha influido en la percepción del tiempo."
+                      "El trabajo fabril dio importancia a las jornadas reguladas por horarios.",
+                      "El trabajo fabril dio importancia a las jornadas reguladas por fases lunares necesariamente."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Cuál era la visión del tiempo en la Antigüedad?",
+                    "question": "Representar el paso del tiempo mediante estaciones que vuelven cada año es una concepción ___.",
                     "answers": [
-                      "Cíclico (r)",
-                      "Lineal",
-                      "Imparable"
+                      "cíclica",
+                      "lineal sin repetición",
+                      "sin orden temporal"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué filósofo creía que el tiempo es solo una percepción humana?",
+                    "question": "Kant considera el tiempo una forma de la intuición ___.",
                     "answers": [
-                      "Immanuel Kant (r)",
-                      "Heráclito",
-                      "Martin Heidegger"
+                      "sensible",
+                      "moral",
+                      "teológica"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué influencia tuvo la religión cristiana en la concepción del tiempo?",
+                    "question": "Un relato que sitúa la creación al comienzo y el juicio final al final refleja una concepción histórica ___.",
                     "answers": [
-                      "Lo vio como un desarrollo lineal (r)",
-                      "Lo percibió como algo cíclico",
-                      "Lo entendió como una experiencia interior"
+                      "lineal",
+                      "puramente cíclica",
+                      "sin sucesión"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Quién se preguntó sobre el concepto del presente?",
+                    "question": "La duración que registra un reloj puede diferir de cuánto tiempo ___ que ha pasado.",
                     "answers": [
-                      "Martin Heidegger (r)",
-                      "Henri Bergson",
-                      "Immanuel Kant"
+                      "sentimos",
+                      "se marcó en ese mismo reloj",
+                      "mide esa misma lectura"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué cambió en la visión del tiempo con la Revolución Industrial?",
+                    "question": "El trabajo fabril dio importancia a las jornadas reguladas por ___.",
                     "answers": [
-                      "Se asoció con el trabajo y la productividad (r)",
-                      "Se percibió como algo estático",
-                      "Se dejó de medir con precisión"
+                      "horarios",
+                      "fases lunares necesariamente",
+                      "turnos sin medición alguna"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué se introdujo en el siglo XVII para medir el tiempo?",
+                    "question": "En el siglo XVII, el reloj de ___ permitió mejorar la precisión mucho antes de los relojes atómicos.",
                     "answers": [
-                      "El reloj atómico (r)",
-                      "La máquina de vapor",
-                      "El calendario juliano"
+                      "péndulo",
+                      "cuarzo",
+                      "cesio"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

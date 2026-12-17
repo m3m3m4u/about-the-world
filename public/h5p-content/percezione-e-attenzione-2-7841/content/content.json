@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Percezione* - processo di ricezione di informazioni sensoriali\n*Attenzione* - concentrazione su stimoli rilevanti\n*Multitasking* - svolgere più compiti contemporaneamente\n*Stimoli sensoriali* - informazioni ricevute dai sensi",
+                "textField": "*Percezione* - processo di organizzazione e interpretazione delle informazioni sensoriali\n*Attenzione* - concentrazione su stimoli rilevanti\n*Multitasking* - gestione di più compiti, spesso tramite rapidi passaggi dall’uno all’altro\n*Stimoli sensoriali* - informazioni ricevute dai sensi",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Cervello* - organo che elabora informazioni percepite\n*Percezione selettiva* - selezione di stimoli da percepire\n*Distrazioni* - fattori che riducono l’attenzione\n*ADHD* - disturbo che compromette l’attenzione",
+                "textField": "*Cervello* - organo che elabora informazioni percepite\n*Percezione selettiva* - selezione di stimoli da percepire\n*Distrazioni* - fattori che riducono l’attenzione\n*ADHD* - disturbo del neurosviluppo con disattenzione persistente e/o iperattività e impulsività",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Il cervello elabora le informazioni ricevute ...* - ... dai nostri sensi e ne attribuisce un significato.\n*L’attenzione ci aiuta a concentrarci ...* - ... su compiti rilevanti e importanti per noi.\n*Quando studiamo, dobbiamo evitare distrazioni ...* - ... per concentrarci meglio e ricordare meglio.",
+                "textField": "La percezione implica non solo ricevere segnali sensoriali, ma anche *organizzarli e interpretarli*.\nCon due compiti impegnativi, il multitasking richiede spesso di *alternare rapidamente l’attenzione*.\nNell’ADHD, eventuali difficoltà di attenzione sono persistenti e possono influire sulla vita quotidiana in *più contesti*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*In un ambiente rumoroso, possiamo sentire ...* - ... meglio una conversazione mirata grazie all’attenzione.\n*Il disturbo da deficit di attenzione ...* - ... rende difficile concentrarsi su un compito.\n*Il multitasking riduce l’efficienza ...* - ... perché il cervello cambia continuamente compito.",
+                "textField": "L’attenzione *selettiva* permette di privilegiare stimoli rilevanti per un compito.\nLe *aspettative* possono influenzare l’interpretazione di un segnale ambiguo.\nUn singolo episodio di *distrazione* non basta a identificare un disturbo.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "I sensi trasmettono informazioni al cervello.",
-                      "La percezione è la stessa per tutti."
+                      "La percezione implica non solo ricevere segnali sensoriali, ma anche organizzarli e interpretarli.",
+                      "La percezione implica non solo ricevere segnali sensoriali, ma anche registrarli tutti senza selezione."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La percezione avviene tramite stimoli sensoriali.",
-                      "L’attenzione non ha effetto sull’apprendimento."
+                      "Con due compiti impegnativi, il multitasking richiede spesso di alternare rapidamente l’attenzione.",
+                      "Con due compiti impegnativi, il multitasking richiede spesso di dedicare piena attenzione a entrambi nello stesso istante."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Il cervello elabora le informazioni sensoriali.",
-                      "Il cervello percepisce solo realtà oggettiva."
+                      "Nell’ADHD, eventuali difficoltà di attenzione sono persistenti e possono influire sulla vita quotidiana in più contesti.",
+                      "Nell’ADHD, eventuali difficoltà di attenzione sono persistenti e possono influire sulla vita quotidiana in una sola situazione isolata."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Cos'è la percezione?",
+                    "question": "La percezione implica non solo ricevere segnali sensoriali, ma anche ___.",
                     "answers": [
-                      "Il processo di ricezione di stimoli sensoriali (r)",
-                      "Un tipo di attenzione speciale",
-                      "Un disturbo che colpisce il cervello"
+                      "organizzarli e interpretarli",
+                      "registrarli tutti senza selezione",
+                      "impedire ogni interpretazione"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Cos'è il multitasking?",
+                    "question": "Parlare di multitasking nello studio può indicare il passaggio frequente tra compiti, per esempio tra lettura e ___.",
                     "answers": [
-                      "Svolgere più compiti contemporaneamente (r)",
-                      "L’elaborazione di informazioni sensoriali",
-                      "La selezione di stimoli da percepire"
+                      "messaggistica",
+                      "la stessa frase già letta senza interruzione",
+                      "un unico segnale ignorato"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Cosa succede durante il multitasking?",
+                    "question": "Con due compiti impegnativi, il multitasking richiede spesso di ___.",
                     "answers": [
-                      "Il cervello cambia velocemente compito (r)",
-                      "Non possiamo fare più di un compito",
-                      "Il cervello si concentra su un compito"
+                      "alternare rapidamente l’attenzione",
+                      "dedicare piena attenzione a entrambi nello stesso istante",
+                      "eliminare tutti i costi della distrazione"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Come possiamo migliorare l'attenzione?",
+                    "question": "Durante un compito impegnativo, ridurre le notifiche può limitare ___.",
                     "answers": [
-                      "Evitando distrazioni e concentrandoci (r)",
-                      "Pensando a più cose contemporaneamente",
-                      "Abituandoci alla percezione selettiva"
+                      "le interruzioni",
+                      "la comprensione del testo in ogni caso",
+                      "le conoscenze già acquisite"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Cosa significa percezione selettiva?",
+                    "question": "Notare il proprio nome in mezzo a molte conversazioni mostra che l’attenzione può privilegiare ___.",
                     "answers": [
-                      "Percepire solo alcuni stimoli (r)",
-                      "Elaborare tutti gli stimoli contemporaneamente",
-                      "Ascoltare attentamente la conversazione"
+                      "uno stimolo rilevante",
+                      "tutti gli stimoli allo stesso modo",
+                      "soltanto gli stimoli più forti"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Quali disturbi possono influire sull'attenzione?",
+                    "question": "Nell’ADHD, eventuali difficoltà di attenzione sono persistenti e possono influire sulla vita quotidiana in ___.",
                     "answers": [
-                      "Disturbo da deficit di attenzione (r)",
-                      "Dislessia",
-                      "Depressione"
+                      "più contesti",
+                      "una sola situazione isolata",
+                      "un’unica giornata di studio"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

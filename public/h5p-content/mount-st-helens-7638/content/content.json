@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Schichtvulkan* - Vulkan mit mehreren Lavaschichten\n*Andesit* - magmatisches Gestein mittlerer Härte\n*Basalt* - dunkles vulkanisches Gestein\n*Subduktion* - Abtauchen einer Platte unter andere",
+                "textField": "*Schichtvulkan* - Vulkan, der aus Schichten von Lava und ausgeworfenem Material aufgebaut ist\n*Andesit* - vulkanisches Gestein mittlerer chemischer Zusammensetzung\n*Basalt* - dunkles vulkanisches Gestein\n*Subduktion* - Abtauchen einer Platte unter andere",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Magma* - geschmolzenes Gestein unter der Erde\n*Pyroklastischer Strom* - sehr heißer Lava- und Gasstrom\n*Lahar* - Schlamm- oder Schlammlawine\n*Lavadom* - aufgetürmtes Magma im Krater",
+                "textField": "*Magma* - geschmolzenes Gestein unter der Erde\n*Pyroklastischer Strom* - bodennaher, sehr heißer Strom aus Gas und vulkanischen Partikeln\n*Lahar* - Schlamm- oder Schuttstrom aus Wasser und vulkanischem Material\n*Lavadom* - kuppelförmiger Aufbau aus zäher Lava an einer Austrittsstelle",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Mount St. Helens ...* - ... liegt im Süden von Washington.\n*Die Aschewolken ...* - ... stiegen bis in die Stratosphäre.\n*Pyroklastische Ströme ...* - ... zerstörten Flora und Fauna schnell.",
+                "textField": "Mount St. Helens gehört zu den Vulkanen der *Kaskadenkette*.\nBeim Ausbruch im Mai 1980 wurde Asche weit über den Vulkan hinaus durch *den Wind* verteilt.\nEin Lahar besteht vor allem aus Wasser und *vulkanischem Lockermaterial*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Ein Lahar ...* - ... überschwemmte mehrere Flüsse des Gebiets.\n*Der Lavadom ...* - ... wuchs zwischen 1980 und 2008 kontinuierlich.\n*Taschenratten ...* - ... brachten Samen an die Erdoberfläche.",
+                "textField": "Beim Ausbruch am 18. Mai 1980 rutschte die *Nordflanke* des Vulkans ab.\nDas geschmolzene Gestein unter der Erdoberfläche heißt *Magma*.\nEin *Lavadom* kann entstehen, wenn sich zähflüssige Lava in der Nähe der Austrittsstelle anhäuft.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Mount St. Helens liegt im US-Bundesstaat Washington.",
-                      "Der Vulkan liegt in Oregon."
+                      "Mount St. Helens gehört zu den Vulkanen der Kaskadenkette.",
+                      "Mount St. Helens gehört zu den Vulkanen der Appalachen."
                     ],
                     "subContentId": "6116e564-26c9-4c26-abbc-dfbb8ba5b6ab",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Vulkan gehört zur Kaskadenkette.",
-                      "Seine Höhe beträgt 3000 Meter."
+                      "Beim Ausbruch im Mai 1980 wurde Asche weit über den Vulkan hinaus durch den Wind verteilt.",
+                      "Beim Ausbruch im Mai 1980 wurde Asche weit über den Vulkan hinaus durch die Meeresströmung verteilt."
                     ],
                     "subContentId": "7e8a31d4-9b11-4daf-8d05-acb546f60294",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Ausbruch 1980 zerstörte 500 Quadratkilometer Gebiet.",
-                      "Der Ausbruch 1980 war mild."
+                      "Ein Lahar besteht vor allem aus Wasser und vulkanischem Lockermaterial.",
+                      "Ein Lahar besteht vor allem aus Wasser und flüssiger Lava."
                     ],
                     "subContentId": "d5f1481a-83b2-48b4-a82a-46ed7eff33be",
                     "tip": ""
@@ -697,56 +697,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Wo liegt Mount St. Helens?",
+                    "question": "Mount St. Helens liegt im Südwesten des Bundesstaates ___.",
                     "answers": [
-                      "im Süden von Washington",
-                      "im Norden von Oregon",
-                      "im Westen von Kalifornien"
+                      "Washington",
+                      "Oregon",
+                      "Idaho"
                     ],
                     "subContentId": "c8ab9e5f-1432-46f2-b1e1-b429fa3b73ed"
                   },
                   {
-                    "question": "Welches Gestein bildet den Vulkan?",
+                    "question": "Mount St. Helens gehört zu den Vulkanen der ___.",
                     "answers": [
-                      "Andesit und Basalt",
-                      "Granit und Schiefer",
-                      "Sandstein und Kalkstein"
+                      "Kaskadenkette",
+                      "Appalachen",
+                      "Black Hills"
                     ],
                     "subContentId": "131096ca-f857-4b61-9c89-355bcc74925f"
                   },
                   {
-                    "question": "Wann war der verheerende Ausbruch?",
+                    "question": "Wann ereignete sich der Ausbruch, bei dem die Nordflanke einstürzte?",
                     "answers": [
-                      "29359",
+                      "18. Mai 1980",
                       "5. Juni 1982",
                       "12. April 1979"
                     ],
                     "subContentId": "dce294a6-1ffb-4ffb-ae95-5a18f2d31d67"
                   },
                   {
-                    "question": "Wie hoch stiegen die Aschewolken?",
+                    "question": "Beim Ausbruch im Mai 1980 wurde Asche weit über den Vulkan hinaus durch ___ verteilt.",
                     "answers": [
-                      "18 Kilometer",
-                      "5 Kilometer",
-                      "25 Kilometer"
+                      "den Wind",
+                      "die Meeresströmung",
+                      "einen Gletscher"
                     ],
                     "subContentId": "5435b24c-8576-4fa4-a472-22f73aadc05f"
                   },
                   {
-                    "question": "Wann wurde das National Monument gegründet?",
+                    "question": "Das Mount St. Helens National Volcanic Monument wurde nach dem Ausbruch im Jahr ___ eingerichtet.",
                     "answers": [
                       "1982",
-                      "1978",
-                      "1990"
+                      "1952",
+                      "2012"
                     ],
                     "subContentId": "41631e87-c026-4473-984b-88cda02ff355"
                   },
                   {
-                    "question": "Wie heißt der Vulkan bei den Klickitat-Indianern?",
+                    "question": "Ein Lahar besteht vor allem aus Wasser und ___.",
                     "answers": [
-                      "Loo-Wit",
-                      "Shasta",
-                      "Rainier"
+                      "vulkanischem Lockermaterial",
+                      "flüssiger Lava",
+                      "reinem Wasserdampf"
                     ],
                     "subContentId": "1fbea841-a90d-4ec7-a684-d7bade9c5802"
                   }

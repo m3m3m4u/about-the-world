@@ -399,7 +399,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*La philosophie du langage examine ...* - ... la signification des mots et phrases.\n*Les concepts aident à catégoriser ...* - ... les choses et idées dans le langage.\n*Le contexte influence ...* - ... la signification exacte des mots.",
+                "textField": "La logique aide notamment à vérifier *si une conclusion suit de ses prémisses*.\nL’énoncé « cette phrase est fausse » illustre un paradoxe lié *à l’autoréférence*.\nLa référence d’un nom propre désigne, quand il en a une, *l’entité à laquelle il renvoie*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*La logique structure ...* - ... la pensée correcte et les arguments.\n*La pragmatique s’intéresse à ...* - ... l’utilisation du langage dans différentes situations.\n*Les paradoxes linguistiques remettent en question ...* - ... la validité de certaines affirmations.",
+                "textField": "Un *concept* permet de regrouper des cas selon certains critères.\nLes *prémisses* d’un argument sont les énoncés dont part le raisonnement.\nUne proposition et sa *négation* ne peuvent être vraies ensemble dans la logique classique.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La philosophie du langage étudie la signification des mots.",
-                      "La philosophie du langage ne s'intéresse pas à la signification."
+                      "La logique aide notamment à vérifier si une conclusion suit de ses prémisses.",
+                      "La logique aide notamment à vérifier si une phrase est populaire."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La logique aide à éviter les contradictions dans le langage.",
-                      "La logique n’est pas importante pour le langage."
+                      "L’énoncé « cette phrase est fausse » illustre un paradoxe lié à l’autoréférence.",
+                      "L’énoncé « cette phrase est fausse » illustre un paradoxe lié à la synonymie."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Les mots prennent leur sens selon le contexte.",
-                      "Les mots n'ont qu’une seule signification."
+                      "La référence d’un nom propre désigne, quand il en a une, l’entité à laquelle il renvoie.",
+                      "La référence d’un nom propre désigne, quand il en a une, le nombre de sons qui le composent."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -721,29 +721,29 @@
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Quel est le rôle de la logique dans le langage ?",
+                    "question": "La logique aide notamment à vérifier ___.",
                     "answers": [
-                      "Elle aide à éviter les contradictions.",
-                      "Elle rend les phrases plus complexes.",
-                      "Elle empêche d’utiliser des mots simples."
+                      "si une conclusion suit de ses prémisses",
+                      "si une phrase est populaire",
+                      "si toutes les prémisses sont vraies sans les examiner"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Que sont les paradoxes linguistiques ?",
+                    "question": "L’énoncé « cette phrase est fausse » illustre un paradoxe lié ___.",
                     "answers": [
-                      "Ce sont des affirmations menant à des contradictions.",
-                      "Ce sont des affirmations valides et simples.",
-                      "Ce sont des phrases avec une signification évidente."
+                      "à l’autoréférence",
+                      "à la synonymie",
+                      "à l’ordre alphabétique"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Que représente la référence d’un mot ?",
+                    "question": "La référence d’un nom propre désigne, quand il en a une, ___.",
                     "answers": [
-                      "C’est l’objet ou l’entité désigné par ce mot.",
-                      "C’est l’idée que le mot évoque.",
-                      "C’est la phrase complète dans laquelle il apparaît."
+                      "l’entité à laquelle il renvoie",
+                      "le nombre de sons qui le composent",
+                      "la définition de toutes les expressions voisines"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },

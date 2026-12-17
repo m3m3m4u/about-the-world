@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Motivation* - reason for doing something\n*Intrinsic motivation* - drive from personal interest\n*Extrinsic motivation* - drive from external rewards\n*Inhibit* - to hold back or prevent",
+                "textField": "*Motivation* - reason for doing something\n*Intrinsic motivation* - doing an activity because it is interesting or enjoyable in itself\n*Extrinsic motivation* - doing an activity for a separate result, such as a reward or qualification\n*Inhibit* - to hold back or prevent",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Motivation drives us ...* - ... to work hard every day.\n*Intrinsic motivation ...* - ... comes from personal interest and joy.\n*Positive emotions ...* - ... help us keep working consistently.",
+                "textField": "Reading a book because the activity is enjoyable illustrates *intrinsic* motivation.\nDoing a task to earn a reward is an example of *extrinsic* motivation.\nA learner practises partly because it is fun and partly to pass a test. In this example, intrinsic and extrinsic motives *coexist*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Extrinsic motivation ...* - ... depends on rewards from outside sources.\n*Emotional support ...* - ... encourages us to continue our efforts.\n*Clear goals ...* - ... give us direction and strong focus.",
+                "textField": "Emotions can draw *attention* to what seems important, but can also distract from a task.\nA challenging goal is easier to evaluate when progress can be measured against specific *criteria*.\nTo distinguish doing a task for its own sake from doing it for a reward, ask the learner about their *reasons* for doing it.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Motivation drives effort to achieve goals.",
-                      "Motivation always comes only from outside sources."
+                      "Reading a book because the activity is enjoyable illustrates intrinsic motivation.",
+                      "Reading a book because the activity is enjoyable illustrates externally controlled only motivation."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Intrinsic motivation comes from personal interest.",
-                      "Negative emotions increase energy for tasks."
+                      "A learner practises partly because it is fun and partly to pass a test. In this example, intrinsic and extrinsic motives coexist.",
+                      "A learner practises partly because it is fun and partly to pass a test. In this example, intrinsic and extrinsic motives cancel each other out."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Positive emotions increase motivation significantly.",
-                      "Extrinsic motivation lasts longer than intrinsic."
+                      "A challenging goal is easier to evaluate when progress can be measured against specific criteria.",
+                      "A challenging goal is easier to evaluate when progress can be measured against specific names."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What drives intrinsic motivation?",
+                    "question": "Reading a book because the activity is enjoyable illustrates ___ motivation.",
                     "answers": [
-                      "personal interest and joy",
-                      "external rewards and gifts",
-                      "fear of punishment"
+                      "intrinsic",
+                      "externally controlled only",
+                      "accidental"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "Which emotion increases motivation?",
+                    "question": "Doing a task to earn a reward is an example of ___ motivation.",
                     "answers": [
-                      "happiness and satisfaction",
-                      "anger and sadness",
-                      "fear and frustration"
+                      "extrinsic",
+                      "intrinsic by definition",
+                      "involuntary"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What is extrinsic motivation based on?",
+                    "question": "A learner practises partly because it is fun and partly to pass a test. In this example, intrinsic and extrinsic motives ___.",
                     "answers": [
-                      "external rewards or punishments",
-                      "internal joy and interest",
-                      "personal goals only"
+                      "coexist",
+                      "cancel each other out",
+                      "are indistinguishable"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "How do clear goals affect motivation?",
+                    "question": "Emotions can draw ___ to what seems important, but can also distract from a task.",
                     "answers": [
-                      "increase motivation and focus",
-                      "reduce motivation and energy",
-                      "make tasks harder to complete"
+                      "attention",
+                      "longitude",
+                      "body height"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What role does emotional support play?",
+                    "question": "A challenging goal is easier to evaluate when progress can be measured against specific ___.",
                     "answers": [
-                      "boosts motivation from others",
-                      "reduces motivation and effort",
-                      "causes negative emotions"
+                      "criteria",
+                      "names",
+                      "favourite colours"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "How do negative emotions affect motivation?",
+                    "question": "To distinguish doing a task for its own sake from doing it for a reward, ask the learner about their ___ for doing it.",
                     "answers": [
-                      "reduce energy and motivation",
-                      "increase persistence and effort",
-                      "have no effect on motivation"
+                      "reasons",
+                      "test score",
+                      "birth date"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

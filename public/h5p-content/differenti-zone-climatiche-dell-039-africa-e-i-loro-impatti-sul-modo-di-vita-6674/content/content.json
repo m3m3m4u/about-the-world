@@ -177,7 +177,7 @@
             "action": {
               "library": "H5P.DragText 1.10",
               "params": {
-                "taskDescription": "<p>Trascina le parole nelle caselle corrette!</p>\n",
+                "taskDescription": "<p>Abbina ogni termine alla sua definizione.</p>\n",
                 "overallFeedback": [
                   {
                     "from": 0,
@@ -188,30 +188,30 @@
                 "submitAnswer": "Invia",
                 "tryAgain": "Riprova",
                 "showSolution": "Mostra la soluzione",
-                "dropZoneIndex": "Zona de colocación @index.",
-                "empty": "La zona de Colocación @index está vacía.",
-                "contains": "la zona de Colocación @index contiene elemento @draggable.",
-                "ariaDraggableIndex": "@index de @count elementos que se pueden colocar.",
-                "tipLabel": "Mostra l&#039;indizio",
+                "dropZoneIndex": "Casella @index.",
+                "empty": "La casella @index è vuota.",
+                "contains": "La casella @index contiene l’elemento @draggable.",
+                "ariaDraggableIndex": "Elemento trascinabile @index di @count.",
+                "tipLabel": "Mostra il suggerimento",
                 "correctText": "Corretto!",
-                "incorrectText": "Sbagliato!",
-                "resetDropTitle": "Restablecer colocación",
-                "resetDropDescription": "¿Seguro que quieres restablecer esta zona de colocación?",
-                "grabbed": "Has cogido el elemento a arrastrar.",
-                "cancelledDragging": "Arrastre cancelado.",
+                "incorrectText": "Non corretto.",
+                "resetDropTitle": "Svuota la casella",
+                "resetDropDescription": "Vuoi davvero svuotare questa casella?",
+                "grabbed": "Elemento da trascinare selezionato.",
+                "cancelledDragging": "Trascinamento annullato.",
                 "correctAnswer": "Risposta corretta:",
-                "feedbackHeader": "Feedback",
+                "feedbackHeader": "Risultato",
                 "behaviour": {
                   "enableRetry": true,
                   "enableSolutionsButton": true,
                   "enableCheckButton": true,
                   "instantFeedback": false
                 },
-                "scoreBarLabel": "Has obtenido :num de un total de :total puntos",
-                "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
-                "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
-                "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Zona climatica tropicale* - area con caldo e piogge abbondanti\n*Stagione secca* - periodo senza piogge significative\n*Zona climatica desertica* - area molto arida e calda\n*Nomadi* - persone che si spostano frequentemente",
+                "scoreBarLabel": "Hai ottenuto :num punti su :total.",
+                "a11yCheck": "Verifica le risposte. Saranno indicate come corrette, non corrette o mancanti.",
+                "a11yShowSolution": "Mostra la soluzione. L’esercizio sarà completato con le risposte corrette.",
+                "a11yRetry": "Riprova. Tutte le risposte saranno cancellate e ricomincerai l’esercizio.",
+                "textField": "*Zona climatica tropicale* - area generalmente calda tutto l’anno, con precipitazioni variabili a seconda della regione\n*Stagione secca* - periodo senza piogge significative\n*Zona climatica desertica* - area molto arida che può avere temperature alte o basse\n*Nomadi* - persone che si spostano frequentemente",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -219,7 +219,7 @@
               "metadata": {
                 "contentType": "Drag the Words",
                 "license": "U",
-                "title": "Términos 1",
+                "title": "Vocabolario 1",
                 "defaultLanguage": "it"
               },
               "subContentId": "4a94ce62-c440-4215-bc76-32408bcec41d"
@@ -271,7 +271,7 @@
             "action": {
               "library": "H5P.DragText 1.10",
               "params": {
-                "taskDescription": "<p>Trascina le parole nelle caselle corrette!</p>\n",
+                "taskDescription": "<p>Abbina ogni termine alla sua definizione.</p>\n",
                 "overallFeedback": [
                   {
                     "from": 0,
@@ -282,30 +282,30 @@
                 "submitAnswer": "Invia",
                 "tryAgain": "Riprova",
                 "showSolution": "Mostra la soluzione",
-                "dropZoneIndex": "Zona de colocación @index.",
-                "empty": "La zona de Colocación @index está vacía.",
-                "contains": "la zona de Colocación @index contiene elemento @draggable.",
-                "ariaDraggableIndex": "@index de @count elementos que se pueden colocar.",
-                "tipLabel": "Mostra l&#039;indizio",
+                "dropZoneIndex": "Casella @index.",
+                "empty": "La casella @index è vuota.",
+                "contains": "La casella @index contiene l’elemento @draggable.",
+                "ariaDraggableIndex": "Elemento trascinabile @index di @count.",
+                "tipLabel": "Mostra il suggerimento",
                 "correctText": "Corretto!",
-                "incorrectText": "Sbagliato!",
-                "resetDropTitle": "Restablecer colocación",
-                "resetDropDescription": "¿Seguro que quieres restablecer esta zona de colocación?",
-                "grabbed": "Has cogido el elemento a arrastrar.",
-                "cancelledDragging": "Arrastre cancelado.",
+                "incorrectText": "Non corretto.",
+                "resetDropTitle": "Svuota la casella",
+                "resetDropDescription": "Vuoi davvero svuotare questa casella?",
+                "grabbed": "Elemento da trascinare selezionato.",
+                "cancelledDragging": "Trascinamento annullato.",
                 "correctAnswer": "Risposta corretta:",
-                "feedbackHeader": "Feedback",
+                "feedbackHeader": "Risultato",
                 "behaviour": {
                   "enableRetry": true,
                   "enableSolutionsButton": true,
                   "enableCheckButton": true,
                   "instantFeedback": false
                 },
-                "scoreBarLabel": "Has obtenido :num de un total de :total puntos",
-                "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
-                "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
-                "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Zona climatica temperata* - clima con temperature equilibrate\n*Clima di montagna* - clima fresco e ventoso in altura\n*Savana* - zona con erbe alte e stagioni alternate\n*Bosco pluviale* - foresta con piogge molto abbondanti",
+                "scoreBarLabel": "Hai ottenuto :num punti su :total.",
+                "a11yCheck": "Verifica le risposte. Saranno indicate come corrette, non corrette o mancanti.",
+                "a11yShowSolution": "Mostra la soluzione. L’esercizio sarà completato con le risposte corrette.",
+                "a11yRetry": "Riprova. Tutte le risposte saranno cancellate e ricomincerai l’esercizio.",
+                "textField": "*Zona climatica temperata* - clima con temperature equilibrate\n*Clima di montagna* - clima fresco e ventoso in altura\n*Savana* - ambiente prevalentemente erboso, spesso con alberi sparsi, che può presentare una stagione secca e una piovosa\n*Bosco pluviale* - foresta con piogge molto abbondanti",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -313,7 +313,7 @@
               "metadata": {
                 "contentType": "Drag the Words",
                 "license": "U",
-                "title": "Términos 2",
+                "title": "Vocabolario 2",
                 "defaultLanguage": "it"
               },
               "subContentId": "b74a36f9-2aa3-417a-814c-50e58208f7b3"
@@ -365,7 +365,7 @@
             "action": {
               "library": "H5P.DragText 1.10",
               "params": {
-                "taskDescription": "<p>Completa le frasi!</p>\n",
+                "taskDescription": "<p>Completa le frasi.</p>\n",
                 "overallFeedback": [
                   {
                     "from": 0,
@@ -376,30 +376,30 @@
                 "submitAnswer": "Invia",
                 "tryAgain": "Riprova",
                 "showSolution": "Mostra la soluzione",
-                "dropZoneIndex": "Zona de colocación @index.",
-                "empty": "La zona de Colocación @index está vacía.",
-                "contains": "la zona de Colocación @index contiene elemento @draggable.",
-                "ariaDraggableIndex": "@index de @count elementos que se pueden colocar.",
-                "tipLabel": "Mostra l&#039;indizio",
+                "dropZoneIndex": "Casella @index.",
+                "empty": "La casella @index è vuota.",
+                "contains": "La casella @index contiene l’elemento @draggable.",
+                "ariaDraggableIndex": "Elemento trascinabile @index di @count.",
+                "tipLabel": "Mostra il suggerimento",
                 "correctText": "Corretto!",
-                "incorrectText": "Sbagliato!",
-                "resetDropTitle": "Restablecer colocación",
-                "resetDropDescription": "¿Seguro que quieres restablecer esta zona de colocación?",
-                "grabbed": "Has cogido el elemento a arrastrar.",
-                "cancelledDragging": "Arrastre cancelado.",
+                "incorrectText": "Non corretto.",
+                "resetDropTitle": "Svuota la casella",
+                "resetDropDescription": "Vuoi davvero svuotare questa casella?",
+                "grabbed": "Elemento da trascinare selezionato.",
+                "cancelledDragging": "Trascinamento annullato.",
                 "correctAnswer": "Risposta corretta:",
-                "feedbackHeader": "Feedback",
+                "feedbackHeader": "Risultato",
                 "behaviour": {
                   "enableRetry": true,
                   "enableSolutionsButton": true,
                   "enableCheckButton": true,
                   "instantFeedback": false
                 },
-                "scoreBarLabel": "Has obtenido :num de un total de :total puntos",
-                "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
-                "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
-                "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*La zona tropicale favorisce la crescita delle piante ...* - ... L’agricoltura è importante per molte persone\n*Le piante crescono velocemente grazie all’umidità elevata ...* - ... Gli animali sono numerosi nella zona tropicale\n*La zona desertica ha pochissime precipitazioni ...* - ... La vita è difficile per chi abita nel deserto",
+                "scoreBarLabel": "Hai ottenuto :num punti su :total.",
+                "a11yCheck": "Verifica le risposte. Saranno indicate come corrette, non corrette o mancanti.",
+                "a11yShowSolution": "Mostra la soluzione. L’esercizio sarà completato con le risposte corrette.",
+                "a11yRetry": "Riprova. Tutte le risposte saranno cancellate e ricomincerai l’esercizio.",
+                "textField": "In alcune savane africane, la stagione piovosa si alterna con una stagione *secca*.\nIl Sahara è un deserto, caratterizzato soprattutto da poche *precipitazioni*.\nIl caldo e l’umidità di vaste zone del bacino del Congo favoriscono le foreste *pluviali*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -407,7 +407,7 @@
               "metadata": {
                 "contentType": "Drag the Words",
                 "license": "U",
-                "title": "Registros",
+                "title": "Frasi da completare 1",
                 "defaultLanguage": "it"
               },
               "subContentId": "fc5741fc-cbfd-45c8-9433-cf39572a4b81"
@@ -459,7 +459,7 @@
             "action": {
               "library": "H5P.DragText 1.10",
               "params": {
-                "taskDescription": "<p>Completa le frasi!</p>\n",
+                "taskDescription": "<p>Completa le frasi.</p>\n",
                 "overallFeedback": [
                   {
                     "from": 0,
@@ -470,30 +470,30 @@
                 "submitAnswer": "Invia",
                 "tryAgain": "Riprova",
                 "showSolution": "Mostra la soluzione",
-                "dropZoneIndex": "Zona de colocación @index.",
-                "empty": "La zona de Colocación @index está vacía.",
-                "contains": "la zona de Colocación @index contiene elemento @draggable.",
-                "ariaDraggableIndex": "@index de @count elementos que se pueden colocar.",
-                "tipLabel": "Mostra l&#039;indizio",
+                "dropZoneIndex": "Casella @index.",
+                "empty": "La casella @index è vuota.",
+                "contains": "La casella @index contiene l’elemento @draggable.",
+                "ariaDraggableIndex": "Elemento trascinabile @index di @count.",
+                "tipLabel": "Mostra il suggerimento",
                 "correctText": "Corretto!",
-                "incorrectText": "Sbagliato!",
-                "resetDropTitle": "Restablecer colocación",
-                "resetDropDescription": "¿Seguro que quieres restablecer esta zona de colocación?",
-                "grabbed": "Has cogido el elemento a arrastrar.",
-                "cancelledDragging": "Arrastre cancelado.",
+                "incorrectText": "Non corretto.",
+                "resetDropTitle": "Svuota la casella",
+                "resetDropDescription": "Vuoi davvero svuotare questa casella?",
+                "grabbed": "Elemento da trascinare selezionato.",
+                "cancelledDragging": "Trascinamento annullato.",
                 "correctAnswer": "Risposta corretta:",
-                "feedbackHeader": "Feedback",
+                "feedbackHeader": "Risultato",
                 "behaviour": {
                   "enableRetry": true,
                   "enableSolutionsButton": true,
                   "enableCheckButton": true,
                   "instantFeedback": false
                 },
-                "scoreBarLabel": "Has obtenido :num de un total de :total puntos",
-                "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
-                "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
-                "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Le praterie si trovano nella zona temperata ...* - ... La foresta ospita molte specie animali\n*Il clima di montagna è più fresco ...* - ... Le coltivazioni sono adattate all’altitudine\n*La savana ha stagioni secche e piovose ...* - ... Gli abitanti allevano animali e coltivano cereali",
+                "scoreBarLabel": "Hai ottenuto :num punti su :total.",
+                "a11yCheck": "Verifica le risposte. Saranno indicate come corrette, non corrette o mancanti.",
+                "a11yShowSolution": "Mostra la soluzione. L’esercizio sarà completato con le risposte corrette.",
+                "a11yRetry": "Riprova. Tutte le risposte saranno cancellate e ricomincerai l’esercizio.",
+                "textField": "A parità di latitudine, un altopiano può essere più fresco a causa della maggiore *altitudine*.\nDove le piogge si concentrano in pochi mesi, l’inizio della stagione umida può guidare il calendario della *semina*.\nNelle regioni africane con clima mediterraneo, di solito il periodo più secco è l’*estate*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -501,7 +501,7 @@
               "metadata": {
                 "contentType": "Drag the Words",
                 "license": "U",
-                "title": "Registros",
+                "title": "Frasi da completare 2",
                 "defaultLanguage": "it"
               },
               "subContentId": "a8bdf3b3-dac7-40e5-bdfd-f199401a2c3e"
@@ -579,44 +579,44 @@
             "action": {
               "library": "H5P.Summary 1.10",
               "params": {
-                "intro": "<p>Scegli l'affermazione corretta</p>\n",
+                "intro": "<p>Scegli l’affermazione corretta.</p>\n",
                 "overallFeedback": [
                   {
                     "from": 0,
                     "to": 100
                   }
                 ],
-                "solvedLabel": "Progreso:",
-                "scoreLabel": "Respuestas incorrectas:",
-                "resultLabel": "Tu resultado",
-                "labelCorrect": "Correcte.",
-                "labelIncorrect": "Sbagliato! Por favor inténtalo otra vez.",
-                "alternativeIncorrectLabel": "Incorrecto",
+                "solvedLabel": "Avanzamento:",
+                "scoreLabel": "Risposte non corrette:",
+                "resultLabel": "Il tuo risultato",
+                "labelCorrect": "Risposta corretta.",
+                "labelIncorrect": "Risposta non corretta. Riprova.",
+                "alternativeIncorrectLabel": "Non corretto",
                 "labelCorrectAnswers": "Risposte corrette.",
-                "tipButtonLabel": "Mostra l&#039;indizio",
-                "scoreBarLabel": "Has conseguido :num de un total de :total puntos",
-                "progressText": "Progreso :num de :total",
+                "tipButtonLabel": "Mostra il suggerimento",
+                "scoreBarLabel": "Hai ottenuto :num punti su :total.",
+                "progressText": "Avanzamento: :num su :total",
                 "summaries": [
                   {
                     "summary": [
-                      "La zona tropicale ha due stagioni principali.",
-                      "Il clima montano è caldo e stabile."
+                      "In alcune savane africane, la stagione piovosa si alterna con una stagione secca.",
+                      "In alcune savane africane, la stagione piovosa si alterna con una stagione polare."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La savana ospita elefanti e leoni.",
-                      "La zona costiera è fredda e secca."
+                      "Il caldo e l’umidità di vaste zone del bacino del Congo favoriscono le foreste pluviali.",
+                      "Il caldo e l’umidità di vaste zone del bacino del Congo favoriscono le foreste boreali."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Il clima desertico è molto arido.",
-                      "Le persone nel deserto non si spostano."
+                      "Dove le piogge si concentrano in pochi mesi, l’inizio della stagione umida può guidare il calendario della semina.",
+                      "Dove le piogge si concentrano in pochi mesi, l’inizio della stagione umida può guidare il calendario della marea."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -627,7 +627,7 @@
               "metadata": {
                 "contentType": "Summary",
                 "license": "U",
-                "title": "Vero o falso?",
+                "title": "Scegli l’affermazione corretta",
                 "defaultLanguage": "it"
               }
             },
@@ -697,71 +697,71 @@
                   "nextButtonLabel": "Domanda successiva",
                   "showSolutionButtonLabel": "Mostra la soluzione",
                   "retryButtonLabel": "Riprova",
-                  "solutionViewTitle": "Lista Solución",
+                  "solutionViewTitle": "Soluzioni",
                   "correctText": "Corretto!",
-                  "incorrectText": "Sbagliato!",
-                  "muteButtonLabel": "Silenciar sonido de retroalimentación",
-                  "closeButtonLabel": "Cerrar",
-                  "slideOfTotal": "Diapositiva :num de :total",
-                  "scoreBarLabel": "Has conseguido :num de un total de :total puntos",
-                  "solutionListQuestionNumber": "Pregunta :num",
-                  "a11yShowSolution": "Mostra la soluzione. Il compito sarà valutato con la risposta corretta.",
-                  "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                  "shouldSelect": "Debería haber sido seleccionada",
-                  "shouldNotSelect": "NO debería haber sido seleccionada"
+                  "incorrectText": "Non corretto.",
+                  "muteButtonLabel": "Disattiva i suoni delle risposte",
+                  "closeButtonLabel": "Chiudi",
+                  "slideOfTotal": "Domanda :num di :total",
+                  "scoreBarLabel": "Hai ottenuto :num punti su :total.",
+                  "solutionListQuestionNumber": "Domanda :num",
+                  "a11yShowSolution": "Mostra la soluzione. L’esercizio sarà completato con le risposte corrette.",
+                  "a11yRetry": "Riprova. Tutte le risposte saranno cancellate e ricomincerai l’esercizio.",
+                  "shouldSelect": "Risposta da selezionare",
+                  "shouldNotSelect": "Risposta da non selezionare"
                 },
                 "choices": [
                   {
-                    "question": "Qual è la caratteristica principale della zona tropicale?",
+                    "question": "In alcune savane africane, la stagione piovosa si alterna con una stagione ___.",
                     "answers": [
-                      "Alte temperature e piogge abbondanti",
-                      "Temperature fredde e poca umidità",
-                      "Clima arido e desertico"
+                      "secca",
+                      "polare",
+                      "di neve permanente"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Dove si trovano vaste praterie in Africa?",
+                    "question": "Il Sahara è un deserto, caratterizzato soprattutto da poche ___.",
                     "answers": [
-                      "Nella zona climatica temperata",
-                      "Nella zona desertica",
-                      "Nella savana"
+                      "precipitazioni",
+                      "rocce",
+                      "ore di luce"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Come vivono molti abitanti del deserto?",
+                    "question": "Il caldo e l’umidità di vaste zone del bacino del Congo favoriscono le foreste ___.",
                     "answers": [
-                      "Sono nomadi e allevano cammelli",
-                      "Vivono in città grandi",
-                      "Praticano solo agricoltura"
+                      "pluviali",
+                      "boreali",
+                      "mediterranee"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Qual è la caratteristica del clima di montagna?",
+                    "question": "A parità di latitudine, un altopiano può essere più fresco a causa della maggiore ___.",
                     "answers": [
-                      "È fresco e ventoso",
-                      "È caldo e umido",
-                      "È arido e molto caldo"
+                      "altitudine",
+                      "longitudine misurata in ore",
+                      "estensione dei confini"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Cosa caratterizza il clima subtropicale?",
+                    "question": "Dove le piogge si concentrano in pochi mesi, l’inizio della stagione umida può guidare il calendario della ___.",
                     "answers": [
-                      "Estati calde e inverni miti",
-                      "Temperature sempre fredde",
-                      "Piogge abbondanti tutto l’anno"
+                      "semina",
+                      "marea",
+                      "rotazione terrestre"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Quale attività è importante nella zona costiera?",
+                    "question": "Nelle regioni africane con clima mediterraneo, di solito il periodo più secco è l’___.",
                     "answers": [
-                      "La pesca",
-                      "L’allevamento di cammelli",
-                      "La caccia nelle foreste"
+                      "estate",
+                      "inverno",
+                      "autunno inoltrato"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

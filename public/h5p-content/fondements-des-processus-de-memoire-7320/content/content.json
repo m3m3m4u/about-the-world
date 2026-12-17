@@ -211,7 +211,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*mémoire* - capacité de stocker et récupérer des informations\n*acquisition* - réception des informations par nos sens\n*stockage* - conservation des informations dans le cerveau\n*récupération* - retrouvée des informations stockées",
+                "textField": "*mémoire* - capacité de stocker et récupérer des informations\n*encodage* - transformation d’une information en une forme qui peut être retenue\n*stockage* - conservation des informations dans le cerveau\n*récupération* - processus qui permet de retrouver une information en mémoire",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*mémoire à court terme* - conserve les informations temporairement\n*mémoire à long terme* - conserve les informations de manière durable\n*répétition espacée* - répétition régulière pour renforcer la mémoire\n*mémoire de travail* - utilise et traite les informations à court terme",
+                "textField": "*mémoire à court terme* - conserve les informations temporairement\n*mémoire à long terme* - conserve les informations de manière durable\n*répétition espacée* - révision d’un même contenu lors de séances séparées dans le temps\n*mémoire de travail* - utilise et traite les informations à court terme",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*La mémoire à court terme conserve ...* - ... des informations pendant une courte durée.\n*La mémoire de travail est utilisée ...* - ... lors de la résolution de problèmes.\n*Les informations sont stockées à long terme ...* - ... dans la mémoire à long terme.",
+                "textField": "On distingue notamment l’encodage, la conservation et *la récupération*.\nPour retenir une nouvelle information, l’attention facilite *son encodage*.\nLa mémoire à long terme ne conserve *pas une copie exacte de toutes nos expériences*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*La répétition renforce la mémoire ...* - ... et aide à mieux se souvenir.\n*L’attention améliore le processus ...* - ... de réception et de stockage des informations.\n*L’oubli survient parfois ...* - ... lorsqu’on ne répète pas assez les informations.",
+                "textField": "La mémoire de *travail* permet de conserver provisoirement une information tout en l’utilisant.\nSe tester de mémoire à des moments *espacés* peut aider à retenir une notion.\nSe souvenir peut impliquer de *reconstruire* certains détails.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La mémoire permet de retenir des connaissances.",
-                      "La mémoire à court terme conserve des informations indéfiniment."
+                      "On distingue notamment l’encodage, la conservation et la récupération.",
+                      "On distingue notamment l’encodage, la conservation et la mesure des réflexes."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La répétition améliore la rétention d'informations.",
-                      "Les erreurs de mémoire ne peuvent pas être corrigées."
+                      "Pour retenir une nouvelle information, l’attention facilite son encodage.",
+                      "Pour retenir une nouvelle information, l’attention facilite sa conservation garantie à vie."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "L'attention est nécessaire pour stocker des informations.",
-                      "La mémoire à long terme est limitée."
+                      "La mémoire à long terme ne conserve pas une copie exacte de toutes nos expériences.",
+                      "La mémoire à long terme enregistre chaque détail sans exception."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -721,11 +721,11 @@
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Comment fonctionne la mémoire ?",
+                    "question": "On distingue notamment l’encodage, la conservation et ___.",
                     "answers": [
-                      "En trois étapes : acquisition, stockage et récupération",
-                      "Avec un seul système de traitement",
-                      "En n'ayant qu’une seule étape"
+                      "la récupération",
+                      "la mesure des réflexes",
+                      "l’absence d’oubli"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
@@ -739,29 +739,29 @@
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Quelle étape est nécessaire pour stocker des informations ?",
+                    "question": "Pour retenir une nouvelle information, l’attention facilite ___.",
                     "answers": [
-                      "L’attention",
-                      "Le stockage",
-                      "La répétition"
+                      "son encodage",
+                      "sa conservation garantie à vie",
+                      "la suppression de toutes les distractions futures"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Quel est l’effet de la répétition sur la mémoire ?",
+                    "question": "Pour mémoriser une notion, il peut être plus utile de ___.",
                     "answers": [
-                      "Elle renforce la mémoire à long terme",
-                      "Elle détruit les informations inutiles",
-                      "Elle empêche la mémoire à court terme"
+                      "s’entraîner à la rappeler lors de plusieurs séances espacées",
+                      "la relire une seule fois sans essayer de la retrouver",
+                      "confondre familiarité et mémorisation"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Où sont stockées toutes nos expériences et événements ?",
+                    "question": "La mémoire à long terme ___.",
                     "answers": [
-                      "Dans la mémoire à long terme",
-                      "Dans la mémoire à court terme",
-                      "Dans la mémoire de travail"
+                      "ne conserve pas une copie exacte de toutes nos expériences",
+                      "enregistre chaque détail sans exception",
+                      "fonctionne indépendamment de toute expérience"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

@@ -11,7 +11,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:3em;\"><strong>The Transistor</strong></span></p>\n\n<p><strong><span style=\"font-size:1.5em;\">Information and exercises</span></strong></p>\n"
+                "text": "<p><span style=\"font-size:2em;\"><strong>Transistors</strong></span></p>\n<p><strong>Sources:</strong> <a href=\"https://openstax.org/books/university-physics-volume-3/pages/9-7-semiconductor-devices\" target=\"_blank\" rel=\"noopener noreferrer\">openstax.org</a></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Transistor* - small electronic switch or amplifier\n*Amplify* - increase strength of signals\n*Semiconductor* - material with controlled conductivity\n*Collector* - transistor part collecting current",
+                "textField": "*semiconductor* – A transistor is a device made from ___ materials.\n*amplifier* – In electronics it can act as a switch or as an ___.\n*emitter* – A bipolar transistor has a base, a collector, and an ___.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -240,7 +240,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:1.5em;\"><strong>Important Terms (1)</strong></span></p>\n"
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Key terms (1)</strong></span></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Emitter* - transistor part emitting current\n*Base* - transistor part controlling current flow\n*Microchip* - small chip with many transistors\n*Quantum computer* - computer using quantum effects",
+                "textField": "*collector* – In a bipolar transistor, a small base current can control a larger current between the emitter and ___.\n*gate* – A field-effect transistor instead uses a voltage at a ___ to control conduction through a channel.\n*logic* – Digital circuits combine many transistors to implement ___ operations.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -334,7 +334,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:1.5em;\"><strong>Important Terms (2)</strong></span></p>\n"
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Key terms (2)</strong></span></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*A transistor controls current flow ...* - ... through its base.\n*Scientists invented the transistor ...* - ... in the year 1947.\n*Semiconductors have ...* - ... special electrical properties important.",
+                "textField": "A transistor is a device made from *semiconductor* materials.\nIn electronics it can act as a switch or as an *amplifier*.\nA bipolar transistor has a base, a collector, and an *emitter*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -428,7 +428,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:1.5em;\"><strong>Complete Sentences (1)</strong></span></p>\n"
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Fill in the blanks (1)</strong></span></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*A transistor can switch ...* - ... an electric current on or off.\n*Microchips contain billions ...* - ... of tiny transistor components today.\n*Amplifiers use transistors ...* - ... to increase signal strength clearly.",
+                "textField": "In a bipolar transistor, a small base current can control a larger current between the emitter and *collector*.\nA field-effect transistor instead uses a voltage at a *gate* to control conduction through a channel.\nDigital circuits combine many transistors to implement *logic* operations.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -522,7 +522,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:1.5em;\"><strong>Complete Sentences (2)</strong></span></p>\n"
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Fill in the blanks (2)</strong></span></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -553,7 +553,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:1.5em;\"><strong>True or false?</strong></span></p>\n"
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Choose the true statements</strong></span></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "The transistor was invented in 1947.",
-                      "Transistors were invented before tubes."
+                      "A transistor is a device made from semiconductor materials.",
+                      "A transistor is a device made from ordinary glass only materials."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Transistors control current flow in circuits.",
-                      "A transistor is larger than tubes."
+                      "In electronics it can act as a switch or as an amplifier.",
+                      "In electronics it can act as a switch or as an mechanical gear."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Silicon is used to make transistors.",
-                      "Microchips do not contain transistors."
+                      "A bipolar transistor has a base, a collector, and an emitter.",
+                      "A bipolar transistor has a base, a collector, and an electrolyte."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -652,7 +652,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:1.5em;\"><strong>Questions</strong></span></p>\n"
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Complete the statements</strong></span></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Who invented the transistor?",
+                    "question": "A transistor is a device made from ___ materials.",
                     "answers": [
-                      "Three scientists in 1947",
-                      "One scientist in 1960",
-                      "Two scientists in 1930"
+                      "semiconductor",
+                      "ordinary glass only",
+                      "wood fiber"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What material is commonly used for transistors?",
+                    "question": "In electronics it can act as a switch or as an ___.",
                     "answers": [
-                      "Silicon",
-                      "Copper",
-                      "Plastic"
+                      "amplifier",
+                      "mechanical gear",
+                      "optical mirror"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What are the three parts of a transistor?",
+                    "question": "A bipolar transistor has a base, a collector, and an ___.",
                     "answers": [
-                      "Base, collector, emitter",
-                      "Anode, cathode, gate",
-                      "Input, output, control"
+                      "emitter",
+                      "electrolyte",
+                      "inductor"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What happens when voltage is applied to the base?",
+                    "question": "In a bipolar transistor, a small base current can control a larger current between the emitter and ___.",
                     "answers": [
-                      "Current flows between collector and emitter",
-                      "The transistor stops current flow",
-                      "The transistor melts"
+                      "collector",
+                      "the package label",
+                      "a nearby magnet outside the circuit"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "How do transistors amplify signals?",
+                    "question": "A field-effect transistor instead uses a voltage at a ___ to control conduction through a channel.",
                     "answers": [
-                      "By controlling a larger output voltage",
-                      "By reducing voltage input",
-                      "By blocking current flow"
+                      "gate",
+                      "gear shaft",
+                      "cathode ray tube"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "Where are transistors found?",
+                    "question": "Digital circuits combine many transistors to implement ___ operations.",
                     "answers": [
-                      "In almost all modern electronics",
-                      "Only in radios",
-                      "Only in light bulbs"
+                      "logic",
+                      "combustion",
+                      "fractional distillation"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

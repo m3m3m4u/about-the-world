@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Bluestone Gneiss* - harter, natürlicher Stein\n*Marmor* - weißer, edler Naturstein\n*Aussichtsplattform* - erhöhte Fläche zum Beobachten\n*Gedenkstein* - Stein zur Erinnerung an Personen oder Gruppen",
+                "textField": "*Bluestone Gneiss* - harter, natürlicher Stein\n*Marmor* - umgewandeltes Gestein, das unterschiedliche Farben und Maserungen haben kann\n*Aussichtsplattform* - erhöhte Fläche zum Beobachten\n*Gedenkstein* - Stein zur Erinnerung an Personen oder Gruppen",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Das Monument wurde gebaut ...* - ... um George Washington zu ehren.\n*Robert Mills entwarf den Plan ...* - ... für einen Obelisken mit Säulen.\n*Die Bauarbeiten begannen ...* - ... am 4. Juli 1848.",
+                "textField": "Das Washington Monument erinnert an *den ersten Präsidenten George Washington*.\nDie kleine Metallkappe an der Spitze besteht aus *Aluminium*.\nNach heutiger Angabe des National Park Service führen vom Boden bis zur Aussichtsebene in 500 Fuß Höhe *896 Stufen*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Das Fundament besteht ...* - ... aus Bluestone Gneiss und Granit.\n*Die Spitze enthält ...* - ... 2,85 Kilogramm reines Aluminium.\n*Im Inneren gibt es ...* - ... 194 Gedenksteine und eine Statue.",
+                "textField": "Die Form des Denkmals ist ein *Obelisk*.\nDer Bau wurde *1884* fertiggestellt und im folgenden Jahr eingeweiht.\nDas Monument steht auf der *National Mall*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Das Monument steht in Washington, D.C.",
-                      "Das Monument steht in New York City."
+                      "Das Washington Monument erinnert an den ersten Präsidenten George Washington.",
+                      "Das Washington Monument erinnert an den Präsidenten Abraham Lincoln."
                     ],
                     "subContentId": "94c03fa0-7ae7-428d-b53e-3dd9a949aebe",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Es wurde zu Ehren von George Washington gebaut.",
-                      "Es wurde nach dem Bürgerkrieg gebaut."
+                      "Die kleine Metallkappe an der Spitze besteht aus Aluminium.",
+                      "Die kleine Metallkappe an der Spitze besteht aus Kupfer."
                     ],
                     "subContentId": "162b076b-4e90-454c-81d0-3904aefcfc92",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Robert Mills entwarf den Obelisken.",
-                      "Die Spitze besteht aus Gold."
+                      "Nach heutiger Angabe des National Park Service führen vom Boden bis zur Aussichtsebene in 500 Fuß Höhe 896 Stufen.",
+                      "Nach heutiger Angabe des National Park Service führen vom Boden bis zur Aussichtsebene in 500 Fuß Höhe 897 Stufen."
                     ],
                     "subContentId": "8d44d426-25f6-4a6a-9b25-742fd9deeddb",
                     "tip": ""
@@ -706,38 +706,38 @@
                     "subContentId": "61c3320d-b528-4a46-b728-1f5e310b2025"
                   },
                   {
-                    "question": "Wer war George Washington?",
+                    "question": "Das Washington Monument erinnert an ___.",
                     "answers": [
-                      "erster Präsident der USA",
-                      "amerikanischer Architekt",
-                      "Bürgerkriegsgeneral"
+                      "den ersten Präsidenten George Washington",
+                      "den Präsidenten Abraham Lincoln",
+                      "den Präsidenten Franklin D. Roosevelt"
                     ],
                     "subContentId": "93d31a5e-da57-41d3-990d-894b0b358f16"
                   },
                   {
-                    "question": "Welche Form hat das Monument?",
+                    "question": "Die pfeilerartige Form mit spitzem Abschluss bezeichnet man als ___.",
                     "answers": [
                       "Obelisk",
                       "Kuppel",
-                      "Turm"
+                      "Halbkugel"
                     ],
                     "subContentId": "ad82b6a0-80e0-4757-85d9-b662017c280f"
                   },
                   {
-                    "question": "Aus welchem Material besteht die Spitze?",
+                    "question": "Die kleine Metallkappe an der Spitze besteht aus ___.",
                     "answers": [
                       "Aluminium",
-                      "Marmor",
-                      "Granit"
+                      "Kupfer",
+                      "Gusseisen"
                     ],
                     "subContentId": "0372778f-947f-4471-bf71-a118aa242121"
                   },
                   {
-                    "question": "Wie viele Stufen gibt es im Monument?",
+                    "question": "Nach heutiger Angabe des National Park Service führen vom Boden bis zur Aussichtsebene in 500 Fuß Höhe ___.",
                     "answers": [
-                      "897",
-                      "1000",
-                      "500"
+                      "896 Stufen",
+                      "897 Stufen",
+                      "898 Stufen"
                     ],
                     "subContentId": "fb86fdc3-b183-457f-8484-ac529fc4dbea"
                   },

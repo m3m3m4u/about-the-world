@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Hemisferio occidental* - mitad de la Tierra al oeste del meridiano\n*Istmo de Panamá* - estrecha franja que une dos continentes\n*Tundra* - zona fría sin árboles\n*Praderas* - grandes extensiones de hierba",
+                "textField": "*Hemisferio occidental* - mitad de la Tierra situada al oeste de Greenwich y al este del meridiano opuesto\n*Istmo de Panamá* - estrecha franja que une dos continentes\n*Tundra* - zona fría sin árboles\n*Praderas* - grandes extensiones de hierba",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Selvas tropicales* - bosques densos y húmedos\n*Coníferas* - árboles con hojas en forma de aguja\n*Alpinas* - relacionadas con las altas montañas\n*Suculentas* - plantas que almacenan agua",
+                "textField": "*Selvas tropicales* - bosques densos y húmedos\n*Coníferas* - plantas leñosas con semillas en conos, como los pinos\n*Alpinas* - relacionadas con las altas montañas\n*Suculentas* - plantas que almacenan agua",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*América del Norte tiene bosques grandes ...* - ... y desiertos áridos.\n*Los Andes se extienden a lo largo ...* - ... de América del Sur.\n*En el norte hay tundra fría ...* - ... y en el sur selvas.",
+                "textField": "América del Norte y América del Sur están conectadas por el *istmo de Panamá*.\nLa cordillera de los Apalaches está en el *este* de América del Norte.\nLos *Andes* recorren el oeste de América del Sur.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La fauna incluye osos y bisontes ...* - ... en diferentes hábitats.\n*El clima tropical predomina en ...* - ... México y América Central.\n*Las plantas suculentas crecen en ...* - ... las regiones desérticas del sur.",
+                "textField": "En el extremo norte de América del Norte hay *tundra*, una formación vegetal de regiones frías con pocos o ningún árbol.\nLa cuenca del Amazonas contiene una vasta *selva húmeda* en latitudes tropicales.\nEl desierto de Atacama muestra que en América del Sur también hay regiones de clima muy *árido*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "América del Norte tiene montañas y llanuras.",
-                      "Los desiertos están en el norte de América del Sur."
+                      "América del Norte y América del Sur están conectadas por el istmo de Panamá.",
+                      "América del Norte y América del Sur están conectadas por el estrecho de Bering."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El istmo de Panamá conecta ambos continentes.",
-                      "El clima en México es frío y seco."
+                      "Los Andes recorren el oeste de América del Sur.",
+                      "Los Apalaches recorren el oeste de América del Sur."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "En América del Sur están los Andes más largos.",
-                      "En América del Norte no hay bosques."
+                      "La cuenca del Amazonas contiene una vasta selva húmeda en latitudes tropicales.",
+                      "La cuenca del Amazonas contiene una vasta taiga en latitudes tropicales."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué une América del Norte y América del Sur?",
+                    "question": "América del Norte y América del Sur están conectadas por el ___.",
                     "answers": [
-                      "el istmo de Panamá",
-                      "el río Amazonas",
-                      "las montañas Andes"
+                      "istmo de Panamá",
+                      "estrecho de Bering",
+                      "paso de Drake"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué paisaje domina en el este de América del Norte?",
+                    "question": "La cordillera de los Apalaches está en el ___ de América del Norte.",
                     "answers": [
-                      "las llanuras planas",
-                      "las montañas altas",
-                      "la tundra fría"
+                      "este",
+                      "extremo oeste junto al Pacífico",
+                      "sur de México"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Cuál es la cadena montañosa más larga?",
+                    "question": "Los ___ recorren el oeste de América del Sur.",
                     "answers": [
-                      "los Andes",
-                      "los Alpes",
-                      "las Rocosas"
+                      "Andes",
+                      "Apalaches",
+                      "Alpes"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué tipo de clima hay en el norte de América del Norte?",
+                    "question": "En el extremo norte de América del Norte hay ___, una formación vegetal de regiones frías con pocos o ningún árbol.",
                     "answers": [
-                      "clima frío",
-                      "clima tropical",
-                      "clima desértico"
+                      "tundra",
+                      "selva húmeda tropical",
+                      "manglar"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué animales habitan en las selvas del Amazonas?",
+                    "question": "La cuenca del Amazonas contiene una vasta ___ en latitudes tropicales.",
                     "answers": [
-                      "monos y jaguares",
-                      "osos y alces",
-                      "pingüinos y leones marinos"
+                      "selva húmeda",
+                      "taiga",
+                      "estepa fría"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué tipo de vegetación crece en las zonas desérticas de América del Sur?",
+                    "question": "El desierto de Atacama muestra que en América del Sur también hay regiones de clima muy ___.",
                     "answers": [
-                      "plantas resistentes a la sequía",
-                      "bosques de coníferas",
-                      "praderas de hierba"
+                      "árido",
+                      "húmedo todo el año",
+                      "polar marino"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

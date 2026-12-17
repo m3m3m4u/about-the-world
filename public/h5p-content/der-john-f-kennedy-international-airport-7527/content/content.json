@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*AirTrain JFK* - Bahnverbindung zwischen Terminals und Stadt\n*Drehkreuz* - zentraler Flughafen für Fluggesellschaften\n*Betonbahn* - Startbahn aus Beton gebaut\n*Asphaltbahn* - Startbahn aus Asphalt gebaut",
+                "textField": "*AirTrain JFK* - Bahn, die Terminals mit Umsteigepunkten zum Nahverkehr verbindet\n*Drehkreuz* - zentraler Flughafen für Fluggesellschaften\n*Betonbahn* - Startbahn aus Beton gebaut\n*Asphaltbahn* - Startbahn aus Asphalt gebaut",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Flughafen ist groß ...* - ... und hat viele Terminals.\n*Terminal 5 ist bekannt ...* - ... für das TWA Flight Center.\n*AirTrain JFK verbindet ...* - ... alle Terminals und Parkhäuser.",
+                "textField": "Die Zahl der am JFK betriebenen Passagierterminals kann sich ändern, wenn Terminals *geschlossen, ersetzt oder neu eröffnet werden*.\nDas 2001 eröffnete Terminal 4 ersetzte *das frühere International Arrivals Building*.\nEin Terminal und eine Startbahn erfüllen verschiedene Aufgaben: Das Terminal dient *der Abfertigung von Reisenden*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*JetBlue Airways nutzt ...* - ... den Flughafen als Drehkreuz.\n*Die längste Startbahn ...* - ... misst 4423 Meter in Beton.\n*Über 1,6 Millionen Tonnen ...* - ... Fracht wurden 2024 transportiert.",
+                "textField": "Der Flughafen JFK liegt in *Queens*.\n*Vier* Start- und Landebahnen bilden das Bahnsystem des Flughafens.\nDer Flughafen hieß zunächst allgemein *Idlewild* und wurde später nach Präsident Kennedy benannt.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "John F. Kennedy Airport liegt in Queens.",
-                      "Der Flughafen liegt in Manhattan."
+                      "Die Zahl der am JFK betriebenen Passagierterminals kann sich ändern, wenn Terminals geschlossen, ersetzt oder neu eröffnet werden.",
+                      "Die Zahl der am JFK betriebenen Passagierterminals kann sich ändern, wenn die Uhr auf Sommerzeit umgestellt wird."
                     ],
                     "subContentId": "40ffa1d4-e7fd-4c06-9fd0-83ca32f92f50",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Flughafen hat sechs Passagierterminals.",
-                      "Terminal 4 wurde 1998 eröffnet."
+                      "Das 2001 eröffnete Terminal 4 ersetzte das frühere International Arrivals Building.",
+                      "Das 2001 eröffnete Terminal 4 ersetzte das gesamte Flugfeld von LaGuardia."
                     ],
                     "subContentId": "12fc8cd9-d9eb-4c74-ad44-e18925124975",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Terminal 1 kann Airbus A380 abfertigen.",
-                      "AirTrain JFK wurde 1942 gebaut."
+                      "Ein Terminal und eine Startbahn erfüllen verschiedene Aufgaben: Das Terminal dient der Abfertigung von Reisenden.",
+                      "Ein Terminal und eine Startbahn erfüllen verschiedene Aufgaben: Das Terminal dient dem Abheben und Landen von Flugzeugen."
                     ],
                     "subContentId": "81611459-a232-427e-8270-c6c6a7447ec8",
                     "tip": ""
@@ -697,11 +697,11 @@
                 },
                 "choices": [
                   {
-                    "question": "Wie viele Passagierterminals hat JFK?",
+                    "question": "Die Zahl der am JFK betriebenen Passagierterminals kann sich ändern, wenn ___.",
                     "answers": [
-                      "sechs",
-                      "vier",
-                      "acht"
+                      "Terminals geschlossen, ersetzt oder neu eröffnet werden",
+                      "die Uhr auf Sommerzeit umgestellt wird",
+                      "ein Flug eine andere Flugnummer erhält"
                     ],
                     "subContentId": "d46d9834-4c8b-44b1-a18d-da3b0773a958"
                   },
@@ -715,11 +715,11 @@
                     "subContentId": "8c2759a9-0206-4398-bd8d-2669e07617ef"
                   },
                   {
-                    "question": "Welches Terminal wurde 2001 umgebaut?",
+                    "question": "Das 2001 eröffnete Terminal 4 ersetzte ___.",
                     "answers": [
-                      "Terminal 4",
-                      "Terminal 1",
-                      "Terminal 5"
+                      "das frühere International Arrivals Building",
+                      "das gesamte Flugfeld von LaGuardia",
+                      "den Hauptbahnhof von Manhattan"
                     ],
                     "subContentId": "1bcef375-7600-44ca-b3c6-14e0a9d460b1"
                   },
@@ -733,20 +733,20 @@
                     "subContentId": "6d4e6cbe-bb5b-48e7-a162-3ab2f5a58a13"
                   },
                   {
-                    "question": "Welche Bahn ist 4423 Meter lang?",
+                    "question": "Ein Terminal und eine Startbahn erfüllen verschiedene Aufgaben: Das Terminal dient ___.",
                     "answers": [
-                      "die längste Startbahn",
-                      "die Asphaltbahn",
-                      "Terminalbahn"
+                      "der Abfertigung von Reisenden",
+                      "dem Abheben und Landen von Flugzeugen",
+                      "ausschließlich der Flugsicherung"
                     ],
                     "subContentId": "5b02c1cb-c722-42f8-8bfe-61334d35d197"
                   },
                   {
-                    "question": "Wie viele Fluggesellschaften fliegen JFK an?",
+                    "question": "Der AirTrain JFK schafft Verbindungen zwischen Terminals und ___.",
                     "answers": [
-                      "rund 70",
-                      "rund 50",
-                      "rund 100"
+                      "Umsteigepunkten zum Stadt- und Regionalverkehr",
+                      "drei Fernbahnhöfen in Manhattan ohne Umstieg",
+                      "dem Flughafen Atlanta"
                     ],
                     "subContentId": "81219bd6-a989-4d01-a07e-4ef59f78e1e9"
                   }

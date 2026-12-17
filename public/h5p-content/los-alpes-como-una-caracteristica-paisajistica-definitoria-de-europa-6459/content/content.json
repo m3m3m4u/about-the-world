@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Placas tectónicas* - capas rígidas de la corteza terrestre\n*Macizo alpino* - parte más alta de los Alpes\n*Coníferas* - árboles con hojas en forma de aguja\n*Avalanchas* - caída rápida de nieve en montaña",
+                "textField": "*Placas tectónicas* - bloques rígidos de litosfera que se desplazan lentamente\n*Macizo alpino* - conjunto compacto de montañas dentro de la cordillera alpina\n*Coníferas* - plantas como pinos y abetos, que suelen producir conos\n*Avalanchas* - caída rápida de nieve en montaña",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Los Alpes forman una cadena ...* - ... montañosa impresionante y extensa.\n*El Mont Blanc alcanza ...* - ... una altura de 4.808 metros.\n*La fauna incluye gamuzas ...* - ... y cabras montesas adaptadas.",
+                "textField": "Los Alpes se formaron por procesos vinculados a la *convergencia* de placas tectónicas.\nUna cresta que separa las aguas que van a cuencas distintas funciona como *divisoria* de aguas.\nEl Rin nace en la región alpina y vierte sus aguas en el mar del *Norte*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Las nevadas fuertes ocurren ...* - ... especialmente en invierno frío.\n*Las personas viven en ...* - ... los Alpes desde hace siglos.\n*El turismo atrae visitantes ...* - ... tanto en verano como invierno.",
+                "textField": "El derretimiento estacional de la *nieve* acumulada en invierno puede aumentar el caudal en primavera.\nPara cruzar una barrera montañosa por ferrocarril sin subir hasta el paso, puede construirse un *túnel* de base.\nEn algunas zonas alpinas, la poca nieve durante el invierno afecta directamente al turismo de *esquí*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Los Alpes se formaron por placas tectónicas.",
-                      "Los Alpes están solo en Francia."
+                      "Los Alpes se formaron por procesos vinculados a la convergencia de placas tectónicas.",
+                      "Los Alpes se formaron por procesos vinculados a la separación oceánica de placas tectónicas."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El Mont Blanc es el pico más alto.",
-                      "Los picos más altos tienen 2.000 metros."
+                      "El Rin nace en la región alpina y vierte sus aguas en el mar del Norte.",
+                      "El Rin nace en la región alpina y vierte sus aguas en el mar del Mediterráneo."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El clima varía según altitud.",
-                      "No hay fauna en las zonas altas."
+                      "Para cruzar una barrera montañosa por ferrocarril sin subir hasta el paso, puede construirse un túnel de base.",
+                      "Para cruzar una barrera montañosa por ferrocarril sin subir hasta el paso, puede construirse un puente levadizo de base."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué causó la formación de los Alpes?",
+                    "question": "Los Alpes se formaron por procesos vinculados a la ___ de placas tectónicas.",
                     "answers": [
-                      "El desplazamiento de placas tectónicas",
-                      "La actividad volcánica intensa",
-                      "La erosión del viento"
+                      "convergencia",
+                      "separación oceánica",
+                      "sedimentación fluvial"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Cuál es el pico más alto?",
+                    "question": "Una cresta que separa las aguas que van a cuencas distintas funciona como ___ de aguas.",
                     "answers": [
-                      "Mont Blanc",
-                      "Monte Rosa",
-                      "Matterhorn"
+                      "divisoria",
+                      "reserva",
+                      "conducto"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Cuántos kilómetros mide la cadena de los Alpes?",
+                    "question": "El Rin nace en la región alpina y vierte sus aguas en el mar del ___.",
                     "answers": [
-                      "Aproximadamente 1.200 kilómetros",
-                      "500 kilómetros",
-                      "2.500 kilómetros"
+                      "Norte",
+                      "Mediterráneo",
+                      "Negro"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué tipo de árboles crecen en las zonas bajas?",
+                    "question": "El derretimiento estacional de la ___ acumulada en invierno puede aumentar el caudal en primavera.",
                     "answers": [
-                      "Coníferas",
-                      "Robles",
-                      "Palmeras"
+                      "nieve",
+                      "roca",
+                      "morrena"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Cuál es una actividad económica importante hoy?",
+                    "question": "Para cruzar una barrera montañosa por ferrocarril sin subir hasta el paso, puede construirse un ___ de base.",
                     "answers": [
-                      "Turismo",
-                      "Agricultura",
-                      "Minería"
+                      "túnel",
+                      "puente levadizo",
+                      "teleférico"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué fenómeno natural es común en invierno?",
+                    "question": "En algunas zonas alpinas, la poca nieve durante el invierno afecta directamente al turismo de ___.",
                     "answers": [
-                      "Nevadas fuertes",
-                      "Sequías",
-                      "Terremotos"
+                      "esquí",
+                      "playa",
+                      "cruceros marítimos"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

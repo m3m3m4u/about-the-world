@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Michigansee ist groß ...* - ... und sehr bekannt.\n*Chicago wächst schnell ...* - ... wegen starker Industrialisierung.\n*Viele Flüsse fließen ...* - ... in den Michigansee hinein.",
+                "textField": "Der Michigansee ist unter den fünf Großen Seen der einzige, der *vollständig in den USA liegt*.\nQuaggamuscheln können das Ökosystem verändern, weil sie *viel Plankton aus dem Wasser filtern*.\nAngaben zur Bevölkerung rund um den See beziehen sich je nach Quelle auf Uferregion, *Einzugsgebiet oder eine andere Abgrenzung*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Sleeping Bear Dunes schützt ...* - ... Natur und Tierwelt effektiv.\n*Beaver Island ist beliebt ...* - ... bei vielen Touristen.\n*Moderne Fähren fahren ...* - ... regelmäßig über den Michigansee.",
+                "textField": "Die *Mackinacstraße* verbindet den Michigansee mit dem Huronsee.\nChicago liegt am *Südwestufer* des Michigansees.\nDie Quaggamuschel ist in den Großen Seen eine *invasive* Art.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Der Michigansee ist größer als die Schweiz.",
-                      "Der Michigansee liegt unter dem Meeresspiegel."
+                      "Der Michigansee ist unter den fünf Großen Seen der einzige, der vollständig in den USA liegt.",
+                      "Der Michigansee ist unter den fünf Großen Seen der einzige, der vollständig in Kanada liegt."
                     ],
                     "subContentId": "3e10bbe8-c321-45ee-88b8-efd166bfdfae",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die Ufer des Michigansees sind 2633 Kilometer lang.",
-                      "Der Huronsee ist kleiner als der Michigansee."
+                      "Quaggamuscheln können das Ökosystem verändern, weil sie viel Plankton aus dem Wasser filtern.",
+                      "Quaggamuscheln können das Ökosystem verändern, weil sie Salzwasser aus dem Ozean in den See leiten."
                     ],
                     "subContentId": "d74928b5-b1fc-4834-b2d9-151495343555",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Chicago liegt am Michigansee in Illinois.",
-                      "Milwaukee liegt in Michigan."
+                      "Angaben zur Bevölkerung rund um den See beziehen sich je nach Quelle auf Uferregion, Einzugsgebiet oder eine andere Abgrenzung.",
+                      "Angaben zur Bevölkerung rund um den See beziehen sich je nach Quelle immer auf dasselbe exakt festgelegte Gebiet."
                     ],
                     "subContentId": "03d4b3e8-4e1c-4998-b511-990bf0b5a03e",
                     "tip": ""
@@ -697,20 +697,20 @@
                 },
                 "choices": [
                   {
-                    "question": "Wie hoch liegt der Michigansee über dem Meer?",
+                    "question": "Der Michigansee ist unter den fünf Großen Seen der einzige, der ___.",
                     "answers": [
-                      "176 Meter",
-                      "100 Meter",
-                      "250 Meter"
+                      "vollständig in den USA liegt",
+                      "vollständig in Kanada liegt",
+                      "keine Verbindung zu anderen Großen Seen hat"
                     ],
                     "subContentId": "2fbf3d88-ec6f-46a9-969c-fe42fb6901d1"
                   },
                   {
-                    "question": "Welche Straße verbindet Michigan- und Huronsee?",
+                    "question": "Die Verbindung zwischen Michigansee und Huronsee heißt ___.",
                     "answers": [
                       "Mackinacstraße",
-                      "Panamakanal",
-                      "Eriestraße"
+                      "Niagarafälle",
+                      "Sankt-Lorenz-Mündung"
                     ],
                     "subContentId": "b7922eac-5240-4333-94d5-64700003050d"
                   },
@@ -724,29 +724,29 @@
                     "subContentId": "e6a55d23-77d4-4f54-8d91-63dd48ec7a51"
                   },
                   {
-                    "question": "Welche Muschel verdrängt andere Arten im See?",
+                    "question": "Quaggamuscheln können das Ökosystem verändern, weil sie ___.",
                     "answers": [
-                      "Quagga-Dreikantmuschel",
-                      "Austernmuschel",
-                      "Miesmuschel"
+                      "viel Plankton aus dem Wasser filtern",
+                      "Salzwasser aus dem Ozean in den See leiten",
+                      "durch ihre Wanderung den Wasserspiegel um mehrere Meter erhöhen"
                     ],
                     "subContentId": "83ca4a45-8f9f-4d66-a771-a2076f5457f1"
                   },
                   {
-                    "question": "Wie viele Menschen leben rund um den Michigansee?",
+                    "question": "Angaben zur Bevölkerung rund um den See beziehen sich je nach Quelle ___.",
                     "answers": [
-                      "12 Millionen",
-                      "5 Millionen",
-                      "20 Millionen"
+                      "auf Uferregion, Einzugsgebiet oder eine andere Abgrenzung",
+                      "immer auf dasselbe exakt festgelegte Gebiet",
+                      "nur auf die Einwohner des Bundesstaats Michigan"
                     ],
                     "subContentId": "56522d98-a20e-49a4-9649-ddf89a7aad6d"
                   },
                   {
-                    "question": "Welches Schiff sank 1847 auf dem Michigansee?",
+                    "question": "Für den Schiffsverkehr ist der Michigansee über die Mackinacstraße verbunden mit ___.",
                     "answers": [
-                      "Raddampfer Phoenix",
-                      "Lady Elgin",
-                      "City of Milwaukee"
+                      "dem Huronsee",
+                      "dem Eriesee ohne Zwischenstation",
+                      "dem Atlantik direkt auf Höhe von Chicago"
                     ],
                     "subContentId": "6a7ba77d-ad42-44b0-92e8-f7db749ca1d8"
                   }

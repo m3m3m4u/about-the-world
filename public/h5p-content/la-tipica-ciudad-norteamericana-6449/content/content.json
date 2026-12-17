@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Rascacielos* - edificios muy altos y modernos\n*Suburbano* - estilo de casas fuera del centro\n*Downtown* - centro de la ciudad norteamericana\n*Transporte público* - sistema de buses y trenes",
+                "textField": "*Rascacielos* - edificios de gran altura con numerosos pisos\n*Suburbano* - relativo a los barrios o localidades de la periferia de una ciudad\n*Downtown* - centro de la ciudad norteamericana\n*Transporte público* - servicios de transporte abiertos a la población, como autobuses, metro o tranvías",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Las calles son anchas ...* - ... y bien construidas.\n*Downtown tiene museos ...* - ... y teatros importantes.\n*El metro en Nueva York ...* - ... es muy conocido.",
+                "textField": "Una cuadrícula urbana está formada por calles que se cruzan regularmente formando *manzanas*.\nEn muchas ciudades norteamericanas, downtown designa el *centro* de la ciudad.\nAntes de que se generalizara el automóvil, algunas áreas suburbanas crecieron a lo largo de líneas de *tranvía* y trenes de cercanías.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Las zonas verdes ayudan ...* - ... a purificar el aire.\n*La diversidad cultural ...* - ... enriquece la vida urbana.\n*Las empresas grandes ...* - ... están en centros financieros.",
+                "textField": "Una concentración de oficinas y comercios lejos del centro histórico puede formar un nuevo *polo* de actividad.\nLa expansión de barrios poco densos junto a autopistas puede aumentar la dependencia del *automóvil*.\nNo hay un único modelo urbano norteamericano: la historia y el trazado *varían* de una ciudad a otra.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Las calles norteamericanas suelen ser anchas.",
-                      "Las ciudades no tienen parques infantiles."
+                      "Una cuadrícula urbana está formada por calles que se cruzan regularmente formando manzanas.",
+                      "Una cuadrícula urbana está formada por calles que se cruzan regularmente formando túneles ferroviarios."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Downtown tiene museos y teatros importantes.",
-                      "El centro no ofrece opciones de compras."
+                      "Antes de que se generalizara el automóvil, algunas áreas suburbanas crecieron a lo largo de líneas de tranvía y trenes de cercanías.",
+                      "Antes de que se generalizara el automóvil, algunas áreas suburbanas crecieron a lo largo de líneas de aviación comercial y trenes de cercanías."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El metro de Nueva York es muy conocido.",
-                      "El transporte público solo usa autobuses."
+                      "La expansión de barrios poco densos junto a autopistas puede aumentar la dependencia del automóvil.",
+                      "La expansión de barrios poco densos junto a autopistas puede aumentar la dependencia del desplazamiento breve a pie."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Cómo son las calles en ciudades norteamericanas?",
+                    "question": "Una cuadrícula urbana está formada por calles que se cruzan regularmente formando ___.",
                     "answers": [
-                      "anchas y bien construidas",
-                      "estrechas y antiguas",
-                      "solo peatonales"
+                      "manzanas",
+                      "túneles ferroviarios",
+                      "fronteras rurales"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué es Downtown?",
+                    "question": "En muchas ciudades norteamericanas, downtown designa el ___ de la ciudad.",
                     "answers": [
-                      "el centro de la ciudad",
-                      "una zona rural",
-                      "un parque grande"
+                      "centro",
+                      "suburbio más alejado",
+                      "límite exterior"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué incluye el transporte público?",
+                    "question": "Antes de que se generalizara el automóvil, algunas áreas suburbanas crecieron a lo largo de líneas de ___ y trenes de cercanías.",
                     "answers": [
-                      "autobuses, trenes y metro",
-                      "solo coches particulares",
-                      "bicicletas eléctricas"
+                      "tranvía",
+                      "aviación comercial",
+                      "transporte de contenedores"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué ofrecen las zonas verdes?",
+                    "question": "Una concentración de oficinas y comercios lejos del centro histórico puede formar un nuevo ___ de actividad.",
                     "answers": [
-                      "espacio para actividades recreativas",
-                      "solo áreas de estacionamiento",
-                      "edificios modernos"
+                      "polo",
+                      "desierto urbano sin actividad",
+                      "barrio exclusivamente agrícola"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué caracteriza a la población urbana?",
+                    "question": "La expansión de barrios poco densos junto a autopistas puede aumentar la dependencia del ___.",
                     "answers": [
-                      "diversidad cultural y social",
-                      "homogeneidad cultural",
-                      "poca gente"
+                      "automóvil",
+                      "desplazamiento breve a pie",
+                      "tranvía en toda la periferia"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Dónde trabajan personas en ciudades grandes?",
+                    "question": "No hay un único modelo urbano norteamericano: la historia y el trazado ___ de una ciudad a otra.",
                     "answers": [
-                      "en centros financieros y negocios",
-                      "solo en el campo",
-                      "en fábricas agrícolas"
+                      "varían",
+                      "son idénticos",
+                      "se fijan por la misma ley histórica"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

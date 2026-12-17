@@ -247,7 +247,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "a7:a10\n*Fauvismo - Estilo artístico con énfasis en colores puros y vívidos* - \n*Cubismo - Tendencia artística que rompe con la perspectiva tradicional* - \n*Textura - Característica táctil y visual de una superficie en el arte* - \n*Simbolismo - Uso de símbolos para representar ideas o cualidades* -",
+                "textField": "*búsqueda de identidad* - ¿Qué preocupación ocupa un lugar central en su obra según el texto?\n*Demian* - ¿Qué obra vincula la lectura con el cambio de perspectiva tras la guerra?\n*El lobo estepario* - ¿Qué novela de 1927 aborda la lucha interior de un hombre?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -341,7 +341,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Abstracto - Arte que no representa objetos de la realidad de manera directa* - \n*Cerámica - Arte de crear objetos de arcilla endurecida por el calor* - \n*Constelaciones - Serie famosa de obras de Joan Miró* - \n*Folklore - Tradición y cultura popular de una comunidad* -",
+                "textField": "*Siddhartha* - ¿En qué novela aparece el viaje espiritual de un joven en la India antigua?\n*1946* - ¿Cuándo recibió el Premio Nobel de Literatura?\n*1962* - ¿En qué año murió Hermann Hesse?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -435,7 +435,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Joan Miró nació en Barcelona ...* - ... el 20 de abril de 1893.\n*Estudió en la Escuela de Bellas ...* - ... Artes de Barcelona.\n*Miró fue influido por el surrealismo ...* - ... y el cubismo.",
+                "textField": "El texto destaca como tema central la *búsqueda de identidad*.\nEl texto relaciona la perspectiva posterior a la guerra con *Demian*.\nLa novela de 1927 sobre una lucha interior se titula *El lobo estepario*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -529,7 +529,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Sus obras incluyen texturas ...* - ... y materiales no convencionales.\n*Miró expandió los límites ...* - ... del surrealismo.\n*Recibió reconocimientos y ...* - ... exposiciones internacionales.\n*Su legado sigue inspirando ...* - ... a artistas contemporáneos.",
+                "textField": "El viaje espiritual en la India antigua se narra en *Siddhartha*.\nHermann Hesse recibió el Nobel de Literatura en *1946*.\nHermann Hesse falleció en *1962*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -635,32 +635,32 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Miró es conocido por su estilo surrealista y abstracto.",
-                      "Joan Miró nunca experimentó con técnicas no convencionales."
+                      "El texto destaca como tema central la búsqueda de identidad.",
+                      "El texto destaca como tema central la expansión colonial."
                     ],
                     "subContentId": "96ce3f07-d71b-4929-b1d2-2f8b1230e9a2",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Contribuyó al arte con pinturas, esculturas y cerámicas.",
-                      "Su estilo se mantuvo constante a lo largo de su carrera."
+                      "El texto relaciona la perspectiva posterior a la guerra con Demian.",
+                      "El texto relaciona la perspectiva posterior a la guerra con Doktor Faustus."
                     ],
                     "subContentId": "891da73b-2a7e-46bb-a729-f82c852bf980",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Su primera exposición individual fue en Barcelona en 1918.",
-                      "Miró no tuvo influencia en la cultura popular."
+                      "La novela de 1927 sobre una lucha interior se titula El lobo estepario.",
+                      "La novela de 1927 sobre una lucha interior se titula Demian."
                     ],
                     "subContentId": "9ea09fa0-ca58-45d5-a114-a76be2081271",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Incorporó elementos de la cultura catalana en su obra.",
-                      "Rechazó la abstracción y el simbolismo en su arte."
+                      "El viaje espiritual en la India antigua se narra en Siddhartha.",
+                      "El viaje espiritual en la India antigua se narra en El lobo estepario."
                     ],
                     "subContentId": "b33f057e-95b9-4c97-b716-c143ceb1b525",
                     "tip": ""
@@ -756,62 +756,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿En qué ciudad nació Joan Miró?",
+                    "question": "¿Qué preocupación ocupa un lugar central en su obra según el texto?",
                     "answers": [
-                      "Barcelona",
-                      "Madrid",
-                      "París",
-                      "Roma"
+                      "búsqueda de identidad",
+                      "expansión colonial",
+                      "historia industrial"
                     ],
                     "subContentId": "5a0dc745-d988-4edb-97cc-468b17e38d20"
                   },
                   {
-                    "question": "¿Qué movimiento artístico influenció fuertemente a Miró?",
+                    "question": "¿Qué obra vincula la lectura con el cambio de perspectiva tras la guerra?",
                     "answers": [
-                      "Surrealismo",
-                      "Impresionismo",
-                      "Realismo",
-                      "Expresionismo"
+                      "Demian",
+                      "Doktor Faustus",
+                      "El proceso"
                     ],
                     "subContentId": "335384f8-6051-423c-912e-b856c912a4a1"
                   },
                   {
-                    "question": "¿Cuál es una serie famosa de Miró?",
+                    "question": "¿Qué novela de 1927 aborda la lucha interior de un hombre?",
                     "answers": [
-                      "Constelaciones",
-                      "Naturalezas muertas",
-                      "Paisajes urbanos",
-                      "Retratos"
+                      "El lobo estepario",
+                      "Demian",
+                      "Siddhartha"
                     ],
                     "subContentId": "534905b4-88fd-42d4-b25e-481dbdfbdbd8"
                   },
                   {
-                    "question": "¿Qué técnica es notable en la obra de Miró?",
+                    "question": "¿En qué novela aparece el viaje espiritual de un joven en la India antigua?",
                     "answers": [
-                      "Uso de texturas y materiales inusuales",
-                      "Pinceladas gruesas",
-                      "Dibujo detallado",
-                      "Pintura al óleo tradicional"
+                      "Siddhartha",
+                      "El lobo estepario",
+                      "El juego de los abalorios"
                     ],
                     "subContentId": "dc8c229f-70a2-43f3-a77d-753713a62b62"
                   },
                   {
-                    "question": "¿Dónde se encuentra la Fundación Joan Miró?",
+                    "question": "¿Cuándo recibió el Premio Nobel de Literatura?",
                     "answers": [
-                      "Barcelona",
-                      "Madrid",
-                      "Londres",
-                      "Nueva York"
+                      "1946",
+                      "1936",
+                      "1956"
                     ],
                     "subContentId": "70ec4339-cdb4-46b4-8603-57c6c2bee0a0"
                   },
                   {
-                    "question": "¿En qué se destacó Miró además de la pintura?",
+                    "question": "¿En qué año murió Hermann Hesse?",
                     "answers": [
-                      "Escultura y cerámica",
-                      "Fotografía",
-                      "Arquitectura",
-                      "Música"
+                      "1962",
+                      "1942",
+                      "1982"
                     ],
                     "subContentId": "5af9576c-8f32-4f4e-b87f-d4bae6a4b39b"
                   }

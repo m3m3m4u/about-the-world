@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Alimentación saludable* - dieta que favorece el bienestar\n*Movimiento* - actividad física que mejora la salud\n*Sueño reparador* - descanso profundo que recupera energía\n*Estrés* - reacción del cuerpo ante situaciones de presión",
+                "textField": "*Alimentación saludable* - dieta que favorece el bienestar\n*Movimiento* - actividad física del cuerpo; caminar o bailar son ejemplos\n*Sueño reparador* - descanso que permite despertarse sintiéndose recuperado\n*Estrés* - respuesta física o mental ante una situación exigente",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Higiene* - conjunto de prácticas para mantener la limpieza\n*Digestión* - proceso de descomposición de alimentos en el cuerpo\n*Hidratación* - consumo adecuado de líquidos para el cuerpo\n*Sustancias nocivas* - elementos que dañan la salud",
+                "textField": "*Higiene* - hábitos de cuidado y limpieza que ayudan a proteger la salud\n*Digestión* - proceso de descomposición de alimentos en el cuerpo\n*Hidratación* - mantenimiento de una cantidad adecuada de agua en el organismo\n*Sustancias nocivas* - elementos que dañan la salud",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La alimentación equilibrada es clave para mantener ...* - ... una buena salud física y mental.\n*El ejercicio regular mejora el sistema cardiovascular ...* - ... y fortalece los músculos de todo el cuerpo.\n*Dormir entre siete y nueve horas ayuda a ...* - ... tener energía para las actividades del día.",
+                "textField": "Una alimentación equilibrada se caracteriza por *la variedad de alimentos nutritivos*.\nUna forma de incorporar actividad física a la rutina es *caminar a un ritmo adecuado*.\nPara favorecer el descanso suele ser útil mantener *horarios de sueño regulares*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Evitar el tabaco y el alcohol favorece el ...* - ... bienestar del corazón y los pulmones.\n*El estrés excesivo puede tener efectos negativos ...* - ... sobre la salud física y emocional.\n*Las visitas al médico ayudan a detectar enfermedades ...* - ... a tiempo y a mantener la salud.",
+                "textField": "En un día caluroso, una forma de reponer líquidos es *beber agua a lo largo del día*.\nLas vacunas ayudan a prevenir *determinadas enfermedades infecciosas*.\nSi el estrés interfiere de manera continua con la vida diaria, puede ayudar *buscar apoyo profesional*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Una alimentación saludable mejora el sistema inmunológico.",
-                      "El alcohol es beneficioso para la salud del hígado."
+                      "Una alimentación equilibrada se caracteriza por la variedad de alimentos nutritivos.",
+                      "Una alimentación equilibrada se caracteriza por el consumo exclusivo de un alimento."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El estrés prolongado puede perjudicar la salud.",
-                      "El estrés no tiene ningún efecto negativo a largo plazo."
+                      "Para favorecer el descanso suele ser útil mantener horarios de sueño regulares.",
+                      "Para favorecer el descanso suele ser útil mantener una hora de acostarse distinta cada noche."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El agua favorece una buena digestión.",
-                      "Dormir 5 horas es suficiente para los adultos."
+                      "Las vacunas ayudan a prevenir determinadas enfermedades infecciosas.",
+                      "Las vacunas ayudan a prevenir todas las enfermedades hereditarias."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué es fundamental para una buena salud?",
+                    "question": "Una alimentación equilibrada se caracteriza por ___.",
                     "answers": [
-                      "Una alimentación equilibrada (r)",
-                      "El estrés constante",
-                      "Comer alimentos con mucho azúcar"
+                      "la variedad de alimentos nutritivos",
+                      "el consumo exclusivo de un alimento",
+                      "la exclusión de todos los grupos de alimentos salvo uno"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué ayuda a reducir el estrés?",
+                    "question": "¿Qué actividad cotidiana puede contribuir a moverse más?",
                     "answers": [
-                      "La meditación (r)",
-                      "Comer más azúcar",
-                      "Ver televisión durante horas"
+                      "caminar a un ritmo adecuado",
+                      "pasar más tiempo sentado",
+                      "sustituir todo movimiento por descanso"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Cuántas horas deben dormir los adultos?",
+                    "question": "Para favorecer el descanso suele ser útil mantener ___.",
                     "answers": [
-                      "Entre siete y nueve horas (r)",
-                      "Cinco horas",
-                      "Doce horas"
+                      "horarios de sueño regulares",
+                      "una hora de acostarse distinta cada noche",
+                      "un horario que interrumpe el sueño varias veces"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué actividad deportiva puedes realizar a cualquier hora?",
+                    "question": "¿Qué práctica ayuda a cuidar la hidratación?",
                     "answers": [
-                      "Caminar (r)",
-                      "Natación",
-                      "Correr maratones"
+                      "beber agua a lo largo del día",
+                      "evitar beber durante toda la jornada",
+                      "sustituir el agua por bebidas alcohólicas"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué favorece el agua en el cuerpo?",
+                    "question": "Las vacunas ayudan a prevenir ___.",
                     "answers": [
-                      "Una buena digestión (r)",
-                      "Cansancio",
-                      "Estreñimiento"
+                      "determinadas enfermedades infecciosas",
+                      "todas las enfermedades hereditarias",
+                      "todas las lesiones deportivas"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué protege contra enfermedades peligrosas?",
+                    "question": "¿Qué se puede hacer si el estrés persistente dificulta la vida diaria?",
                     "answers": [
-                      "Las vacunas (r)",
-                      "Las pastillas de vitaminas",
-                      "El azúcar"
+                      "buscar apoyo profesional",
+                      "ocultar lo que ocurre para no preocupar a nadie",
+                      "dar por hecho que no existen alternativas"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

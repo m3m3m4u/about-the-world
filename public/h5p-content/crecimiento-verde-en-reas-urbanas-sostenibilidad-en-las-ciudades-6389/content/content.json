@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Crecimiento verde* - desarrollo ecológico y sostenible urbano\n*Hábitats naturales* - ambientes donde viven especies vivas\n*Energías renovables* - fuentes de energía no agotables\n*Reciclaje* - proceso de reutilizar materiales usados",
+                "textField": "*Crecimiento verde* - desarrollo ecológico y sostenible urbano\n*Hábitats naturales* - ambientes donde viven especies vivas\n*Energías renovables* - fuentes que se reponen mediante procesos naturales en escalas de tiempo humanas\n*Reciclaje* - transformación de residuos en materiales que pueden volver a utilizarse",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Electromovilidad* - transporte basado en energía eléctrica\n*Gestión de residuos* - manejo eficiente de basura urbana\n*Autosuficiencia* - capacidad de producir alimentos propios\n*Arquitectura ecológica* - construcción eficiente y amigable ambientalmente",
+                "textField": "*Electromovilidad* - transporte basado en energía eléctrica\n*Gestión de residuos* - manejo eficiente de basura urbana\n*Autosuficiencia* - capacidad de cubrir necesidades propias sin depender de aportes externos\n*Arquitectura ecológica* - construcción eficiente y amigable ambientalmente",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Las ciudades verdes ...* - ... cuidan los recursos naturales.\n*El transporte público ...* - ... reduce las emisiones contaminantes.\n*Los espacios verdes ...* - ... mejoran el aire urbano.",
+                "textField": "Aislar mejor los edificios puede reducir la energía necesaria para calentar y *enfriar* sus interiores.\nÁrboles de sombra y suelos permeables pueden reducir el calor y la *escorrentía* superficial tras la lluvia.\nSi las viviendas están cerca de tiendas y servicios, pueden acortarse los *desplazamientos* cotidianos.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La energía solar ...* - ... es una fuente renovable importante.\n*Los edificios verdes ...* - ... consumen menos energía eléctrica.\n*La jardinería urbana ...* - ... fomenta la autosuficiencia alimentaria.",
+                "textField": "Reparar objetos o devolver envases para utilizarlos de nuevo son formas de *reutilización*.\nUna ciudad que mide la sostenibilidad debe observar el consumo de recursos y los *impactos* ambientales, no solo el crecimiento económico.\nUn huerto comunitario puede aportar alimentos y un lugar de encuentro, pero no garantiza la *autosuficiencia alimentaria* de toda la ciudad.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "El crecimiento verde protege el medio ambiente.",
-                      "Las ciudades verdes consumen más energía."
+                      "Aislar mejor los edificios puede reducir la energía necesaria para calentar y enfriar sus interiores.",
+                      "Aislar mejor los edificios puede reducir la energía necesaria para calentar y ampliar sus interiores."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Las ciudades sostenibles usan recursos eficientemente.",
-                      "El reciclaje no ayuda al medio ambiente."
+                      "Si las viviendas están cerca de tiendas y servicios, pueden acortarse los desplazamientos cotidianos.",
+                      "Si las viviendas están cerca de tiendas y servicios, pueden acortarse los horarios laborales por ley cotidianos."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los espacios verdes mejoran la calidad del aire.",
-                      "Los edificios verdes contaminan más."
+                      "Una ciudad que mide la sostenibilidad debe observar el consumo de recursos y los impactos ambientales, no solo el crecimiento económico.",
+                      "Una ciudad que mide la sostenibilidad debe observar el consumo de recursos y los nombres ambientales, no solo el crecimiento económico."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué es el crecimiento verde?",
+                    "question": "Aislar mejor los edificios puede reducir la energía necesaria para calentar y ___ sus interiores.",
                     "answers": [
-                      "Desarrollo urbano ecológico y sostenible",
-                      "Construcción de rascacielos altos",
-                      "Uso exclusivo de combustibles fósiles"
+                      "enfriar",
+                      "ampliar",
+                      "demoler"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué ayuda a reducir emisiones en las ciudades?",
+                    "question": "Árboles de sombra y suelos permeables pueden reducir el calor y la ___ superficial tras la lluvia.",
                     "answers": [
-                      "Transporte sostenible",
-                      "Mayor uso de coches privados",
-                      "Construcción sin aislamiento"
+                      "escorrentía",
+                      "evapotranspiración en todos los casos",
+                      "precipitación"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Por qué son importantes los espacios verdes?",
+                    "question": "Si las viviendas están cerca de tiendas y servicios, pueden acortarse los ___ cotidianos.",
                     "answers": [
-                      "Mejoran la calidad del aire",
-                      "Generan más contaminación",
-                      "Reducen la biodiversidad"
+                      "desplazamientos",
+                      "horarios laborales por ley",
+                      "períodos de lluvias"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué se promueve en las ciudades sostenibles?",
+                    "question": "Reparar objetos o devolver envases para utilizarlos de nuevo son formas de ___.",
                     "answers": [
-                      "Reciclaje y uso eficiente de recursos",
-                      "Construcción sin cuidado ambiental",
-                      "Consumo elevado de energía"
+                      "reutilización",
+                      "eliminación en vertedero",
+                      "incineración"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Cómo contribuye la arquitectura ecológica?",
+                    "question": "Una ciudad que mide la sostenibilidad debe observar el consumo de recursos y los ___ ambientales, no solo el crecimiento económico.",
                     "answers": [
-                      "Reduce consumo energético",
-                      "Aumenta la contaminación urbana",
-                      "Impide el uso de paneles solares"
+                      "impactos",
+                      "nombres",
+                      "impuestos"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué práctica urbana ayuda a la autosuficiencia?",
+                    "question": "Un huerto comunitario puede aportar alimentos y un lugar de encuentro, pero no garantiza la ___ de toda la ciudad.",
                     "answers": [
-                      "Jardinería urbana",
-                      "Uso intensivo de combustibles fósiles",
-                      "Construcción de grandes autopistas"
+                      "autosuficiencia alimentaria",
+                      "participación de sus propios usuarios",
+                      "existencia de una parcela cultivada"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

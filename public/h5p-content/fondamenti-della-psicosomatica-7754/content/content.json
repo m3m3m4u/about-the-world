@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Psicosomatica* - interazione tra corpo e psiche\n*Stress* - tensione mentale o emotiva\n*Ansia* - preoccupazione e paura persistente\n*Disturbi gastrointestinali* - problemi all&#039;apparato digerente",
+                "textField": "*Psicosomatica* - studio dei rapporti tra processi corporei, esperienze psicologiche e contesto sociale nella salute\n*Stress* - tensione mentale o emotiva\n*Ansia* - preoccupazione e paura persistente\n*Disturbi gastrointestinali* - problemi all&#039;apparato digerente",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Mal di schiena* - dolore alla colonna vertebrale\n*Ormoni* - sostanze chimiche prodotte dal corpo\n*Adrenalina* - ormone che aumenta la capacità fisica\n*Isolamento sociale* - mancanza di relazioni interpersonali",
+                "textField": "*Mal di schiena* - dolore in una o più regioni del dorso o della zona lombare\n*Ormoni* - sostanze chimiche prodotte dal corpo\n*Adrenalina* - ormone e neurotrasmettitore coinvolto nella risposta dell’organismo a uno stimolo acuto\n*Isolamento sociale* - mancanza di relazioni interpersonali",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Lo stress prolungato può causare malattie gravi. ...* - ... 0\n*Il supporto sociale aiuta a ridurre lo stress. ...* - ... 0\n*Le malattie psicosomatiche non hanno cause fisiche. ...* - ... 0",
+                "textField": "Lo stress può contribuire al mal di testa, ma la sua presenza non basta per stabilire *la causa di un sintomo*.\nLa psicosomatica considera come fattori fisici, psicologici e sociali possano *interagire nella salute e nella malattia*.\nUn percorso di cura per sintomi fisici persistenti va definito in base alla *valutazione individuale*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Il trattamento psicosomatico combina psicoterapia e medicina. ...* - ... 0\n*Il corpo reagisce allo stress psicologico in vari modi. ...* - ... 0\n*La psicosomatica mostra il legame tra mente e corpo. ...* - ... 0",
+                "textField": "Un sintomo influenzato dallo stress non è per questo *immaginario*.\nI sintomi fisici e il disagio psicologico possono influenzarsi *reciprocamente*.\nLo stress può influire anche sul *sonno*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Lo stress può causare disturbi fisici.",
-                      "Lo stress non ha effetti sul corpo."
+                      "Lo stress può contribuire al mal di testa, ma la sua presenza non basta per stabilire la causa di un sintomo.",
+                      "Lo stress può contribuire al mal di testa, ma la sua presenza non basta per stabilire che il dolore venga percepito."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La psicosomatica riguarda solo le malattie mentali.",
-                      "L'ansia non causa sintomi fisici."
+                      "La psicosomatica considera come fattori fisici, psicologici e sociali possano interagire nella salute e nella malattia.",
+                      "La psicosomatica considera come fattori fisici, psicologici e sociali possano escludersi sempre a vicenda."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Le relazioni sociali influenzano la salute fisica.",
-                      "La depressione non incide sulla salute fisica."
+                      "Un percorso di cura per sintomi fisici persistenti va definito in base alla valutazione individuale.",
+                      "Un percorso di cura per sintomi fisici persistenti va definito in base alla sola presenza di stress."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Cosa può causare mal di schiena e mal di testa?",
+                    "question": "Lo stress può contribuire al mal di testa, ma la sua presenza non basta per stabilire ___.",
                     "answers": [
-                      "Lo stress psicologico (r)",
-                      "La dieta poco salutare",
-                      "Una predisposizione genetica"
+                      "la causa di un sintomo",
+                      "che il dolore venga percepito",
+                      "che esistano fattori psicologici"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Cosa influenza la salute fisica oltre al corpo?",
+                    "question": "La psicosomatica considera come fattori fisici, psicologici e sociali possano ___.",
                     "answers": [
-                      "La psiche (r)",
-                      "L'ambiente circostante",
-                      "I farmaci assunti"
+                      "interagire nella salute e nella malattia",
+                      "escludersi sempre a vicenda",
+                      "rendere immaginario ogni sintomo"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Qual è un effetto dello stress prolungato?",
+                    "question": "Lo stress prolungato può accompagnarsi a disturbi del sonno o stanchezza, senza indicare necessariamente ___.",
                     "answers": [
-                      "Stanchezza e problemi di salute (r)",
-                      "Aumento dell'energia",
-                      "Miglioramento dell'umore"
+                      "una malattia specifica",
+                      "un effetto sulla vita quotidiana",
+                      "che lo stress sia percepito"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Cosa può migliorare la qualità della vita in caso di depressione?",
+                    "question": "Se sintomi fisici e depressione coesistono, è utile considerarli nella valutazione senza presumere che uno ___.",
                     "answers": [
-                      "Trattamenti medici e psicologici (r)",
-                      "Sostegno familiare",
-                      "Riposo completo"
+                      "spieghi automaticamente l’altro",
+                      "possa influire sull’altro",
+                      "possa richiedere sostegno"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Come può l’isolamento sociale influenzare la salute?",
+                    "question": "L’isolamento sociale può ridurre il sostegno disponibile, ma non prova da solo ___.",
                     "answers": [
-                      "Può peggiorare i disturbi psicosomatici (r)",
-                      "Aiuta a ridurre lo stress",
-                      "Aumenta l'energia fisica"
+                      "l’origine di uno specifico sintomo",
+                      "l’esistenza di rapporti sociali",
+                      "l’utilità di esplorare il contesto"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Cosa deve essere incluso nel trattamento psicosomatico?",
+                    "question": "Un percorso di cura per sintomi fisici persistenti va definito in base alla ___.",
                     "answers": [
-                      "Psicoterapia e cure mediche (r)",
-                      "Solo farmaci",
-                      "Solo attività fisica"
+                      "valutazione individuale",
+                      "sola presenza di stress",
+                      "stessa combinazione di terapie per tutti"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

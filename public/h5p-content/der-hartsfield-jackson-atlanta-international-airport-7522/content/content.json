@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Flughafen verbindet die Stadt ...* - ... mit internationalen Zielen.\n*Delta Air Lines betreibt Wartungshangars ...* - ... für Flugzeuge am Flughafen.\n*Der Plane Train fährt ...* - ... unterirdisch zwischen allen Terminals.",
+                "textField": "Der Beschluss zur Nutzung des ehemaligen Autorennplatzes als Candler Field fiel durch einen Pachtvertrag im Jahr *1925*.\nIn Atlanta sind die beiden Passagierterminals von den mehreren Abfertigungsbereichen mit Gates zu unterscheiden, die *Concourses* heißen.\nFrachtsummen eines Flughafens sollten nur verglichen werden, wenn Jahr und *Maßeinheit und Erfassung* übereinstimmen.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Start- und Landebahnen bestehen ...* - ... aus Beton und Navigationssystemen.\n*Das Domestic Terminal bedient ...* - ... ausschließlich Inlandsflüge in den USA.\n*Busse fahren regelmäßig ...* - ... nach Atlanta und andere Orte.",
+                "textField": "Die *fünfte* Start- und Landebahn von Atlanta wurde 2006 eröffnet.\nDer Flughafen trägt die Namen zweier ehemaliger *Bürgermeister* Atlantas.\nCandler Field entstand auf dem Gelände einer ehemaligen *Autorennbahn*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Der Flughafen liegt südlich der Innenstadt von Atlanta.",
-                      "Der Flughafen liegt westlich der Innenstadt von Atlanta."
+                      "Der Beschluss zur Nutzung des ehemaligen Autorennplatzes als Candler Field fiel durch einen Pachtvertrag im Jahr 1925.",
+                      "Der Beschluss zur Nutzung des ehemaligen Autorennplatzes als Candler Field fiel durch einen Pachtvertrag im Jahr 1945."
                     ],
                     "subContentId": "59bdac87-53e3-4004-bf6e-9abd53cb0274",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Delta Air Lines nutzt den Flughafen als Frachtknotenpunkt.",
-                      "Es gibt nur einen Start- und Landebahn."
+                      "In Atlanta sind die beiden Passagierterminals von den mehreren Abfertigungsbereichen mit Gates zu unterscheiden, die Concourses heißen.",
+                      "In Atlanta sind die beiden Passagierterminals von den mehreren Abfertigungsbereichen mit Gates zu unterscheiden, die Runways heißen."
                     ],
                     "subContentId": "db6f5802-1ff7-4079-9363-598722c91410",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der ATL SkyTrain verbindet Terminal und Parkplätze.",
-                      "Der Flughafen begann 1950 als neuer Flughafen."
+                      "Frachtsummen eines Flughafens sollten nur verglichen werden, wenn Jahr und Maßeinheit und Erfassung übereinstimmen.",
+                      "Frachtsummen eines Flughafens sollten nur verglichen werden, wenn Jahr und Farbe des Leitwerks übereinstimmen."
                     ],
                     "subContentId": "1834f7c9-2eb9-4d09-bb51-ffc85c2c3b27",
                     "tip": ""
@@ -697,11 +697,11 @@
                 },
                 "choices": [
                   {
-                    "question": "Wann begann der Flughafen als Candler Field?",
+                    "question": "Der Beschluss zur Nutzung des ehemaligen Autorennplatzes als Candler Field fiel durch einen Pachtvertrag im Jahr ___.",
                     "answers": [
                       "1925",
-                      "1926",
-                      "1948"
+                      "1945",
+                      "1980"
                     ],
                     "subContentId": "6a88db7f-600d-470c-8066-c74f36e34490"
                   },
@@ -715,38 +715,38 @@
                     "subContentId": "35d33407-b2a1-45fd-a66c-06df0720ad93"
                   },
                   {
-                    "question": "Wie viele Passagierterminals hat der Flughafen?",
+                    "question": "In Atlanta sind die beiden Passagierterminals von den mehreren Abfertigungsbereichen mit Gates zu unterscheiden, die ___ heißen.",
                     "answers": [
-                      "Zwei",
-                      "Drei",
-                      "Vier"
+                      "Concourses",
+                      "Runways",
+                      "Hangars"
                     ],
                     "subContentId": "24257c97-5ab6-46cc-87e7-ab847d08ce8d"
                   },
                   {
-                    "question": "Wo befindet sich der größte Prüfstand für Strahltriebwerke?",
+                    "question": "Die Passagierterminals des Flughafens heißen vor allem ___.",
                     "answers": [
-                      "Am Flughafen Atlanta",
-                      "In Orlando",
-                      "In Fort Lauderdale"
+                      "Domestic Terminal und International Terminal",
+                      "Terminal Ost und Terminal Sutter",
+                      "Candler Terminal und Lincoln Terminal"
                     ],
                     "subContentId": "6d7a1a36-58e4-466e-a5d9-4cbe53b95af7"
                   },
                   {
-                    "question": "Wie hoch ist der Kontrollturm?",
+                    "question": "Ein Kontrollturm dient der ___.",
                     "answers": [
-                      "121 Meter",
-                      "100 Meter",
-                      "150 Meter"
+                      "Verkehrssteuerung auf dem und nahe am Flugplatz",
+                      "Beförderung von Passagieren zu ihren Sitzen",
+                      "Gepäcksortierung im Untergeschoss"
                     ],
                     "subContentId": "8dcbf09b-71e1-4b0c-a085-21d9291121bf"
                   },
                   {
-                    "question": "Wie viele Tonnen Fracht wurden 2023 abgefertigt?",
+                    "question": "Frachtsummen eines Flughafens sollten nur verglichen werden, wenn Jahr und ___ übereinstimmen.",
                     "answers": [
-                      "579.331 Tonnen",
-                      "500.000 Tonnen",
-                      "600.000 Tonnen"
+                      "Maßeinheit und Erfassung",
+                      "Farbe des Leitwerks",
+                      "Anzahl der Hauptstädte im Land"
                     ],
                     "subContentId": "69dda423-9b1e-4840-ab54-af4710ba0bd5"
                   }

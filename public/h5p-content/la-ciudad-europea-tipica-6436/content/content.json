@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Adoquinado* - pavimento con piedras pequeñas\n*Bulevar* - avenida ancha en la ciudad\n*Carsharing* - uso compartido de vehículos\n*Monumento* - estructura con valor histórico",
+                "textField": "*Adoquinado* - pavimento con piedras pequeñas\n*Bulevar* - avenida ancha en la ciudad\n*Carsharing* - servicio que permite a distintas personas reservar el mismo coche para usarlo en momentos diferentes\n*Monumento* - estructura con valor histórico",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La arquitectura europea ...* - ... varía según la región.\n*Las plazas urbanas ...* - ... ofrecen lugares de encuentro.\n*Los edificios públicos ...* - ... reflejan la historia local.",
+                "textField": "En muchas ciudades europeas, el conjunto más antiguo de calles y edificios se denomina *casco* histórico.\nUna plaza de mercado podía servir para ventas y encuentros; la forma de esos espacios *varía* entre ciudades.\nLos ensanches y barrios ferroviarios de algunas ciudades muestran cambios ligados a la *industrialización*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Los parques urbanos ...* - ... brindan tranquilidad y descanso.\n*Los callejones antiguos ...* - ... conducen a pequeñas plazas.\n*El transporte público ...* - ... es cómodo y ecológico.",
+                "textField": "Los tranvías, el metro y los autobuses son modos de transporte *público*.\nRenovar edificios sin perder rasgos históricos es un reto de la conservación del *patrimonio*.\nLas ciudades europeas no comparten un único diseño porque tienen historias y ritmos de desarrollo *distintos*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Las plazas suelen ser puntos de encuentro.",
-                      "Los edificios modernos dominan las ciudades antiguas."
+                      "En muchas ciudades europeas, el conjunto más antiguo de calles y edificios se denomina casco histórico.",
+                      "En muchas ciudades europeas, el conjunto más antiguo de calles y edificios se denomina cinturón industrial moderno histórico."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los museos están en el centro urbano.",
-                      "Los bulevares son calles estrechas."
+                      "Los ensanches y barrios ferroviarios de algunas ciudades muestran cambios ligados a la industrialización.",
+                      "Los ensanches y barrios ferroviarios de algunas ciudades muestran cambios ligados a la mecanización de un único edificio religioso."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El transporte público evita atascos.",
-                      "Los parques no tienen esculturas."
+                      "Renovar edificios sin perder rasgos históricos es un reto de la conservación del patrimonio.",
+                      "Renovar edificios sin perder rasgos históricos es un reto de la conservación del tráfico."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué estilos dominan las ciudades antiguas?",
+                    "question": "En muchas ciudades europeas, el conjunto más antiguo de calles y edificios se denomina ___ histórico.",
                     "answers": [
-                      "gótico y barroco",
-                      "moderno y minimalista",
-                      "clásico y neoclásico"
+                      "casco",
+                      "cinturón industrial moderno",
+                      "intercambiador periférico"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Dónde se encuentran los ayuntamientos?",
+                    "question": "Una plaza de mercado podía servir para ventas y encuentros; la forma de esos espacios ___ entre ciudades.",
                     "answers": [
-                      "en el centro de la ciudad",
-                      "en las afueras",
-                      "junto a los parques"
+                      "varía",
+                      "es idéntica",
+                      "se fija exclusivamente por el clima"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué se encuentra en la plaza del mercado?",
+                    "question": "Los ensanches y barrios ferroviarios de algunas ciudades muestran cambios ligados a la ___.",
                     "answers": [
-                      "fuentes, estatuas o monumentos",
-                      "solo árboles grandes",
-                      "edificios residenciales"
+                      "industrialización",
+                      "mecanización de un único edificio religioso",
+                      "formación de glaciares"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Cómo es el tráfico en las ciudades europeas?",
+                    "question": "Los tranvías, el metro y los autobuses son modos de transporte ___.",
                     "answers": [
-                      "bien organizado",
-                      "caótico y lento",
-                      "sin transporte público"
+                      "público",
+                      "privado de uso individual",
+                      "marítimo exclusivo"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué ofrecen los museos y teatros?",
+                    "question": "Renovar edificios sin perder rasgos históricos es un reto de la conservación del ___.",
                     "answers": [
-                      "experiencias culturales",
-                      "solo exposiciones deportivas",
-                      "espacios comerciales"
+                      "patrimonio",
+                      "tráfico",
+                      "suelo agrícola en toda la periferia"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Por qué hay carriles para bicicletas?",
+                    "question": "Las ciudades europeas no comparten un único diseño porque tienen historias y ritmos de desarrollo ___.",
                     "answers": [
-                      "para facilitar movilidad ecológica",
-                      "porque son calles principales",
-                      "solo para peatones"
+                      "distintos",
+                      "idénticos",
+                      "sin variaciones locales"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

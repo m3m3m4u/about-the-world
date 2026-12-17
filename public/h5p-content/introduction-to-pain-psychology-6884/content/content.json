@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Acute pain* - sudden pain often caused by injury\n*Chronic pain* - long-lasting pain, even after healing\n*Cognitive Behavioral Therapy (CBT)* - therapy to change thoughts and behaviors\n*Pain management* - strategies to cope with pain",
+                "textField": "*Acute pain* - sudden pain often caused by injury\n*Chronic pain* - pain that persists or recurs for more than three months, with or without an ongoing injury\n*Cognitive Behavioral Therapy (CBT)* - therapy to change thoughts and behaviors\n*Pain management* - strategies to cope with pain",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Distraction* - technique to shift focus from pain\n*Relaxation* - calming technique to reduce pain perception\n*Social factors* - influences from family and community\n*Perception* - how pain is experienced mentally",
+                "textField": "*Distraction* - technique to shift focus from pain\n*Relaxation* - techniques that may reduce tension or distress, with effects that vary among people\n*Social factors* - influences from family and community\n*Pain perception* - the personal experience of pain, influenced by biological, psychological and social factors",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Acute pain ...* - ... often happens suddenly and intensely.\n*Cognitive behavioral therapy ...* - ... helps to change negative thinking patterns.\n*Chronic pain ...* - ... can persist even after the injury heals.",
+                "textField": "Pain is a personal sensory and *emotional* experience, not a direct gauge of tissue damage.\nNociception is nervous-system processing of noxious stimuli and is not the same as the experience of *pain*.\nStress, sleep and attention can affect how intensely pain is *experienced*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Pain psychology ...* - ... explores the connection between thoughts and pain.\n*Relaxation techniques ...* - ... help reduce the impact of pain.\n*Stress  ...* - ...  makes the body more sensitive to pain.",
+                "textField": "Persistent pain can be real even if a test does not show a clear single *cause*.\nPsychological support can help people cope with pain without suggesting they are *imagining* it.\nA care plan can assess progress in daily *functioning* as well as asking about pain intensity.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Acute pain is often a sign of injury.",
-                      "Chronic pain always disappears after healing."
+                      "Pain is a personal sensory and emotional experience, not a direct gauge of tissue damage.",
+                      "Pain is a personal sensory and alphabetical experience, not a direct gauge of tissue damage."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Stress can increase pain perception.",
-                      "Stress has no impact on pain."
+                      "Stress, sleep and attention can affect how intensely pain is experienced.",
+                      "Stress, sleep and attention can affect how intensely pain is spelled."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Positive emotions can reduce pain.",
-                      "Mindfulness worsens pain perception."
+                      "Psychological support can help people cope with pain without suggesting they are imagining it.",
+                      "Psychological support can help people cope with pain without suggesting they are experiencing it."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What is the main focus of pain psychology?",
+                    "question": "Pain is a personal sensory and ___ experience, not a direct gauge of tissue damage.",
                     "answers": [
-                      "How pain is processed in the brain",
-                      "How to cure all types of pain",
-                      "How pain impacts only physical health"
+                      "emotional",
+                      "alphabetical",
+                      "geographic"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What is acute pain?",
+                    "question": "Nociception is nervous-system processing of noxious stimuli and is not the same as the experience of ___.",
                     "answers": [
-                      "Pain that lasts for a long time",
-                      "Pain occurring suddenly and often from injury",
-                      "Pain that can be reduced by therapy"
+                      "pain",
+                      "a signal",
+                      "stimulation"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What role do thoughts play in pain?",
+                    "question": "Stress, sleep and attention can affect how intensely pain is ___.",
                     "answers": [
-                      "Thoughts can change pain perception",
-                      "Thoughts do not affect pain at all",
-                      "Thoughts are irrelevant to pain management"
+                      "experienced",
+                      "spelled",
+                      "dated"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "How can stress impact pain?",
+                    "question": "Persistent pain can be real even if a test does not show a clear single ___.",
                     "answers": [
-                      "Stress can intensify pain",
-                      "Stress decreases pain perception",
-                      "Stress does not affect pain"
+                      "cause",
+                      "calendar",
+                      "distance"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What is cognitive behavioral therapy (CBT)?",
+                    "question": "Psychological support can help people cope with pain without suggesting they are ___ it.",
                     "answers": [
-                      "A method to change thoughts about pain",
-                      "A medication for chronic pain",
-                      "A relaxation technique for reducing pain"
+                      "imagining",
+                      "experiencing",
+                      "reporting"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What is the role of social factors in pain?",
+                    "question": "A care plan can assess progress in daily ___ as well as asking about pain intensity.",
                     "answers": [
-                      "Social factors influence how pain is perceived",
-                      "Social factors have no impact on pain",
-                      "Social isolation decreases pain intensity"
+                      "functioning",
+                      "time-zone shifts",
+                      "alphabetical order"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

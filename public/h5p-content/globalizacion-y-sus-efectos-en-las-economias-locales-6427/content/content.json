@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Globalización* - conexión creciente a nivel mundial\n*Capital* - dinero utilizado para inversiones\n*Competencia* - rivalidad entre empresas\n*Consumo* - uso de bienes o energía",
+                "textField": "*Globalización* - conexión creciente a nivel mundial\n*Capital* - recursos financieros o productivos que se pueden utilizar para invertir o producir\n*Competencia* - rivalidad entre empresas\n*Consumo* - uso de bienes o energía",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Las empresas grandes tienen muchos recursos ...* - ... y venden productos más baratos.\n*La globalización crea nuevas oportunidades ...* - ... pero también plantea desafíos importantes.\n*Los medios internacionales crean nuevas tendencias ...* - ... que influyen en el consumo global.",
+                "textField": "Al vender en otros países, una empresa local puede acceder a un *mercado* más amplio.\nLas importaciones amplían opciones para consumidores, pero también pueden aumentar la *competencia* para algunas empresas locales.\nSi una empresa exportadora compra materias y servicios a negocios cercanos, puede generar pedidos para proveedores *locales*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La competencia impulsa la innovación local ...* - ... cuando hay presión extranjera.\n*El transporte mundial aumenta la contaminación ...* - ... y el consumo energético global.\n*El gobierno puede apoyar a empresas locales ...* - ... con leyes y regulaciones eficaces.",
+                "textField": "Cuando una región depende de una sola exportación, una caída de la demanda extranjera puede afectar al *empleo*.\nLos beneficios y costos de la apertura comercial pueden repartirse de manera *desigual* entre personas y regiones.\nLa formación y los servicios de búsqueda de trabajo pueden ayudar a las personas a *adaptarse* a los cambios económicos.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La globalización conecta países, empresas y personas.",
-                      "La globalización reduce la contaminación ambiental."
+                      "Al vender en otros países, una empresa local puede acceder a un mercado más amplio.",
+                      "Al vender en otros países, una empresa local puede acceder a un territorio nacional más amplio."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El comercio global aumenta la variedad para consumidores.",
-                      "Solo las grandes empresas se ven afectadas."
+                      "Si una empresa exportadora compra materias y servicios a negocios cercanos, puede generar pedidos para proveedores locales.",
+                      "Si una empresa exportadora compra materias y servicios a negocios cercanos, puede generar pedidos para proveedores sin producción."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Las empresas locales enfrentan competencia internacional.",
-                      "Todos los empleos creados tienen buenas condiciones."
+                      "Los beneficios y costos de la apertura comercial pueden repartirse de manera desigual entre personas y regiones.",
+                      "Los beneficios y costos de la apertura comercial pueden repartirse de manera idéntica por definición entre personas y regiones."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué facilita el intercambio global?",
+                    "question": "Al vender en otros países, una empresa local puede acceder a un ___ más amplio.",
                     "answers": [
-                      "la comunicación y el transporte",
-                      "el aislamiento de los países",
-                      "la eliminación del comercio"
+                      "mercado",
+                      "territorio nacional",
+                      "clima"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué enfrentan las empresas locales?",
+                    "question": "Las importaciones amplían opciones para consumidores, pero también pueden aumentar la ___ para algunas empresas locales.",
                     "answers": [
-                      "la competencia internacional",
-                      "la falta de interés",
-                      "el cierre de mercados"
+                      "competencia",
+                      "protección automática",
+                      "demanda de todos los productos nacionales necesariamente"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué ocurre con la cultura?",
+                    "question": "Si una empresa exportadora compra materias y servicios a negocios cercanos, puede generar pedidos para proveedores ___.",
                     "answers": [
-                      "surgen tendencias globales",
-                      "se vuelve más aislada",
-                      "desaparecen los medios"
+                      "locales",
+                      "sin producción",
+                      "que no venden a nadie"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué causa el comercio global?",
+                    "question": "Cuando una región depende de una sola exportación, una caída de la demanda extranjera puede afectar al ___.",
                     "answers": [
-                      "más contaminación ambiental",
-                      "menos consumo energético",
-                      "reducción del CO2"
+                      "empleo",
+                      "huso horario",
+                      "relieve"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué hacen algunas empresas con la producción?",
+                    "question": "Los beneficios y costos de la apertura comercial pueden repartirse de manera ___ entre personas y regiones.",
                     "answers": [
-                      "la trasladan a países con mano de obra barata",
-                      "la distribuyen entre clientes",
-                      "la eliminan totalmente"
+                      "desigual",
+                      "idéntica por definición",
+                      "ajena a cualquier mercado"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Cómo pueden ayudar los gobiernos?",
+                    "question": "La formación y los servicios de búsqueda de trabajo pueden ayudar a las personas a ___ a los cambios económicos.",
                     "answers": [
-                      "protegiendo empresas y el medio ambiente",
-                      "cerrando los mercados",
-                      "rechazando la innovación"
+                      "adaptarse",
+                      "predecir cada cierre con certeza",
+                      "evitar toda competencia"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

@@ -247,7 +247,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "a7:a10\n*Fauvismo - Estilo artístico con énfasis en colores puros y vívidos* - \n*Cubismo - Tendencia artística que rompe con la perspectiva tradicional* - \n*Textura - Característica táctil y visual de una superficie en el arte* - \n*Simbolismo - Uso de símbolos para representar ideas o cualidades* -",
+                "textField": "*París* - ¿En qué ciudad nació Simone de Beauvoir?\n*El Segundo Sexo* - ¿Qué ensayo analiza la construcción social de la feminidad?\n*1949* - ¿En qué año se publicó ese ensayo?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -341,7 +341,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Abstracto - Arte que no representa objetos de la realidad de manera directa* - \n*Cerámica - Arte de crear objetos de arcilla endurecida por el calor* - \n*Constelaciones - Serie famosa de obras de Joan Miró* - \n*Folklore - Tradición y cultura popular de una comunidad* -",
+                "textField": "*igualdad salarial* - ¿Qué reivindicación menciona el texto al hablar de su activismo?\n*existencialismo* - ¿Con qué corriente asocia el texto su énfasis en la libertad y la responsabilidad?\n*vejez* - ¿Sobre qué etapa de la vida reflexionó en una obra posterior?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -435,7 +435,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Joan Miró nació en Barcelona ...* - ... el 20 de abril de 1893.\n*Estudió en la Escuela de Bellas ...* - ... Artes de Barcelona.\n*Miró fue influido por el surrealismo ...* - ... y el cubismo.",
+                "textField": "Simone de Beauvoir nació en *París*.\nEl ensayo sobre la construcción social de la feminidad es *El Segundo Sexo*.\nEl Segundo Sexo apareció en *1949*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -529,7 +529,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Sus obras incluyen texturas ...* - ... y materiales no convencionales.\n*Miró expandió los límites ...* - ... del surrealismo.\n*Recibió reconocimientos y ...* - ... exposiciones internacionales.\n*Su legado sigue inspirando ...* - ... a artistas contemporáneos.",
+                "textField": "Entre sus reivindicaciones estuvo la *igualdad salarial*.\nSu visión de la libertad y la responsabilidad se relaciona con el *existencialismo*.\nHacia el final de su trayectoria escribió sobre la *vejez*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -635,32 +635,32 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Miró es conocido por su estilo surrealista y abstracto.",
-                      "Joan Miró nunca experimentó con técnicas no convencionales."
+                      "Simone de Beauvoir nació en París.",
+                      "Simone de Beauvoir nació en Lyon."
                     ],
                     "subContentId": "53f9f38d-1c13-43a3-acab-792f77466f00",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Contribuyó al arte con pinturas, esculturas y cerámicas.",
-                      "Su estilo se mantuvo constante a lo largo de su carrera."
+                      "El ensayo sobre la construcción social de la feminidad es El Segundo Sexo.",
+                      "El ensayo sobre la construcción social de la feminidad es Una habitación propia."
                     ],
                     "subContentId": "82ff73e3-ab9a-4698-8285-e82932654c96",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Su primera exposición individual fue en Barcelona en 1918.",
-                      "Miró no tuvo influencia en la cultura popular."
+                      "El Segundo Sexo apareció en 1949.",
+                      "El Segundo Sexo apareció en 1939."
                     ],
                     "subContentId": "e064d7cc-cab3-4af0-9a41-51d241017507",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Incorporó elementos de la cultura catalana en su obra.",
-                      "Rechazó la abstracción y el simbolismo en su arte."
+                      "Entre sus reivindicaciones estuvo la igualdad salarial.",
+                      "Entre sus reivindicaciones estuvo la reducción de la participación política."
                     ],
                     "subContentId": "6d67a1d9-d83f-499c-9c9f-5233f81c9520",
                     "tip": ""
@@ -756,62 +756,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿En qué ciudad nació Joan Miró?",
+                    "question": "¿En qué ciudad nació Simone de Beauvoir?",
                     "answers": [
-                      "Barcelona",
-                      "Madrid",
                       "París",
-                      "Roma"
+                      "Lyon",
+                      "Marsella"
                     ],
                     "subContentId": "63177b94-f82c-4d15-8f73-b5f056898e37"
                   },
                   {
-                    "question": "¿Qué movimiento artístico influenció fuertemente a Miró?",
+                    "question": "¿Qué ensayo analiza la construcción social de la feminidad?",
                     "answers": [
-                      "Surrealismo",
-                      "Impresionismo",
-                      "Realismo",
-                      "Expresionismo"
+                      "El Segundo Sexo",
+                      "Una habitación propia",
+                      "La mística de la feminidad"
                     ],
                     "subContentId": "c627e059-2064-4221-9fe0-78124dd1a7f6"
                   },
                   {
-                    "question": "¿Cuál es una serie famosa de Miró?",
+                    "question": "¿En qué año se publicó ese ensayo?",
                     "answers": [
-                      "Constelaciones",
-                      "Naturalezas muertas",
-                      "Paisajes urbanos",
-                      "Retratos"
+                      "1949",
+                      "1939",
+                      "1959"
                     ],
                     "subContentId": "7c433d0b-e263-49d7-bebc-e85d80bcb95d"
                   },
                   {
-                    "question": "¿Qué técnica es notable en la obra de Miró?",
+                    "question": "¿Qué reivindicación menciona el texto al hablar de su activismo?",
                     "answers": [
-                      "Uso de texturas y materiales inusuales",
-                      "Pinceladas gruesas",
-                      "Dibujo detallado",
-                      "Pintura al óleo tradicional"
+                      "igualdad salarial",
+                      "reducción de la participación política",
+                      "segregación en el empleo"
                     ],
                     "subContentId": "f29b4a42-e86e-45da-a8a8-0f5bed4f50b2"
                   },
                   {
-                    "question": "¿Dónde se encuentra la Fundación Joan Miró?",
+                    "question": "¿Con qué corriente asocia el texto su énfasis en la libertad y la responsabilidad?",
                     "answers": [
-                      "Barcelona",
-                      "Madrid",
-                      "Londres",
-                      "Nueva York"
+                      "existencialismo",
+                      "positivismo lógico",
+                      "estructuralismo lingüístico"
                     ],
                     "subContentId": "300242d8-044e-4e4e-beec-7951c184c59b"
                   },
                   {
-                    "question": "¿En qué se destacó Miró además de la pintura?",
+                    "question": "¿Sobre qué etapa de la vida reflexionó en una obra posterior?",
                     "answers": [
-                      "Escultura y cerámica",
-                      "Fotografía",
-                      "Arquitectura",
-                      "Música"
+                      "vejez",
+                      "adolescencia",
+                      "infancia"
                     ],
                     "subContentId": "faed4943-f12e-42f4-b8f6-61b80b7a91bb"
                   }

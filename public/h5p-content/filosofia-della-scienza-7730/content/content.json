@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Induzione* - processo che generalizza osservazioni particolari\n*Falsificazionismo* - teoria che sostiene la testabilità delle teorie scientifiche\n*Rivoluzione scientifica* - cambiamento radicale nelle concezioni scientifiche\n*Teoria* - modello esplicativo di fenomeni naturali",
+                "textField": "*Induzione* - processo che generalizza osservazioni particolari\n*Falsificazionismo* - concezione di Popper secondo cui le teorie scientifiche devono esporsi a possibili confutazioni empiriche\n*Rivoluzione scientifica* - cambiamento radicale nelle concezioni scientifiche\n*Teoria* - insieme organizzato di principi che consente di spiegare fenomeni e formulare aspettative",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*La scienza si distingue per il suo approccio ...* - ... sistematico e verificabile attraverso esperimenti.\n*Il razionalismo privilegia la logica e la ...* - ... ragione per comprendere la conoscenza umana.\n*L’induzione è un processo che cerca ...* - ... regole generali dalle singole osservazioni.",
+                "textField": "La ricerca scientifica mette alla prova le spiegazioni con evidenze ottenute per esempio tramite *osservazioni o esperimenti*.\nPer Popper una teoria è falsificabile se è possibile immaginare un’osservazione che *la contraddica*.\nIl problema dell’induzione riguarda il passaggio da casi osservati a conclusioni su casi *non ancora osservati*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Le teorie scientifiche sono sempre ...* - ... sottoposte a test e modifiche.\n*I falsificazionisti ritengono che le teorie ...* - ... scientifiche non siano mai definitivamente dimostrate.\n*Nella scienza, le prove sono essenziali ...* - ... per confermare o smentire le ipotesi.",
+                "textField": "Il fatto che un’ipotesi sia falsificabile non significa che sia già *falsa*.\nNelle scienze osservative, come l’*astronomia*, non è sempre possibile riprodurre il fenomeno in laboratorio.\nLa fiducia in una teoria può cambiare alla luce di nuove *evidenze*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La scienza si distingue per il suo approccio sistematico.",
-                      "La scienza si basa solo su esperienze personali."
+                      "La ricerca scientifica mette alla prova le spiegazioni con evidenze ottenute per esempio tramite osservazioni o esperimenti.",
+                      "La ricerca scientifica mette alla prova le spiegazioni con evidenze ottenute per esempio tramite la sola autorità di chi parla."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La scienza si basa su esperimenti e osservazioni verificabili.",
-                      "L’induzione garantisce sempre risultati affidabili."
+                      "Per Popper una teoria è falsificabile se è possibile immaginare un’osservazione che la contraddica.",
+                      "Per Popper una teoria è falsificabile se è possibile immaginare un’osservazione che la renda vera per definizione."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Empirismo e razionalismo sono approcci importanti nella filosofia della scienza.",
-                      "Le rivoluzioni scientifiche non cambiano le assunzioni fondamentali."
+                      "Il problema dell’induzione riguarda il passaggio da casi osservati a conclusioni su casi non ancora osservati.",
+                      "Il problema dell’induzione riguarda il passaggio da casi osservati a conclusioni su casi identici perché già verificati."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Cosa distingue la scienza dalle altre forme di conoscenza?",
+                    "question": "La ricerca scientifica mette alla prova le spiegazioni con evidenze ottenute per esempio tramite ___.",
                     "answers": [
-                      "Si basa su esperimenti verificabili (r)",
-                      "Si basa su esperienze personali",
-                      "Si concentra solo su teorie filosofiche"
+                      "osservazioni o esperimenti",
+                      "la sola autorità di chi parla",
+                      "la popolarità di un’ipotesi"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Che cosa significa falsificabilità in una teoria scientifica?",
+                    "question": "Per Popper una teoria è falsificabile se è possibile immaginare un’osservazione che ___.",
                     "answers": [
-                      "Una teoria deve poter essere smentita (r)",
-                      "Una teoria deve essere sempre dimostrata",
-                      "Una teoria non può essere modificata"
+                      "la contraddica",
+                      "la renda vera per definizione",
+                      "non riguardi in alcun modo la teoria"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Qual è il problema dell’induzione?",
+                    "question": "Il problema dell’induzione riguarda il passaggio da casi osservati a conclusioni su casi ___.",
                     "answers": [
-                      "Non si può essere sicuri della ripetibilità delle osservazioni (r)",
-                      "L’induzione garantisce sempre risultati affidabili",
-                      "L’induzione è un metodo infallibile"
+                      "non ancora osservati",
+                      "identici perché già verificati",
+                      "definiti veri per convenzione"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Che cosa afferma il razionalismo nella filosofia della scienza?",
+                    "question": "Costruire un modello matematico mostra il ruolo del ragionamento, ma il suo uso empirico richiede anche il confronto con ___.",
                     "answers": [
-                      "La conoscenza deriva principalmente dalla ragione (r)",
-                      "La conoscenza deriva principalmente dall’esperienza",
-                      "Le teorie non devono essere mai verificate"
+                      "i dati",
+                      "la sola eleganza del modello",
+                      "la fama di chi lo ha scritto"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Come avvengono le rivoluzioni scientifiche?",
+                    "question": "Nel lessico di Kuhn, una rivoluzione scientifica può comportare un cambiamento di ___.",
                     "answers": [
-                      "Quando le concezioni scientifiche cambiano radicalmente (r)",
-                      "Quando non si fanno più scoperte",
-                      "Quando le teorie rimangono immutabili"
+                      "paradigma",
+                      "sole unità grafiche",
+                      "lingua di pubblicazione"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Cosa si intende per verità nella scienza?",
+                    "question": "Nella scienza è rivedibile il grado di fiducia con cui accettiamo una spiegazione alla luce delle ___.",
                     "answers": [
-                      "La verità è considerata provvisoria (r)",
-                      "La verità è immutabile e definitiva",
-                      "La verità non ha importanza nella scienza"
+                      "prove disponibili",
+                      "classifiche di popolarità",
+                      "preferenze private"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

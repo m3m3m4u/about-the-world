@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Volcán* - montaña formada por lava solidificada\n*Magma* - roca fundida dentro de la Tierra\n*Lava* - magma que sale a la superficie\n*Anillo de Fuego* - zona activa de volcanes y terremotos",
+                "textField": "*Volcán* - abertura de la superficie terrestre y, cuando existe, el relieve creado por las erupciones\n*Magma* - roca fundida dentro de la Tierra\n*Lava* - magma que sale a la superficie\n*Anillo de Fuego* - zona activa de volcanes y terremotos",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Placas tectónicas* - grandes fragmentos de la corteza terrestre\n*Tsunami* - ola gigante causada por movimientos del mar\n*Erupción* - expulsión violenta de lava y gases\n*Infraestructura* - estructuras como carreteras y edificios",
+                "textField": "*Placas tectónicas* - bloques rígidos de la litosfera que se desplazan lentamente\n*Tsunami* - serie de ondas producida por el desplazamiento brusco de una gran masa de agua\n*Erupción* - emisión de lava, gases o material fragmentado que puede ser efusiva o explosiva\n*Infraestructura* - estructuras como carreteras y edificios",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El magma caliente ...* - ... llega a la superficie terrestre.\n*El Anillo de Fuego ...* - ... tiene muchos volcanes activos.\n*Los terremotos frecuentes ...* - ... afectan especialmente a Asia.",
+                "textField": "La roca fundida bajo la superficie se llama magma; al salir como flujo en una erupción se denomina *lava*.\nBuena parte de la actividad volcánica de Japón e Indonesia se relaciona con márgenes donde una placa se *hunde* bajo otra.\nLa zona de actividad sísmica y volcánica que bordea gran parte del Pacífico se conoce como cinturón de *Fuego*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Los tsunamis grandes ...* - ... causan daños en la costa.\n*La lava expulsada ...* - ... puede inundar pueblos enteros.\n*Las cenizas volcánicas ...* - ... interrumpen el tráfico aéreo.",
+                "textField": "La ceniza volcánica suspendida en el aire puede dañar motores, lo que explica la modificación de rutas *aéreas*.\nUn sismo submarino no siempre produce un tsunami: importa cuánto *agua* desplaza el fondo marino.\nEnsayar una evacuación permite probar las rutas hacia zonas seguras sin necesidad de *predecir* la fecha de un sismo.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "El magma se convierte en lava al salir.",
-                      "Los volcanes no emiten gases ni cenizas."
+                      "La roca fundida bajo la superficie se llama magma; al salir como flujo en una erupción se denomina lava.",
+                      "La roca fundida bajo la superficie se llama magma; al salir como flujo en una erupción se denomina ceniza."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El Anillo de Fuego está alrededor del Pacífico.",
-                      "Asia no tiene actividad sísmica frecuente."
+                      "La zona de actividad sísmica y volcánica que bordea gran parte del Pacífico se conoce como cinturón de Fuego.",
+                      "La zona de actividad sísmica y volcánica que bordea gran parte del Pacífico se conoce como cinturón de huracanes atlánticos."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Tsunamis causan inundaciones en zonas costeras.",
-                      "Tsunamis no afectan las áreas costeras."
+                      "Un sismo submarino no siempre produce un tsunami: importa cuánto agua desplaza el fondo marino.",
+                      "Un sismo submarino no siempre produce un tsunami: importa cuánto dióxido de carbono en la atmósfera desplaza el fondo marino."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué es el magma?",
+                    "question": "La roca fundida bajo la superficie se llama magma; al salir como flujo en una erupción se denomina ___.",
                     "answers": [
-                      "roca fundida dentro de la Tierra",
-                      "agua caliente subterránea",
-                      "aire caliente volcánico"
+                      "lava",
+                      "ceniza",
+                      "sedimento"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Por qué ocurren terremotos?",
+                    "question": "Buena parte de la actividad volcánica de Japón e Indonesia se relaciona con márgenes donde una placa se ___ bajo otra.",
                     "answers": [
-                      "desplazamiento de placas tectónicas",
-                      "explosiones submarinas",
-                      "erupciones volcánicas"
+                      "hunde",
+                      "separa por expansión oceánica",
+                      "desplaza solamente de lado"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué origina los tsunamis?",
+                    "question": "La zona de actividad sísmica y volcánica que bordea gran parte del Pacífico se conoce como cinturón de ___.",
                     "answers": [
-                      "terremotos, volcanes o explosiones",
-                      "solo terremotos",
-                      "solo volcanes"
+                      "Fuego",
+                      "huracanes atlánticos",
+                      "calmas ecuatoriales"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Dónde está el Anillo de Fuego?",
+                    "question": "La ceniza volcánica suspendida en el aire puede dañar motores, lo que explica la modificación de rutas ___.",
                     "answers": [
-                      "alrededor del Océano Pacífico",
-                      "en el Atlántico",
-                      "en el Océano Índico"
+                      "aéreas",
+                      "ferroviarias por cambios en el ancho de vía",
+                      "de navegación polar por hielo marino"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué efecto puede tener la ceniza volcánica?",
+                    "question": "Un sismo submarino no siempre produce un tsunami: importa cuánto ___ desplaza el fondo marino.",
                     "answers": [
-                      "interrumpir tráfico aéreo",
-                      "fertilizar el suelo",
-                      "aumentar la temperatura"
+                      "agua",
+                      "dióxido de carbono en la atmósfera",
+                      "viento de superficie"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué hacen las comunidades en Asia para desastres?",
+                    "question": "Ensayar una evacuación permite probar las rutas hacia zonas seguras sin necesidad de ___ la fecha de un sismo.",
                     "answers": [
-                      "realizan simulacros de evacuación",
-                      "ignoran las alertas tempranas",
-                      "viajan fuera de Asia"
+                      "predecir",
+                      "publicar",
+                      "cambiar"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

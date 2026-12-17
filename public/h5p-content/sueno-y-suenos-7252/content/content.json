@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Fase* - periodo distinto en el ciclo del sueño\n*REM* - fase del sueño con actividad cerebral intensa\n*Regeneración* - proceso de recuperación del cuerpo\n*Inmunológico* - relacionado con el sistema de defensa del cuerpo",
+                "textField": "*Fase* - periodo con características propias dentro del ciclo del sueño\n*REM* - fase del sueño caracterizada por movimientos oculares rápidos\n*Regeneración* - proceso de renovación o reparación de células o tejidos\n*Inmunológico* - relacionado con el sistema de defensa del cuerpo",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Trastornos* - problemas que alteran el sueño\n*Cansados* - sensación de falta de energía\n*Distraídos* - pérdida de atención o concentración\n*Vivos* - en este contexto, con mucha claridad",
+                "textField": "*Trastornos* - problemas que alteran el sueño\n*Cansados* - con sensación de fatiga o falta de energía\n*Distraídos* - con dificultad para mantener la atención en lo que se está haciendo\n*Vivos* - dicho de sueños, intensos o muy nítidos",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El cerebro procesa las experiencias durante el sueño.|Este proceso es esencial para la regeneración del cuerpo. ...* - ... 0\n*El sistema inmunológico se fortalece mientras dormimos.|El sueño tiene un rol fundamental en la salud general. ...* - ... 0\n*El sueño REM ayuda a procesar lo aprendido.|Este sueño es clave para consolidar emociones. ...* - ... 0",
+                "textField": "Dormir lo suficiente favorece *la atención y el aprendizaje*.\nUna característica del sueño REM son los movimientos rápidos de *los ojos*.\nAunque suelen ser más vívidos en REM, también se puede soñar *en fases no REM*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Un ambiente tranquilo mejora la calidad del descanso.|Es ideal para dormir profundamente y relajarse. ...* - ... 0\n*Dormir bien aumenta la energía y concentración.|Además, favorece el bienestar general de las personas. ...* - ... 0\n*Los trastornos del sueño pueden ser causados por estrés.|Preocupaciones o problemas de salud también influyen. ...* - ... 0",
+                "textField": "Dormir poco puede dificultar *mantener la atención*.\nLa función exacta de los sueños *sigue siendo objeto de investigación*.\nPara facilitar el sueño puede ayudar un ambiente *tranquilo y oscuro*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "El sueño es necesario para la recuperación del cuerpo.",
-                      "El sueño REM es el menos profundo de todos."
+                      "Dormir lo suficiente favorece la atención y el aprendizaje.",
+                      "Dormir lo suficiente favorece la sustitución de todo estudio."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El sueño REM ayuda a procesar emociones y aprendizajes.",
-                      "El cerebro no procesa experiencias durante el sueño."
+                      "Aunque suelen ser más vívidos en REM, también se puede soñar en fases no REM.",
+                      "Aunque suelen ser más vívidos en REM, también se puede soñar solo durante la vigilia."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los trastornos del sueño afectan la calidad del descanso.",
-                      "Dormir mucho puede hacer que el cuerpo se debilite."
+                      "La función exacta de los sueños sigue siendo objeto de investigación.",
+                      "La función exacta de los sueños se reduce con certeza a una sola tarea."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Cuál es la función principal del sueño?",
+                    "question": "Dormir lo suficiente favorece ___.",
                     "answers": [
-                      "Recuperar el cuerpo y procesar experiencias (r)",
-                      "Fortalecer el sistema inmunológico",
-                      "Aumentar la concentración y memoria"
+                      "la atención y el aprendizaje",
+                      "la sustitución de todo estudio",
+                      "el recuerdo exacto de todo lo vivido"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué ocurre en el sueño REM?",
+                    "question": "¿Qué movimiento da nombre a la fase REM?",
                     "answers": [
-                      "El cerebro está especialmente activo (r)",
-                      "El cuerpo se mantiene en reposo",
-                      "La respiración se vuelve más rápida"
+                      "los ojos",
+                      "las piernas",
+                      "los dedos"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué provoca los trastornos del sueño?",
+                    "question": "Aunque suelen ser más vívidos en REM, también se puede soñar ___.",
                     "answers": [
-                      "Estrés y preocupaciones (r)",
-                      "Sueño profundo",
-                      "Ejercicio físico constante"
+                      "en fases no REM",
+                      "solo durante la vigilia",
+                      "únicamente después de despertar"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué pasa cuando no dormimos lo suficiente?",
+                    "question": "¿Cómo puede afectar la falta de sueño al día siguiente?",
                     "answers": [
-                      "Nos sentimos cansados y distraídos (r)",
-                      "El cerebro se recupera más rápido",
-                      "El sistema inmunológico se fortalece"
+                      "mantener la atención",
+                      "reconocer que ha pasado el tiempo en todos los casos",
+                      "recordar sueños en todos los casos"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué puede mejorar la calidad del sueño?",
+                    "question": "La función exacta de los sueños ___.",
                     "answers": [
-                      "Un ambiente tranquilo y oscuro (r)",
-                      "Ver televisión antes de dormir",
-                      "Hacer ejercicio en la noche"
+                      "sigue siendo objeto de investigación",
+                      "se reduce con certeza a una sola tarea",
+                      "se conoce por completo a partir de la fase REM"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Cuál es el significado de los sueños?",
+                    "question": "¿Qué ambiente suele favorecer el descanso nocturno?",
                     "answers": [
-                      "Ayudan a procesar emociones y experiencias (r)",
-                      "Son completamente aleatorios y sin sentido",
-                      "Representan mensajes de otros seres"
+                      "tranquilo y oscuro",
+                      "ruidoso e iluminado",
+                      "con luces intensas que cambian constantemente"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

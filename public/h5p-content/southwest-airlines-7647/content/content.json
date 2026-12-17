@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Air Southwest Inc.* - ursprünglicher Name von Southwest Airlines\n*Hauptsitz* - zentraler Verwaltungsort eines Unternehmens\n*Heimatflughafen* - Hauptflughafen einer Airline\n*Flugziele* - Städte oder Länder, die angeflogen werden",
+                "textField": "*Air Southwest Inc.* - ursprünglicher Name von Southwest Airlines\n*Hauptsitz* - zentraler Verwaltungsort eines Unternehmens\n*Heimatflughafen* - Flughafen, an dem eine Fluggesellschaft Flugzeuge und Personal stationiert\n*Flugziele* - Städte oder Länder, die angeflogen werden",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Southwest Airlines startete ...* - ... ihren Betrieb in Texas 1971.\n*Herbert D. Kelleher gründete ...* - ... die Airline mit Rollin King.\n*Der Heimatflughafen ist ...* - ... der Dallas Love Field Flughafen.",
+                "textField": "Southwest Airlines nahm 1971 den Passagierbetrieb in *Texas* auf.\nBereits für ihre ersten Linienflüge setzte Southwest Airlines Flugzeuge der Baureihe *Boeing 737* ein.\nSouthwest Airlines wurde in den USA mit ihrem Modell als *Billigfluggesellschaft* bekannt.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Viele Ziele in den USA ...* - ... werden von Southwest angeflogen.\n*Die Flotte besteht ...* - ... ausschließlich aus Boeing 737 Flugzeugen.\n*Sonderbemalungen zeigen ...* - ... Verbindungen zu bestimmten Bundesstaaten.",
+                "textField": "Die Vorgängergesellschaft Air Southwest wurde *1967* gegründet.\nZu den ersten angeflogenen texanischen Städten gehörte *Dallas*.\n2019 nahm Southwest Verbindungen nach *Hawaii* auf.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Southwest Airlines wurde 1967 gegründet.",
-                      "Southwest Airlines startete 1980 den Betrieb."
+                      "Southwest Airlines nahm 1971 den Passagierbetrieb in Texas auf.",
+                      "Southwest Airlines nahm 1971 den Passagierbetrieb in Hawaii auf."
                     ],
                     "subContentId": "75ce7371-0da7-42d1-9502-abb997e92304",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Hauptsitz befindet sich in Dallas.",
-                      "Die Airline fliegt ausschließlich nach Europa."
+                      "Bereits für ihre ersten Linienflüge setzte Southwest Airlines Flugzeuge der Baureihe Boeing 737 ein.",
+                      "Bereits für ihre ersten Linienflüge setzte Southwest Airlines Flugzeuge der Baureihe Airbus A380 ein."
                     ],
                     "subContentId": "08bf9ddb-ed48-463a-aa94-cdb633e3c5dd",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die Flotte besteht nur aus Boeing 737.",
-                      "Flugzeuge sind älter als 20 Jahre."
+                      "Southwest Airlines wurde in den USA mit ihrem Modell als Billigfluggesellschaft bekannt.",
+                      "Southwest Airlines wurde in den USA mit ihrem Modell als Luxus-Kreuzfahrtanbieter bekannt."
                     ],
                     "subContentId": "792291c0-15e4-4f81-bfa2-6ea574e7cf75",
                     "tip": ""
@@ -697,37 +697,37 @@
                 },
                 "choices": [
                   {
-                    "question": "Wann wurde Southwest Airlines gegründet?",
+                    "question": "Die Vorgängergesellschaft Air Southwest wurde im Jahr ___ in Texas gegründet.",
                     "answers": [
                       "1967",
-                      "1971",
-                      "1980"
+                      "1977",
+                      "1987"
                     ],
                     "subContentId": "ad45e8fc-f0a4-447a-9e5d-1059a9171a4d"
                   },
                   {
-                    "question": "Wer gründete Southwest Airlines?",
+                    "question": "Zu den Gründern von Air Southwest gehörten Herb Kelleher und ___.",
                     "answers": [
-                      "Herbert D. Kelleher und Rollin King",
-                      "Bill Gates und Steve Jobs",
-                      "Charles Lindbergh"
+                      "Rollin King",
+                      "Juan Trippe",
+                      "Howard Hughes"
                     ],
                     "subContentId": "fcc21a1d-f5c2-425c-9f58-97b68bc6debd"
                   },
                   {
-                    "question": "Wie viele Passagiere beförderte Southwest 2019?",
+                    "question": "Southwest Airlines nahm 1971 den Passagierbetrieb in ___ auf.",
                     "answers": [
-                      "134 Millionen",
-                      "54 Millionen",
-                      "0,5 Millionen"
+                      "Texas",
+                      "Hawaii",
+                      "Alaska"
                     ],
                     "subContentId": "74e3fe3b-52f0-44ae-abe2-da746203c6d8"
                   },
                   {
-                    "question": "Welches Flugzeugmodell nutzt Southwest ausschließlich?",
+                    "question": "Bereits für ihre ersten Linienflüge setzte Southwest Airlines Flugzeuge der Baureihe ___ ein.",
                     "answers": [
                       "Boeing 737",
-                      "Airbus A320",
+                      "Airbus A380",
                       "Boeing 747"
                     ],
                     "subContentId": "cd81c350-db89-4773-82fb-9f3345e28cd0"
@@ -742,11 +742,11 @@
                     "subContentId": "40456865-9985-4373-9a98-c9f7a8995e28"
                   },
                   {
-                    "question": "Welche Airline kopierte Southwests Konzept?",
+                    "question": "Southwest Airlines wurde in den USA mit ihrem Modell als ___ bekannt.",
                     "answers": [
-                      "Ryanair",
-                      "Lufthansa",
-                      "Singapore Airlines"
+                      "Billigfluggesellschaft",
+                      "Luxus-Kreuzfahrtanbieter",
+                      "Hersteller von Regionalflugzeugen"
                     ],
                     "subContentId": "6843e6d9-0ea6-46dd-827c-db727ab1de20"
                   }

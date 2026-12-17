@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Betonfundament* - stabile Basis für Bauwerke\n*Stählerne Träger* - metallische Verstärkung für Buchstaben\n*Vandalismus* - mutwillige Beschädigung von Eigentum\n*Emaillierte Platten* - lackierte Metallflächen der Buchstaben",
+                "textField": "*Betonfundament* - stabile Basis für Bauwerke\n*Stählerne Träger* - metallische Verstärkung für Buchstaben\n*Vandalismus* - mutwillige Beschädigung von Eigentum\n*Stahlplatten* - Bauteile der heutigen Buchstaben aus Stahl",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Das Hollywood Sign ...* - ... steht auf dem Mount Lee.\n*Die Buchstaben ...* - ... wurden mehrfach neu gestrichen.\n*Hugh Hefner ...* - ... kaufte Land hinter dem Schild.",
+                "textField": "Das 1923 aufgestellte Schild trug ursprünglich die Aufschrift *HOLLYWOODLAND*.\nDer Neubau von 1978 wurde unter anderem durch *Patenschaften für einzelne Buchstaben* unterstützt.\nDer Hollywood Sign Trust ist für den Erhalt eines Wahrzeichens zuständig, das heute auf *Mount Lee* steht.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Das Schild ...* - ... war ursprünglich für Grundstückswerbung.\n*Betonfundament und Träger ...* - ... stabilisieren die Buchstaben jetzt.\n*Vom Canyon Lake Drive ...* - ... sieht man das Schild klar.",
+                "textField": "Das Schild war ursprünglich Werbung für ein *Immobilienprojekt*.\n*1949* wurde der Zusatz LAND entfernt.\nDer Schriftzug wurde *1978* komplett erneuert.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Das Schild steht auf dem Mount Lee.",
-                      "Das Schild liegt im Zentrum von Los Angeles."
+                      "Das 1923 aufgestellte Schild trug ursprünglich die Aufschrift HOLLYWOODLAND.",
+                      "Das 1923 aufgestellte Schild trug ursprünglich die Aufschrift HOLLYWOOD HILLS."
                     ],
                     "subContentId": "75ff7620-d6ec-4552-8531-26c314548017",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Jeder Buchstabe ist etwa 14 Meter hoch.",
-                      "Jeder Buchstabe ist nur 5 Meter hoch."
+                      "Der Neubau von 1978 wurde unter anderem durch Patenschaften für einzelne Buchstaben unterstützt.",
+                      "Der Neubau von 1978 wurde unter anderem durch den Verkauf des Schildes an ein Filmstudio unterstützt."
                     ],
                     "subContentId": "26067094-53f0-4fe8-a84c-0963305ee84f",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "HOLLYWOODLAND wurde 1923 aufgestellt.",
-                      "HOLLYWOODLAND wurde erst 1950 errichtet."
+                      "Der Hollywood Sign Trust ist für den Erhalt eines Wahrzeichens zuständig, das heute auf Mount Lee steht.",
+                      "Der Hollywood Sign Trust ist für den Erhalt eines Wahrzeichens zuständig, das heute auf Mount Hollywood steht."
                     ],
                     "subContentId": "471cddf0-8863-47c8-86c8-eae41c6d64ed",
                     "tip": ""
@@ -706,20 +706,20 @@
                     "subContentId": "640bc714-a2eb-42fd-9a12-fe47d9cead9a"
                   },
                   {
-                    "question": "Wie hoch ist jeder Buchstabe?",
+                    "question": "Die Buchstaben des heutigen Hollywood Sign sind ungefähr ___ hoch.",
                     "answers": [
                       "14 Meter",
-                      "10 Meter",
-                      "20 Meter"
+                      "5 Meter",
+                      "30 Meter"
                     ],
                     "subContentId": "c75b6d0f-9c5b-4025-873f-086aa5e1af3c"
                   },
                   {
-                    "question": "Wann wurde das Schild erstmals aufgestellt?",
+                    "question": "Das 1923 aufgestellte Schild trug ursprünglich die Aufschrift ___.",
                     "answers": [
-                      "1923",
-                      "1940",
-                      "1978"
+                      "HOLLYWOODLAND",
+                      "HOLLYWOOD HILLS",
+                      "LOS ANGELES"
                     ],
                     "subContentId": "bafa39aa-596a-4934-ad9f-6b9d1295a8d2"
                   },
@@ -733,20 +733,20 @@
                     "subContentId": "97ac49a1-cd16-4730-9708-ef7f972064ff"
                   },
                   {
-                    "question": "Wer spendete für den Neubau 1978?",
+                    "question": "Der Neubau von 1978 wurde unter anderem durch ___ unterstützt.",
                     "answers": [
-                      "Hugh Hefner",
-                      "Walt Disney",
-                      "Steven Spielberg"
+                      "Patenschaften für einzelne Buchstaben",
+                      "den Verkauf des Schildes an ein Filmstudio",
+                      "die Umwidmung des Schriftzugs in eine Hotelreklame"
                     ],
                     "subContentId": "d8015c6a-6779-460d-9aa4-3e2b8bfda1d2"
                   },
                   {
-                    "question": "Wann wurde das Schild zuletzt renoviert?",
+                    "question": "Der Hollywood Sign Trust ist für den Erhalt eines Wahrzeichens zuständig, das heute auf ___ steht.",
                     "answers": [
-                      "2023",
-                      "2010",
-                      "1995"
+                      "Mount Lee",
+                      "Mount Hollywood",
+                      "Griffith Observatory"
                     ],
                     "subContentId": "d3a072be-20fe-44fa-afcc-f03d540c4795"
                   }

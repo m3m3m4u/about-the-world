@@ -211,7 +211,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*pleine conscience* - être présent et attentif à l&#039;instant\n*méditation* - pratique de concentration et de relaxation\n*émotions* - réactions psychologiques face à des situations\n*bien-être* - état de santé et d&#039;équilibre mental",
+                "textField": "*pleine conscience* - attention portée à l’expérience présente, sans jugement immédiat\n*méditation* - ensemble de pratiques d’attention ou d’observation qui ne visent pas toutes la détente\n*émotions* - réactions psychologiques face à des situations\n*bien-être* - état de santé et d&#039;équilibre mental",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*La pleine conscience aide à mieux gérer ...* - ... le stress au quotidien.\n*Pratiquer la pleine conscience améliore ...* - ... la concentration en période d&#039;examen.\n*La méditation favorise une meilleure gestion ...* - ... des émotions et des pensées.",
+                "textField": "La pleine conscience consiste notamment à porter attention *à l’expérience présente sans la juger d’emblée*.\nLes effets d’une pratique de pleine conscience sur le stress peuvent *varier selon les personnes et les pratiques*.\nSi l’attention se disperse durant une pratique, on peut *la ramener doucement à ce qu’on observe*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*Le stress diminue quand on est plus attentif ...* - ... aux sensations corporelles et émotionnelles.\n*Les relations s&#039;améliorent grâce à la pleine conscience ...* - ... qui renforce la compréhension mutuelle.\n*Manger en pleine conscience aide à mieux ...* - ... apprécier la nourriture et sa qualité.",
+                "textField": "La *respiration* peut être un point d’appui de l’attention.\nUne *émotion* peut être remarquée sans devoir la supprimer.\nUn exercice de pleine conscience n’est pas un substitut à tout *soin*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La pleine conscience aide à mieux se concentrer.",
-                      "La pleine conscience consiste à penser au passé."
+                      "La pleine conscience consiste notamment à porter attention à l’expérience présente sans la juger d’emblée.",
+                      "La pleine conscience consiste notamment à porter attention à la suppression forcée de toute pensée."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Elle permet de mieux gérer les émotions.",
-                      "La pleine conscience crée plus de stress dans la vie."
+                      "Les effets d’une pratique de pleine conscience sur le stress peuvent varier selon les personnes et les pratiques.",
+                      "Les effets d’une pratique de pleine conscience sur le stress sont immédiats et les mêmes pour tous."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La méditation est une méthode pour pratiquer la pleine conscience.",
-                      "Elle empêche la gestion des émotions."
+                      "Si l’attention se disperse durant une pratique, on peut la ramener doucement à ce qu’on observe.",
+                      "Si l’attention se disperse durant une pratique, on peut tenir toute distraction pour un échec."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,29 +712,29 @@
                 },
                 "choices": [
                   {
-                    "question": "Qu'est-ce que la pleine conscience ?",
+                    "question": "La pleine conscience consiste notamment à porter attention ___.",
                     "answers": [
-                      "être pleinement présent dans l'instant",
-                      "penser au passé ou futur",
-                      "se concentrer uniquement sur les émotions"
+                      "à l’expérience présente sans la juger d’emblée",
+                      "à la suppression forcée de toute pensée",
+                      "à un résultat de détente obligatoire"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Comment la pleine conscience aide-t-elle au quotidien ?",
+                    "question": "Les effets d’une pratique de pleine conscience sur le stress ___.",
                     "answers": [
-                      "elle réduit le stress et l'anxiété",
-                      "elle nous empêche de gérer les émotions",
-                      "elle provoque davantage de stress"
+                      "peuvent varier selon les personnes et les pratiques",
+                      "sont immédiats et les mêmes pour tous",
+                      "permettent de se passer de toute aide"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Pourquoi est-il important de pratiquer la pleine conscience ?",
+                    "question": "Si l’attention se disperse durant une pratique, on peut ___.",
                     "answers": [
-                      "elle améliore le bien-être et réduit les angoisses",
-                      "elle augmente la fatigue mentale",
-                      "elle empêche de se concentrer sur l'instant"
+                      "la ramener doucement à ce qu’on observe",
+                      "tenir toute distraction pour un échec",
+                      "chercher à bloquer toute perception"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
@@ -748,11 +748,11 @@
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Où la pleine conscience peut-elle être utilisée ?",
+                    "question": "Un exercice de pleine conscience peut prendre place ___.",
                     "answers": [
-                      "dans les relations et à l'école",
-                      "uniquement dans les moments de méditation",
-                      "en ne pensant jamais aux émotions"
+                      "dans une activité ordinaire où l’on observe son expérience",
+                      "uniquement dans une séance en silence",
+                      "seulement lorsqu’on ne ressent aucune émotion"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },

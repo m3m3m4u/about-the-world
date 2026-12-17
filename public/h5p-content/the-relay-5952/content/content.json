@@ -11,7 +11,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:3em;\"><strong>The Relay</strong></span></p>\n\n<p><strong><span style=\"font-size:1.5em;\">Information and exercises</span></strong></p>\n"
+                "text": "<p><span style=\"font-size:2em;\"><strong>Electrical Relays</strong></span></p>\n<p><strong>Sources:</strong> <a href=\"https://www.ia.omron.com/support/guide/36/introduction.html\" target=\"_blank\" rel=\"noopener noreferrer\">OMRON: general-purpose relays</a> · <a href=\"https://www.ia.omron.com/support/guide/18/overview.html\" target=\"_blank\" rel=\"noopener noreferrer\">OMRON: solid-state relays</a></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Relay* - electrically operated switch\n*Coil* - wire that creates magnetic field\n*Armature* - movable part of a relay\n*Contacts* - open or close a circuit",
+                "textField": "*switch* – A relay uses one electrical circuit to ___ another.\n*coil* – In an electromechanical relay, current through the ___ produces a magnetic field.\n*armature* – The magnetic field moves a part called the ___, which operates the contacts.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -240,7 +240,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:1.5em;\"><strong>Important Terms (1)</strong></span></p>\n"
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Key terms (1)</strong></span></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Iron core* - strengthens magnetic field\n*Overload* - too much electrical current\n*Solid-state relay* - switch without moving parts\n*Time-delay relay* - activates after short delay",
+                "textField": "*open* – Normally open contacts are ___ when the relay is at rest in its normal state.\n*electrically* – In a common electromechanical relay, the coil and the switched contacts can be ___ isolated.\n*semiconductor components* – A solid-state relay uses ___ instead of moving contacts to switch the load.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -334,7 +334,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:1.5em;\"><strong>Important Terms (2)</strong></span></p>\n"
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Key terms (2)</strong></span></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Relays operate machines automatically ...* - ... in many industrial settings.\n*A relay&#039;s coil creates ...* - ... a strong magnetic field.\n*Mechanical relays can switch ...* - ... with moving internal parts.",
+                "textField": "A relay uses one electrical circuit to *switch* another.\nIn an electromechanical relay, current through the *coil* produces a magnetic field.\nThe magnetic field moves a part called the *armature*, which operates the contacts.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -428,7 +428,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:1.5em;\"><strong>Complete Sentences (1)</strong></span></p>\n"
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Fill in the blanks (1)</strong></span></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Solid-state relays last ...* - ... longer than mechanical ones.\n*Relays are found ...* - ... in almost every modern car.\n*Relays switch circuits ...* - ... by using magnetic force.",
+                "textField": "Normally open contacts are *open* when the relay is at rest in its normal state.\nIn a common electromechanical relay, the coil and the switched contacts can be *electrically* isolated.\nA solid-state relay uses *semiconductor components* instead of moving contacts to switch the load.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -522,7 +522,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:1.5em;\"><strong>Complete Sentences (2)</strong></span></p>\n"
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Fill in the blanks (2)</strong></span></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -553,7 +553,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:1.5em;\"><strong>True or false?</strong></span></p>\n"
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Choose the true statements</strong></span></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Relays can control larger currents.",
-                      "Relays are only used in cars."
+                      "A relay uses one electrical circuit to switch another.",
+                      "A relay uses one electrical circuit to replace the wires of another."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Relays are used in household appliances.",
-                      "Relays increase the voltage directly."
+                      "In an electromechanical relay, current through the coil produces a magnetic field.",
+                      "In an electromechanical relay, current through the air gap alone produces a magnetic field."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "A coil creates the magnetic field.",
-                      "Only one type of relay exists."
+                      "The magnetic field moves a part called the armature, which operates the contacts.",
+                      "The magnetic field moves a part called the lens, which operates the contacts."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -652,7 +652,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:1.5em;\"><strong>Questions</strong></span></p>\n"
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Complete the statements</strong></span></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What does a relay do?",
+                    "question": "A relay uses one electrical circuit to ___ another.",
                     "answers": [
-                      "controls a circuit using small current",
-                      "generates power for machines",
-                      "stores electrical energy"
+                      "switch",
+                      "replace the wires of",
+                      "amplify sound from"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What creates the magnetic field in a relay?",
+                    "question": "In an electromechanical relay, current through the ___ produces a magnetic field.",
                     "answers": [
-                      "the coil",
-                      "the contacts",
-                      "the armature"
+                      "coil",
+                      "air gap alone",
+                      "housing"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "Why are relays used in electronics?",
+                    "question": "The magnetic field moves a part called the ___, which operates the contacts.",
                     "answers": [
-                      "to protect from overload",
-                      "to create voltage",
-                      "to replace all circuits"
+                      "armature",
+                      "lens",
+                      "capacitor plate"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "Which relay works without moving parts?",
+                    "question": "Normally open contacts are ___ when the relay is at rest in its normal state.",
                     "answers": [
-                      "solid-state relay",
-                      "mechanical relay",
-                      "time-delay relay"
+                      "open",
+                      "closed",
+                      "permanently welded together"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "Where are relays used in households?",
+                    "question": "In a common electromechanical relay, the coil and the switched contacts can be ___ isolated.",
                     "answers": [
-                      "in washing machines and refrigerators",
-                      "only in televisions",
-                      "mostly in light bulbs"
+                      "electrically",
+                      "acoustically only",
+                      "visually"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What supports automatic control in factories?",
+                    "question": "A solid-state relay uses ___ instead of moving contacts to switch the load.",
                     "answers": [
-                      "relays and microcontrollers",
-                      "light sensors",
-                      "manual switches"
+                      "semiconductor components",
+                      "steel gears",
+                      "permanent wooden contacts"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

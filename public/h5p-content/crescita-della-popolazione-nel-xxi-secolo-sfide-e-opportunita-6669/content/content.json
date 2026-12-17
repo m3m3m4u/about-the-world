@@ -177,7 +177,7 @@
             "action": {
               "library": "H5P.DragText 1.10",
               "params": {
-                "taskDescription": "<p>Trascina le parole nelle caselle corrette!</p>\n",
+                "taskDescription": "<p>Abbina ogni termine alla sua definizione.</p>\n",
                 "overallFeedback": [
                   {
                     "from": 0,
@@ -188,30 +188,30 @@
                 "submitAnswer": "Invia",
                 "tryAgain": "Riprova",
                 "showSolution": "Mostra la soluzione",
-                "dropZoneIndex": "Zona de colocación @index.",
-                "empty": "La zona de Colocación @index está vacía.",
-                "contains": "la zona de Colocación @index contiene elemento @draggable.",
-                "ariaDraggableIndex": "@index de @count elementos que se pueden colocar.",
-                "tipLabel": "Mostra l&#039;indizio",
+                "dropZoneIndex": "Casella @index.",
+                "empty": "La casella @index è vuota.",
+                "contains": "La casella @index contiene l’elemento @draggable.",
+                "ariaDraggableIndex": "Elemento trascinabile @index di @count.",
+                "tipLabel": "Mostra il suggerimento",
                 "correctText": "Corretto!",
-                "incorrectText": "Sbagliato!",
-                "resetDropTitle": "Restablecer colocación",
-                "resetDropDescription": "¿Seguro que quieres restablecer esta zona de colocación?",
-                "grabbed": "Has cogido el elemento a arrastrar.",
-                "cancelledDragging": "Arrastre cancelado.",
+                "incorrectText": "Non corretto.",
+                "resetDropTitle": "Svuota la casella",
+                "resetDropDescription": "Vuoi davvero svuotare questa casella?",
+                "grabbed": "Elemento da trascinare selezionato.",
+                "cancelledDragging": "Trascinamento annullato.",
                 "correctAnswer": "Risposta corretta:",
-                "feedbackHeader": "Feedback",
+                "feedbackHeader": "Risultato",
                 "behaviour": {
                   "enableRetry": true,
                   "enableSolutionsButton": true,
                   "enableCheckButton": true,
                   "instantFeedback": false
                 },
-                "scoreBarLabel": "Has obtenido :num de un total de :total puntos",
-                "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
-                "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
-                "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Crescita della popolazione* - aumento persone in un&#039;area\n*Immigrazione* - spostamento verso un nuovo paese\n*Aspettativa di vita* - durata media della vita umana\n*Natalità* - numero di nascite in una popolazione",
+                "scoreBarLabel": "Hai ottenuto :num punti su :total.",
+                "a11yCheck": "Verifica le risposte. Saranno indicate come corrette, non corrette o mancanti.",
+                "a11yShowSolution": "Mostra la soluzione. L’esercizio sarà completato con le risposte corrette.",
+                "a11yRetry": "Riprova. Tutte le risposte saranno cancellate e ricomincerai l’esercizio.",
+                "textField": "*Crescita della popolazione* - aumento persone in un&#039;area\n*Immigrazione* - arrivo in un paese diverso per stabilirvi la residenza abituale\n*Aspettativa di vita* - durata media della vita umana\n*Natalità* - numero di nascite in una popolazione",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -219,7 +219,7 @@
               "metadata": {
                 "contentType": "Drag the Words",
                 "license": "U",
-                "title": "Términos 1",
+                "title": "Vocabolario 1",
                 "defaultLanguage": "it"
               },
               "subContentId": "4a94ce62-c440-4215-bc76-32408bcec41d"
@@ -271,7 +271,7 @@
             "action": {
               "library": "H5P.DragText 1.10",
               "params": {
-                "taskDescription": "<p>Trascina le parole nelle caselle corrette!</p>\n",
+                "taskDescription": "<p>Abbina ogni termine alla sua definizione.</p>\n",
                 "overallFeedback": [
                   {
                     "from": 0,
@@ -282,30 +282,30 @@
                 "submitAnswer": "Invia",
                 "tryAgain": "Riprova",
                 "showSolution": "Mostra la soluzione",
-                "dropZoneIndex": "Zona de colocación @index.",
-                "empty": "La zona de Colocación @index está vacía.",
-                "contains": "la zona de Colocación @index contiene elemento @draggable.",
-                "ariaDraggableIndex": "@index de @count elementos que se pueden colocar.",
-                "tipLabel": "Mostra l&#039;indizio",
+                "dropZoneIndex": "Casella @index.",
+                "empty": "La casella @index è vuota.",
+                "contains": "La casella @index contiene l’elemento @draggable.",
+                "ariaDraggableIndex": "Elemento trascinabile @index di @count.",
+                "tipLabel": "Mostra il suggerimento",
                 "correctText": "Corretto!",
-                "incorrectText": "Sbagliato!",
-                "resetDropTitle": "Restablecer colocación",
-                "resetDropDescription": "¿Seguro que quieres restablecer esta zona de colocación?",
-                "grabbed": "Has cogido el elemento a arrastrar.",
-                "cancelledDragging": "Arrastre cancelado.",
+                "incorrectText": "Non corretto.",
+                "resetDropTitle": "Svuota la casella",
+                "resetDropDescription": "Vuoi davvero svuotare questa casella?",
+                "grabbed": "Elemento da trascinare selezionato.",
+                "cancelledDragging": "Trascinamento annullato.",
                 "correctAnswer": "Risposta corretta:",
-                "feedbackHeader": "Feedback",
+                "feedbackHeader": "Risultato",
                 "behaviour": {
                   "enableRetry": true,
                   "enableSolutionsButton": true,
                   "enableCheckButton": true,
                   "instantFeedback": false
                 },
-                "scoreBarLabel": "Has obtenido :num de un total de :total puntos",
-                "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
-                "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
-                "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Urbanizzazione* - aumento persone che vivono in città\n*Risorse* - elementi naturali utili all’uomo\n*Pianificazione familiare* - controllo numero di figli desiderati\n*Innovazione* - introduzione di idee nuove e utili",
+                "scoreBarLabel": "Hai ottenuto :num punti su :total.",
+                "a11yCheck": "Verifica le risposte. Saranno indicate come corrette, non corrette o mancanti.",
+                "a11yShowSolution": "Mostra la soluzione. L’esercizio sarà completato con le risposte corrette.",
+                "a11yRetry": "Riprova. Tutte le risposte saranno cancellate e ricomincerai l’esercizio.",
+                "textField": "*Urbanizzazione* - aumento della quota di popolazione che vive in zone urbane\n*Risorse* - elementi naturali utili all’uomo\n*Pianificazione familiare* - possibilità di decidere liberamente se, quando e quanti figli avere\n*Innovazione* - introduzione di idee nuove e utili",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -313,7 +313,7 @@
               "metadata": {
                 "contentType": "Drag the Words",
                 "license": "U",
-                "title": "Términos 2",
+                "title": "Vocabolario 2",
                 "defaultLanguage": "it"
               },
               "subContentId": "b74a36f9-2aa3-417a-814c-50e58208f7b3"
@@ -365,7 +365,7 @@
             "action": {
               "library": "H5P.DragText 1.10",
               "params": {
-                "taskDescription": "<p>Completa le frasi!</p>\n",
+                "taskDescription": "<p>Completa le frasi.</p>\n",
                 "overallFeedback": [
                   {
                     "from": 0,
@@ -376,30 +376,30 @@
                 "submitAnswer": "Invia",
                 "tryAgain": "Riprova",
                 "showSolution": "Mostra la soluzione",
-                "dropZoneIndex": "Zona de colocación @index.",
-                "empty": "La zona de Colocación @index está vacía.",
-                "contains": "la zona de Colocación @index contiene elemento @draggable.",
-                "ariaDraggableIndex": "@index de @count elementos que se pueden colocar.",
-                "tipLabel": "Mostra l&#039;indizio",
+                "dropZoneIndex": "Casella @index.",
+                "empty": "La casella @index è vuota.",
+                "contains": "La casella @index contiene l’elemento @draggable.",
+                "ariaDraggableIndex": "Elemento trascinabile @index di @count.",
+                "tipLabel": "Mostra il suggerimento",
                 "correctText": "Corretto!",
-                "incorrectText": "Sbagliato!",
-                "resetDropTitle": "Restablecer colocación",
-                "resetDropDescription": "¿Seguro que quieres restablecer esta zona de colocación?",
-                "grabbed": "Has cogido el elemento a arrastrar.",
-                "cancelledDragging": "Arrastre cancelado.",
+                "incorrectText": "Non corretto.",
+                "resetDropTitle": "Svuota la casella",
+                "resetDropDescription": "Vuoi davvero svuotare questa casella?",
+                "grabbed": "Elemento da trascinare selezionato.",
+                "cancelledDragging": "Trascinamento annullato.",
                 "correctAnswer": "Risposta corretta:",
-                "feedbackHeader": "Feedback",
+                "feedbackHeader": "Risultato",
                 "behaviour": {
                   "enableRetry": true,
                   "enableSolutionsButton": true,
                   "enableCheckButton": true,
                   "instantFeedback": false
                 },
-                "scoreBarLabel": "Has obtenido :num de un total de :total puntos",
-                "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
-                "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
-                "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*La crescita della popolazione aumenta la domanda di risorse ...* - ... Le risorse naturali sono limitate e preziose\n*Le persone vivono più a lungo grazie ai progressi medici ...* - ... L’aspettativa di vita influisce sulla crescita demografica\n*In molte città aumenta il numero di abitanti ...* - ... Le città devono adattarsi alle nuove esigenze urbane",
+                "scoreBarLabel": "Hai ottenuto :num punti su :total.",
+                "a11yCheck": "Verifica le risposte. Saranno indicate come corrette, non corrette o mancanti.",
+                "a11yShowSolution": "Mostra la soluzione. L’esercizio sarà completato con le risposte corrette.",
+                "a11yRetry": "Riprova. Tutte le risposte saranno cancellate e ricomincerai l’esercizio.",
+                "textField": "La popolazione cambia in base alle nascite, ai decessi e al saldo *migratorio*.\nSe le nascite superano i decessi, il saldo naturale è *positivo*.\nLa popolazione può ancora crescere quando la fecondità cala, se molte persone entrano nelle età in cui possono avere *figli*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -407,7 +407,7 @@
               "metadata": {
                 "contentType": "Drag the Words",
                 "license": "U",
-                "title": "Registros",
+                "title": "Frasi da completare 1",
                 "defaultLanguage": "it"
               },
               "subContentId": "fc5741fc-cbfd-45c8-9433-cf39572a4b81"
@@ -459,7 +459,7 @@
             "action": {
               "library": "H5P.DragText 1.10",
               "params": {
-                "taskDescription": "<p>Completa le frasi!</p>\n",
+                "taskDescription": "<p>Completa le frasi.</p>\n",
                 "overallFeedback": [
                   {
                     "from": 0,
@@ -470,30 +470,30 @@
                 "submitAnswer": "Invia",
                 "tryAgain": "Riprova",
                 "showSolution": "Mostra la soluzione",
-                "dropZoneIndex": "Zona de colocación @index.",
-                "empty": "La zona de Colocación @index está vacía.",
-                "contains": "la zona de Colocación @index contiene elemento @draggable.",
-                "ariaDraggableIndex": "@index de @count elementos que se pueden colocar.",
-                "tipLabel": "Mostra l&#039;indizio",
+                "dropZoneIndex": "Casella @index.",
+                "empty": "La casella @index è vuota.",
+                "contains": "La casella @index contiene l’elemento @draggable.",
+                "ariaDraggableIndex": "Elemento trascinabile @index di @count.",
+                "tipLabel": "Mostra il suggerimento",
                 "correctText": "Corretto!",
-                "incorrectText": "Sbagliato!",
-                "resetDropTitle": "Restablecer colocación",
-                "resetDropDescription": "¿Seguro que quieres restablecer esta zona de colocación?",
-                "grabbed": "Has cogido el elemento a arrastrar.",
-                "cancelledDragging": "Arrastre cancelado.",
+                "incorrectText": "Non corretto.",
+                "resetDropTitle": "Svuota la casella",
+                "resetDropDescription": "Vuoi davvero svuotare questa casella?",
+                "grabbed": "Elemento da trascinare selezionato.",
+                "cancelledDragging": "Trascinamento annullato.",
                 "correctAnswer": "Risposta corretta:",
-                "feedbackHeader": "Feedback",
+                "feedbackHeader": "Risultato",
                 "behaviour": {
                   "enableRetry": true,
                   "enableSolutionsButton": true,
                   "enableCheckButton": true,
                   "instantFeedback": false
                 },
-                "scoreBarLabel": "Has obtenido :num de un total de :total puntos",
-                "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
-                "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
-                "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*L’educazione migliora le decisioni delle persone ...* - ... Nei paesi poveri l’istruzione riduce la natalità\n*La popolazione numerosa favorisce l’innovazione economica ...* - ... Nuove idee nascono da una forza lavoro ampia\n*La pianificazione familiare aiuta a controllare la crescita ...* - ... L’accesso ai contraccettivi è fondamentale per questo",
+                "scoreBarLabel": "Hai ottenuto :num punti su :total.",
+                "a11yCheck": "Verifica le risposte. Saranno indicate come corrette, non corrette o mancanti.",
+                "a11yShowSolution": "Mostra la soluzione. L’esercizio sarà completato con le risposte corrette.",
+                "a11yRetry": "Riprova. Tutte le risposte saranno cancellate e ricomincerai l’esercizio.",
+                "textField": "Per stimare quanti posti scolastici serviranno è utile conoscere le dimensioni delle diverse fasce d’*età*.\nUna proiezione demografica dipende dalle sue *ipotesi* su fecondità, mortalità e migrazione.\nA parità di abitanti, si possono usare quantità diverse di risorse a seconda del consumo per *persona*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -501,7 +501,7 @@
               "metadata": {
                 "contentType": "Drag the Words",
                 "license": "U",
-                "title": "Registros",
+                "title": "Frasi da completare 2",
                 "defaultLanguage": "it"
               },
               "subContentId": "a8bdf3b3-dac7-40e5-bdfd-f199401a2c3e"
@@ -579,44 +579,44 @@
             "action": {
               "library": "H5P.Summary 1.10",
               "params": {
-                "intro": "<p>Scegli l'affermazione corretta</p>\n",
+                "intro": "<p>Scegli l’affermazione corretta.</p>\n",
                 "overallFeedback": [
                   {
                     "from": 0,
                     "to": 100
                   }
                 ],
-                "solvedLabel": "Progreso:",
-                "scoreLabel": "Respuestas incorrectas:",
-                "resultLabel": "Tu resultado",
-                "labelCorrect": "Correcte.",
-                "labelIncorrect": "Sbagliato! Por favor inténtalo otra vez.",
-                "alternativeIncorrectLabel": "Incorrecto",
+                "solvedLabel": "Avanzamento:",
+                "scoreLabel": "Risposte non corrette:",
+                "resultLabel": "Il tuo risultato",
+                "labelCorrect": "Risposta corretta.",
+                "labelIncorrect": "Risposta non corretta. Riprova.",
+                "alternativeIncorrectLabel": "Non corretto",
                 "labelCorrectAnswers": "Risposte corrette.",
-                "tipButtonLabel": "Mostra l&#039;indizio",
-                "scoreBarLabel": "Has conseguido :num de un total de :total puntos",
-                "progressText": "Progreso :num de :total",
+                "tipButtonLabel": "Mostra il suggerimento",
+                "scoreBarLabel": "Hai ottenuto :num punti su :total.",
+                "progressText": "Avanzamento: :num su :total",
                 "summaries": [
                   {
                     "summary": [
-                      "La popolazione mondiale cresce rapidamente nel XXI secolo.",
-                      "La natalità aumenta in Europa costantemente."
+                      "La popolazione cambia in base alle nascite, ai decessi e al saldo migratorio.",
+                      "La popolazione cambia in base alle nascite, ai decessi e al saldo commerciale."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "In Africa la popolazione cresce più velocemente che in Europa.",
-                      "L’inquinamento non è legato alla crescita della popolazione."
+                      "La popolazione può ancora crescere quando la fecondità cala, se molte persone entrano nelle età in cui possono avere figli.",
+                      "La popolazione può ancora crescere quando la fecondità cala, se molte persone entrano nelle età in cui possono avere permessi di guida."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "L’istruzione riduce il tasso di natalità nei paesi poveri.",
-                      "Le foreste crescono a causa dell’urbanizzazione."
+                      "Una proiezione demografica dipende dalle sue ipotesi su fecondità, mortalità e migrazione.",
+                      "Una proiezione demografica dipende dalle sue certezze assolute su fecondità, mortalità e migrazione."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -627,7 +627,7 @@
               "metadata": {
                 "contentType": "Summary",
                 "license": "U",
-                "title": "Vero o falso?",
+                "title": "Scegli l’affermazione corretta",
                 "defaultLanguage": "it"
               }
             },
@@ -697,71 +697,71 @@
                   "nextButtonLabel": "Domanda successiva",
                   "showSolutionButtonLabel": "Mostra la soluzione",
                   "retryButtonLabel": "Riprova",
-                  "solutionViewTitle": "Lista Solución",
+                  "solutionViewTitle": "Soluzioni",
                   "correctText": "Corretto!",
-                  "incorrectText": "Sbagliato!",
-                  "muteButtonLabel": "Silenciar sonido de retroalimentación",
-                  "closeButtonLabel": "Cerrar",
-                  "slideOfTotal": "Diapositiva :num de :total",
-                  "scoreBarLabel": "Has conseguido :num de un total de :total puntos",
-                  "solutionListQuestionNumber": "Pregunta :num",
-                  "a11yShowSolution": "Mostra la soluzione. Il compito sarà valutato con la risposta corretta.",
-                  "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                  "shouldSelect": "Debería haber sido seleccionada",
-                  "shouldNotSelect": "NO debería haber sido seleccionada"
+                  "incorrectText": "Non corretto.",
+                  "muteButtonLabel": "Disattiva i suoni delle risposte",
+                  "closeButtonLabel": "Chiudi",
+                  "slideOfTotal": "Domanda :num di :total",
+                  "scoreBarLabel": "Hai ottenuto :num punti su :total.",
+                  "solutionListQuestionNumber": "Domanda :num",
+                  "a11yShowSolution": "Mostra la soluzione. L’esercizio sarà completato con le risposte corrette.",
+                  "a11yRetry": "Riprova. Tutte le risposte saranno cancellate e ricomincerai l’esercizio.",
+                  "shouldSelect": "Risposta da selezionare",
+                  "shouldNotSelect": "Risposta da non selezionare"
                 },
                 "choices": [
                   {
-                    "question": "Qual è una causa principale della crescita della popolazione?",
+                    "question": "La popolazione cambia in base alle nascite, ai decessi e al saldo ___.",
                     "answers": [
-                      "l’aumento dell’aspettativa di vita",
-                      "la diminuzione della natalità",
-                      "la riduzione dell’immigrazione"
+                      "migratorio",
+                      "commerciale",
+                      "di bilancio"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Dove cresce più rapidamente la popolazione?",
+                    "question": "Se le nascite superano i decessi, il saldo naturale è ___.",
                     "answers": [
-                      "in Africa e Asia",
-                      "in Europa",
-                      "in Nord America"
+                      "positivo",
+                      "negativo",
+                      "nullo"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Quale effetto ha la crescita della popolazione sull’ambiente?",
+                    "question": "La popolazione può ancora crescere quando la fecondità cala, se molte persone entrano nelle età in cui possono avere ___.",
                     "answers": [
-                      "aumenta l’emissione di CO2",
-                      "riduce la produzione di rifiuti",
-                      "accresce le foreste"
+                      "figli",
+                      "permessi di guida",
+                      "diritti di dogana"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Cosa offre la crescita della popolazione?",
+                    "question": "Per stimare quanti posti scolastici serviranno è utile conoscere le dimensioni delle diverse fasce d’___.",
                     "answers": [
-                      "una forza lavoro più grande",
-                      "meno diversità culturale",
-                      "meno innovazione tecnologica"
+                      "età",
+                      "industria",
+                      "altitudine"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Quale ruolo ha l’istruzione nella crescita demografica?",
+                    "question": "Una proiezione demografica dipende dalle sue ___ su fecondità, mortalità e migrazione.",
                     "answers": [
-                      "riduce il tasso di natalità",
-                      "aumenta il tasso di natalità",
-                      "non cambia la natalità"
+                      "ipotesi",
+                      "certezze assolute",
+                      "coordinate geologiche"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Cosa significa urbanizzazione?",
+                    "question": "A parità di abitanti, si possono usare quantità diverse di risorse a seconda del consumo per ___.",
                     "answers": [
-                      "più persone vivono in città",
-                      "più persone vivono in campagna",
-                      "le città diminuiscono"
+                      "persona",
+                      "meridiano",
+                      "data di fondazione"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

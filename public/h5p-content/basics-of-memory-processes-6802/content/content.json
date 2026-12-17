@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Memory* - ability to store and recall information\n*Encoding* - process of taking in information\n*Storage* - keeping information for later use\n*Retrieval* - recalling stored information",
+                "textField": "*Memory* - ability to store and recall information\n*Encoding* - transforming information into a form that can be stored in memory\n*Storage* - keeping information for later use\n*Retrieval* - recalling stored information",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Short-term memory* - stores information briefly\n*Long-term memory* - stores information permanently\n*Working memory* - temporarily holds and processes information\n*Repetition* - repeating information to strengthen memory",
+                "textField": "*Short-term memory* - stores information briefly\n*Long-term memory* - retention of information over longer periods, without guaranteeing that it will always be recalled accurately\n*Working memory* - temporarily holds and processes information\n*Spaced practice* - reviewing or recalling information in sessions separated by time",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Memory stores information ...* - ... and recalls it later.\n*Working memory helps us ...* - ... solve problems quickly.\n*Long-term memory keeps ...* - ... facts and experiences permanently.",
+                "textField": "Transforming incoming information into a form that can be stored is called *encoding*.\nKeeping information available over time is called *storage*.\nBringing learned information to mind is known as *retrieval*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Repetition strengthens ...* - ... long-term memory effectively.\n*Attention improves ...* - ... the storage of information.\n*Encoding involves ...* - ... taking in new information.",
+                "textField": "Working memory allows information to be held briefly and *manipulated*, as when calculating mentally.\nTrying to recall an answer before checking it is a form of *retrieval-based* practice.\nSpacing reviews across several days is different from grouping them in a single *massed* session.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Memory stores information and recalls it later.",
-                      "Memory stores information only temporarily."
+                      "Transforming incoming information into a form that can be stored is called encoding.",
+                      "Transforming incoming information into a form that can be stored is called retrieval."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Long-term memory keeps information permanently.",
-                      "Repetition weakens long-term memory."
+                      "Bringing learned information to mind is known as retrieval.",
+                      "Bringing learned information to mind is known as initial encoding."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Repetition helps strengthen long-term memory.",
-                      "Forgetting never happens in memory processes."
+                      "Trying to recall an answer before checking it is a form of retrieval-based practice.",
+                      "Trying to recall an answer before checking it is a form of passive rereading practice."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What is memory?",
+                    "question": "Transforming incoming information into a form that can be stored is called ___.",
                     "answers": [
-                      "Ability to store and recall information",
-                      "Temporary loss of information",
-                      "A type of brain damage"
+                      "encoding",
+                      "retrieval",
+                      "forgetting"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "How many steps are in the memory process?",
+                    "question": "Keeping information available over time is called ___.",
                     "answers": [
-                      "Three: encoding, storage, retrieval",
-                      "Two: storing and recalling",
-                      "Four: sensing, storing, recalling, forgetting"
+                      "storage",
+                      "cueing",
+                      "rehearsing only"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What does working memory do?",
+                    "question": "Bringing learned information to mind is known as ___.",
                     "answers": [
-                      "Holds and processes information temporarily",
-                      "Stores information permanently",
-                      "Removes unwanted memories"
+                      "retrieval",
+                      "initial encoding",
+                      "interference"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What role does repetition play?",
+                    "question": "Working memory allows information to be held briefly and ___, as when calculating mentally.",
                     "answers": [
-                      "Strengthens long-term memory",
-                      "Causes forgetting",
-                      "Weakens attention"
+                      "manipulated",
+                      "stored unchanged for a lifetime",
+                      "erased instantly"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "Why is attention important?",
+                    "question": "Trying to recall an answer before checking it is a form of ___ practice.",
                     "answers": [
-                      "It helps store information effectively",
-                      "It causes memory errors",
-                      "It reduces memory capacity"
+                      "retrieval-based",
+                      "passive rereading",
+                      "copying without a recall attempt"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What causes forgetting?",
+                    "question": "Spacing reviews across several days is different from grouping them in a single ___ session.",
                     "answers": [
-                      "Not repeating information enough",
-                      "Too much repetition",
-                      "Strong attention"
+                      "massed",
+                      "distributed",
+                      "spaced"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

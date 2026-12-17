@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Redes sociales* - Plataformas para comunicarse en línea\n*Seguridad* - Protección de datos personales en Internet\n*Ciberacoso* - Hostigamiento a través de Internet\n*Fraude* - Engaño para obtener beneficios ilegales",
+                "textField": "*Redes sociales* - Plataformas para comunicarse en línea\n*Seguridad* - medidas para proteger cuentas, dispositivos e información frente a accesos o daños no autorizados\n*Ciberacoso* - Hostigamiento a través de Internet\n*Fraude* - Engaño para obtener beneficios ilegales",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Privacidad* - Control sobre la información personal\n*Configuración de privacidad* - Ajustes de visibilidad en redes sociales\n*Contraseñas* - Clave para proteger cuentas en línea\n*Información falsa* - Datos no verificados y engañosos",
+                "textField": "*Privacidad* - Control sobre la información personal\n*Configuración de privacidad* - ajustes que permiten limitar quién ve una publicación o puede interactuar con una cuenta\n*Contraseñas* - credenciales secretas utilizadas para verificar el acceso a una cuenta\n*Información falsa* - datos o afirmaciones incorrectos, se difundan o no de forma deliberada",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Las redes sociales permiten ...* - ... intercambiar información fácilmente.\n*El ciberacoso puede ...* - ... causar daños psicológicos a las víctimas.\n*Es fundamental tener ...* - ... cuidado con lo que compartes online.",
+                "textField": "Antes de publicar una foto, conviene comprobar qué datos personales expone y quién puede *verla*.\nBloquear y denunciar mensajes reiterados de hostigamiento son respuestas al *ciberacoso*.\nSi un mensaje inesperado pide iniciar sesión, verifica la solicitud por un canal oficial en lugar de abrir su *enlace*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El respeto en redes sociales ...* - ... ayuda a mantener la armonía.\n*Las contraseñas fuertes ...* - ... protegen nuestras cuentas en Internet.\n*La configuración de privacidad ...* - ... debe ajustarse para mayor seguridad.",
+                "textField": "Una contraseña segura debe ser larga y *única* para cada cuenta.\nAñadir una segunda verificación de identidad a la contraseña es un ejemplo de autenticación *multifactor*.\nPara comprobar una noticia viral, busca la fuente original y la confirmación de fuentes *independientes*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Las redes sociales permiten contactar con personas nuevas.",
-                      "El ciberacoso es una forma de amistad en línea."
+                      "Antes de publicar una foto, conviene comprobar qué datos personales expone y quién puede verla.",
+                      "Antes de publicar una foto, conviene comprobar qué datos personales expone y quién puede fabricar la cámara."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Las contraseñas deben incluir números, letras y caracteres especiales.",
-                      "No es necesario ajustar la configuración de privacidad en redes sociales."
+                      "Si un mensaje inesperado pide iniciar sesión, verifica la solicitud por un canal oficial en lugar de abrir su enlace.",
+                      "Si un mensaje inesperado pide iniciar sesión, verifica la solicitud por un canal oficial en lugar de abrir su aplicación oficial consultada por separado."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El fraude es un peligro común en Internet.",
-                      "Las fotos y videos subidos a Internet no afectan tu privacidad."
+                      "Añadir una segunda verificación de identidad a la contraseña es un ejemplo de autenticación multifactor.",
+                      "Añadir una segunda verificación de identidad a la contraseña es un ejemplo de autenticación solo por contraseña."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué debes hacer para proteger tus datos personales?",
+                    "question": "Antes de publicar una foto, conviene comprobar qué datos personales expone y quién puede ___.",
                     "answers": [
-                      "Nunca revelar tu dirección o teléfono (r)",
-                      "Publicar tu número de teléfono libremente",
-                      "Compartir información privada sin restricciones"
+                      "verla",
+                      "fabricar la cámara",
+                      "nombrar el archivo original"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué es el ciberacoso?",
+                    "question": "Bloquear y denunciar mensajes reiterados de hostigamiento son respuestas al ___.",
                     "answers": [
-                      "Hostigamiento en línea hacia una persona (r)",
-                      "Ayudar a alguien con problemas en Internet",
-                      "Intercambiar mensajes con amigos en redes sociales"
+                      "ciberacoso",
+                      "derecho de autor",
+                      "mantenimiento del dispositivo"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué puedes hacer para proteger tu privacidad en línea?",
+                    "question": "Si un mensaje inesperado pide iniciar sesión, verifica la solicitud por un canal oficial en lugar de abrir su ___.",
                     "answers": [
-                      "Revisar la configuración de privacidad regularmente (r)",
-                      "No publicar fotos ni videos",
-                      "Evitar compartir contraseñas con amigos"
+                      "enlace",
+                      "aplicación oficial consultada por separado",
+                      "contacto verificado"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Cómo puedes evitar los fraudes en Internet?",
+                    "question": "Una contraseña segura debe ser larga y ___ para cada cuenta.",
                     "answers": [
-                      "No confiar en enlaces desconocidos (r)",
-                      "Compartir información personal solo con conocidos",
-                      "Enviar dinero a cualquier persona en línea"
+                      "única",
+                      "reutilizada",
+                      "pública"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué tipo de contraseñas debes usar?",
+                    "question": "Añadir una segunda verificación de identidad a la contraseña es un ejemplo de autenticación ___.",
                     "answers": [
-                      "Contraseñas con letras, números y símbolos (r)",
-                      "Contraseñas fáciles de recordar y cortas",
-                      "Contraseñas idénticas para todas las cuentas"
+                      "multifactor",
+                      "solo por contraseña",
+                      "sin comprobación adicional"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Cómo manejar la información falsa en línea?",
+                    "question": "Para comprobar una noticia viral, busca la fuente original y la confirmación de fuentes ___.",
                     "answers": [
-                      "Verificar la veracidad en fuentes confiables (r)",
-                      "Difundir cualquier información sin verificar",
-                      "Aceptar rumores sin comprobarlos"
+                      "independientes",
+                      "que solo repiten la misma publicación",
+                      "anónimas sin evidencia"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

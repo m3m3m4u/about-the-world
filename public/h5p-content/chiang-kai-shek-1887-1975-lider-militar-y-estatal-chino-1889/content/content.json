@@ -247,7 +247,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "a7:a10\n*Fauvismo - Estilo artístico con énfasis en colores puros y vívidos* - \n*Cubismo - Tendencia artística que rompe con la perspectiva tradicional* - \n*Textura - Característica táctil y visual de una superficie en el arte* - \n*Simbolismo - Uso de símbolos para representar ideas o cualidades* -",
+                "textField": "*Zhejiang* - ¿En qué provincia nació Chiang Kai-shek?\n*Kuomintang* - ¿Qué partido nacionalista dirigió?\n*dinastía Qing* - ¿Qué dinastía cayó después de la Revolución de Xinhai?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -341,7 +341,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Abstracto - Arte que no representa objetos de la realidad de manera directa* - \n*Cerámica - Arte de crear objetos de arcilla endurecida por el calor* - \n*Constelaciones - Serie famosa de obras de Joan Miró* - \n*Folklore - Tradición y cultura popular de una comunidad* -",
+                "textField": "*Taiwán* - ¿A dónde se trasladó el gobierno nacionalista tras perder el control de la China continental?\n*autoritarismo* - ¿Qué aspecto de su gobierno se menciona entre las críticas?\n*1975* - ¿Cuándo murió Chiang Kai-shek?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -435,7 +435,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Joan Miró nació en Barcelona ...* - ... el 20 de abril de 1893.\n*Estudió en la Escuela de Bellas ...* - ... Artes de Barcelona.\n*Miró fue influido por el surrealismo ...* - ... y el cubismo.",
+                "textField": "Chiang Kai-shek nació en *Zhejiang*.\nEl partido nacionalista que dirigió fue el *Kuomintang*.\nLa Revolución de Xinhai puso fin a la *dinastía Qing*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -529,7 +529,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Sus obras incluyen texturas ...* - ... y materiales no convencionales.\n*Miró expandió los límites ...* - ... del surrealismo.\n*Recibió reconocimientos y ...* - ... exposiciones internacionales.\n*Su legado sigue inspirando ...* - ... a artistas contemporáneos.",
+                "textField": "La administración nacionalista se trasladó a *Taiwán*.\nLa lectura menciona críticas por *autoritarismo* y represión política.\nChiang Kai-shek murió en *1975*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -635,32 +635,32 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Miró es conocido por su estilo surrealista y abstracto.",
-                      "Joan Miró nunca experimentó con técnicas no convencionales."
+                      "Chiang Kai-shek nació en Zhejiang.",
+                      "Chiang Kai-shek nació en Sichuan."
                     ],
                     "subContentId": "192710f0-0df4-4b48-a8b4-9dc1c202567a",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Contribuyó al arte con pinturas, esculturas y cerámicas.",
-                      "Su estilo se mantuvo constante a lo largo de su carrera."
+                      "El partido nacionalista que dirigió fue el Kuomintang.",
+                      "El partido nacionalista que dirigió fue el Partido Comunista Chino."
                     ],
                     "subContentId": "406d1afd-006b-48af-b175-d2410937dcff",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Su primera exposición individual fue en Barcelona en 1918.",
-                      "Miró no tuvo influencia en la cultura popular."
+                      "La Revolución de Xinhai puso fin a la dinastía Qing.",
+                      "La Revolución de Xinhai puso fin a la dinastía Tang."
                     ],
                     "subContentId": "f9acbd3a-cf13-4e13-8819-934da2225832",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Incorporó elementos de la cultura catalana en su obra.",
-                      "Rechazó la abstracción y el simbolismo en su arte."
+                      "La administración nacionalista se trasladó a Taiwán.",
+                      "La administración nacionalista se trasladó a Hong Kong."
                     ],
                     "subContentId": "e4966b22-6f4a-4ba5-bcb3-a1b4a57bdc07",
                     "tip": ""
@@ -756,62 +756,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿En qué ciudad nació Joan Miró?",
+                    "question": "¿En qué provincia nació Chiang Kai-shek?",
                     "answers": [
-                      "Barcelona",
-                      "Madrid",
-                      "París",
-                      "Roma"
+                      "Zhejiang",
+                      "Sichuan",
+                      "Yunnan"
                     ],
                     "subContentId": "c55dfa4d-a6ca-4bf9-bfc4-96dd928f5383"
                   },
                   {
-                    "question": "¿Qué movimiento artístico influenció fuertemente a Miró?",
+                    "question": "¿Qué partido nacionalista dirigió?",
                     "answers": [
-                      "Surrealismo",
-                      "Impresionismo",
-                      "Realismo",
-                      "Expresionismo"
+                      "Kuomintang",
+                      "Partido Comunista Chino",
+                      "Congreso Nacional Indio"
                     ],
                     "subContentId": "7f84689d-5b90-41fa-ac93-ee6d849b2d5c"
                   },
                   {
-                    "question": "¿Cuál es una serie famosa de Miró?",
+                    "question": "¿Qué dinastía cayó después de la Revolución de Xinhai?",
                     "answers": [
-                      "Constelaciones",
-                      "Naturalezas muertas",
-                      "Paisajes urbanos",
-                      "Retratos"
+                      "dinastía Qing",
+                      "dinastía Tang",
+                      "dinastía Ming"
                     ],
                     "subContentId": "c771048d-c4fd-4298-8ab0-d7787e6f9e9f"
                   },
                   {
-                    "question": "¿Qué técnica es notable en la obra de Miró?",
+                    "question": "¿A dónde se trasladó el gobierno nacionalista tras perder el control de la China continental?",
                     "answers": [
-                      "Uso de texturas y materiales inusuales",
-                      "Pinceladas gruesas",
-                      "Dibujo detallado",
-                      "Pintura al óleo tradicional"
+                      "Taiwán",
+                      "Hong Kong",
+                      "Singapur"
                     ],
                     "subContentId": "014be8f9-ab97-42ba-911f-949c564f00c8"
                   },
                   {
-                    "question": "¿Dónde se encuentra la Fundación Joan Miró?",
+                    "question": "¿Qué aspecto de su gobierno se menciona entre las críticas?",
                     "answers": [
-                      "Barcelona",
-                      "Madrid",
-                      "Londres",
-                      "Nueva York"
+                      "autoritarismo",
+                      "aislacionismo cultural",
+                      "falta de disciplina militar"
                     ],
                     "subContentId": "d5b7831e-1d3e-4f01-8042-d3a5eaf1fa21"
                   },
                   {
-                    "question": "¿En qué se destacó Miró además de la pintura?",
+                    "question": "¿Cuándo murió Chiang Kai-shek?",
                     "answers": [
-                      "Escultura y cerámica",
-                      "Fotografía",
-                      "Arquitectura",
-                      "Música"
+                      "1975",
+                      "1965",
+                      "1985"
                     ],
                     "subContentId": "1519a9eb-5e99-48b1-8654-ad74fb53b9f0"
                   }

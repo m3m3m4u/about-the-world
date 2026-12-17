@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Staatsbürgerschaft* - offizieller Status eines Landesbürgers\n*Geburtsortsprinzip* - Bürgerrecht durch Geburtsort automatisch\n*Einbürgerung* - Aufnahme als Bürger durch Antrag\n*Consular Report of Birth Abroad* - Geburtsnachweis im Ausland",
+                "textField": "*Staatsbürgerschaft* - offizieller Status eines Landesbürgers\n*Geburtsortsprinzip* - Regel, nach der Staatsbürgerschaft unter bestimmten Voraussetzungen vom Geburtsort abhängt\n*Einbürgerung* - Aufnahme als Bürger durch Antrag\n*Consular Report of Birth Abroad* - konsularischer Nachweis einer bei Geburt im Ausland erworbenen US-Staatsbürgerschaft",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Bundesstaat* - Zusammenschluss einzelner Staaten\n*US-Reisepass* - offizielles Reisedokument der USA\n*U.S. Nationals* - Einwohner ohne volles Bürgerrecht\n*Freibetrag* - steuerlich freier Einkommensbetrag",
+                "textField": "*Bundesstaat* - Gliedstaat eines föderalen Landes mit eigenen Zuständigkeiten\n*US-Reisepass* - offizielles Reisedokument der USA\n*U.S. Nationals* - US-Staatsangehörige, zu denen Staatsbürger und bestimmte Personen ohne volle Staatsbürgerschaft zählen\n*Freibetrag* - steuerlich freier Einkommensbetrag",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Staatsbürgerschaft ...* - ... garantiert Rechte und Pflichten in USA.\n*Kinder von US-Bürgern ...* - ... erhalten Staatsbürgerschaft bei Anmeldung.\n*Einbürgerung ...* - ... erfordert Antrag, Gebühren und lange Wohnzeit.",
+                "textField": "Der 14. Verfassungszusatz knüpft die Staatsbürgerschaft bei Geburt in den USA auch an die *Unterstellung unter die US-Gerichtsbarkeit*.\nEin Consular Report of Birth Abroad belegt bei einem im Ausland geborenen Kind die *US-Staatsbürgerschaft seit Geburt*.\nFür die reguläre Einbürgerung nach dem häufigsten Verfahren braucht man in der Regel seit mindestens fünf Jahren *einen rechtmäßigen Daueraufenthaltsstatus*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*US-Bürger ...* - ... müssen Steuern weltweit zahlen, auch im Ausland.\n*U.S. Nationals ...* - ... erhalten Reisepass, aber kein Wahlrecht.\n*Kinder unter 21 ...* - ... werden automatisch Bürger mit Elternstatus.",
+                "textField": "Staatsbürgerschaft kann unter bestimmten Voraussetzungen von einem *US-Elternteil* weitergegeben werden.\nDas Verfahren zum Erwerb der Staatsbürgerschaft nach der Geburt heißt *Einbürgerung*.\nDie Rechte der Staatsbürgerschaft umfassen grundsätzlich die Teilnahme an Bundeswahlen ab dem *Wahlalter*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "US-Bürger dürfen in den USA arbeiten.",
-                      "US-Bürger dürfen nicht wählen."
+                      "Der 14. Verfassungszusatz knüpft die Staatsbürgerschaft bei Geburt in den USA auch an die Unterstellung unter die US-Gerichtsbarkeit.",
+                      "Der 14. Verfassungszusatz knüpft die Staatsbürgerschaft bei Geburt in den USA auch an die Volljährigkeit beider Elternteile."
                     ],
                     "subContentId": "e091f30b-c5ec-428f-b80e-32dc5eea6ec7",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Kinder von US-Bürgern im Ausland erhalten Staatsbürgerschaft.",
-                      "Kinder von Eingebürgerten brauchen Antrag für Staatsbürgerschaft."
+                      "Ein Consular Report of Birth Abroad belegt bei einem im Ausland geborenen Kind die US-Staatsbürgerschaft seit Geburt.",
+                      "Ein Consular Report of Birth Abroad belegt bei einem im Ausland geborenen Kind die später bestandene Einbürgerungsprüfung."
                     ],
                     "subContentId": "7c9dc52b-523e-4924-8f98-f8708341dd8d",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Einbürgerung erfordert Antrag und Gebühren.",
-                      "Geburtsortsprinzip gilt nicht in den USA."
+                      "Für die reguläre Einbürgerung nach dem häufigsten Verfahren braucht man in der Regel seit mindestens fünf Jahren einen rechtmäßigen Daueraufenthaltsstatus.",
+                      "Für die reguläre Einbürgerung nach dem häufigsten Verfahren braucht man in der Regel seit mindestens fünf Jahren ein Touristenvisum."
                     ],
                     "subContentId": "ed46db7c-8386-4538-aeb9-cad6d8f96f7e",
                     "tip": ""
@@ -697,56 +697,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Wer bekommt automatisch die US-Staatsbürgerschaft?",
+                    "question": "Der 14. Verfassungszusatz knüpft die Staatsbürgerschaft bei Geburt in den USA auch an die ___.",
                     "answers": [
-                      "Wer in den USA geboren wird",
-                      "Wer in Kanada geboren wird",
-                      "Wer über 21 Jahre alt ist"
+                      "Unterstellung unter die US-Gerichtsbarkeit",
+                      "Volljährigkeit beider Elternteile",
+                      "Anmeldung an einer US-Schule"
                     ],
                     "subContentId": "24abbfdd-9b26-4235-8726-612ab22b7c9b"
                   },
                   {
-                    "question": "Was benötigen Eltern im Ausland für Kinder-Staatsbürgerschaft?",
+                    "question": "Ein Consular Report of Birth Abroad belegt bei einem im Ausland geborenen Kind die ___.",
                     "answers": [
-                      "Consular Report of Birth Abroad",
-                      "Green Card",
-                      "US-Reisepass"
+                      "US-Staatsbürgerschaft seit Geburt",
+                      "später bestandene Einbürgerungsprüfung",
+                      "vorübergehende Arbeitserlaubnis"
                     ],
                     "subContentId": "3ba00352-4579-4b21-9a5a-1acf8be3a085"
                   },
                   {
-                    "question": "Welche Voraussetzung gilt für Einbürgerung?",
+                    "question": "Für die reguläre Einbürgerung nach dem häufigsten Verfahren braucht man in der Regel seit mindestens fünf Jahren ___.",
                     "answers": [
-                      "Lange in den USA leben",
-                      "Kind im Ausland geboren",
-                      "US-Reisepass besitzen"
+                      "einen rechtmäßigen Daueraufenthaltsstatus",
+                      "ein Touristenvisum",
+                      "eine Immatrikulation"
                     ],
                     "subContentId": "e5cef506-e40d-4b6e-b1fa-187d25abb95a"
                   },
                   {
-                    "question": "Wer muss weltweit Steuern zahlen?",
+                    "question": "Der Consular Report of Birth Abroad ist kein ___.",
                     "answers": [
-                      "US-Bürger",
-                      "Nur Einbürgerer",
-                      "Nur Green-Card-Inhaber"
+                      "Reisepass",
+                      "Nachweis einer US-Staatsbürgerschaft bei Geburt",
+                      "Dokument zu einer Geburt im Ausland"
                     ],
                     "subContentId": "8b8162ec-1e05-4ccb-905a-8cf8bb58877c"
                   },
                   {
-                    "question": "Wer kann doppelte Staatsbürgerschaft haben?",
+                    "question": "Wer zwei Staatsbürgerschaften besitzt, hat eine ___.",
                     "answers": [
-                      "US-Bürger",
-                      "U.S. Nationals",
-                      "Ausländer ohne Aufenthalt"
+                      "doppelte Staatsbürgerschaft",
+                      "verkürzte Aufenthaltsgenehmigung",
+                      "vorläufige Einreiseerlaubnis"
                     ],
                     "subContentId": "f5bc49ad-731b-47d2-9c4a-f139465bb9f3"
                   },
                   {
-                    "question": "Wer sind U.S. Nationals?",
+                    "question": "Geburt in Amerikanisch-Samoa kann nach Bundesrecht die US-Staatsangehörigkeit begründen, ohne allein dadurch die volle ___ zu vermitteln.",
                     "answers": [
-                      "Geborene auf Amerikanisch-Samoa",
-                      "US-Bürger in Kanada",
-                      "Einbürgerer in Deutschland"
+                      "US-Staatsbürgerschaft",
+                      "US-Staatsangehörigkeit",
+                      "Geburtsurkunde"
                     ],
                     "subContentId": "3bc75b2c-6ec6-4d8d-8898-fe1b458de7d0"
                   }

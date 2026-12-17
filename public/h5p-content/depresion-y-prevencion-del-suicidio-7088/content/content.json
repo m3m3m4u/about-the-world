@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Depresión* - enfermedad que afecta pensamientos y emociones\n*Fatiga* - cansancio extremo o falta de energía\n*Autoestima* - valoración positiva o negativa de uno mismo\n*Soledad* - sentimiento de estar sin compañía",
+                "textField": "*Depresión* - trastorno del estado de ánimo que puede incluir tristeza persistente o pérdida de interés y afectar la vida cotidiana\n*Fatiga* - cansancio extremo o falta de energía\n*Autoestima* - valoración positiva o negativa de uno mismo\n*Soledad* - sentimiento de estar sin compañía",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Acoso* - agresión o intimidación constante\n*Síntomas* - signos de una enfermedad\n*Predisposición genética* - herencia biológica que aumenta riesgos\n*Terapia* - tratamiento psicológico para superar problemas emocionales",
+                "textField": "*Acoso* - agresión o intimidación constante\n*Síntomas* - experiencias o cambios que experimenta una persona y que pueden orientar una evaluación de salud\n*Predisposición genética* - variación genética que puede aumentar un riesgo sin determinar que aparezca un trastorno\n*Terapia* - intervención profesional para abordar una dificultad de salud; la psicoterapia utiliza métodos psicológicos",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La depresión afecta tanto la mente ...* - ... como el bienestar emocional de las personas.\n*El estrés prolongado puede desencadenar ...* - ... una depresión profunda en muchas personas.\n*Hablar de los sentimientos mejora ...* - ... la salud mental de quienes sufren depresión.",
+                "textField": "La pérdida persistente de interés o placer por actividades habituales puede ser un síntoma de *depresión*.\nEn la depresión pueden intervenir factores biológicos, psicológicos y sociales; no hay una única *causa* para todos los casos.\nEscuchar con calma y sin juzgar cuando alguien habla de pensamientos suicidas es una forma de ofrecer *apoyo* inicial.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Buscar ayuda es el primer paso ...* - ... para superar la depresión con éxito.\n*La fatiga constante puede dificultar ...* - ... la vida diaria de los afectados por depresión.\n*Las relaciones de confianza ayudan ...* - ... a reducir la sensación de soledad en depresión.",
+                "textField": "Preguntar de forma respetuosa por pensamientos suicidas puede facilitar una *conversación*.\nCuando existe un peligro inmediato de suicidio, la situación se considera una *urgencia*.\nEl apoyo de una persona de confianza y la atención profesional pueden actuar de manera *complementaria*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La depresión puede afectar el pensamiento y las emociones.",
-                      "La depresión siempre se cura sin tratamiento."
+                      "La pérdida persistente de interés o placer por actividades habituales puede ser un síntoma de depresión.",
+                      "La pérdida persistente de interés o placer por actividades habituales puede ser un síntoma de presbicia."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Las personas con depresión pierden el interés por actividades placenteras.",
-                      "La soledad no influye en el desarrollo de la depresión."
+                      "Escuchar con calma y sin juzgar cuando alguien habla de pensamientos suicidas es una forma de ofrecer apoyo inicial.",
+                      "Escuchar con calma y sin juzgar cuando alguien habla de pensamientos suicidas es una forma de ofrecer diagnóstico definitivo inicial."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El estrés puede ser una causa de la depresión.",
-                      "Las personas con depresión siempre tienen pensamientos suicidas."
+                      "Cuando existe un peligro inmediato de suicidio, la situación se considera una urgencia.",
+                      "Cuando existe un peligro inmediato de suicidio, la situación se considera una consulta de rutina."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué síntomas son comunes en la depresión?",
+                    "question": "La pérdida persistente de interés o placer por actividades habituales puede ser un síntoma de ___.",
                     "answers": [
-                      "Fatiga constante y falta de interés (r)",
-                      "Euforia y energía excesiva",
-                      "Interés aumentado en actividades sociales"
+                      "depresión",
+                      "presbicia",
+                      "alergia"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿La depresión puede tener causas genéticas?",
+                    "question": "En la depresión pueden intervenir factores biológicos, psicológicos y sociales; no hay una única ___ para todos los casos.",
                     "answers": [
-                      "Sí, la predisposición genética influye en la depresión (r)",
-                      "No, la depresión solo se debe al estrés",
-                      "La depresión es completamente independiente de los genes"
+                      "causa",
+                      "denominación",
+                      "especialidad médica"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué debe hacer alguien con pensamientos suicidas?",
+                    "question": "Escuchar con calma y sin juzgar cuando alguien habla de pensamientos suicidas es una forma de ofrecer ___ inicial.",
                     "answers": [
-                      "Buscar ayuda profesional (r)",
-                      "Ignorar los pensamientos",
-                      "Pensar que todo mejorará solo"
+                      "apoyo",
+                      "diagnóstico definitivo",
+                      "tratamiento farmacológico"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué ayuda a reducir la sensación de soledad en la depresión?",
+                    "question": "Preguntar de forma respetuosa por pensamientos suicidas puede facilitar una ___.",
                     "answers": [
-                      "Hablar con personas de confianza (r)",
-                      "Evitar a las personas cercanas",
-                      "No compartir los sentimientos"
+                      "conversación",
+                      "evaluación clínica completa por sí sola",
+                      "prueba de laboratorio"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué causa la depresión en muchas personas?",
+                    "question": "Cuando existe un peligro inmediato de suicidio, la situación se considera una ___.",
                     "answers": [
-                      "El estrés y experiencias traumáticas (r)",
-                      "Solo la genética",
-                      "El cansancio por exceso de trabajo"
+                      "urgencia",
+                      "consulta de rutina",
+                      "actividad educativa"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué tipo de apoyo es esencial para las personas con depresión?",
+                    "question": "El apoyo de una persona de confianza y la atención profesional pueden actuar de manera ___.",
                     "answers": [
-                      "Ayuda profesional de terapeutas y médicos (r)",
-                      "Estar completamente solos",
-                      "Evitar la comunicación con otros"
+                      "complementaria",
+                      "idéntica",
+                      "mutuamente excluyente"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

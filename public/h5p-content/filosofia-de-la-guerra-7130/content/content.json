@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Guerra* - conflicto armado entre grupos o países\n*Filosofía* - reflexión sobre temas fundamentales de la existencia\n*Ética* - estudio de la moralidad y la conducta humana\n*Tragedia* - situación que causa sufrimiento y destrucción",
+                "textField": "*Guerra* - conflicto armado entre grupos o países\n*Filosofía* - reflexión sobre temas fundamentales de la existencia\n*Ética* - reflexión sobre cómo debemos actuar y qué razones justifican nuestras decisiones\n*Tragedia* - situación que causa sufrimiento y destrucción",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Política* - actividad relacionada con el poder y la organización de la sociedad\n*Violencia* - uso de la fuerza para dañar o destruir\n*Ideales* - principios o creencias fundamentales\n*Responsabilidad* - obligación de rendir cuentas por las propias acciones",
+                "textField": "*Política* - actividad relacionada con el poder y la organización de la sociedad\n*Violencia* - uso intencional de la fuerza o del poder que causa o puede causar daños\n*Ideales* - principios o creencias fundamentales\n*Responsabilidad* - obligación de rendir cuentas por las propias acciones",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La guerra ha marcado la historia humana ...* - ... y ha generado grandes cambios sociales.\n*Algunos pensadores creen que la guerra es inevitable ...* - ... y está vinculada a la naturaleza humana.\n*La ética de la guerra aborda cuestiones morales ...* - ... sobre las acciones aceptables en conflictos.",
+                "textField": "En la ética de la guerra, evaluar la legitimidad de recurrir a la guerra se distingue de evaluar la *conducta* durante ella.\nLa posición que rechaza la guerra por razones morales se denomina *pacifismo*.\nEn un conflicto armado, las normas humanitarias protegen a la población *civil* con independencia de las razones alegadas para la guerra.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Muchos filósofos consideran que la guerra es ...* - ... una tragedia humana de consecuencias devastadoras.\n*El individuo tiene responsabilidad personal ...* - ... en las decisiones tomadas durante la guerra.\n*La guerra justa está relacionada con la defensa ...* - ... de personas inocentes o la autodefensa.",
+                "textField": "Exigir que se expliquen y examinen las decisiones tomadas durante una guerra forma parte de la rendición de *cuentas*.\nAl finalizar un conflicto, compensar o restituir a las personas afectadas por un daño se plantea como una cuestión de *reparación*.\nQue haya habido una guerra es un hecho histórico; preguntar si fue justa introduce un juicio *moral*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La guerra puede ser un medio para conseguir poder.",
-                      "La guerra siempre tiene consecuencias positivas para todos."
+                      "En la ética de la guerra, evaluar la legitimidad de recurrir a la guerra se distingue de evaluar la conducta durante ella.",
+                      "En la ética de la guerra, evaluar la legitimidad de recurrir a la guerra se distingue de evaluar la fecha de su primera crónica durante ella."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El concepto de guerra justa existe desde la antigüedad.",
-                      "La violencia nunca se justifica en la filosofía de la guerra."
+                      "En un conflicto armado, las normas humanitarias protegen a la población civil con independencia de las razones alegadas para la guerra.",
+                      "En un conflicto armado, las normas humanitarias protegen a la población de un único partido con independencia de las razones alegadas para la guerra."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Algunos filósofos creen que la guerra es inevitable.",
-                      "El estado no tiene derecho a declarar la guerra."
+                      "Al finalizar un conflicto, compensar o restituir a las personas afectadas por un daño se plantea como una cuestión de reparación.",
+                      "Al finalizar un conflicto, compensar o restituir a las personas afectadas por un daño se plantea como una cuestión de movilización."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué se entiende por guerra justa?",
+                    "question": "En la ética de la guerra, evaluar la legitimidad de recurrir a la guerra se distingue de evaluar la ___ durante ella.",
                     "answers": [
-                      "Una guerra moralmente justificada (r)",
-                      "Una guerra sin consecuencias negativas",
-                      "Una guerra en defensa del poder"
+                      "conducta",
+                      "fecha de su primera crónica",
+                      "pronunciación del nombre"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Cuál es el objetivo principal de la guerra según algunos filósofos?",
+                    "question": "La posición que rechaza la guerra por razones morales se denomina ___.",
                     "answers": [
-                      "Conseguir o mantener el poder (r)",
-                      "Salvar a la humanidad",
-                      "Destruir territorios enemigos"
+                      "pacifismo",
+                      "militarismo",
+                      "realismo político en general"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué plantean los filósofos sobre el papel del individuo en la guerra?",
+                    "question": "En un conflicto armado, las normas humanitarias protegen a la población ___ con independencia de las razones alegadas para la guerra.",
                     "answers": [
-                      "El individuo tiene responsabilidad moral (r)",
-                      "El individuo no puede cuestionar las órdenes",
-                      "El individuo debe ser indiferente a las decisiones"
+                      "civil",
+                      "de un único partido",
+                      "que tenga un cargo público únicamente"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Cuál es uno de los temas centrales en la filosofía política relacionada con la guerra?",
+                    "question": "Exigir que se expliquen y examinen las decisiones tomadas durante una guerra forma parte de la rendición de ___.",
                     "answers": [
-                      "El papel del estado en la guerra (r)",
-                      "La justificación de la violencia",
-                      "La defensa de ideales personales"
+                      "cuentas",
+                      "nombres",
+                      "fronteras"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Cómo ven muchos pensadores la guerra en términos generales?",
+                    "question": "Al finalizar un conflicto, compensar o restituir a las personas afectadas por un daño se plantea como una cuestión de ___.",
                     "answers": [
-                      "Como una tragedia humana (r)",
-                      "Como una solución para los conflictos",
-                      "Como una necesidad para el progreso"
+                      "reparación",
+                      "movilización",
+                      "reclutamiento"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué preguntas se hacen los filósofos sobre la guerra?",
+                    "question": "Que haya habido una guerra es un hecho histórico; preguntar si fue justa introduce un juicio ___.",
                     "answers": [
-                      "¿Deben librarse guerras y cómo? (r)",
-                      "¿Quién debe ganar en la guerra?",
-                      "¿La guerra puede evitarse por completo?"
+                      "moral",
+                      "cronológico",
+                      "cartográfico"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

@@ -247,7 +247,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "a7:a10\n*Fauvismo - Estilo artístico con énfasis en colores puros y vívidos* - \n*Cubismo - Tendencia artística que rompe con la perspectiva tradicional* - \n*Textura - Característica táctil y visual de una superficie en el arte* - \n*Simbolismo - Uso de símbolos para representar ideas o cualidades* -",
+                "textField": "*Japón y en Francia* - ¿Dónde estudió Zhou Enlai en su juventud?\n*Partido Comunista* - ¿A qué partido se unió y en cuál desarrolló su carrera?\n*Mao Zedong* - ¿Con qué dirigente colaboró en la construcción del nuevo gobierno?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -341,7 +341,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Abstracto - Arte que no representa objetos de la realidad de manera directa* - \n*Cerámica - Arte de crear objetos de arcilla endurecida por el calor* - \n*Constelaciones - Serie famosa de obras de Joan Miró* - \n*Folklore - Tradición y cultura popular de una comunidad* -",
+                "textField": "*1949* - ¿En qué año se fundó la República Popular China?\n*Primer Ministro* - ¿Qué cargo de gobierno ocupó Zhou Enlai?\n*1976* - ¿En qué año murió Zhou Enlai?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -435,7 +435,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Joan Miró nació en Barcelona ...* - ... el 20 de abril de 1893.\n*Estudió en la Escuela de Bellas ...* - ... Artes de Barcelona.\n*Miró fue influido por el surrealismo ...* - ... y el cubismo.",
+                "textField": "En su juventud estudió en *Japón y en Francia*.\nZhou Enlai se incorporó al *Partido Comunista*.\nZhou Enlai colaboró con *Mao Zedong*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -529,7 +529,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Sus obras incluyen texturas ...* - ... y materiales no convencionales.\n*Miró expandió los límites ...* - ... del surrealismo.\n*Recibió reconocimientos y ...* - ... exposiciones internacionales.\n*Su legado sigue inspirando ...* - ... a artistas contemporáneos.",
+                "textField": "La República Popular China se fundó en *1949*.\nZhou Enlai fue el primer *Primer Ministro* de la República Popular China.\nZhou Enlai murió en *1976*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -635,32 +635,32 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Miró es conocido por su estilo surrealista y abstracto.",
-                      "Joan Miró nunca experimentó con técnicas no convencionales."
+                      "En su juventud estudió en Japón y en Francia.",
+                      "En su juventud estudió en Rusia y en Alemania."
                     ],
                     "subContentId": "4e22fec4-2b21-4feb-8ea3-35b85655d65e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Contribuyó al arte con pinturas, esculturas y cerámicas.",
-                      "Su estilo se mantuvo constante a lo largo de su carrera."
+                      "Zhou Enlai se incorporó al Partido Comunista.",
+                      "Zhou Enlai se incorporó al Kuomintang."
                     ],
                     "subContentId": "b6c694a0-784d-436c-9730-68c64f98379e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Su primera exposición individual fue en Barcelona en 1918.",
-                      "Miró no tuvo influencia en la cultura popular."
+                      "Zhou Enlai colaboró con Mao Zedong.",
+                      "Zhou Enlai colaboró con Chiang Kai-shek."
                     ],
                     "subContentId": "65e38c5c-218a-4793-be09-ecb2b597ca6b",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Incorporó elementos de la cultura catalana en su obra.",
-                      "Rechazó la abstracción y el simbolismo en su arte."
+                      "La República Popular China se fundó en 1949.",
+                      "La República Popular China se fundó en 1939."
                     ],
                     "subContentId": "6f6e14e2-f42e-4ed3-b01a-0b44622ad267",
                     "tip": ""
@@ -756,62 +756,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿En qué ciudad nació Joan Miró?",
+                    "question": "¿Dónde estudió Zhou Enlai en su juventud?",
                     "answers": [
-                      "Barcelona",
-                      "Madrid",
-                      "París",
-                      "Roma"
+                      "Japón y en Francia",
+                      "Rusia y en Alemania",
+                      "Corea y en España"
                     ],
                     "subContentId": "2c90e7f7-009c-4123-b1fc-30a9b4536393"
                   },
                   {
-                    "question": "¿Qué movimiento artístico influenció fuertemente a Miró?",
+                    "question": "¿A qué partido se unió y en cuál desarrolló su carrera?",
                     "answers": [
-                      "Surrealismo",
-                      "Impresionismo",
-                      "Realismo",
-                      "Expresionismo"
+                      "Partido Comunista",
+                      "Kuomintang",
+                      "Partido Republicano"
                     ],
                     "subContentId": "bc6d75f4-af65-42b9-b20a-7de7c5aa43b8"
                   },
                   {
-                    "question": "¿Cuál es una serie famosa de Miró?",
+                    "question": "¿Con qué dirigente colaboró en la construcción del nuevo gobierno?",
                     "answers": [
-                      "Constelaciones",
-                      "Naturalezas muertas",
-                      "Paisajes urbanos",
-                      "Retratos"
+                      "Mao Zedong",
+                      "Chiang Kai-shek",
+                      "Sun Yat-sen"
                     ],
                     "subContentId": "58585346-2d93-4d6e-91a4-07140e3d8871"
                   },
                   {
-                    "question": "¿Qué técnica es notable en la obra de Miró?",
+                    "question": "¿En qué año se fundó la República Popular China?",
                     "answers": [
-                      "Uso de texturas y materiales inusuales",
-                      "Pinceladas gruesas",
-                      "Dibujo detallado",
-                      "Pintura al óleo tradicional"
+                      "1949",
+                      "1939",
+                      "1959"
                     ],
                     "subContentId": "7524a682-65bc-4f73-b060-bb47cab9afe9"
                   },
                   {
-                    "question": "¿Dónde se encuentra la Fundación Joan Miró?",
+                    "question": "¿Qué cargo de gobierno ocupó Zhou Enlai?",
                     "answers": [
-                      "Barcelona",
-                      "Madrid",
-                      "Londres",
-                      "Nueva York"
+                      "Primer Ministro",
+                      "jefe de la oposición",
+                      "gobernador de Taiwán"
                     ],
                     "subContentId": "468bc21d-22ec-4dcb-89ec-e0de45603bdf"
                   },
                   {
-                    "question": "¿En qué se destacó Miró además de la pintura?",
+                    "question": "¿En qué año murió Zhou Enlai?",
                     "answers": [
-                      "Escultura y cerámica",
-                      "Fotografía",
-                      "Arquitectura",
-                      "Música"
+                      "1976",
+                      "1966",
+                      "1986"
                     ],
                     "subContentId": "8bec97f0-a2aa-4382-b98b-543b59ef0178"
                   }

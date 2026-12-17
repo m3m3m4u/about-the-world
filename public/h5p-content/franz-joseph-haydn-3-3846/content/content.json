@@ -11,7 +11,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:3em;\"><strong>Franz Schubert</strong></span></p>\n\n<p><strong><span style=\"font-size:1.5em;\">Informationen und Übungen</span></strong></p>\n"
+                "text": "<p><span style=\"font-size:2em;\"><strong>Franz Schubert</strong></span></p>\n<p><strong>Quellen:</strong> <a href=\"https://staatsbibliothek-berlin.de/die-staatsbibliothek/abteilungen/musik/projekte/schubert-online\" target=\"_blank\" rel=\"noopener noreferrer\">Staatsbibliothek zu Berlin: Schubert-Autographen</a> · <a href=\"https://www.digital.wienbibliothek.at/wbrobv/content/titleinfo/436036\" target=\"_blank\" rel=\"noopener noreferrer\">Wienbibliothek im Rathaus: Kompositionsübungen mit Salieri</a> · <a href=\"https://www.themorgan.org/music-manuscripts-and-printed-music/115668\" target=\"_blank\" rel=\"noopener noreferrer\">Morgan Library &amp; Museum: Winterreise</a></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Wien* - Hauptstadt Österreichs, Geburtsort Schuberts\n*kaiserliches Stadtkonvikt* - Institution für musikalische Ausbildung\n*Die Winterreise* - bekannter Liedzyklus von Schubert\n*Der Erlkönig* - populäres Lied von Schubert",
+                "textField": "*Wien* – Welche Stadt war Schuberts Geburtsort?\n*Antonio Salieri* – Bei wem erhielt Schubert Kompositionsunterricht?\n*Johann Wolfgang von Goethe* – Wer schrieb die Ballade Erlkönig?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Kammermusik* - Form der Instrumentalmusik, neben Liedern und Symphonien von Schubert komponiert\n*freischaffender Komponist* - Künstler ohne feste Anstellung, verdient Geld durch eigene Werke\n*Syphilis* - Krankheit, wahrscheinliche Todesursache Schuberts\n*Romantik* - musikalische Epoche, in der Schubert eine wichtige Rolle spielte",
+                "textField": "*Wilhelm Müller* – Von wem stammen die Gedichte der Winterreise?\n*Unvollendete* – Unter welchem Beinamen ist die h-Moll-Sinfonie bekannt?\n*zwei* – Wie viele Sätze dieser Sinfonie vollendete Schubert?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Schubert wurde 1797 ...* - ... in Wien geboren.\n*Er erhielt zuerst Unterricht ...* - ... von seinem Vater.\n*Die Winterreise und Der Erlkönig ...* - ... sind sehr populäre Lieder.",
+                "textField": "*Schubert kam im Himmelpfortgrund zur Welt, heute ein Teil von ...* – ... Wien.\n*Zu seinen Lehrern gehörte der Komponist ...* – ... Antonio Salieri.\n*Die Ballade Erlkönig stammt von ...* – ... Johann Wolfgang von Goethe.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Schubert hatte es schwer ...* - ... als freischaffender Komponist.\n*Viele Werke wurden erst ...* - ... nach seinem Tod veröffentlicht.\n*Franz Liszt interpretierte ...* - ... viele seiner Werke.\n*Schuberts Musik hatte großen Einfluss ...* - ... auf die romantische Musik.",
+                "textField": "*Für die Winterreise, die er 1827 schrieb, vertonte Schubert Gedichte von ...* – ... Wilhelm Müller.\n*Die h-Moll-Sinfonie trägt den Beinamen ...* – ... Unvollendete.\n*Schubert vollendete davon ...* – ... zwei Sätze.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,32 +586,32 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Schubert starb im Alter von 31 Jahren.",
-                      "Schubert starb im Alter von 50 Jahren."
+                      "Schubert kam im Himmelpfortgrund zur Welt, heute ein Teil von Wien.",
+                      "Schubert kam im Himmelpfortgrund zur Welt, heute ein Teil von Graz."
                     ],
                     "subContentId": "1f446f7c-83cc-425a-a62f-c2e3e0932cd9",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die Winterreise ist ein Liedzyklus von Franz Schubert.",
-                      "Er hat seine gesamte Karriere in Deutschland verbracht."
+                      "Zu seinen Lehrern gehörte der Komponist Antonio Salieri.",
+                      "Zu seinen Lehrern gehörte der Komponist Joseph Haydn."
                     ],
                     "subContentId": "5b724bc8-5201-4318-b7e3-0f51c659025d",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Er erhielt seine erste musikalische Ausbildung von seinem Vater.",
-                      "Die Unvollendete Symphonie wurde während seines Lebens veröffentlicht."
+                      "Die Ballade Erlkönig stammt von Johann Wolfgang von Goethe.",
+                      "Die Ballade Erlkönig stammt von Wilhelm Müller."
                     ],
                     "subContentId": "b308a676-0d8c-458e-8d5e-b7501d2b8ebe",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Franz Schubert wurde in Wien geboren.",
-                      "Schubert hatte keine Geschwister."
+                      "Für die Winterreise, die er 1827 schrieb, vertonte Schubert Gedichte von Wilhelm Müller.",
+                      "Für die Winterreise, die er 1827 schrieb, vertonte Schubert Gedichte von Heinrich Heine."
                     ],
                     "subContentId": "e6b50fe5-e914-4512-9700-913481b3fab9",
                     "tip": ""
@@ -705,62 +705,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Wer war Franz Schuberts erster Musiklehrer?",
+                    "question": "Welche Stadt war Schuberts Geburtsort?",
                     "answers": [
-                      "sein Vater",
-                      "Michael Holzer",
-                      "Franz Liszt",
-                      "Wolfgang Amadeus Mozart"
+                      "Wien",
+                      "Graz",
+                      "Salzburg"
                     ],
                     "subContentId": "03c2cf10-2dcb-4eea-9e9a-06fa010a9ba9"
                   },
                   {
-                    "question": "In welcher Stadt wurde Franz Schubert geboren?",
+                    "question": "Bei wem erhielt Schubert Kompositionsunterricht?",
                     "answers": [
-                      "Wien",
-                      "Berlin",
-                      "München",
-                      "Salzburg"
+                      "Antonio Salieri",
+                      "Joseph Haydn",
+                      "Carl Czerny"
                     ],
                     "subContentId": "998f7acd-8c32-4f67-ba3b-838d3c50c4b1"
                   },
                   {
-                    "question": "Was ist \"Die Winterreise\"?",
+                    "question": "Wer schrieb die Ballade Erlkönig?",
                     "answers": [
-                      "ein Liedzyklus von Schubert",
-                      "eine Symphonie von Schubert",
-                      "ein Gedicht von Goethe",
-                      "eine Oper von Mozart"
+                      "Johann Wolfgang von Goethe",
+                      "Wilhelm Müller",
+                      "Friedrich Schiller"
                     ],
                     "subContentId": "948553e9-ffbd-4966-a262-a70e8aeabb8f"
                   },
                   {
-                    "question": "Wie alt wurde Franz Schubert?",
+                    "question": "Von wem stammen die Gedichte der Winterreise?",
                     "answers": [
-                      "31 Jahre",
-                      "40 Jahre",
-                      "56 Jahre",
-                      "27 Jahre"
+                      "Wilhelm Müller",
+                      "Heinrich Heine",
+                      "Johann Wolfgang von Goethe"
                     ],
                     "subContentId": "55266aae-bf00-4bd6-b4ca-92d331994196"
                   },
                   {
-                    "question": "In welcher Epoche spielte Schubert eine wichtige Rolle?",
+                    "question": "Unter welchem Beinamen ist die h-Moll-Sinfonie bekannt?",
                     "answers": [
-                      "Romantik",
-                      "Barock",
-                      "Klassik",
-                      "Renaissance"
+                      "Unvollendete",
+                      "Pastorale",
+                      "Londoner"
                     ],
                     "subContentId": "41e15a7f-26a2-43ff-8b48-024c90978565"
                   },
                   {
-                    "question": "Wie wurde Schubert hauptsächlich finanziell unterstützt?",
+                    "question": "Wie viele Sätze dieser Sinfonie vollendete Schubert?",
                     "answers": [
-                      "als freischaffender Komponist",
-                      "durch eine Anstellung beim König",
-                      "durch seine Familie",
-                      "durch den Verkauf von Gemälden"
+                      "zwei",
+                      "drei",
+                      "vier"
                     ],
                     "subContentId": "762c70dd-c447-4caa-b9f7-eac547a1544f"
                   }

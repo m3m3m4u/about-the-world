@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Whitehorse ist die Hauptstadt ...* - ... des Yukon-Territoriums.\n*Der Yukon River fließt ...* - ... durch Berge und Ebenen.\n*Touristen besuchen gern ...* - ... die Strecke nach Dawson.",
+                "textField": "Der Yukon River beginnt unter diesem Namen am Abfluss des Marsh Lake im kanadischen Territorium *Yukon*.\nDie Länge des Hauptflusses ist nicht dasselbe wie die *Summe der Längen aller Flüsse im Einzugsgebiet*.\nIm Yukon River wandern manche Lachse stromaufwärts, um *Laichplätze zu erreichen*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Five Finger Rapids sind ...* - ... früher gefährlich für Raddampfer.\n*Lachse schwimmen weit ...* - ... zu ihren Laichplätzen zurück.\n*Der Schwatka Lake wurde ...* - ... durch eine Staumauer geschaffen.",
+                "textField": "*Whitehorse* liegt am Yukon River.\nBei Dawson mündet der *Klondike River* in den Yukon River.\nDer Yukon River mündet in Alaska in das *Beringmeer*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Der Yukon River beginnt im Marsh Lake.",
-                      "Der Yukon River entspringt in Alaska."
+                      "Der Yukon River beginnt unter diesem Namen am Abfluss des Marsh Lake im kanadischen Territorium Yukon.",
+                      "Der Yukon River beginnt unter diesem Namen am Abfluss des Marsh Lake im kanadischen Territorium Nunavut."
                     ],
                     "subContentId": "8d6d480b-dcd6-4c49-a455-4019fd56553a",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Er fließt durch das Yukon-Territorium.",
-                      "Der Fluss mündet ins Atlantikmeer."
+                      "Die Länge des Hauptflusses ist nicht dasselbe wie die Summe der Längen aller Flüsse im Einzugsgebiet.",
+                      "Die Länge des Hauptflusses ist nicht dasselbe wie eine Messung entlang des Hauptflusses."
                     ],
                     "subContentId": "082d7869-c79d-4e70-9204-f6f2bd56a8f9",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Whitehorse liegt am Yukon River.",
-                      "Dawson liegt südlich von Whitehorse."
+                      "Im Yukon River wandern manche Lachse stromaufwärts, um Laichplätze zu erreichen.",
+                      "Im Yukon River wandern manche Lachse stromaufwärts, um in den Pazifik zurückzukehren."
                     ],
                     "subContentId": "ae938838-bd00-4230-aac4-89cfbd262145",
                     "tip": ""
@@ -697,38 +697,38 @@
                 },
                 "choices": [
                   {
-                    "question": "Wo entspringt der Yukon River?",
+                    "question": "Der Yukon River beginnt unter diesem Namen am Abfluss des Marsh Lake im kanadischen Territorium ___.",
                     "answers": [
-                      "im Marsh Lake",
-                      "im Lake Laberge",
-                      "im Schwatka Lake"
+                      "Yukon",
+                      "Nunavut",
+                      "British Columbia"
                     ],
                     "subContentId": "48649151-b7e2-4576-ae97-adcb51d5517f"
                   },
                   {
-                    "question": "Welche Stadt liegt am Yukon River?",
+                    "question": "Die Hauptstadt des kanadischen Territoriums Yukon liegt am Yukon River und heißt ___.",
                     "answers": [
                       "Whitehorse",
-                      "Dawson",
+                      "Dawson City",
                       "Carmacks"
                     ],
                     "subContentId": "764839da-3907-42d3-b2f6-a801034a59cb"
                   },
                   {
-                    "question": "Wie lang ist der Yukon River inklusive Nebenflüsse?",
+                    "question": "Die Länge des Hauptflusses ist nicht dasselbe wie ___.",
                     "answers": [
-                      "3185 Kilometer",
-                      "2500 Kilometer",
-                      "4000 Kilometer"
+                      "die Summe der Längen aller Flüsse im Einzugsgebiet",
+                      "eine Messung entlang des Hauptflusses",
+                      "eine Längenangabe vom gewählten Quellpunkt bis zur Mündung"
                     ],
                     "subContentId": "e18537eb-9d9c-4de9-ab8c-f2781e2ade02"
                   },
                   {
-                    "question": "Welche Stromschnellen mussten früher mit Seilen passiert werden?",
+                    "question": "Die Five Finger Rapids sind eine historische Schwierigkeit für die Schifffahrt im ___.",
                     "answers": [
-                      "Five Finger Rapids",
-                      "Lake Laberge",
-                      "Schwatka Lake"
+                      "Yukon River",
+                      "Ohio River",
+                      "Sankt-Lorenz-Strom"
                     ],
                     "subContentId": "2f0e64aa-a27c-4dfa-9293-0439502be720"
                   },
@@ -742,11 +742,11 @@
                     "subContentId": "b2dd8f7b-4470-4098-82c4-06fc7fefe538"
                   },
                   {
-                    "question": "Welche Tierart schwimmt 3000 Kilometer | zu Laichplätzen?",
+                    "question": "Im Yukon River wandern manche Lachse stromaufwärts, um ___.",
                     "answers": [
-                      "Lachs",
-                      "Hecht",
-                      "Äsche"
+                      "Laichplätze zu erreichen",
+                      "in den Pazifik zurückzukehren",
+                      "den Fluss in Richtung Mündung zu verlassen"
                     ],
                     "subContentId": "6b8aeb65-5ef3-4834-ad8c-d559279d4e95"
                   }

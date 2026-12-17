@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Escepticismo* - cuestionar antes de creer algo.\n*Duda* - sensación de inseguridad o incredulidad.\n*Cinismo* - actitud de desconfianza generalizada.\n*Hipótesis* - suposición para ser comprobada.",
+                "textField": "*Escepticismo* - enfoque que examina si las razones o evidencias bastan para aceptar una afirmación\n*Duda* - sensación de inseguridad o incredulidad.\n*Cinismo* - actitud de desconfianza generalizada.\n*Hipótesis* - suposición para ser comprobada.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Teoría* - explicación basada en pruebas.\n*Desinformación* - información incorrecta o engañosa.\n*Rumores* - información no comprobada, generalmente falsa.\n*Pruebas* - evidencia que respalda una creencia.",
+                "textField": "*Teoría* - explicación basada en pruebas.\n*Desinformación* - información falsa o engañosa difundida deliberadamente para inducir a error\n*Rumores* - afirmaciones que circulan sin haber sido verificadas, sean verdaderas o falsas\n*Pruebas* - evidencia que respalda una creencia.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El escepticismo ayuda ...* - ... a evitar caer en trampas.\n*La duda nos motiva ...* - ... a aprender más sobre algo.\n*El cinismo puede ser ...* - ... perjudicial en ciertas situaciones.",
+                "textField": "Un examen escéptico pregunta qué *evidencia* respalda una afirmación antes de aceptarla.\nSuspender el juicio por falta de pruebas deja la cuestión *abierta*.\nDesconfiar habitualmente de las intenciones ajenas se acerca al *cinismo* más que a una investigación abierta.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El escepticismo nos hace ...* - ... cuestionar la información recibida.\n*La ciencia depende ...* - ... de la actitud escéptica.\n*Dudar a veces es ...* - ... necesario para entender mejor las cosas.",
+                "textField": "Muchos mensajes que repiten la misma noticia no constituyen una confirmación *independiente*.\nAnte evidencias incompletas, una respuesta escéptica consiste en mantener un juicio *provisional*.\nSi dos explicaciones encajan con los mismos datos, conviene buscar una prueba que permita *distinguirlas*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "El escepticismo nos protege de la desinformación.",
-                      "La duda nunca aparece cuando recibimos nueva información."
+                      "Un examen escéptico pregunta qué evidencia respalda una afirmación antes de aceptarla.",
+                      "Un examen escéptico pregunta qué fama respalda una afirmación antes de aceptarla."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La duda nos motiva a buscar más respuestas.",
-                      "El cinismo se basa en buscar pruebas."
+                      "Desconfiar habitualmente de las intenciones ajenas se acerca al cinismo más que a una investigación abierta.",
+                      "Desconfiar habitualmente de las intenciones ajenas se acerca al empirismo más que a una investigación abierta."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El escepticismo juega un papel importante en ciencia.",
-                      "El escepticismo nos hace aceptar todo de inmediato."
+                      "Ante evidencias incompletas, una respuesta escéptica consiste en mantener un juicio provisional.",
+                      "Ante evidencias incompletas, una respuesta escéptica consiste en mantener un juicio definitivo."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué significa el escepticismo?",
+                    "question": "Un examen escéptico pregunta qué ___ respalda una afirmación antes de aceptarla.",
                     "answers": [
-                      "Poner en duda antes de creer algo (r)",
-                      "Aceptar todo sin cuestionarlo",
-                      "Creer en todo sin evidencia"
+                      "evidencia",
+                      "fama",
+                      "publicidad"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué es la duda?",
+                    "question": "Suspender el juicio por falta de pruebas deja la cuestión ___.",
                     "answers": [
-                      "Sentir inseguridad o incredulidad (r)",
-                      "Aceptar algo como cierto sin cuestionarlo",
-                      "Tener la certeza de que algo es falso"
+                      "abierta",
+                      "resuelta",
+                      "refutada"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Cuál es la diferencia entre escepticismo y cinismo?",
+                    "question": "Desconfiar habitualmente de las intenciones ajenas se acerca al ___ más que a una investigación abierta.",
                     "answers": [
-                      "El escepticismo busca pruebas, el cinismo ve lo malo (r)",
-                      "El cinismo busca pruebas, el escepticismo es negativo",
-                      "El escepticismo duda sin razón, el cinismo busca respuestas"
+                      "cinismo",
+                      "empirismo",
+                      "razonamiento deductivo"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué hace el escepticismo en la vida cotidiana?",
+                    "question": "Muchos mensajes que repiten la misma noticia no constituyen una confirmación ___.",
                     "answers": [
-                      "Nos ayuda a cuestionar información antes de creerla (r)",
-                      "Nos impide tomar decisiones inteligentes",
-                      "Nos lleva a aceptar rumores sin verificación"
+                      "independiente",
+                      "repetida",
+                      "visible para el público"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué ocurre si dudamos demasiado?",
+                    "question": "Ante evidencias incompletas, una respuesta escéptica consiste en mantener un juicio ___.",
                     "answers": [
-                      "Perdemos la fe en las cosas que funcionan (r)",
-                      "Nos ayuda a tomar mejores decisiones",
-                      "Nos da confianza en todo lo que sabemos"
+                      "provisional",
+                      "definitivo",
+                      "incondicional"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué pasa cuando la duda aparece?",
+                    "question": "Si dos explicaciones encajan con los mismos datos, conviene buscar una prueba que permita ___.",
                     "answers": [
-                      "Motiva a aprender y buscar más información (r)",
-                      "Nos hace dudar de todo lo que sabemos",
-                      "Nos hace rechazar todo tipo de información nueva"
+                      "distinguirlas",
+                      "igualarlas por definición",
+                      "aceptar ambas con certeza"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

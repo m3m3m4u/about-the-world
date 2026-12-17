@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Lumière brothers* - inventors of first short films\n*Silent films* - movies without spoken dialogue\n*Blockbuster* - hugely successful film financially\n*Propaganda* - media to influence public opinion",
+                "textField": "*Lumière brothers* - early cinema pioneers associated with the Cinématographe\n*Silent films* - films without synchronised spoken dialogue, often presented with musical accompaniment\n*Blockbuster* - hugely successful film financially\n*Propaganda* - media to influence public opinion",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Animation* - creating motion with drawings or computers\n*Streaming* - watching films online instantly\n*Franchise* - series of related films or products\n*VR glasses* - virtual reality viewing device",
+                "textField": "*Animation* - the creation of apparent movement by presenting successive images\n*Streaming* - playing media as data arrive over a network without waiting for the whole file to download\n*Franchise* - series of related films or products\n*VR glasses* - virtual reality viewing device",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Films became popular ...* - ... because they showed moving images.\n*Actors like Chaplin ...* - ... made silent films funny and simple.\n*Hollywood studios ...* - ... produced movies shown worldwide regularly.",
+                "textField": "The Lumière brothers' famous Paris film screening took place in *1895*.\nThe 1927 film The Jazz Singer helped popularise synchronised spoken *dialogue*.\nThe 1939 film that switches from sepia-toned Kansas to Technicolor Oz is *The Wizard of Oz*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*The 1970s ...* - ... started the blockbuster era in cinema.\n*Animation grew ...* - ... with hits like The Lion King.\n*Streaming services ...* - ... changed how people watched movies.",
+                "textField": "The 1975 shark film associated with the rise of the summer blockbuster was *Jaws*.\nComputer-generated imagery can create visual effects digitally; it is often abbreviated as *CGI*.\nAt the 2020 ceremony, the South Korean film *Parasite* won the Academy Award for Best Picture.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "The Lumière brothers showed films in 1895.",
-                      "The Wizard of Oz was filmed in black and white."
+                      "The Lumière brothers' famous Paris film screening took place in 1895.",
+                      "The Lumière brothers' famous Paris film screening took place in 1927."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Silent films were popular in the 1910s and 1920s.",
-                      "Films had sound before 1927."
+                      "The 1939 film that switches from sepia-toned Kansas to Technicolor Oz is The Wizard of Oz.",
+                      "The 1939 film that switches from sepia-toned Kansas to Technicolor Oz is Snow White and the Seven Dwarfs."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "The Jazz Singer was the first film with sound.",
-                      "Streaming started in the 1980s."
+                      "Computer-generated imagery can create visual effects digitally; it is often abbreviated as CGI.",
+                      "Computer-generated imagery can create visual effects digitally; it is often abbreviated as IMAX."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,7 +712,7 @@
                 },
                 "choices": [
                   {
-                    "question": "Who invented the first short films?",
+                    "question": "Whose Cinématographe was used for the famous Paris screening in December 1895?",
                     "answers": [
                       "Lumière brothers",
                       "Charlie Chaplin",
@@ -721,7 +721,7 @@
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What was the first film with sound?",
+                    "question": "Which 1927 feature film helped popularise synchronised spoken dialogue?",
                     "answers": [
                       "The Jazz Singer",
                       "The Wizard of Oz",
@@ -730,16 +730,16 @@
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "When did color films first appear?",
+                    "question": "Which 1939 film is famous for switching from sepia-toned Kansas to Technicolor Oz?",
                     "answers": [
-                      "In the 1930s",
-                      "In the 1920s",
-                      "In the 1950s"
+                      "The Wizard of Oz",
+                      "The Jazz Singer",
+                      "Jaws"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "Which film marked the start of the blockbuster era?",
+                    "question": "Which 1975 shark thriller helped establish the summer blockbuster?",
                     "answers": [
                       "Jaws",
                       "Star Wars",
@@ -748,20 +748,20 @@
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What technology improved film realism in the 1980s?",
+                    "question": "Computer-generated imagery can create visual effects digitally; it is often abbreviated as ___.",
                     "answers": [
-                      "Computers for special effects",
-                      "VR glasses",
-                      "3D technology"
+                      "CGI",
+                      "IMAX",
+                      "DVD"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "Which film won an Oscar in 2020 from South Korea?",
+                    "question": "At the 2020 ceremony, the South Korean film ___ won the Academy Award for Best Picture.",
                     "answers": [
                       "Parasite",
-                      "Black Panther",
-                      "Toy Story"
+                      "The Host",
+                      "Burning"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

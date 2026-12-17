@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Knowledge* - information and understanding gained through learning\n*Wisdom* - the correct application of knowledge in decision-making\n*Experience* - the process of living through events and learning from them\n*Intuition* - the ability to understand something instinctively",
+                "textField": "*Knowledge* - information and understanding gained through learning\n*Wisdom* - good judgement about how to use knowledge and experience\n*Experience* - the process of living through events and learning from them\n*Intuition* - the ability to understand something instinctively",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Facts* - pieces of information considered to be true\n*Reflection* - careful thought about past events or actions\n*Foundation* - a base or underlying support\n*Consequence* - a result or effect of an action",
+                "textField": "*Facts* - things that are the case, whether or not people accept them\n*Reflection* - careful thought about past events or actions\n*Foundation* - a base or underlying support\n*Consequence* - a result or effect of an action",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Knowledge helps you solve problems ...* - ... wisdom shows when to act differently.\n*Life experience builds wisdom ...* - ... repeated reflection improves decision-making.\n*Wisdom guides long-term decisions ...* - ... knowledge informs short-term problem-solving.",
+                "textField": "Knowing how to adapt a general rule to a difficult situation is an example of practical *judgement*.\nPractical wisdom can involve weighing competing values in a particular *situation*.\nSomeone who reviews a past decision and examines why it went wrong is practising *reflection*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*A wise person learns from mistakes ...* - ... knowledge alone doesn&#039;t lead to wisdom.\n*Wisdom requires reflecting on experiences ...* - ... knowledge requires gathering information.\n*Intuition often helps in decision-making  ...* - ...  experience gives insight into action.",
+                "textField": "Recognising the limits of one's knowledge is a form of intellectual *humility*.\nA wise response may consider likely effects on other people, not just immediate personal *gain*.\nSomeone can know how to perform a task without being able to state all the corresponding *rules* explicitly.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Wisdom grows over time and through experience.",
-                      "Wisdom is the same as knowledge."
+                      "Knowing how to adapt a general rule to a difficult situation is an example of practical judgement.",
+                      "Knowing how to adapt a general rule to a difficult situation is an example of practical memorisation."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Knowledge is gained through learning and studying.",
-                      "Facts are always enough to make good decisions."
+                      "Someone who reviews a past decision and examines why it went wrong is practising reflection.",
+                      "Someone who reviews a past decision and examines why it went wrong is practising repetition without evaluation."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Experience helps in handling difficult situations better.",
-                      "Intuition is not useful in making decisions."
+                      "A wise response may consider likely effects on other people, not just immediate personal gain.",
+                      "A wise response may consider likely effects on other people, not just immediate personal height."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What is the difference between knowledge and wisdom?",
+                    "question": "Knowing how to adapt a general rule to a difficult situation is an example of practical ___.",
                     "answers": [
-                      "Wisdom is the application of knowledge",
-                      "Wisdom is only about learning facts.",
-                      "Knowledge is always more important than wisdom."
+                      "judgement",
+                      "memorisation",
+                      "recall"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "How is wisdom usually acquired?",
+                    "question": "Practical wisdom can involve weighing competing values in a particular ___.",
                     "answers": [
-                      "Wisdom comes from life experiences",
-                      "Wisdom is only gained in school.",
-                      "Wisdom can be bought from books."
+                      "situation",
+                      "alphabet",
+                      "time zone"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What role does experience play in wisdom?",
+                    "question": "Someone who reviews a past decision and examines why it went wrong is practising ___.",
                     "answers": [
-                      "Experience helps in handling situations better",
-                      "Experience has no role in wisdom.",
-                      "Experience is only useful for acquiring knowledge."
+                      "reflection",
+                      "repetition without evaluation",
+                      "imitation"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "How does knowledge help in decision-making?",
+                    "question": "Recognising the limits of one's knowledge is a form of intellectual ___.",
                     "answers": [
-                      "Knowledge provides facts to solve problems",
-                      "Knowledge teaches the best ways to make decisions.",
-                      "Knowledge is all you need to make decisions."
+                      "humility",
+                      "authority",
+                      "certainty"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "Where is knowledge primarily gained?",
+                    "question": "A wise response may consider likely effects on other people, not just immediate personal ___.",
                     "answers": [
-                      "Knowledge is mostly gained through learning",
-                      "Knowledge is gained through instincts.",
-                      "Knowledge only comes from life experiences."
+                      "gain",
+                      "height",
+                      "calendar date"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "How does wisdom affect decision-making?",
+                    "question": "Someone can know how to perform a task without being able to state all the corresponding ___ explicitly.",
                     "answers": [
-                      "Wisdom helps make better long-term decisions",
-                      "Wisdom leads to quick decisions.",
-                      "Wisdom is only used for solving problems."
+                      "rules",
+                      "weather reports",
+                      "room numbers"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

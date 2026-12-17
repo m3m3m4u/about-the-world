@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Producción Just-in-Time* - fabricación justo cuando se necesita\n*Inventario* - almacenamiento de productos disponibles\n*Cadena de suministro* - red de proveedores coordinados\n*Logística* - organización de transporte y almacenamiento",
+                "textField": "*Producción Just-in-Time* - fabricación justo cuando se necesita\n*Inventario* - conjunto de materiales o productos que se mantienen en existencia\n*Cadena de suministro* - red de personas, empresas y procesos que abastece y entrega un producto\n*Logística* - organización de transporte y almacenamiento",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Planificación precisa* - organización exacta y detallada\n*Flexibilidad* - capacidad para adaptarse rápidamente\n*Contingencia* - plan para emergencias o imprevistos\n*Automatización* - uso de sistemas automáticos",
+                "textField": "*Planificación precisa* - organización exacta y detallada\n*Flexibilidad* - capacidad para adaptarse rápidamente\n*Plan de contingencia* - medidas previstas para responder a una interrupción o un imprevisto\n*Automatización* - uso de sistemas automáticos",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La producción Just-in-Time ...* - ... requiere planificación precisa y exacta.\n*Los proveedores entregan materiales ...* - ... justo cuando se necesitan.\n*La logística debe garantizar ...* - ... rapidez en transporte y almacenamiento.",
+                "textField": "En un sistema Just in Time, los componentes llegan aproximadamente cuando se *necesitan* en el proceso de producción.\nSi una línea repone una pieza cuando la etapa siguiente la consume, la reposición responde a una *demanda* real.\nCon inventarios reducidos, el *retraso* de un proveedor puede detener etapas posteriores si no hay piezas disponibles.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Los empleados colaboran ...* - ... para lograr alta flexibilidad.\n*Un error mínimo ...* - ... puede detener toda la producción.\n*Las tecnologías modernas ...* - ... optimizan los procesos productivos.",
+                "textField": "Un pequeño inventario de *seguridad* puede dar margen para absorber interrupciones en el suministro.\nPara coordinar el suministro conviene compartir datos fiables sobre cantidades y *fechas* previstas de entrega.\nMantener poco inventario no significa tener existencias *nulas en todo momento*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La producción Just-in-Time reduce los inventarios.",
-                      "La producción Just-in-Time incrementa los costos de almacenamiento."
+                      "En un sistema Just in Time, los componentes llegan aproximadamente cuando se necesitan en el proceso de producción.",
+                      "En un sistema Just in Time, los componentes llegan aproximadamente cuando se retiran tras venderlos en el proceso de producción."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los proveedores deben entregar de forma puntual.",
-                      "La cadena de suministro puede ser inestable."
+                      "Con inventarios reducidos, el retraso de un proveedor puede detener etapas posteriores si no hay piezas disponibles.",
+                      "Con inventarios reducidos, el exceso de puntualidad de un proveedor puede detener etapas posteriores si no hay piezas disponibles."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La logística debe ser rápida y flexible.",
-                      "Los empleados no necesitan capacitación especial."
+                      "Para coordinar el suministro conviene compartir datos fiables sobre cantidades y fechas previstas de entrega.",
+                      "Para coordinar el suministro conviene compartir datos fiables sobre cantidades y monedas previstas de entrega."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué es la producción Just-in-Time?",
+                    "question": "En un sistema Just in Time, los componentes llegan aproximadamente cuando se ___ en el proceso de producción.",
                     "answers": [
-                      "fabricar productos justo cuando se necesitan",
-                      "fabricar productos en grandes cantidades",
-                      "almacenar productos por largos períodos"
+                      "necesitan",
+                      "retiran tras venderlos",
+                      "dejan de usar"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Cuál es una ventaja de la producción Just-in-Time?",
+                    "question": "Si una línea repone una pieza cuando la etapa siguiente la consume, la reposición responde a una ___ real.",
                     "answers": [
-                      "reducción de inventarios",
-                      "incremento del almacenamiento",
-                      "disminución de la flexibilidad"
+                      "demanda",
+                      "fecha arbitraria sin relación con el consumo",
+                      "capacidad de almacén sin relación con el consumo"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué exige la producción Just-in-Time?",
+                    "question": "Con inventarios reducidos, el ___ de un proveedor puede detener etapas posteriores si no hay piezas disponibles.",
                     "answers": [
-                      "planificación precisa",
-                      "menos proveedores",
-                      "control laxo"
+                      "retraso",
+                      "exceso de puntualidad",
+                      "descuento"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué pasa si un proveedor entrega tarde?",
+                    "question": "Un pequeño inventario de ___ puede dar margen para absorber interrupciones en el suministro.",
                     "answers": [
-                      "la producción puede detenerse",
-                      "la producción mejora",
-                      "no afecta la producción"
+                      "seguridad",
+                      "publicidad",
+                      "facturación"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Cuál es el papel de la tecnología?",
+                    "question": "Para coordinar el suministro conviene compartir datos fiables sobre cantidades y ___ previstas de entrega.",
                     "answers": [
-                      "monitorizar inventarios y tiempos",
-                      "incrementar errores",
-                      "eliminar la necesidad de empleados"
+                      "fechas",
+                      "monedas",
+                      "destinos de vacaciones"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué deben hacer los empleados?",
+                    "question": "Mantener poco inventario no significa tener existencias ___.",
                     "answers": [
-                      "reaccionar rápidamente a cambios",
-                      "trabajar solos",
-                      "ignorar los cambios"
+                      "nulas en todo momento",
+                      "reducidas",
+                      "ajustadas al consumo previsto"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

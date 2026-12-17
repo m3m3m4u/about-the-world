@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Filosofía* - estudio de preguntas sobre la vida y el pensamiento\n*Digitalización* - proceso de convertir datos analógicos en digitales\n*Lógica* - razonamiento estructurado y coherente\n*Pensamiento crítico* - capacidad para analizar ideas de manera objetiva",
+                "textField": "*Filosofía* - estudio de preguntas sobre la vida y el pensamiento\n*Digitalización* - incorporación de tecnologías digitales que puede transformar actividades, procesos o servicios\n*Lógica* - estudio de lo que se sigue de unas premisas y de las formas de inferencia\n*Pensamiento crítico* - capacidad para analizar ideas de manera objetiva",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Ética* - reflexión sobre lo que es moralmente correcto\n*Privacidad* - derecho a mantener información personal reservada\n*Libertad digital* - derecho a expresarse y acceder a información online\n*Inteligencia artificial (IA)* - máquinas que imitan habilidades humanas",
+                "textField": "*Ética* - reflexión sobre lo que es moralmente correcto\n*Privacidad* - protección de la esfera personal y posibilidad de decidir cómo se usa cierta información sobre uno mismo\n*Libertad digital* - derecho a expresarse y acceder a información online\n*Inteligencia artificial (IA)* - sistemas informáticos que generan resultados como predicciones, recomendaciones o contenidos",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La filosofía trata de preguntas profundas ...* - ... sobre la vida y el pensamiento.\n*La digitalización afecta ...* - ... la forma en que nos comunicamos.\n*La ética se plantea ...* - ... en relación con los avances tecnológicos.",
+                "textField": "Escanear una ficha de papel la convierte en un archivo de formato *digital*.\nReorganizar un trámite para realizarlo en línea cambia el *proceso* de trabajo, no solo el soporte del documento.\nRecoger solo los datos necesarios para un fin específico aplica el principio de *minimización* de datos.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La IA puede realizar tareas ...* - ... similares a las humanas en diversos campos.\n*La privacidad es fundamental ...* - ... en la era digital actual.\n*Los filósofos discuten sobre ...* - ... el impacto de la digitalización en la sociedad.",
+                "textField": "Un sistema que recomienda contenidos puede determinar cuáles se ven primero y afectar el margen de *elección* del usuario.\nDescribir una salida de un sistema de IA como convincente no demuestra que sea *correcta*.\nCuando un sistema automatizado causa daño, la atribución de responsabilidades incluye a quienes lo diseñan, lo aplican y lo *supervisan*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La filosofía trata de preguntas sobre la vida y el pensamiento.",
-                      "La filosofía no tiene ninguna relación con el pensamiento crítico."
+                      "Escanear una ficha de papel la convierte en un archivo de formato digital.",
+                      "Escanear una ficha de papel la convierte en un archivo de formato impreso."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La digitalización afecta a muchos aspectos de la vida cotidiana.",
-                      "La digitalización no plantea preguntas éticas sobre la privacidad."
+                      "Recoger solo los datos necesarios para un fin específico aplica el principio de minimización de datos.",
+                      "Recoger solo los datos necesarios para un fin específico aplica el principio de maximización de datos."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La ética es relevante para los desarrollos digitales.",
-                      "La IA no tiene aplicaciones en el ámbito laboral."
+                      "Describir una salida de un sistema de IA como convincente no demuestra que sea correcta.",
+                      "Describir una salida de un sistema de IA como convincente no demuestra que sea legible."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué es la filosofía?",
+                    "question": "Escanear una ficha de papel la convierte en un archivo de formato ___.",
                     "answers": [
-                      "El estudio de preguntas sobre la vida y el pensamiento (r)",
-                      "El análisis de datos analógicos",
-                      "El proceso de digitalización de datos"
+                      "digital",
+                      "impreso",
+                      "analógico"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué es la digitalización?",
+                    "question": "Reorganizar un trámite para realizarlo en línea cambia el ___ de trabajo, no solo el soporte del documento.",
                     "answers": [
-                      "Es el proceso de convertir datos analógicos en digitales (r)",
-                      "Es la creación de máquinas inteligentes",
-                      "Es la mejora de la privacidad en línea"
+                      "proceso",
+                      "alfabeto",
+                      "fecha original"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué plantea la digitalización a la filosofía?",
+                    "question": "Recoger solo los datos necesarios para un fin específico aplica el principio de ___ de datos.",
                     "answers": [
-                      "Nuevas preguntas sobre la sociedad y el pensamiento (r)",
-                      "La mejora de la comunicación digital",
-                      "El rechazo de la inteligencia artificial"
+                      "minimización",
+                      "maximización",
+                      "publicación"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué significa inteligencia artificial (IA)?",
+                    "question": "Un sistema que recomienda contenidos puede determinar cuáles se ven primero y afectar el margen de ___ del usuario.",
                     "answers": [
-                      "Máquinas que imitan habilidades humanas como el pensamiento (r)",
-                      "Sistemas diseñados para proteger la privacidad",
-                      "Tecnología que reemplaza la comunicación humana"
+                      "elección",
+                      "memoria física",
+                      "peso"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué impacto tiene la digitalización en la privacidad?",
+                    "question": "Describir una salida de un sistema de IA como convincente no demuestra que sea ___.",
                     "answers": [
-                      "La privacidad es cada vez más importante (r)",
-                      "La privacidad no se ve afectada por la digitalización",
-                      "La digitalización elimina la privacidad completamente"
+                      "correcta",
+                      "legible",
+                      "presentada al usuario"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué papel juega la ética en la digitalización?",
+                    "question": "Cuando un sistema automatizado causa daño, la atribución de responsabilidades incluye a quienes lo diseñan, lo aplican y lo ___.",
                     "answers": [
-                      "Reflexiona sobre los problemas morales de la tecnología (r)",
-                      "Regula el uso de máquinas inteligentes",
-                      "Decide quién tiene acceso a los datos personales"
+                      "supervisan",
+                      "ignoran por completo",
+                      "mencionan en un ejemplo"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

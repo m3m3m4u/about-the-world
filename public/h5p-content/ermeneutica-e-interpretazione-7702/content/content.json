@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*ermeneutica* - scienza della comprensione dei testi\n*interpretazione* - processo di comprensione di un testo\n*contesto* - insieme delle circostanze storiche di un testo\n*intenzione* - obiettivo dell’autore nel creare il testo",
+                "textField": "*ermeneutica* - riflessione sulla comprensione e sull’interpretazione di testi, azioni e pratiche\n*interpretazione* - processo di comprensione di un testo\n*contesto* - circostanze linguistiche, storiche o culturali che orientano l’interpretazione\n*intenzione* - obiettivo dell’autore nel creare il testo",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*lettore* - colui che interpreta il testo\n*linguaggio* - strumento per trasmettere significati\n*simboli* - elementi che vanno oltre il significato letterale\n*fenomenologia* - studio dell&#039;esperienza diretta e soggettiva",
+                "textField": "*lettore* - colui che interpreta il testo\n*linguaggio* - strumento per trasmettere significati\n*simboli* - elementi che vanno oltre il significato letterale\n*fenomenologia* - studio di come le cose si manifestano nell’esperienza",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Il lettore porta la sua propria esperienza ...* - ... quando interpreta un testo.\n*Ogni testo ha più significati di quelli evidenti ...* - ... che si scoprono solo con l’interpretazione.\n*L’ermeneutica considera il contesto storico del testo ...* - ... per comprenderne meglio il significato.",
+                "textField": "L’ermeneutica è la riflessione filosofica sulla comprensione e *sull’interpretazione*.\nPer interpretare un’espressione antica può essere necessario conoscerne *il contesto storico e linguistico*.\nNel circolo ermeneutico si comprende il significato delle parti alla luce dell’intero testo e si rilegge l’intero a partire *dalle parti*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Il linguaggio influisce sulla percezione ...* - ... e sull’interpretazione di un testo.\n*I simboli sono cruciali ...* - ... per un’interpretazione profonda del testo.\n*L’intenzione dell’autore è fondamentale ...* - ... per comprendere il significato di un testo.",
+                "textField": "Le domande del *lettore* orientano il modo in cui si avvicina al testo.\nL’*intenzione* dell’autore può essere un elemento dell’interpretazione, ma non è l’unico criterio.\nUn *simbolo* può avere significati diversi in contesti diversi.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "L’ermeneutica si occupa della comprensione dei testi.",
-                      "L’interpretazione non aiuta a comprendere un testo."
+                      "L’ermeneutica è la riflessione filosofica sulla comprensione e sull’interpretazione.",
+                      "L’ermeneutica è la riflessione filosofica sulla comprensione e sulla misurazione del testo."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Il contesto storico influenza il significato di un testo.",
-                      "Il linguaggio non influisce sull’interpretazione dei testi."
+                      "Per interpretare un’espressione antica può essere necessario conoscerne il contesto storico e linguistico.",
+                      "Per interpretare un’espressione antica può essere necessario conoscerne il peso della carta."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "L’intenzione dell’autore è importante per l’interpretazione.",
-                      "I simboli sono irrilevanti per l’ermeneutica."
+                      "Nel circolo ermeneutico si comprende il significato delle parti alla luce dell’intero testo e si rilegge l’intero a partire dalle parti.",
+                      "Nel circolo ermeneutico si comprende il significato delle parti alla luce dell’intero testo e si rilegge l’intero a partire dalle sole recensioni."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Cos’è l’ermeneutica?",
+                    "question": "L’ermeneutica è la riflessione filosofica sulla comprensione e ___.",
                     "answers": [
-                      "scienza della comprensione dei testi (r)",
-                      "studio del linguaggio",
-                      "analisi della letteratura"
+                      "sull’interpretazione",
+                      "sulla misurazione del testo",
+                      "sulla data di stampa"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Qual è un obiettivo importante dell’ermeneutica?",
+                    "question": "L’ermeneutica esamina anche le condizioni in cui un’interpretazione risulta ___.",
                     "answers": [
-                      "comprendere il significato dietro un testo (r)",
-                      "analizzare la sintassi di un testo",
-                      "tradurre un testo in un’altra lingua"
+                      "plausibile",
+                      "l’unica possibile per definizione",
+                      "vera solo perché più breve"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Cosa influisce sull’interpretazione di un testo?",
+                    "question": "Per interpretare un’espressione antica può essere necessario conoscerne ___.",
                     "answers": [
-                      "il contesto storico (r)",
-                      "la grammatica",
-                      "la lunghezza del testo"
+                      "il contesto storico e linguistico",
+                      "il peso della carta",
+                      "soltanto il numero di parole"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Come influisce l’intenzione dell’autore sull’interpretazione?",
+                    "question": "Le lettere dell’autore possono fornire indizi interpretativi, ma non sostituiscono necessariamente ___.",
                     "answers": [
-                      "aiuta a capire il messaggio del testo (r)",
-                      "determina la lunghezza del testo",
-                      "indica la lingua da usare"
+                      "l’esame del testo",
+                      "la firma dell’autore",
+                      "la data della prima edizione"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Che ruolo ha il lettore nell’interpretazione?",
+                    "question": "Nel circolo ermeneutico si comprende il significato delle parti alla luce dell’intero testo e si rilegge l’intero a partire ___.",
                     "answers": [
-                      "porta la propria prospettiva (r)",
-                      "determina la veridicità del testo",
-                      "scrive la conclusione del testo"
+                      "dalle parti",
+                      "dalle sole recensioni",
+                      "dalla sola data di stampa"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Quali simboli sono rilevanti nell’ermeneutica?",
+                    "question": "Un’immagine ricorrente in un racconto può assumere una funzione simbolica se richiama ___.",
                     "answers": [
-                      "rappresentano significati più profondi (r)",
-                      "sono parole difficili da tradurre",
-                      "sono frasi ripetute nel testo"
+                      "un significato oltre quello letterale",
+                      "solo la numerazione delle pagine",
+                      "la dimensione del carattere di stampa"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

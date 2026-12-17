@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Hobby* - attività che svolgi per piacere\n*Perspectiva* - punto di vista su una situazione\n*Opportunità* - possibilità di crescita o successo\n*Errore* - fallimento che insegna qualcosa di nuovo",
+                "textField": "*Hobby* - attività che svolgi per piacere\n*Prospettiva* - punto di vista da cui si osserva o interpreta una situazione\n*Opportunità* - possibilità di crescita o successo\n*Errore* - risultato o ragionamento non corretto che può essere analizzato per migliorare",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*La creatività ti aiuta a trovare soluzioni ...* - ... originali a compiti difficili.\n*Il lavoro di squadra può migliorare la risoluzione ...* - ... dei problemi e stimolare la creatività.\n*Molte persone creative pensano in modo ...* - ... diverso dagli altri.",
+                "textField": "In un problema pratico, la creatività aiuta a immaginare idee nuove e *adatte* allo scopo.\nPrima di cercare una soluzione, è utile chiarire *quale problema si vuole risolvere*.\nDopo un tentativo fallito, analizzare l’errore aiuta a *rivedere la strategia*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Gli errori aiutano a imparare e a ...* - ... diventare più creativi.\n*La creatività può essere utile anche per ...* - ... organizzare meglio il tempo.\n*Pensare in modo creativo permette di ...* - ... scoprire nuovi approcci ai problemi.",
+                "textField": "Confrontare più *alternative* permette di valutare vantaggi e limiti.\nCambiare *prospettiva* può far emergere possibilità trascurate.\nUn *prototipo* permette di mettere alla prova un’idea prima di realizzarla del tutto.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La creatività aiuta a risolvere problemi difficili.",
-                      "La risoluzione dei problemi non ha bisogno di creatività."
+                      "In un problema pratico, la creatività aiuta a immaginare idee nuove e adatte allo scopo.",
+                      "In un problema pratico, la creatività aiuta a immaginare idee nuove e estranee allo scopo."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Gli errori sono una parte importante del processo creativo.",
-                      "Gli errori devono essere evitati a tutti i costi."
+                      "Prima di cercare una soluzione, è utile chiarire quale problema si vuole risolvere.",
+                      "Prima di cercare una soluzione, è utile chiarire quale risposta copiare senza verificarla."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La creatività è utile anche fuori dall'arte.",
-                      "La creatività è utile solo per scrivere temi."
+                      "Dopo un tentativo fallito, analizzare l’errore aiuta a rivedere la strategia.",
+                      "Dopo un tentativo fallito, analizzare l’errore aiuta a garantire che l’errore si ripeta."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Cos'è la creatività?",
+                    "question": "In un problema pratico, la creatività aiuta a immaginare idee nuove e ___ allo scopo.",
                     "answers": [
-                      "la capacità di sviluppare nuove idee (r)",
-                      "un modo per copiare idee da altri",
-                      "un tipo di abilità manuale"
+                      "adatte",
+                      "estranee",
+                      "necessariamente opposte"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Cos'è la risoluzione dei problemi?",
+                    "question": "Prima di cercare una soluzione, è utile chiarire ___.",
                     "answers": [
-                      "affrontare e risolvere un problema (r)",
-                      "scrivere una soluzione creativa",
-                      "evitare problemi complessi"
+                      "quale problema si vuole risolvere",
+                      "quale risposta copiare senza verificarla",
+                      "quale tentativo verrà sicuramente scartato"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Qual è il ruolo della creatività nella risoluzione dei problemi?",
+                    "question": "Generare più idee prima di valutarle aiuta a non fermarsi ___.",
                     "answers": [
-                      "aiuta a trovare soluzioni nuove (r)",
-                      "complica il processo di risoluzione",
-                      "è utile solo in arte"
+                      "alla prima soluzione",
+                      "a un confronto ragionato",
+                      "alla fine della prova"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Cosa rende interessante lo studio?",
+                    "question": "Applicare una conoscenza in un contesto nuovo aiuta a metterne alla prova ___.",
                     "answers": [
-                      "l'uso della creatività in varie materie (r)",
-                      "imparare solo teorie",
-                      "evitare l'interazione con altri studenti"
+                      "la comprensione",
+                      "la lunghezza",
+                      "il colore"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Come stimolare la creatività?",
+                    "question": "Per superare un blocco creativo può essere utile provare un ___ diverso.",
                     "answers": [
-                      "provare nuovi hobby e idee (r)",
-                      "limitarsi alle soluzioni già conosciute",
-                      "evitare gli errori in ogni modo"
+                      "punto di vista",
+                      "vincolo ripetuto senza motivo",
+                      "risultato già deciso"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "In che modo gli errori influenzano la creatività?",
+                    "question": "Dopo un tentativo fallito, analizzare l’errore aiuta a ___.",
                     "answers": [
-                      "gli errori sono opportunità di crescita (r)",
-                      "rendono il processo creativo più difficile",
-                      "bloccano la creatività"
+                      "rivedere la strategia",
+                      "garantire che l’errore si ripeta",
+                      "escludere sempre ogni altra prova"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

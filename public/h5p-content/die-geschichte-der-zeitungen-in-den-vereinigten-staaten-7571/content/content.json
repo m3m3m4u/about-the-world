@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Essay* - kurzer, schriftlicher Text zu Thema\n*Verbreitung* - Ausmaß, wie viele Leser erreicht werden\n*Werbeanzeigen* - Werbung in Zeitungen oder Medien\n*Pressefreiheit* - Recht auf unzensierte Berichterstattung",
+                "textField": "*Essay* - kürzerer argumentierender oder nachdenklicher Text zu einem Thema\n*Verbreitung* - Ausmaß, wie viele Leser erreicht werden\n*Werbeanzeigen* - Werbung in Zeitungen oder Medien\n*Pressefreiheit* - Recht der Presse, ohne ungerechtfertigte staatliche Beschränkung zu berichten und Meinungen zu verbreiten",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Publick Occurrences ...* - ... erschien nur einen Tag.\n*Benjamin Franklin ...* - ... übernahm die Pennsylvania Gazette 1729.\n*Die Boston News-Letter ...* - ... hatte Auflage von etwa 300 Exemplaren.",
+                "textField": "Die 1690 in Boston nach einer Ausgabe unterdrückte Zeitung hieß *Publick Occurrences*.\nAls erste kontinuierlich erscheinende Zeitung im britischen Nordamerika gilt der *Boston News-Letter* von 1704.\nAnzeigen, in denen nach geflohenen versklavten Menschen gesucht wurde, zeigen, dass koloniale Zeitungen *auch am System der Sklaverei beteiligt waren*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die South Carolina Gazette ...* - ... berichtete über Nachrichten aus Europa.\n*Der New-England Courant ...* - ... enthielt Essays und satirische Briefe.\n*Die Massachusetts Spy ...* - ... erschien während der Amerikanischen Revolution.",
+                "textField": "Benjamin Franklin veröffentlichte als Jugendlicher die Briefe von *Silence Dogood*.\nBenjamin *Harris* war Herausgeber der Publick Occurrences.\nJohn Peter *Zenger* war Drucker und Herausgeber des New-York Weekly Journal.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Die Publick Occurrences erschien 1690 in Boston.",
-                      "Die Publick Occurrences erschien in New York."
+                      "Die 1690 in Boston nach einer Ausgabe unterdrückte Zeitung hieß Publick Occurrences.",
+                      "Die 1690 in Boston nach einer Ausgabe unterdrückte Zeitung hieß Boston News-Letter."
                     ],
                     "subContentId": "0df5b190-10fb-4f48-89fa-c0355c5f42a1",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die Boston News-Letter war erste kontinuierliche Zeitung.",
-                      "Die Boston Gazette war tägliche Zeitung."
+                      "Als erste kontinuierlich erscheinende Zeitung im britischen Nordamerika gilt der Boston News-Letter von 1704.",
+                      "Als erste kontinuierlich erscheinende Zeitung im britischen Nordamerika gilt der New-York Weekly Journal von 1704."
                     ],
                     "subContentId": "f6b73050-9582-45b6-a226-ad48122e8bf4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Benjamin Franklin schrieb unter dem Namen Silence Dogood.",
-                      "Die Virginia Gazette erschien zuerst in Richmond."
+                      "Anzeigen, in denen nach geflohenen versklavten Menschen gesucht wurde, zeigen, dass koloniale Zeitungen auch am System der Sklaverei beteiligt waren.",
+                      "Anzeigen, in denen nach geflohenen versklavten Menschen gesucht wurde, zeigen, dass koloniale Zeitungen Sklaverei ausschließlich bekämpften."
                     ],
                     "subContentId": "f5218fdf-73aa-461c-bec0-a588f63ecd3e",
                     "tip": ""
@@ -697,19 +697,19 @@
                 },
                 "choices": [
                   {
-                    "question": "Wer gab die erste Zeitung in Boston heraus?",
+                    "question": "Die 1690 in Boston nach einer Ausgabe unterdrückte Zeitung hieß ___.",
                     "answers": [
-                      "Richard Pierce und Benjamin Harris",
-                      "John Campbell",
-                      "William Brooker"
+                      "Publick Occurrences",
+                      "Boston News-Letter",
+                      "New-York Weekly Journal"
                     ],
                     "subContentId": "3a8ead77-4196-4674-bf96-af9bac128c6a"
                   },
                   {
-                    "question": "Welche Zeitung war erste kontinuierliche in den Kolonien?",
+                    "question": "Als erste kontinuierlich erscheinende Zeitung im britischen Nordamerika gilt der ___ von 1704.",
                     "answers": [
                       "Boston News-Letter",
-                      "Boston Gazette",
+                      "New-York Weekly Journal",
                       "Pennsylvania Gazette"
                     ],
                     "subContentId": "92f5f441-f468-4f25-afac-bdfda386d109"
@@ -724,20 +724,20 @@
                     "subContentId": "0ea18c50-2e9d-4007-8caf-c601ab21e59a"
                   },
                   {
-                    "question": "Welche Zeitung berichtete über entlaufene Sklaven?",
+                    "question": "Anzeigen, in denen nach geflohenen versklavten Menschen gesucht wurde, zeigen, dass koloniale Zeitungen ___.",
                     "answers": [
-                      "South Carolina Gazette",
-                      "Virginia Gazette",
-                      "New York Gazette"
+                      "auch am System der Sklaverei beteiligt waren",
+                      "Sklaverei ausschließlich bekämpften",
+                      "nur Amtliches ohne Werbung veröffentlichten"
                     ],
                     "subContentId": "ed22f97e-12cf-47a3-9b6f-4a43d0866c98"
                   },
                   {
-                    "question": "Wann wurde die Virginia Gazette gegründet?",
+                    "question": "Die Veröffentlichung von Zeitungen in den Kolonien unterlag politischen Einschränkungen. Publick Occurrences wurde ___.",
                     "answers": [
-                      "1736",
-                      "1725",
-                      "1770"
+                      "nach der ersten Ausgabe unterdrückt",
+                      "über ein Jahrhundert lang ohne Unterbrechung gedruckt",
+                      "als amtliche Zeitung nach London verlegt"
                     ],
                     "subContentId": "3b2aa619-9995-42a2-807c-5c2e6a1b5805"
                   },

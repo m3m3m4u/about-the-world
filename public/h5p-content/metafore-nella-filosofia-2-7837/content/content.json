@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Metafora* - immagine linguistica che semplifica concetti complessi\n*Immagini linguistiche* - rappresentazioni simboliche di idee astratte\n*Concetti astratti* - idee non tangibili o difficili da definire\n*Intuizioni* - comprensioni immediate senza ragionamento",
+                "textField": "*Metafora* - uso figurato che descrive un ambito attraverso immagini o concetti tratti da un altro\n*Immagini linguistiche* - rappresentazioni simboliche di idee astratte\n*Concetti astratti* - idee non tangibili o difficili da definire\n*Intuizioni* - comprensioni immediate senza ragionamento",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Riflessione* - pensiero profondo su un argomento\n*Perspettiva* - punto di vista o angolazione mentale\n*Teoria* - insieme di idee su un argomento\n*Allegoria* - rappresentazione simbolica di concetti più ampi",
+                "textField": "*Riflessione* - pensiero profondo su un argomento\n*Prospettiva* - punto di vista da cui si interpreta un problema\n*Teoria* - insieme di idee su un argomento\n*Allegoria* - rappresentazione simbolica di concetti più ampi",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Le metafore sono immagini che facilitano la comprensione ...* - ... di concetti complessi in filosofia.\n*L’allegoria della caverna rappresenta un’idea importante ...* - ... sulla percezione della realtà e delle illusioni.\n*In filosofia moderna, le metafore sono essenziali ...* - ... per esplorare concetti complessi e astratti.",
+                "textField": "Una metafora fa comprendere un concetto attraverso un altro ambito senza identificare i due in senso *letterale*.\nNell’allegoria della caverna, il passaggio dalle ombre alla luce rappresenta una trasformazione del modo di *conoscere*.\nQuando si usa una metafora in filosofia è utile verificare non solo che cosa chiarisce, ma anche dove *smette di funzionare*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Le metafore nella filosofia stimolano la riflessione ...* - ... e aprono nuove prospettive di pensiero.\n*Le metafore possono influenzare il nostro pensiero ...* - ... e aiutano a visualizzare teorie astratte.\n*Le metafore nella teoria della conoscenza spiegano ...* - ... come la percezione influisce sulla nostra conoscenza.",
+                "textField": "Chiamare la memoria un *archivio* mette in evidenza la conservazione, ma non la ricostruzione dei ricordi.\nUn’allegoria sviluppa un significato *figurato* attraverso un racconto o una scena.\nLe metafore possono guidare il pensiero senza costituire una *dimostrazione*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Le metafore aiutano a comprendere concetti complessi.",
-                      "Le metafore non sono mai usate nella filosofia."
+                      "Una metafora fa comprendere un concetto attraverso un altro ambito senza identificare i due in senso letterale.",
+                      "Una metafora fa comprendere un concetto attraverso un altro ambito senza identificare i due in senso figurato."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Le metafore sono utilizzate anche nella filosofia antica.",
-                      "Le metafore non sono utili per il pensiero filosofico."
+                      "Nell’allegoria della caverna, il passaggio dalle ombre alla luce rappresenta una trasformazione del modo di conoscere.",
+                      "Nell’allegoria della caverna, il passaggio dalle ombre alla luce rappresenta una trasformazione del modo di misurare la caverna."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Le metafore semplificano idee difficili da comprendere.",
-                      "La filosofia non ha mai usato metafore per spiegare concetti."
+                      "Quando si usa una metafora in filosofia è utile verificare non solo che cosa chiarisce, ma anche dove smette di funzionare.",
+                      "Quando si usa una metafora in filosofia è utile verificare non solo che cosa chiarisce, ma anche dove è identica a ogni fatto."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Che cosa sono le metafore?",
+                    "question": "Una metafora fa comprendere un concetto attraverso un altro ambito senza identificare i due in senso ___.",
                     "answers": [
-                      "Immagini linguistiche che semplificano concetti complessi (r)",
-                      "Concetti filosofici astratti",
-                      "Concetti difficili da definire"
+                      "letterale",
+                      "figurato",
+                      "analogico"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Perché le metafore sono importanti nella filosofia?",
+                    "question": "Una buona metafora rende visibile una somiglianza rilevante senza cancellare ___.",
                     "answers": [
-                      "Aiutano a comprendere pensieri complessi (r)",
-                      "Rendono i concetti filosofici più confusi",
-                      "Aiutano a semplificare la matematica"
+                      "le differenze",
+                      "ogni possibilità di confronto",
+                      "le ragioni della somiglianza"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Come contribuiscono le metafore alla filosofia moderna?",
+                    "question": "Parlare di «velo d’ignoranza» in filosofia politica usa una metafora per immaginare ___.",
                     "answers": [
-                      "Semplificano e chiariscono concetti complessi (r)",
-                      "Sostituiscono completamente il pensiero filosofico",
-                      "Rendono la filosofia meno interessante"
+                      "la scelta senza conoscere la propria posizione sociale",
+                      "una scelta con informazioni complete su di sé",
+                      "un tessuto usato durante una votazione"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Cosa dimostra l’allegoria della caverna di Platone?",
+                    "question": "Nell’allegoria della caverna, il passaggio dalle ombre alla luce rappresenta una trasformazione del modo di ___.",
                     "answers": [
-                      "Mostra come le illusioni nascondono la realtà (r)",
-                      "Che la realtà è più complessa di quanto sembri",
-                      "Che la filosofia non può essere compresa"
+                      "conoscere",
+                      "misurare la caverna",
+                      "costruire una lanterna"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Come vengono utilizzate le metafore nella teoria della conoscenza?",
+                    "question": "In epistemologia, descrivere una teoria come una mappa suggerisce che una rappresentazione può essere utile senza ___.",
                     "answers": [
-                      "Spiegano come la percezione influenza la conoscenza (r)",
-                      "Aiutano a ignorare le percezioni false",
-                      "Forniscono un modello pratico di conoscenza"
+                      "riprodurre ogni dettaglio",
+                      "selezionare informazioni",
+                      "servire a orientarsi"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Qual è uno degli aspetti critici delle metafore nella filosofia?",
+                    "question": "Quando si usa una metafora in filosofia è utile verificare non solo che cosa chiarisce, ma anche dove ___.",
                     "answers": [
-                      "Possono creare malintesi se non comprese correttamente (r)",
-                      "Non aiutano affatto a comprendere la filosofia",
-                      "Sono sempre facili da interpretare"
+                      "smette di funzionare",
+                      "è identica a ogni fatto",
+                      "prova automaticamente la tesi"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

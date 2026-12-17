@@ -247,7 +247,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "a7:a10\n*Fauvismo - Estilo artístico con énfasis en colores puros y vívidos* - \n*Cubismo - Tendencia artística que rompe con la perspectiva tradicional* - \n*Textura - Característica táctil y visual de una superficie en el arte* - \n*Simbolismo - Uso de símbolos para representar ideas o cualidades* -",
+                "textField": "*Ulm* - ¿Dónde nació Einstein?\n*1905* - ¿Cuándo publicó la relatividad especial?\n*relatividad especial* - ¿Qué teoría revisó la relación entre espacio y tiempo en 1905?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -341,7 +341,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Abstracto - Arte que no representa objetos de la realidad de manera directa* - \n*Cerámica - Arte de crear objetos de arcilla endurecida por el calor* - \n*Constelaciones - Serie famosa de obras de Joan Miró* - \n*Folklore - Tradición y cultura popular de una comunidad* -",
+                "textField": "*efecto fotoeléctrico* - ¿Qué fenómeno destaca la motivación del Premio Nobel de Einstein?\n*1921* - ¿A qué año corresponde el Premio Nobel de Física de Einstein?\n*violín* - ¿Qué instrumento tocaba Einstein?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -435,7 +435,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Joan Miró nació en Barcelona ...* - ... el 20 de abril de 1893.\n*Estudió en la Escuela de Bellas ...* - ... Artes de Barcelona.\n*Miró fue influido por el surrealismo ...* - ... y el cubismo.",
+                "textField": "Einstein nació en *Ulm*.\nEinstein publicó la relatividad especial en *1905*.\nLa teoría de 1905 que revisa la relación entre espacio y tiempo es la *relatividad especial*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -529,7 +529,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Sus obras incluyen texturas ...* - ... y materiales no convencionales.\n*Miró expandió los límites ...* - ... del surrealismo.\n*Recibió reconocimientos y ...* - ... exposiciones internacionales.\n*Su legado sigue inspirando ...* - ... a artistas contemporáneos.",
+                "textField": "La motivación del Nobel destaca su estudio del *efecto fotoeléctrico*.\nSu Premio Nobel de Física corresponde a *1921*.\nEn su tiempo libre, Einstein tocaba el *violín*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -635,32 +635,32 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Miró es conocido por su estilo surrealista y abstracto.",
-                      "Joan Miró nunca experimentó con técnicas no convencionales."
+                      "Einstein nació en Ulm.",
+                      "Einstein nació en Berlín."
                     ],
                     "subContentId": "021d8a8a-cf5b-4c60-b030-8d43c2a169db",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Contribuyó al arte con pinturas, esculturas y cerámicas.",
-                      "Su estilo se mantuvo constante a lo largo de su carrera."
+                      "Einstein publicó la relatividad especial en 1905.",
+                      "Einstein publicó la relatividad especial en 1895."
                     ],
                     "subContentId": "6dde6834-7093-4295-ae71-53fede2007b8",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Su primera exposición individual fue en Barcelona en 1918.",
-                      "Miró no tuvo influencia en la cultura popular."
+                      "La teoría de 1905 que revisa la relación entre espacio y tiempo es la relatividad especial.",
+                      "La teoría de 1905 que revisa la relación entre espacio y tiempo es la mecánica clásica."
                     ],
                     "subContentId": "2bffaa3f-08bc-457c-be66-5c38e5aa1f14",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Incorporó elementos de la cultura catalana en su obra.",
-                      "Rechazó la abstracción y el simbolismo en su arte."
+                      "La motivación del Nobel destaca su estudio del efecto fotoeléctrico.",
+                      "La motivación del Nobel destaca su estudio del efecto Doppler."
                     ],
                     "subContentId": "0aaafbda-f498-4c75-bc69-c1cfa0b98f73",
                     "tip": ""
@@ -756,62 +756,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿En qué ciudad nació Joan Miró?",
+                    "question": "¿Dónde nació Einstein?",
                     "answers": [
-                      "Barcelona",
-                      "Madrid",
-                      "París",
-                      "Roma"
+                      "Ulm",
+                      "Berlín",
+                      "Zúrich"
                     ],
                     "subContentId": "b8289856-a813-439c-b952-03322df6f5e1"
                   },
                   {
-                    "question": "¿Qué movimiento artístico influenció fuertemente a Miró?",
+                    "question": "¿Cuándo publicó la relatividad especial?",
                     "answers": [
-                      "Surrealismo",
-                      "Impresionismo",
-                      "Realismo",
-                      "Expresionismo"
+                      "1905",
+                      "1895",
+                      "1915"
                     ],
                     "subContentId": "c7abc74b-4319-4775-8c73-4303c1fdf418"
                   },
                   {
-                    "question": "¿Cuál es una serie famosa de Miró?",
+                    "question": "¿Qué teoría revisó la relación entre espacio y tiempo en 1905?",
                     "answers": [
-                      "Constelaciones",
-                      "Naturalezas muertas",
-                      "Paisajes urbanos",
-                      "Retratos"
+                      "relatividad especial",
+                      "mecánica clásica",
+                      "termodinámica estadística"
                     ],
                     "subContentId": "89279041-dfa1-4fc5-a4a5-a88ff581bd8b"
                   },
                   {
-                    "question": "¿Qué técnica es notable en la obra de Miró?",
+                    "question": "¿Qué fenómeno destaca la motivación del Premio Nobel de Einstein?",
                     "answers": [
-                      "Uso de texturas y materiales inusuales",
-                      "Pinceladas gruesas",
-                      "Dibujo detallado",
-                      "Pintura al óleo tradicional"
+                      "efecto fotoeléctrico",
+                      "efecto Doppler",
+                      "magnetismo terrestre"
                     ],
                     "subContentId": "d674e06b-563f-4de6-9724-3822b48a56f9"
                   },
                   {
-                    "question": "¿Dónde se encuentra la Fundación Joan Miró?",
+                    "question": "¿A qué año corresponde el Premio Nobel de Física de Einstein?",
                     "answers": [
-                      "Barcelona",
-                      "Madrid",
-                      "Londres",
-                      "Nueva York"
+                      "1921",
+                      "1911",
+                      "1931"
                     ],
                     "subContentId": "2143d8d6-4fe0-4416-aef2-0b106f134b13"
                   },
                   {
-                    "question": "¿En qué se destacó Miró además de la pintura?",
+                    "question": "¿Qué instrumento tocaba Einstein?",
                     "answers": [
-                      "Escultura y cerámica",
-                      "Fotografía",
-                      "Arquitectura",
-                      "Música"
+                      "violín",
+                      "violonchelo",
+                      "piano"
                     ],
                     "subContentId": "78282369-a790-427f-a98e-7565627909a1"
                   }

@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Forensic psychology* - applying psychology in legal cases\n*Perpetrator* - person who commits a crime\n*Psychopathy* - mental disorder with antisocial behavior\n*Criminal responsibility* - legal accountability for a crime",
+                "textField": "*Forensic psychology* - applying psychology in legal cases\n*Alleged offender* - person suspected or accused of an offence, without assuming that it has been proved\n*Psychopathy* - construct describing a pattern of interpersonal, emotional and behavioural traits, not a synonym for crime\n*Criminal responsibility* - legal concept whose application is decided under the relevant legal standard, not by a diagnosis alone",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Forensic psychologists ...* - ... prepare reports on defendants&#039; mental health.\n*They analyze ...* - ... patterns in crimes to create profiles.\n*Courts use ...* - ... reports to decide on criminal responsibility.",
+                "textField": "Forensic psychology applies psychological knowledge to *legal* questions or proceedings.\nA forensic examiner should focus on the abilities relevant to the specific *question* they were asked to address.\nA psychological assessment does not decide *guilt*, which is a matter for the legal decision-maker.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Psychologists offer ...* - ... therapy programs to prevent violent crimes.\n*Victims receive ...* - ... psychological help to process trauma.\n*Ethics require ...* - ... psychologists to protect individuals&#039; privacy.",
+                "textField": "Before an assessment, the examiner should explain who may receive the results and any limits to *confidentiality*.\nAn impartial expert should acknowledge evidence that *challenges* the initial interpretation.\nWhen a report relies on incomplete records, it should explain that *limitation*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Forensic psychologists assess mental health in courts.",
-                      "Forensic psychologists only work with victims."
+                      "Forensic psychology applies psychological knowledge to legal questions or proceedings.",
+                      "Forensic psychology applies psychological knowledge to astronomical questions or proceedings."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "They create reports about criminal responsibility.",
-                      "They ignore mental disorders in offenders."
+                      "A psychological assessment does not decide guilt, which is a matter for the legal decision-maker.",
+                      "A psychological assessment does not decide which data were collected, which is a matter for the legal decision-maker."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Psychologists analyze offender behavior and motives.",
-                      "Reports are always emotional and subjective."
+                      "An impartial expert should acknowledge evidence that challenges the initial interpretation.",
+                      "An impartial expert should acknowledge evidence that never reaches the initial interpretation."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What is forensic psychology?",
+                    "question": "Forensic psychology applies psychological knowledge to ___ questions or proceedings.",
                     "answers": [
-                      "The use of psychology in legal matters",
-                      "A branch of medical science",
-                      "A type of criminal investigation"
+                      "legal",
+                      "astronomical",
+                      "geological"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "Who do forensic psychologists often work with?",
+                    "question": "A forensic examiner should focus on the abilities relevant to the specific ___ they were asked to address.",
                     "answers": [
-                      "Courts and legal professionals",
-                      "School teachers",
-                      "Medical doctors"
+                      "question",
+                      "political preference",
+                      "desired verdict"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What do forensic psychologists assess?",
+                    "question": "A psychological assessment does not decide ___, which is a matter for the legal decision-maker.",
                     "answers": [
-                      "Mental health of individuals",
-                      "Financial status of defendants",
-                      "Physical fitness of offenders"
+                      "guilt",
+                      "which data were collected",
+                      "what the tests measured"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What is offender profiling used for?",
+                    "question": "Before an assessment, the examiner should explain who may receive the results and any limits to ___.",
                     "answers": [
-                      "Understanding criminal behavior",
-                      "Writing legal documents",
-                      "Training police officers"
+                      "confidentiality",
+                      "the calendar",
+                      "page length"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What role do forensic psychologists play in court?",
+                    "question": "An impartial expert should acknowledge evidence that ___ the initial interpretation.",
                     "answers": [
-                      "They prepare mental health reports",
-                      "They judge the defendants",
-                      "They defend the victims"
+                      "challenges",
+                      "never reaches",
+                      "agrees with it only"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "Why is ethics important in forensic psychology?",
+                    "question": "When a report relies on incomplete records, it should explain that ___.",
                     "answers": [
-                      "To ensure objectivity and privacy",
-                      "To increase punishment severity",
-                      "To speed up court trials"
+                      "limitation",
+                      "certainty",
+                      "proof beyond any doubt"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

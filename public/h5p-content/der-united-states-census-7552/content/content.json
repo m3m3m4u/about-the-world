@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Census* - Volkszählung in den USA\n*Verfassung* - Grundgesetz der Vereinigten Staaten\n*Census Bureau* - Behörde für Volkszählung\n*District of Columbia* - Hauptstadtbezirk der USA",
+                "textField": "*Census* - zehnjährliche Volkszählung der USA\n*Verfassung* - Grundgesetz der Vereinigten Staaten\n*Census Bureau* - Behörde für Volkszählung\n*District of Columbia* - Hauptstadtbezirk der USA",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Haushalt* - Personen, die zusammen wohnen\n*Zweitwohnsitz* - zusätzlicher Wohnort einer Person\n*Sekundärdaten* - frühzeitig verfügbare Daten\n*Repräsentantenhaus* - Unterhaus des US-Kongresses",
+                "textField": "*Haushalt* - Personen, die zusammen wohnen\n*Zweitwohnsitz* - zusätzlicher Wohnort einer Person\n*Aggregierte Daten* - zusammengefasste Bevölkerungsdaten, die keine Namen einzelner Befragter offenlegen\n*Repräsentantenhaus* - Unterhaus des US-Kongresses",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Census zählt alle Menschen ...* - ... die in den USA leben.\n*Washington, D.C. liegt im District ...* - ... und ist keine Hauptstadt eines Bundesstaates.\n*Seit 1840 sammelt der Census ...* - ... auch geografische Daten über Regionen.",
+                "textField": "Die Ergebnisse des zehnjährlichen Census sind eine Grundlage dafür, die Sitze im Repräsentantenhaus *auf die Bundesstaaten zu verteilen*.\nDie 72-Jahre-Regel bezieht sich auf die öffentliche *Freigabe personenbezogener Erhebungsunterlagen*.\nEine Tabelle mit zusammengefassten Einwohnerzahlen pro Bundesstaat ist ein statistisches Ergebnis, das *wesentlich früher veröffentlicht werden kann*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Volkszählung begann ...* - ... im Jahr 1790 in dreizehn Staaten.\n*Zweitwohnsitze in den Südstaaten ...* - ... werden vom Census nicht erfasst.\n*Die Veröffentlichung der Daten ...* - ... erfolgt erst nach zweiundsechzig Jahren.",
+                "textField": "Die erste US-Bundesvolkszählung fand *1790* statt.\nDas *Census Bureau* führt die zehnjährliche Volkszählung durch.\nDer Census ist von einer *Stichprobenerhebung* zu unterscheiden.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Der Census findet alle zehn Jahre statt.",
-                      "Der Census wird alle fünf Jahre durchgeführt."
+                      "Die Ergebnisse des zehnjährlichen Census sind eine Grundlage dafür, die Sitze im Repräsentantenhaus auf die Bundesstaaten zu verteilen.",
+                      "Die Ergebnisse des zehnjährlichen Census sind eine Grundlage dafür, die Zahl der Senatoren pro Bundesstaat zu verändern."
                     ],
                     "subContentId": "fbfa5cd9-92b7-49ea-99ea-d1eac13aa2dc",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Washington, D.C. ist Hauptstadt der USA.",
-                      "Der District of Columbia ist ein Bundesstaat."
+                      "Die 72-Jahre-Regel bezieht sich auf die öffentliche Freigabe personenbezogener Erhebungsunterlagen.",
+                      "Die 72-Jahre-Regel bezieht sich auf die Veröffentlichung sämtlicher zusammengefasster Bevölkerungszahlen."
                     ],
                     "subContentId": "4715ffbb-391e-4c95-91de-a5f3d154c198",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "1840 wurden geografische Unterschiede erfasst.",
-                      "Zweitwohnsitze werden immer im Census gezählt."
+                      "Eine Tabelle mit zusammengefassten Einwohnerzahlen pro Bundesstaat ist ein statistisches Ergebnis, das wesentlich früher veröffentlicht werden kann.",
+                      "Eine Tabelle mit zusammengefassten Einwohnerzahlen pro Bundesstaat ist eine Liste mit Namen und Adressen der einzelnen Befragten."
                     ],
                     "subContentId": "173a0a3a-92fb-4ed5-8292-c4717203e145",
                     "tip": ""
@@ -715,38 +715,38 @@
                     "subContentId": "c1ef3bb3-e6f4-46a0-83ec-cdc9c73ebef9"
                   },
                   {
-                    "question": "Wie viele Staaten hat die USA?",
+                    "question": "Die Ergebnisse des zehnjährlichen Census sind eine Grundlage dafür, ___.",
                     "answers": [
-                      "50",
-                      "48",
-                      "52"
+                      "die Sitze im Repräsentantenhaus auf die Bundesstaaten zu verteilen",
+                      "die Zahl der Senatoren pro Bundesstaat zu verändern",
+                      "den Präsidenten direkt zu bestimmen"
                     ],
                     "subContentId": "8e81d738-1dad-4f26-befa-897f296ec818"
                   },
                   {
-                    "question": "Wie viele Menschen leben ungefähr in Washington, D.C.?",
+                    "question": "Der zehnjährliche Census erfasst auch Einwohner von Washington, D.C.; der District ist aber ___.",
                     "answers": [
-                      "700.000",
-                      "2.500.000",
-                      "500"
+                      "kein Bundesstaat",
+                      "ein Bundesstaat mit zwei Senatoren",
+                      "ein County im Bundesstaat Virginia"
                     ],
                     "subContentId": "882b8b0a-72c4-4903-846a-13c1b42d9127"
                   },
                   {
-                    "question": "Wann werden die genauen Census-Daten veröffentlicht?",
+                    "question": "Die 72-Jahre-Regel bezieht sich auf ___.",
                     "answers": [
-                      "nach 72 Jahren",
-                      "nach 50 Jahren",
-                      "nach 100 Jahren"
+                      "die öffentliche Freigabe personenbezogener Erhebungsunterlagen",
+                      "die Veröffentlichung sämtlicher zusammengefasster Bevölkerungszahlen",
+                      "den Abstand zwischen zwei Volkszählungen"
                     ],
                     "subContentId": "541f445e-8cb5-4276-a766-8b9aa70df5c3"
                   },
                   {
-                    "question": "Welches Ziel hat der Census?",
+                    "question": "Eine Tabelle mit zusammengefassten Einwohnerzahlen pro Bundesstaat ist ___.",
                     "answers": [
-                      "Bevölkerung verstehen",
-                      "Bundesgesetze ändern",
-                      "Wahlkreis abschaffen"
+                      "ein statistisches Ergebnis, das wesentlich früher veröffentlicht werden kann",
+                      "eine Liste mit Namen und Adressen der einzelnen Befragten",
+                      "eine erst nach 72 Jahren zulässige Veröffentlichungsform"
                     ],
                     "subContentId": "3ec065d4-c270-493f-8487-9d1684ed19e8"
                   }

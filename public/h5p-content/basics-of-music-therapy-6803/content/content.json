@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Therapy* - treatment to improve physical or mental health\n*Psychological* - relating to the mind and emotions\n*Barriers* - obstacles that prevent progress or communication\n*Improvise* - create or perform spontaneously",
+                "textField": "*Music therapy* - use of music interventions with a qualified therapist to work toward individual therapeutic goals\n*Psychological* - relating to the mind and emotions\n*Barriers* - obstacles that prevent progress or communication\n*Improvise* - create or perform spontaneously",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Expression* - the process of conveying thoughts or feelings\n*Self-awareness* - understanding one’s own thoughts and emotions\n*Dementia* - a decline in mental abilities affecting memory and reasoning\n*Creativity* - the ability to make new and original things",
+                "textField": "*Expression* - the process of conveying thoughts or feelings\n*Self-awareness* - understanding one’s own thoughts and emotions\n*Dementia* - syndrome involving decline in thinking, memory or related abilities that interferes with daily functioning\n*Creativity* - the ability to make new and original things",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Music therapy helps patients ...* - ... express their emotions and thoughts.\n*In hospitals, music therapy ...* - ... can assist with various disorders.\n*Children learn to handle ...* - ... difficult emotions through music therapy.",
+                "textField": "Music therapy uses music with a qualified practitioner to work toward individual *goals*.\nA person can take part without being trained as a *musician*.\nMusic therapy may involve playing or listening to music; the activity is selected for a therapeutic *purpose*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Music therapy strengthens creativity ...* - ... and boosts self-confidence in patients.\n*Music therapists guide patients ...* - ... and choose the appropriate music.\n*Music can improve memory  ...* - ...  and reduce loneliness in older adults.",
+                "textField": "Making a playlist for leisure is not on its own a therapeutic *relationship* with a music therapist.\nWhen choosing an activity, a therapist should consider a person's abilities, preferences and cultural *background*.\nA clinician evaluates progress using relevant observations; enjoying a song does not by itself prove a *clinical* benefit.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Music therapy can assist with psychological and physical issues.",
-                      "Music therapy is only used for physical health."
+                      "Music therapy uses music with a qualified practitioner to work toward individual goals.",
+                      "Music therapy uses music with a qualified practitioner to work toward individual chart positions."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Music therapy can be applied in different situations.",
-                      "Music therapists only focus on playing music."
+                      "Music therapy may involve playing or listening to music; the activity is selected for a therapeutic purpose.",
+                      "Music therapy may involve playing or listening to music; the activity is selected for a therapeutic competition score."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Music therapy helps patients express their feelings and thoughts.",
-                      "Children do not benefit from music therapy."
+                      "When choosing an activity, a therapist should consider a person's abilities, preferences and cultural background.",
+                      "When choosing an activity, a therapist should consider a person's abilities, preferences and cultural seat number."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What is the main goal of music therapy?",
+                    "question": "Music therapy uses music with a qualified practitioner to work toward individual ___.",
                     "answers": [
-                      "to improve well-being",
-                      "to entertain patients",
-                      "to teach music skills"
+                      "goals",
+                      "chart positions",
+                      "concert ticket sales"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What is music therapy used for?",
+                    "question": "A person can take part without being trained as a ___.",
                     "answers": [
-                      "to support psychological and physical health",
-                      "to teach music theory",
-                      "to improve musical talent"
+                      "musician",
+                      "participant",
+                      "client"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What does music therapy focus on?",
+                    "question": "Music therapy may involve playing or listening to music; the activity is selected for a therapeutic ___.",
                     "answers": [
-                      "expressing emotions and thoughts",
-                      "teaching music skills",
-                      "memorizing songs"
+                      "purpose",
+                      "competition score",
+                      "concert review"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "Which group does music therapy benefit?",
+                    "question": "Making a playlist for leisure is not on its own a therapeutic ___ with a music therapist.",
                     "answers": [
-                      "children, adults, and elderly people",
-                      "only children",
-                      "only elderly people"
+                      "relationship",
+                      "performance",
+                      "recording"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What is the role of the music therapist?",
+                    "question": "When choosing an activity, a therapist should consider a person's abilities, preferences and cultural ___.",
                     "answers": [
-                      "to choose the right music for therapy",
-                      "to play music for patients",
-                      "to evaluate musical skills"
+                      "background",
+                      "seat number",
+                      "wardrobe"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What is one effect of music therapy?",
+                    "question": "A clinician evaluates progress using relevant observations; enjoying a song does not by itself prove a ___ benefit.",
                     "answers": [
-                      "reducing anxiety and stress",
-                      "improving physical strength",
-                      "teaching music theory"
+                      "clinical",
+                      "musical",
+                      "subjective"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

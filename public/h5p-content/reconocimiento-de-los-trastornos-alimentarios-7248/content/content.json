@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Trastornos alimentarios* - enfermedades psicológicas relacionadas con la comida\n*Anorexia* - trastorno que causa pérdida de peso extrema\n*Bulimia* - trastorno con episodios de atracones y vómitos\n*Atracón* - comer en exceso sin control",
+                "textField": "*Trastornos alimentarios* - Enfermedades que implican alteraciones persistentes en la conducta alimentaria y pueden afectar la salud física y mental.\n*Anorexia nerviosa* - Trastorno que puede implicar restricción intensa de la alimentación y miedo a aumentar de peso.\n*Bulimia nerviosa* - Trastorno con atracones recurrentes y conductas compensatorias recurrentes.\n*Atracón* - Episodio en el que se come una cantidad inusualmente grande con sensación de pérdida de control.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Percepción distorsionada* - visión alterada del propio cuerpo\n*Ansiedad* - estado emocional de inquietud y preocupación\n*Baja autoestima* - falta de valor personal\n*Metabólicos* - relacionados con los procesos químicos del cuerpo",
+                "textField": "*Percepción distorsionada* - Interpretación del propio cuerpo que no se ajusta a sus características reales.\n*Ansiedad* - estado emocional de inquietud y preocupación\n*Baja autoestima* - Valoración negativa de uno mismo, no falta real de valor como persona.\n*Metabólicos* - relacionados con los procesos químicos del cuerpo",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La anorexia es un trastorno psicológico ...* - ... que afecta el bienestar físico y mental.\n*Las personas con bulimia sienten vergüenza ...* - ... debido a sus episodios de atracones.\n*El trastorno por atracón puede llevar ...* - ... a problemas de sobrepeso y metabólicos.",
+                "textField": "El aspecto físico por sí solo *no permite descartar un trastorno alimentario*.\nEn la bulimia nerviosa se presentan atracones recurrentes acompañados de *conductas compensatorias recurrentes*.\nLos atracones recurrentes que causan malestar, sin compensaciones habituales, orientan a *un trastorno por atracón*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El tratamiento temprano es clave ...* - ... para prevenir daños físicos y psicológicos.\n*El apoyo de amigos y familia es crucial ...* - ... en la recuperación de los trastornos alimentarios.\n*La anorexia se caracteriza por ...* - ... una baja masa muscular y fallo de órganos.",
+                "textField": "Ante una posible anorexia nerviosa, un profesional puede explorar *la restricción intensa y el miedo a ganar peso*.\nEn el riesgo de un trastorno alimentario pueden influir *varios factores que interactúan*.\nAnte señales persistentes es adecuado *solicitar una evaluación profesional*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La anorexia provoca una pérdida extrema de peso.",
-                      "Las personas con anorexia se sienten delgadas."
+                      "El aspecto físico por sí solo no permite descartar un trastorno alimentario.",
+                      "El aspecto físico por sí solo permite descartarlo si el peso parece habitual."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La bulimia implica atracones seguidos de vómitos.",
-                      "El trastorno por atracón implica ejercicio excesivo."
+                      "Los atracones recurrentes que causan malestar, sin compensaciones habituales, orientan a un trastorno por atracón.",
+                      "Los atracones recurrentes que causan malestar, sin compensaciones habituales, orientan a una bulimia nerviosa."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El trastorno por atracón no provoca vómitos.",
-                      "La bulimia no puede afectar el corazón."
+                      "En el riesgo de un trastorno alimentario pueden influir varios factores que interactúan.",
+                      "En el riesgo de un trastorno alimentario pueden influir solo los ideales de apariencia."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Cuál es una señal típica de la anorexia?",
+                    "question": "El aspecto físico por sí solo ___.",
                     "answers": [
-                      "Evitar eventos sociales donde se come (r)",
-                      "Comer en exceso sin control",
-                      "Hacer ejercicio excesivo"
+                      "no permite descartar un trastorno alimentario",
+                      "permite descartarlo si el peso parece habitual",
+                      "basta para identificar el tipo de trastorno"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué caracteriza a la bulimia?",
+                    "question": "¿Qué caracteriza a la bulimia nerviosa?",
                     "answers": [
-                      "Atracones seguidos de vómitos (r)",
-                      "Pérdida extrema de peso",
-                      "Comer sin control, pero sin vómitos"
+                      "conductas compensatorias recurrentes",
+                      "pérdida de control sin compensaciones recurrentes",
+                      "restricción sin episodios de atracón"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué sucede en el trastorno por atracón?",
+                    "question": "Los atracones recurrentes que causan malestar, sin compensaciones habituales, orientan a ___.",
                     "answers": [
-                      "Comer en exceso sin control (r)",
-                      "Evitar eventos sociales de comida",
-                      "Sentir vergüenza tras hacer ejercicio"
+                      "un trastorno por atracón",
+                      "una bulimia nerviosa",
+                      "una variación normal del apetito sin malestar"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Cuál es una consecuencia física de la bulimia?",
+                    "question": "¿Qué puede ser una señal de anorexia nerviosa?",
                     "answers": [
-                      "Daño al corazón y dientes (r)",
-                      "Fallo de órganos",
-                      "Sobrepeso y problemas metabólicos"
+                      "la restricción intensa y el miedo a ganar peso",
+                      "el gusto ocasional por una comida concreta",
+                      "una preferencia alimentaria sin consecuencias"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Cuál es la causa común de la baja autoestima en trastornos alimentarios?",
+                    "question": "En el riesgo de un trastorno alimentario pueden influir ___.",
                     "answers": [
-                      "Cumplir con estándares corporales (r)",
-                      "Tener sobrepeso",
-                      "Comer en exceso sin control"
+                      "varios factores que interactúan",
+                      "solo los ideales de apariencia",
+                      "solo la voluntad de la persona"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Cuál es una recomendación para la recuperación?",
+                    "question": "¿Qué ayuda si hay señales persistentes de un trastorno alimentario?",
                     "answers": [
-                      "Buscar ayuda a tiempo (r)",
-                      "Dejar de comer por completo",
-                      "Realizar ejercicio excesivo"
+                      "solicitar una evaluación profesional",
+                      "esperar a que el peso cambie visiblemente",
+                      "dar por hecho que la persona lo elige"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

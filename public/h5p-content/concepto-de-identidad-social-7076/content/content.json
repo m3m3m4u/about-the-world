@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Identidad social* - cómo nos definimos en grupos\n*Grupo interno* - grupo con el que nos identificamos\n*Grupo externo* - grupo al que no pertenecemos\n*Cultura* - conjunto de valores y normas compartidos",
+                "textField": "*Identidad social* - parte de la autodefinición que se relaciona con la pertenencia a grupos\n*Endogrupo* - grupo con el que una persona se identifica en un contexto\n*Exogrupo* - grupo que una persona percibe como ajeno en un contexto\n*Cultura* - conjunto de valores y normas compartidos",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Autoestima* - valoración de uno mismo\n*Prejuicio* - juicio negativo sin conocimiento previo\n*Estereotipo* - creencia generalizada sobre un grupo\n*Tolerancia* - aceptación de las diferencias",
+                "textField": "*Autoestima* - valoración de uno mismo\n*Prejuicio* - actitud preconcebida hacia personas por su pertenencia real o percibida a un grupo\n*Estereotipo* - creencia generalizada sobre un grupo\n*Tolerancia* - aceptación de las diferencias",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La identidad social se forma por las experiencias ...* - ... y relaciones a lo largo de la vida.\n*Nuestra pertenencia grupal nos da sentido de ...* - ... pertenencia y dirección en la vida.\n*La cultura moldea la forma en que nos ...* - ... vemos a nosotros mismos y a los demás.",
+                "textField": "La parte de cómo nos definimos que surge de pertenecer a un grupo se llama identidad *social*.\nCuando alguien se identifica como miembro de un grupo, este puede funcionar como su *endogrupo*.\nUna persona puede pertenecer a varios grupos y dar mayor importancia a uno u otro según el *contexto*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Los prejuicios y estereotipos pueden surgir de ...* - ... las diferencias en la identidad social.\n*El mundo digital tiene un papel creciente en ...* - ... la construcción de nuestra identidad social.\n*La pertenencia a un grupo puede fortalecer nuestra ...* - ... autoestima y confianza personal.",
+                "textField": "Un grupo al que una persona siente que no pertenece se denomina *exogrupo*.\nElegir qué facetas mostrar en un perfil digital es una forma de *presentación* de uno mismo.\nUna generalización sobre los integrantes de un grupo que oculta diferencias individuales es un *estereotipo*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La identidad social nos define a través de grupos.",
-                      "La identidad social es fija e inmutable."
+                      "La parte de cómo nos definimos que surge de pertenecer a un grupo se llama identidad social.",
+                      "La parte de cómo nos definimos que surge de pertenecer a un grupo se llama identidad biológica."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los grupos externos pueden generar prejuicios y conflictos.",
-                      "La pertenencia grupal no afecta la autoestima."
+                      "Una persona puede pertenecer a varios grupos y dar mayor importancia a uno u otro según el contexto.",
+                      "Una persona puede pertenecer a varios grupos y dar mayor importancia a uno u otro según el día de nacimiento."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Nuestra identidad social puede cambiar a lo largo de la vida.",
-                      "Los prejuicios no afectan las relaciones entre grupos."
+                      "Elegir qué facetas mostrar en un perfil digital es una forma de presentación de uno mismo.",
+                      "Elegir qué facetas mostrar en un perfil digital es una forma de diagnóstico de uno mismo."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué influye en la formación de la identidad social?",
+                    "question": "La parte de cómo nos definimos que surge de pertenecer a un grupo se llama identidad ___.",
                     "answers": [
-                      "Las experiencias y relaciones a lo largo de la vida (r)",
-                      "La edad y el género",
-                      "El lugar de residencia"
+                      "social",
+                      "biológica",
+                      "numérica"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Por qué la pertenencia a un grupo es importante para la identidad social?",
+                    "question": "Cuando alguien se identifica como miembro de un grupo, este puede funcionar como su ___.",
                     "answers": [
-                      "Fortalece nuestra autoestima y sentido de pertenencia (r)",
-                      "Nos permite rechazar las normas del grupo",
-                      "Hace que nos sintamos superiores a los demás"
+                      "endogrupo",
+                      "exogrupo",
+                      "público sin relación"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué puede causar conflictos entre identidades sociales?",
+                    "question": "Una persona puede pertenecer a varios grupos y dar mayor importancia a uno u otro según el ___.",
                     "answers": [
-                      "Las diferencias en prejuicios y estereotipos (r)",
-                      "La falta de comprensión cultural",
-                      "La falta de normas y valores"
+                      "contexto",
+                      "día de nacimiento",
+                      "orden del alfabeto"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué papel juega la cultura en la identidad social?",
+                    "question": "Un grupo al que una persona siente que no pertenece se denomina ___.",
                     "answers": [
-                      "Moldea nuestra visión del mundo y valores (r)",
-                      "Aísla a las personas de otros grupos",
-                      "No tiene relevancia en la identidad personal"
+                      "exogrupo",
+                      "endogrupo",
+                      "identidad personal"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Cómo afecta el mundo digital a la identidad social?",
+                    "question": "Elegir qué facetas mostrar en un perfil digital es una forma de ___ de uno mismo.",
                     "answers": [
-                      "Incrementa la importancia de las redes sociales (r)",
-                      "Elimina las diferencias culturales",
-                      "Hace irrelevante la pertenencia grupal"
+                      "presentación",
+                      "diagnóstico",
+                      "medición de la estatura"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué sucede cuando nuestra identidad social cambia?",
+                    "question": "Una generalización sobre los integrantes de un grupo que oculta diferencias individuales es un ___.",
                     "answers": [
-                      "Podemos reconsiderar nuestras pertenencias grupales (r)",
-                      "Nuestra autoestima permanece intacta",
-                      "Nos volvemos más estereotipados"
+                      "estereotipo",
+                      "retrato individual",
+                      "dato biométrico"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

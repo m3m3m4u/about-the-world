@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Broadway durchquert Manhattan ...* - ... und viele Stadtteile.\n*Am Times Square stehen ...* - ... zahlreiche große Theatergebäude.\n*Fußgängerzonen am Broadway ...* - ... reduzieren Unfälle mit Fußgängern.",
+                "textField": "Der Broadway verläuft durch Manhattan und darüber hinaus *in die Bronx*.\nDer Ausdruck „Broadway-Produktionen“ umfasst heute unter anderem *Musicals und Sprechtheater*.\nDie Broadway Bridge überquert zwischen Manhattan und der Bronx *den Harlem River Ship Canal*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Das Lincoln Center ist ...* - ... bekannt für Opernaufführungen.\n*In SoHo gibt es ...* - ... viele Designerläden und Galerien.\n*Der Broadway endet in Albany ...* - ... der Hauptstadt von New York.",
+                "textField": "Das Theatergebiet um den *Times Square* liegt in Midtown Manhattan.\nNicht jedes Broadway-Theater befindet sich direkt an der *Straße* Broadway.\nSoHo liegt südlich der *Houston Street*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Der Broadway startet am Bowling Green.",
-                      "Der Broadway beginnt in Albany."
+                      "Der Broadway verläuft durch Manhattan und darüber hinaus in die Bronx.",
+                      "Der Broadway verläuft durch Manhattan und darüber hinaus durch einen Tunnel nach Brooklyn."
                     ],
                     "subContentId": "6ee5d412-9426-4816-bf6a-af0c9e43ec52",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Broadway ist über 25 Kilometer lang.",
-                      "Der Broadway verläuft nur gerade durch Manhattan."
+                      "Der Ausdruck „Broadway-Produktionen“ umfasst heute unter anderem Musicals und Sprechtheater.",
+                      "Der Ausdruck „Broadway-Produktionen“ umfasst heute unter anderem ausschließlich Musicals."
                     ],
                     "subContentId": "4d93a09c-9e2a-4090-aac1-f414a7dd586c",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Times Square ist für Theater bekannt.",
-                      "Der Broadway endet am Hudson River."
+                      "Die Broadway Bridge überquert zwischen Manhattan und der Bronx den Harlem River Ship Canal.",
+                      "Die Broadway Bridge überquert zwischen Manhattan und der Bronx den Hudson River."
                     ],
                     "subContentId": "2aa66427-3af3-4946-9817-30baa7f44179",
                     "tip": ""
@@ -706,11 +706,11 @@
                     "subContentId": "d7f0a975-1935-4136-98b3-fe5d220962f1"
                   },
                   {
-                    "question": "Wie lang ist der Broadway in Manhattan?",
+                    "question": "Der Broadway verläuft durch Manhattan und darüber hinaus ___.",
                     "answers": [
-                      "über 25 Kilometer",
-                      "über 50 Kilometer",
-                      "10 Kilometer"
+                      "in die Bronx",
+                      "durch einen Tunnel nach Brooklyn",
+                      "über die Brooklyn Bridge nach Queens"
                     ],
                     "subContentId": "d0d60ad2-d46e-4491-a52f-e40d050e17af"
                   },
@@ -724,29 +724,29 @@
                     "subContentId": "bcf3a5cd-2207-45d9-bcb8-2b848725583a"
                   },
                   {
-                    "question": "Wie heißen die großen Shows am Broadway?",
+                    "question": "Der Ausdruck „Broadway-Produktionen“ umfasst heute unter anderem ___.",
                     "answers": [
-                      "Broadway Plays",
-                      "Off-Broadway Shows",
-                      "Musical Offshows"
+                      "Musicals und Sprechtheater",
+                      "ausschließlich Musicals",
+                      "nur Aufführungen im Freien"
                     ],
                     "subContentId": "34811084-eb1a-4473-9a8c-daf90bb3ec22"
                   },
                   {
-                    "question": "In welchem Stadtteil liegen Designerläden?",
+                    "question": "Die Bezeichnung SoHo steht für ___.",
                     "answers": [
-                      "SoHo",
-                      "Greenwich Village",
-                      "East Village"
+                      "South of Houston Street",
+                      "South of Howard Street",
+                      "South of Holland Tunnel"
                     ],
                     "subContentId": "63525abf-2f2e-411e-aac3-896e3162dbc0"
                   },
                   {
-                    "question": "Welche Brücke überquert der Broadway am Ende von Manhattan?",
+                    "question": "Die Broadway Bridge überquert zwischen Manhattan und der Bronx ___.",
                     "answers": [
-                      "Broadway Bridge",
-                      "Brooklyn Bridge",
-                      "Manhattan Bridge"
+                      "den Harlem River Ship Canal",
+                      "den Hudson River",
+                      "die Upper New York Bay"
                     ],
                     "subContentId": "a701485f-2896-4a6b-ad2f-c99b12da7023"
                   }

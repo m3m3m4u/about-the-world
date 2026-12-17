@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*disonancia cognitiva* - conflicto interno por pensamientos contradictorios\n*inseguridad* - sensación de duda o incertidumbre\n*actitudes* - creencias que afectan el comportamiento\n*comportamiento* - acción que refleja creencias o actitudes",
+                "textField": "*disonancia cognitiva* - malestar que puede surgir cuando las creencias, actitudes o conductas entran en conflicto\n*inseguridad* - sensación de duda o incertidumbre\n*actitudes* - evaluaciones favorables o desfavorables de una persona, un objeto o una cuestión\n*comportamiento* - conjunto de acciones de un individuo en un contexto",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*conflicto interno* - lucha emocional por pensamientos contradictorios\n*justificación* - explicación para aliviar una contradicción\n*distorsión* - alteración de la realidad para reducir incomodidad\n*presión social* - influencia de grupo sobre opiniones o comportamientos",
+                "textField": "*conflicto interno* - lucha emocional por pensamientos contradictorios\n*justificación* - razón que se ofrece en apoyo de una creencia o decisión, sea o no suficiente\n*distorsión* - alteración de la realidad para reducir incomodidad\n*presión social* - influencia de grupo sobre opiniones o comportamientos",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El comportamiento a menudo refleja las creencias de una persona.|A veces las actitudes pueden cambiar para adaptarse. ...* - ... 0\n*La disonancia cognitiva provoca incomodidad interna en las personas.|Es importante reconocer las contradicciones para manejarla mejor. ...* - ... 0\n*La publicidad utiliza la disonancia para aumentar las ventas.|El conflicto interno puede llevarnos a modificar nuestras creencias. ...* - ... 0",
+                "textField": "La incomodidad que puede aparecer cuando una creencia y una acción se contradicen se llama disonancia *cognitiva*.\nCambiar una conducta para que concuerde con un valor reduce la tensión modificando la *acción*.\nRestar importancia a un riesgo para seguir actuando igual es una forma de *justificar* la conducta.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Las compras innecesarias pueden generar disonancia cognitiva.|Intentamos justificar nuestras decisiones para reducir el conflicto. ...* - ... 0\n*Las decisiones de compra pueden causar disonancia cognitiva.|Cambiar de actitud puede ser una solución para aliviarla. ...* - ... 0\n*Los grupos sociales pueden aumentar la disonancia cognitiva.|La presión social a menudo provoca cambios en nuestras creencias. ...* - ... 0",
+                "textField": "Defender con más fuerza la opción elegida después de una decisión difícil puede servir para reducir la tensión *posterior* a la elección.\nAceptar una afirmación solo para encajar en un grupo ilustra la *influencia* social, pero no demuestra por sí solo disonancia.\nUna persona puede cambiar su conducta o su creencia; la teoría no predice una única *respuesta* para todos los casos.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La disonancia cognitiva ocurre por pensamientos contradictorios.",
-                      "La disonancia cognitiva no afecta las decisiones de compra."
+                      "La incomodidad que puede aparecer cuando una creencia y una acción se contradicen se llama disonancia cognitiva.",
+                      "La incomodidad que puede aparecer cuando una creencia y una acción se contradicen se llama disonancia acústica."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La disonancia se origina cuando el comportamiento no concuerda con las creencias.",
-                      "Las personas nunca intentan justificar sus pensamientos contradictorios."
+                      "Restar importancia a un riesgo para seguir actuando igual es una forma de justificar la conducta.",
+                      "Restar importancia a un riesgo para seguir actuando igual es una forma de interrumpir la conducta."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La publicidad usa la disonancia cognitiva para influir en las compras.",
-                      "La disonancia cognitiva no tiene consecuencias emocionales."
+                      "Aceptar una afirmación solo para encajar en un grupo ilustra la influencia social, pero no demuestra por sí solo disonancia.",
+                      "Aceptar una afirmación solo para encajar en un grupo ilustra la independencia social, pero no demuestra por sí solo disonancia."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué causa la disonancia cognitiva?",
+                    "question": "La incomodidad que puede aparecer cuando una creencia y una acción se contradicen se llama disonancia ___.",
                     "answers": [
-                      "Cuando el comportamiento no concuerda con las creencias (r)",
-                      "Cuando una persona actúa sin pensar",
-                      "Cuando se tienen opiniones similares"
+                      "cognitiva",
+                      "acústica",
+                      "gramatical"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Cómo puede reducirse la disonancia cognitiva?",
+                    "question": "Cambiar una conducta para que concuerde con un valor reduce la tensión modificando la ___.",
                     "answers": [
-                      "Cambiando la actitud o el comportamiento (r)",
-                      "Rechazando las contradicciones internas",
-                      "Aumentando el conflicto interno"
+                      "acción",
+                      "fecha del suceso",
+                      "opinión de quien observa"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué papel juega la disonancia cognitiva en la publicidad?",
+                    "question": "Restar importancia a un riesgo para seguir actuando igual es una forma de ___ la conducta.",
                     "answers": [
-                      "Se utiliza para influir en las compras (r)",
-                      "Hace que las personas rechacen productos",
-                      "No tiene ningún impacto en las decisiones"
+                      "justificar",
+                      "interrumpir",
+                      "cambiar de inmediato"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué ocurre cuando tomamos una decisión y sentimos disonancia cognitiva?",
+                    "question": "Defender con más fuerza la opción elegida después de una decisión difícil puede servir para reducir la tensión ___ a la elección.",
                     "answers": [
-                      "Tratamos de justificar la elección tomada (r)",
-                      "Aumentamos las dudas sobre la decisión",
-                      "Rechazamos completamente la decisión tomada"
+                      "posterior",
+                      "previa en todo caso",
+                      "ajena"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué ocurre con la disonancia cognitiva en la presión social?",
+                    "question": "Aceptar una afirmación solo para encajar en un grupo ilustra la ___ social, pero no demuestra por sí solo disonancia.",
                     "answers": [
-                      "Cambiamos nuestra opinión para encajar en el grupo (r)",
-                      "Nos volvemos más seguros de nuestras creencias",
-                      "Rechazamos la presión social y seguimos igual"
+                      "influencia",
+                      "independencia",
+                      "memoria"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué sucede si no tratamos la disonancia cognitiva?",
+                    "question": "Una persona puede cambiar su conducta o su creencia; la teoría no predice una única ___ para todos los casos.",
                     "answers": [
-                      "Aumenta el conflicto interno y la incomodidad (r)",
-                      "Nos sentimos más tranquilos con nuestras creencias",
-                      "El conflicto se resuelve por sí mismo"
+                      "respuesta",
+                      "definición",
+                      "formulación"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

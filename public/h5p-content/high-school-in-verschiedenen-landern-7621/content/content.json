@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*High School* - weiterführende Schule nach Mittelschule\n*Secondary School* - kanadische oder australische High School\n*Freshmen* - Schüler der 9. Klasse\n*Sophomores* - Schüler der 10. Klasse",
+                "textField": "*High School* - weiterführende Schule nach Mittelschule\n*Secondary School* - Bezeichnung für eine weiterführende Schule, deren Klassenstufen regional variieren können\n*Freshmen* - Schüler der 9. Klasse\n*Sophomores* - Schüler der 10. Klasse",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Juniors* - Schüler der 1Klasse\n*Seniors* - Schüler der 12. Klasse\n*Pflichtfach* - verpflichtender Unterrichtskurs\n*Wahlfach* - selbstgewählter Unterrichtskurs",
+                "textField": "*Juniors* - Schülerinnen und Schüler der 11. Klasse an einer typischen US-High-School\n*Seniors* - Schüler der 12. Klasse\n*Pflichtfach* - verpflichtender Unterrichtskurs\n*Wahlfach* - selbstgewählter Unterrichtskurs",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Schüler wählen Kurse ...* - ... mit unterschiedlichem Schwierigkeitsgrad täglich.\n*Die High School in Kanada ...* - ... startet im September jedes Jahr.\n*Sport ist beliebt ...* - ... in kanadischen High Schools sehr stark.",
+                "textField": "In Australien beginnt das Schuljahr je nach Bundesstaat und Schule gewöhnlich *Ende Januar oder Anfang Februar*.\nWelche Klassenstufen zur Secondary School gehören, kann sich in Kanada je nach *Provinz oder Territorium* unterscheiden.\nAn einer typischen US-High-School wählt man zusätzlich zu den Pflichtfächern *Wahlfächer*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*In Australien endet ...* - ... das Schuljahr immer im Dezember pünktlich.\n*Juniors besuchen ...* - ... die 1Klasse der High School.\n*Seniors haben ...* - ... besondere Aufgaben am Ende der Schulzeit.",
+                "textField": "An einer US-High-School werden die Lernenden der 9. Klasse *Freshmen* genannt.\nDie elfte Klassenstufe besuchen die *Juniors*.\nDie letzte Stufe der üblichen vierjährigen US-High-School heißt *Senior Year*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "High School besuchen Schüler nach der Mittelschule.",
-                      "High School dauert nur zwei Jahre."
+                      "In Australien beginnt das Schuljahr je nach Bundesstaat und Schule gewöhnlich Ende Januar oder Anfang Februar.",
+                      "In Australien beginnt das Schuljahr je nach Bundesstaat und Schule gewöhnlich Mitte Juli oder Anfang August."
                     ],
                     "subContentId": "1eb9999a-25c8-487f-87e3-a38df30de700",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "In den USA heißen die Klassenstufen unterschiedlich.",
-                      "In Kanada heißen alle Schulen High School."
+                      "Welche Klassenstufen zur Secondary School gehören, kann sich in Kanada je nach Provinz oder Territorium unterscheiden.",
+                      "Welche Klassenstufen zur Secondary School gehören, kann sich in Kanada je nach Jahreszeit oder Wetter unterscheiden."
                     ],
                     "subContentId": "1c47be35-fe29-40c2-9fa4-ad4cf9bbb82d",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Kanadische High Schools heißen oft Secondary School.",
-                      "In Australien gibt es keine Wahlfächer."
+                      "An einer typischen US-High-School wählt man zusätzlich zu den Pflichtfächern Wahlfächer.",
+                      "An einer typischen US-High-School wählt man zusätzlich zu den Pflichtfächern seine eigene Klassenstufennummer."
                     ],
                     "subContentId": "163a347b-bedc-466a-a160-0797d88a4850",
                     "tip": ""
@@ -697,38 +697,38 @@
                 },
                 "choices": [
                   {
-                    "question": "Wie viele Klassenstufen hat eine US-High School?",
+                    "question": "Eine typische US-High-School umfasst die Klassen ___ bis zwölf.",
                     "answers": [
-                      "vier",
-                      "fünf",
-                      "sechs"
+                      "neun",
+                      "sechs",
+                      "zehn"
                     ],
                     "subContentId": "9f54e62c-8b3a-4e2e-8592-d826f09032f5"
                   },
                   {
-                    "question": "Welche Klasse heißt Freshmen?",
+                    "question": "In einer typischen US-High-School besuchen Freshmen die ___.",
                     "answers": [
                       "9. Klasse",
                       "10. Klasse",
-                      "11. Klasse"
+                      "12. Klasse"
                     ],
                     "subContentId": "2f704639-e912-4748-b853-a6c126d333bb"
                   },
                   {
-                    "question": "Wann beginnt das Schuljahr in Australien?",
+                    "question": "In Australien beginnt das Schuljahr je nach Bundesstaat und Schule gewöhnlich ___.",
                     "answers": [
-                      "im Januar",
-                      "im September",
-                      "im August"
+                      "Ende Januar oder Anfang Februar",
+                      "Mitte Juli oder Anfang August",
+                      "im Oktober oder November"
                     ],
                     "subContentId": "5657ad4c-0b72-4237-9339-21b8b6035882"
                   },
                   {
-                    "question": "Welche Sportarten sind in Kanada beliebt?",
+                    "question": "Welche Klassenstufen zur Secondary School gehören, kann sich in Kanada je nach ___ unterscheiden.",
                     "answers": [
-                      "Eishockey, Rugby, Basketball",
-                      "Fußball, Tennis, Golf",
-                      "Baseball, Volleyball, Handball"
+                      "Provinz oder Territorium",
+                      "Jahreszeit oder Wetter",
+                      "Entfernung zum nächsten Flughafen"
                     ],
                     "subContentId": "5738cf32-1d1a-4d73-aaaa-6803c8ad94b5"
                   },
@@ -742,11 +742,11 @@
                     "subContentId": "1d7e0547-e15d-45eb-9875-9b77ce1b13c8"
                   },
                   {
-                    "question": "Wie lange dauert der Unterricht täglich in den USA?",
+                    "question": "An einer typischen US-High-School wählt man zusätzlich zu den Pflichtfächern ___.",
                     "answers": [
-                      "etwa sechs Stunden",
-                      "drei Stunden",
-                      "acht Stunden"
+                      "Wahlfächer",
+                      "seine eigene Klassenstufennummer",
+                      "das Prüfungsdatum selbst"
                     ],
                     "subContentId": "779c2c63-ed43-4c2a-a424-6d21630c91ae"
                   }

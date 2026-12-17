@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Protección contra inundaciones* - evitar daños causados por inundaciones\n*Diques* - estructuras que retienen el agua\n*Presa* - barrera que controla el agua\n*Compuertas* - puertas que regulan el agua",
+                "textField": "*Protección contra inundaciones* - medidas que reducen el riesgo y los daños por inundación\n*Diques* - barreras que limitan el paso o desbordamiento del agua hasta un nivel de diseño\n*Presa* - barrera que controla el agua\n*Compuertas* - puertas que regulan el agua",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Restauración* - devolver algo a estado natural\n*Reforestación* - plantar árboles para mejorar ecosistemas\n*Embalses de retención* - depósitos que almacenan agua excedente\n*Llanuras aluviales* - áreas planas cerca de ríos",
+                "textField": "*Restauración* - devolver algo a estado natural\n*Reforestación* - plantar árboles para mejorar ecosistemas\n*Embalses de retención* - depósitos que almacenan agua excedente\n*Llanuras aluviales* - terrenos relativamente planos formados por depósitos fluviales que pueden inundarse durante crecidas",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La protección contra inundaciones ...* - ... protege zonas habitadas.\n*Los diques y presas ...* - ... retienen el agua eficazmente.\n*Los árboles y arbustos ...* - ... absorben el agua lentamente.",
+                "textField": "Un dique diseñado para una crecida concreta puede ser *rebasado* si el agua supera su altura.\nUn humedal conectado a un río puede almacenar agua de forma *temporal* durante una crecida.\nEl pavimento permeable permite que se *infiltre* una parte del agua de lluvia en vez de que corra por la superficie.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Las compuertas regulan el agua ...* - ... para evitar daños.\n*La restauración de ríos ...* - ... mejora el flujo natural.\n*Los embalses guardan agua ...* - ... durante lluvias intensas.",
+                "textField": "Evitar nuevas viviendas en la llanura de inundación limita la *exposición* de población al peligro.\nAntes de encauzar un tramo fluvial se debe evaluar si la obra modifica el riesgo *aguas abajo* del tramo intervenido.\nUn aviso de crecida da tiempo para tomar medidas de protección, pero por sí solo no reduce el *caudal* del río.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La protección contra inundaciones evita daños por agua.",
-                      "Los diques permiten libre paso del agua."
+                      "Un dique diseñado para una crecida concreta puede ser rebasado si el agua supera su altura.",
+                      "Un dique diseñado para una crecida concreta puede ser impermeable a toda crecida futura si el agua supera su altura."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los diques se construyen en ríos o áreas costeras.",
-                      "La reforestación aumenta el riesgo de inundaciones."
+                      "El pavimento permeable permite que se infiltre una parte del agua de lluvia en vez de que corra por la superficie.",
+                      "El pavimento permeable permite que se estanque siempre sobre el pavimento una parte del agua de lluvia en vez de que corra por la superficie."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los árboles absorben agua y estabilizan el suelo.",
-                      "Los muros de contención no protegen ciudades grandes."
+                      "Antes de encauzar un tramo fluvial se debe evaluar si la obra modifica el riesgo aguas abajo del tramo intervenido.",
+                      "Antes de encauzar un tramo fluvial se debe evaluar si la obra modifica el riesgo solo mar adentro del tramo intervenido."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué es un dique?",
+                    "question": "Un dique diseñado para una crecida concreta puede ser ___ si el agua supera su altura.",
                     "answers": [
-                      "estructura que retiene el agua",
-                      "árbol que absorbe agua",
-                      "un río canalizado"
+                      "rebasado",
+                      "impermeable a toda crecida futura",
+                      "un sistema de aviso"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Dónde se construyen las presas?",
+                    "question": "Un humedal conectado a un río puede almacenar agua de forma ___ durante una crecida.",
                     "answers": [
-                      "en ríos o áreas costeras",
-                      "en bosques montañosos",
-                      "solo en llanuras aluviales"
+                      "temporal",
+                      "definitiva en todos los casos",
+                      "independiente del nivel del río"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué función tienen las compuertas?",
+                    "question": "El pavimento permeable permite que se ___ una parte del agua de lluvia en vez de que corra por la superficie.",
                     "answers": [
-                      "regular el paso del agua",
-                      "absorber agua del suelo",
-                      "almacenar agua excedente"
+                      "infiltre",
+                      "estanque siempre sobre el pavimento",
+                      "convierta toda en escorrentía"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué hacen los embalses de retención?",
+                    "question": "Evitar nuevas viviendas en la llanura de inundación limita la ___ de población al peligro.",
                     "answers": [
-                      "almacenan agua excedente",
-                      "desvían ríos hacia el mar",
-                      "cortan árboles para prevenir inundaciones"
+                      "exposición",
+                      "precipitación",
+                      "velocidad de rotación"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué implica la reforestación?",
+                    "question": "Antes de encauzar un tramo fluvial se debe evaluar si la obra modifica el riesgo ___ del tramo intervenido.",
                     "answers": [
-                      "plantar árboles para absorber agua",
-                      "construir muros de hormigón",
-                      "canalizar ríos a zonas urbanas"
+                      "aguas abajo",
+                      "solo mar adentro",
+                      "exclusivamente dentro del tramo"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué beneficio tiene la restauración de ríos?",
+                    "question": "Un aviso de crecida da tiempo para tomar medidas de protección, pero por sí solo no reduce el ___ del río.",
                     "answers": [
-                      "mejora el flujo natural del agua",
-                      "reduce el tamaño de los embalses",
-                      "aumenta la velocidad del agua"
+                      "caudal",
+                      "tiempo de reacción disponible",
+                      "alcance de la notificación"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

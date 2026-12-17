@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Intervención en crisis* - ayuda rápida en situaciones estresantes\n*Estabilización* - proceso de mantener el equilibrio emocional\n*Cargar emocional* - estrés o presión psicológica acumulada\n*Psicología de emergencia* - apoyo emocional en crisis graves",
+                "textField": "*Intervención en crisis* - apoyo a corto plazo orientado a la seguridad, las necesidades inmediatas y el acceso a otros recursos\n*Estabilización* - reducción del peligro o el malestar inmediato que permite avanzar hacia una situación más segura\n*Carga emocional* - malestar o tensión que una situación puede provocar o acumular\n*Psicología de emergencia* - apoyo emocional en crisis graves",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Red emocional* - apoyo proporcionado por amigos y familia\n*Empatía* - capacidad de comprender el sufrimiento ajeno\n*Psicoterapia* - tratamiento psicológico para tratar problemas emocionales\n*Prevención* - medidas para evitar una crisis futura",
+                "textField": "*Red de apoyo* - personas y servicios que pueden ofrecer ayuda emocional, práctica o informativa\n*Empatía* - capacidad de comprender el sufrimiento ajeno\n*Psicoterapia* - intervención psicológica profesional, distinta de la primera ayuda tras una crisis\n*Prevención* - medidas para evitar una crisis futura",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La intervención en crisis ...* - ... se realiza rápidamente para estabilizar a la persona.\n*El apoyo psicológico de emergencia ...* - ... ofrece ayuda en crisis graves y complejas.\n*Las técnicas de relajación ...* - ... ayudan a reducir la carga emocional rápidamente.",
+                "textField": "Si hay peligro inmediato, la primera prioridad de una intervención en crisis es la *seguridad* de las personas afectadas.\nEscuchar sin presionar para que la persona cuente lo ocurrido es parte de la primera *ayuda* psicológica.\nFacilitar agua, información clara o acceso a un servicio pertinente es un ejemplo de apoyo *práctico*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La psicoterapia se enfoca en ...* - ... resolver problemas emocionales a largo plazo.\n*En las escuelas, los psicólogos ...* - ... ayudan a los estudiantes a superar traumas.\n*Los amigos y familiares ofrecen ...* - ... una red emocional importante en crisis.",
+                "textField": "Vincular a una persona con alguien de confianza puede fortalecer su red de *apoyo*.\nUn tratamiento profesional orientado a abordar dificultades emocionales a lo largo de varias sesiones es un ejemplo de *psicoterapia*, distinto de la primera ayuda inmediata.\nUn plan escolar de crisis puede indicar quién coordina la respuesta y cómo ponerse en contacto con los *servicios* de emergencia.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La intervención en crisis busca estabilizar a la persona afectada.",
-                      "La intervención en crisis no se realiza con conversaciones."
+                      "Si hay peligro inmediato, la primera prioridad de una intervención en crisis es la seguridad de las personas afectadas.",
+                      "Si hay peligro inmediato, la primera prioridad de una intervención en crisis es la recolección de una historia completa de las personas afectadas."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El apoyo psicológico de emergencia restaura el equilibrio psíquico.",
-                      "El objetivo principal de la intervención es agravar la crisis."
+                      "Facilitar agua, información clara o acceso a un servicio pertinente es un ejemplo de apoyo práctico.",
+                      "Facilitar agua, información clara o acceso a un servicio pertinente es un ejemplo de apoyo diagnóstico definitivo."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Las técnicas de relajación ayudan a calmar la mente.",
-                      "La intervención en crisis solo se realiza en hospitales."
+                      "Un tratamiento profesional orientado a abordar dificultades emocionales a lo largo de varias sesiones es un ejemplo de psicoterapia, distinto de la primera ayuda inmediata.",
+                      "Un tratamiento profesional orientado a abordar dificultades emocionales a lo largo de varias sesiones es un ejemplo de apoyo logístico, distinto de la primera ayuda inmediata."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Cuál es el objetivo principal de la intervención en crisis?",
+                    "question": "Si hay peligro inmediato, la primera prioridad de una intervención en crisis es la ___ de las personas afectadas.",
                     "answers": [
-                      "Estabilizar a la persona afectada (r)",
-                      "Reducir el estrés a largo plazo",
-                      "Ofrecer medicación en la crisis"
+                      "seguridad",
+                      "recolección de una historia completa",
+                      "evaluación del rendimiento"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué ayuda ofrece la psicología de emergencia?",
+                    "question": "Escuchar sin presionar para que la persona cuente lo ocurrido es parte de la primera ___ psicológica.",
                     "answers": [
-                      "Restaurar rápidamente el equilibrio psíquico (r)",
-                      "Ofrecer técnicas de relajación",
-                      "Estabilizar a la persona afectada"
+                      "ayuda",
+                      "evaluación diagnóstica exhaustiva",
+                      "terapia a largo plazo"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué se busca con las técnicas de relajación?",
+                    "question": "Facilitar agua, información clara o acceso a un servicio pertinente es un ejemplo de apoyo ___.",
                     "answers": [
-                      "Reducir el estrés físico y mental (r)",
-                      "Aumentar la carga emocional",
-                      "Desarrollar habilidades psicológicas"
+                      "práctico",
+                      "diagnóstico definitivo",
+                      "tratamiento a largo plazo"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Quiénes pueden ofrecer apoyo durante una crisis?",
+                    "question": "Vincular a una persona con alguien de confianza puede fortalecer su red de ___.",
                     "answers": [
-                      "Familiares y amigos (r)",
-                      "Solo psicólogos",
-                      "Solo médicos"
+                      "apoyo",
+                      "aislamiento",
+                      "evaluación automática"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué función tiene la psicoterapia en la intervención en crisis?",
+                    "question": "Un tratamiento profesional orientado a abordar dificultades emocionales a lo largo de varias sesiones es un ejemplo de ___, distinto de la primera ayuda inmediata.",
                     "answers": [
-                      "Ayudar a tratar problemas emocionales (r)",
-                      "Prevenir futuros traumas",
-                      "Calmar el cuerpo y la mente"
+                      "psicoterapia",
+                      "apoyo logístico",
+                      "evacuación"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Cómo se debe organizar la intervención en crisis en las escuelas?",
+                    "question": "Un plan escolar de crisis puede indicar quién coordina la respuesta y cómo ponerse en contacto con los ___ de emergencia.",
                     "answers": [
-                      "Rápida y profesionalmente (r)",
-                      "Lentamente y con varias fases",
-                      "Sin necesidad de apoyo profesional"
+                      "servicios",
+                      "horarios",
+                      "formularios"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

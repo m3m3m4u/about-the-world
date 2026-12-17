@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Psicosomática* - interacción entre cuerpo y psique\n*Estrés* - reacción del cuerpo ante situaciones difíciles\n*Ansiedad* - estado de preocupación constante\n*Síntomas psicosomáticos* - molestias físicas causadas por factores psicológicos",
+                "textField": "*Psicosomática* - estudio de cómo interactúan los procesos físicos, psicológicos y sociales en la salud\n*Estrés* - reacción del cuerpo ante situaciones difíciles\n*Ansiedad* - respuesta de anticipación ante una amenaza percibida que no siempre es persistente ni constituye un trastorno\n*Síntomas psicosomáticos* - síntomas físicos reales en los que pueden intervenir factores psicológicos sin descartar otras causas",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Adrenalina* - hormona liberada bajo estrés\n*Depresión* - trastorno emocional que afecta el cuerpo\n*Fatiga* - sensación de cansancio extremo\n*Aislamiento social* - falta de relaciones sociales",
+                "textField": "*Adrenalina* - hormona liberada bajo estrés\n*Depresión* - trastorno emocional que afecta el cuerpo\n*Fatiga* - sensación de cansancio o falta de energía que puede tener distintas causas\n*Aislamiento social* - falta de relaciones sociales",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El estrés provoca ...* - ... molestias físicas como dolores de cabeza.\n*La ansiedad desencadena ...* - ... síntomas psicosomáticos como temblores.\n*Las relaciones sociales pueden ...* - ... reducir las molestias psicosomáticas.",
+                "textField": "Los síntomas físicos que se ven influidos por el estrés siguen siendo *reales* para quien los experimenta.\nUn síntoma que aparece en una época de estrés puede tener un origen *multifactorial*, con varios factores que interactúan.\nAntes de atribuir molestias persistentes a la ansiedad, es importante una valoración *clínica*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El ejercicio regular mejora ...* - ... la salud física y emocional.\n*La depresión causa ...* - ... fatiga y dolor en el cuerpo.\n*La psicoterapia ayuda a ...* - ... tratar trastornos psicosomáticos.",
+                "textField": "La atención de síntomas físicos puede combinar abordajes médicos y psicológicos según las *necesidades* de la persona.\nLa fatiga puede acompañar a la depresión, pero también aparece en otras *condiciones*.\nAdemás de valorar la intensidad de un síntoma, importa saber cómo afecta el funcionamiento *cotidiano*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "El estrés puede provocar síntomas físicos como dolores.",
-                      "La depresión solo afecta la salud emocional."
+                      "Los síntomas físicos que se ven influidos por el estrés siguen siendo reales para quien los experimenta.",
+                      "Los síntomas físicos que se ven influidos por el estrés siguen siendo fingidos por definición para quien los experimenta."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La ansiedad genera síntomas como temblores y palpitaciones.",
-                      "Las molestias psicosomáticas siempre tienen una causa orgánica."
+                      "Antes de atribuir molestias persistentes a la ansiedad, es importante una valoración clínica.",
+                      "Antes de atribuir molestias persistentes a la ansiedad, es importante una valoración estética."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La psicosomática afecta solo la salud mental.",
-                      "El apoyo social no influye en la psicosomática."
+                      "La fatiga puede acompañar a la depresión, pero también aparece en otras condiciones.",
+                      "La fatiga puede acompañar a la depresión, pero también aparece en otras ortografías."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Cuál es una causa común de las molestias psicosomáticas?",
+                    "question": "Los síntomas físicos que se ven influidos por el estrés siguen siendo ___ para quien los experimenta.",
                     "answers": [
-                      "El estrés (r)",
-                      "La dieta",
-                      "El ejercicio"
+                      "reales",
+                      "fingidos por definición",
+                      "meras simulaciones"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué puede empeorar los síntomas psicosomáticos?",
+                    "question": "Un síntoma que aparece en una época de estrés puede tener un origen ___, con varios factores que interactúan.",
                     "answers": [
-                      "La ansiedad (r)",
-                      "El descanso",
-                      "La alimentación saludable"
+                      "multifactorial",
+                      "siempre exclusivamente psicológico",
+                      "independiente de toda causa"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué tipo de tratamiento se recomienda para la psicosomática?",
+                    "question": "Antes de atribuir molestias persistentes a la ansiedad, es importante una valoración ___.",
                     "answers": [
-                      "Combinación de psicoterapia y atención médica (r)",
-                      "Uso exclusivo de medicamentos",
-                      "Solo ejercicio físico"
+                      "clínica",
+                      "estética",
+                      "del orden de las palabras"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué síntomas físicos causa la depresión?",
+                    "question": "La atención de síntomas físicos puede combinar abordajes médicos y psicológicos según las ___ de la persona.",
                     "answers": [
-                      "Fatiga, dolor y falta de apetito (r)",
-                      "Palpitaciones y temblores",
-                      "Dolor de cabeza y espalda"
+                      "necesidades",
+                      "preferencias del observador únicamente",
+                      "etiquetas sociales"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué puede causar un aislamiento social?",
+                    "question": "La fatiga puede acompañar a la depresión, pero también aparece en otras ___.",
                     "answers": [
-                      "Empeorar la salud física (r)",
-                      "Mejorar el estado de ánimo",
-                      "Reducir el estrés"
+                      "condiciones",
+                      "ortografías",
+                      "unidades"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Cuál es un factor importante para prevenir molestias psicosomáticas?",
+                    "question": "Además de valorar la intensidad de un síntoma, importa saber cómo afecta el funcionamiento ___.",
                     "answers": [
-                      "Manejo del estrés (r)",
-                      "Evitar las relaciones sociales",
-                      "Eliminación de emociones"
+                      "cotidiano",
+                      "ortográfico",
+                      "astronómico"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

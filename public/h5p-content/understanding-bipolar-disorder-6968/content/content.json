@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Bipolar disorder* - mental illness with mood swings\n*Mania* - phase of high energy and mood\n*Depression* - phase of deep sadness and hopelessness\n*Mood swings* - extreme changes in emotional state",
+                "textField": "*Bipolar disorder* - a mood disorder involving episodes of marked change in mood, energy and activity\n*Mania* - an episode of elevated, expansive or irritable mood and increased energy that substantially disrupts functioning\n*Depression* - a condition or episode involving persistent low mood or loss of interest along with other symptoms\n*Mood swings* - changes in mood, not a diagnosis and not necessarily the same as a bipolar episode",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Impulsive decisions* - actions without careful thought\n*Genetic factors* - inherited traits influencing illness\n*Mood stabilizers* - medication to balance mood phases\n*Psychotherapy* - therapy to manage mental health",
+                "textField": "*Impulsive decisions* - actions without careful thought\n*Genetic factors* - inherited traits influencing illness\n*Mood stabilizers* - medications used to treat or help prevent certain episodes in bipolar disorder\n*Psychotherapy* - therapy to manage mental health",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Bipolar disorder ...* - ... causes dramatic mood changes.\n*Manic phases ...* - ... involve risky and impulsive behavior.\n*Depressive phases ...* - ... bring sadness and loss of energy.",
+                "textField": "Bipolar disorder involves episodes with changes in mood, energy and activity, not just ordinary daily *fluctuations*.\nA manic episode can include unusually high energy and a reduced need for *sleep*.\nBipolar I disorder is defined by a history of at least one *manic* episode.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Mood stabilizers ...* - ... help balance mood swings effectively.\n*Early detection ...* - ... improves treatment outcomes greatly.\n*People with bipolar  ...* - ...  need support from friends.",
+                "textField": "Compared with hypomania, mania involves a greater degree of *impairment* in daily functioning.\nFamily history changes the likelihood of bipolar disorder; it is a *risk* factor, not a diagnosis.\nMedication and psychotherapy can be parts of a treatment plan tailored to the *individual*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Bipolar disorder includes phases of mania and depression.",
-                      "Only men develop bipolar disorder."
+                      "Bipolar disorder involves episodes with changes in mood, energy and activity, not just ordinary daily fluctuations.",
+                      "Bipolar disorder involves episodes with changes in mood, energy and activity, not just ordinary daily routines."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Manic phase can cause very high energy.",
-                      "Bipolar phases always last several months."
+                      "Bipolar I disorder is defined by a history of at least one manic episode.",
+                      "Bipolar I disorder is defined by a history of at least one depressive without mania episode."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Depressive phase often involves feelings of sadness.",
-                      "Psychotherapy cures bipolar disorder completely."
+                      "Family history changes the likelihood of bipolar disorder; it is a risk factor, not a diagnosis.",
+                      "Family history changes the likelihood of bipolar disorder; it is a protective factor, not a diagnosis."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What is bipolar disorder?",
+                    "question": "Bipolar disorder involves episodes with changes in mood, energy and activity, not just ordinary daily ___.",
                     "answers": [
-                      "A mental illness with mood swings",
-                      "A physical illness with muscle pain",
-                      "A disease of the digestive system"
+                      "fluctuations",
+                      "routines",
+                      "thoughts"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What are symptoms of mania?",
+                    "question": "A manic episode can include unusually high energy and a reduced need for ___.",
                     "answers": [
-                      "High energy and impulsive decisions",
-                      "Extreme tiredness and sadness",
-                      "Loss of appetite and fever"
+                      "sleep",
+                      "clinical assessment",
+                      "support"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "When do bipolar phases occur?",
+                    "question": "Bipolar I disorder is defined by a history of at least one ___ episode.",
                     "answers": [
-                      "In phases of mania and depression",
-                      "Only during childhood",
-                      "Only after age sixty"
+                      "manic",
+                      "depressive without mania",
+                      "panic"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What increases the risk of bipolar disorder?",
+                    "question": "Compared with hypomania, mania involves a greater degree of ___ in daily functioning.",
                     "answers": [
-                      "Family history of the illness",
-                      "Eating unhealthy food",
-                      "Lack of exercise"
+                      "impairment",
+                      "normal variation",
+                      "stability"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "How is bipolar disorder treated?",
+                    "question": "Family history changes the likelihood of bipolar disorder; it is a ___ factor, not a diagnosis.",
                     "answers": [
-                      "With medication and psychotherapy",
-                      "With surgery only",
-                      "With diet changes alone"
+                      "risk",
+                      "protective",
+                      "diagnostic by itself"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "Who can develop bipolar disorder?",
+                    "question": "Medication and psychotherapy can be parts of a treatment plan tailored to the ___.",
                     "answers": [
-                      "Anyone, regardless of age or gender",
-                      "Only teenagers",
-                      "Only men"
+                      "individual",
+                      "diagnosis label alone",
+                      "preferences of a bystander"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

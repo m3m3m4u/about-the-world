@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Psicología positiva* - enfoque en aspectos positivos de la vida\n*Felicidad* - estado de bienestar duradero\n*Emociones positivas* - sentimientos que mejoran el bienestar\n*Resiliencia* - capacidad de superar adversidades",
+                "textField": "*Psicología positiva* - campo que estudia el bienestar, las fortalezas y las condiciones que facilitan una vida satisfactoria\n*Felicidad* - término que puede referirse a emociones agradables o a una valoración favorable de la propia vida\n*Emociones positivas* - sentimientos que mejoran el bienestar\n*Resiliencia* - adaptación ante dificultades, que puede requerir apoyo y no excluye el malestar",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Atención plena* - vivir conscientemente el presente\n*Fortalezas* - talentos y habilidades únicas de una persona\n*Gratitud* - reconocimiento de lo bueno en la vida\n*Motivación* - impulso para alcanzar metas y objetivos",
+                "textField": "*Atención plena* - atención a la experiencia presente sin juzgarla de inmediato\n*Fortalezas* - talentos y habilidades únicas de una persona\n*Gratitud* - reconocimiento de lo bueno en la vida\n*Motivación* - impulso para alcanzar metas y objetivos",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La psicología positiva explora cómo mejorar la vida ...* - ... enfocándose en aspectos positivos.\n*Las emociones positivas refuerzan el sistema inmunológico ...* - ... y ayudan a reducir el estrés.\n*La resiliencia permite enfrentar retos ...* - ... con una actitud más positiva.",
+                "textField": "La psicología positiva estudia fortalezas y condiciones que contribuyen al *bienestar*, sin negar el sufrimiento.\nReconocer el valor de algo recibido es una forma de *gratitud*.\nAtender a lo que ocurre ahora sin juzgarlo de inmediato es una forma de atención *plena*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El bienestar general depende de la calidad ...* - ... de las relaciones sociales.\n*Fomentar la gratitud mejora la satisfacción ...* - ... y la felicidad personal.\n*Establecer metas claras da propósito ...* - ... y energía para avanzar.",
+                "textField": "Que una persona se adapte a un revés no significa que deba ocultar las emociones *difíciles*.\nUn vínculo que ofrece ayuda práctica o emocional es una fuente de apoyo *social*.\nUn beneficio medio observado en un estudio de gratitud no garantiza el mismo *resultado* individual.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La psicología positiva busca promover lo mejor en las personas.",
-                      "La psicología positiva se centra solo en evitar problemas."
+                      "La psicología positiva estudia fortalezas y condiciones que contribuyen al bienestar, sin negar el sufrimiento.",
+                      "La psicología positiva estudia fortalezas y condiciones que contribuyen al aislamiento, sin negar el sufrimiento."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Las emociones positivas fortalecen el sistema inmunológico.",
-                      "Las emociones negativas mejoran el bienestar general."
+                      "Atender a lo que ocurre ahora sin juzgarlo de inmediato es una forma de atención plena.",
+                      "Atender a lo que ocurre ahora sin juzgarlo de inmediato es una forma de atención dispersa."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La atención plena contribuye a tomar decisiones claras.",
-                      "La resiliencia se aprende solo en tiempos difíciles."
+                      "Un vínculo que ofrece ayuda práctica o emocional es una fuente de apoyo social.",
+                      "Un vínculo que ofrece ayuda práctica o emocional es una fuente de apoyo puramente fisiológico."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué busca la psicología positiva?",
+                    "question": "La psicología positiva estudia fortalezas y condiciones que contribuyen al ___, sin negar el sufrimiento.",
                     "answers": [
-                      "Fomentar aspectos positivos de la vida (r)",
-                      "Evitar los problemas de la vida",
-                      "Estudiar solo las emociones negativas"
+                      "bienestar",
+                      "aislamiento",
+                      "diagnóstico por sí solo"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Cuál es un tema clave en la psicología positiva?",
+                    "question": "Reconocer el valor de algo recibido es una forma de ___.",
                     "answers": [
-                      "Las emociones positivas como la gratitud (r)",
-                      "El estudio de los trastornos mentales",
-                      "La tristeza y la melancolía"
+                      "gratitud",
+                      "evitación",
+                      "indiferencia"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué facilita la atención plena?",
+                    "question": "Atender a lo que ocurre ahora sin juzgarlo de inmediato es una forma de atención ___.",
                     "answers": [
-                      "Vivir el presente conscientemente (r)",
-                      "Recordar experiencias pasadas con claridad",
-                      "Evitar pensar en el futuro"
+                      "plena",
+                      "dispersa",
+                      "exclusiva al pasado"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué ayuda a las personas a ser resilientes?",
+                    "question": "Que una persona se adapte a un revés no significa que deba ocultar las emociones ___.",
                     "answers": [
-                      "Aprender de experiencias negativas (r)",
-                      "Olvidar los momentos difíciles",
-                      "Evitar situaciones estresantes"
+                      "difíciles",
+                      "imaginadas solamente",
+                      "de otra persona"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué fomenta el bienestar emocional?",
+                    "question": "Un vínculo que ofrece ayuda práctica o emocional es una fuente de apoyo ___.",
                     "answers": [
-                      "Las relaciones sociales positivas (r)",
-                      "La soledad y la introspección",
-                      "La negación de emociones negativas"
+                      "social",
+                      "puramente fisiológico",
+                      "incondicional por definición"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Cuál es el beneficio de practicar gratitud?",
+                    "question": "Un beneficio medio observado en un estudio de gratitud no garantiza el mismo ___ individual.",
                     "answers": [
-                      "Mayor satisfacción y felicidad (r)",
-                      "Menos estrés y ansiedad",
-                      "Más pensamientos negativos"
+                      "resultado",
+                      "objetivo declarado",
+                      "contenido de la actividad"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

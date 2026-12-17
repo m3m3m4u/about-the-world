@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Rocky Mountains* - großes Gebirge in Nordamerika\n*Kordilleren* - Gebirgskette von Feuerland bis Alaska\n*Metamorphes Gestein* - umgewandeltes Gestein durch Druck\n*Magmatisches Gestein* - erkaltete Gesteinsmasse aus Lava",
+                "textField": "*Rocky Mountains* - großes Gebirge in Nordamerika\n*Kordilleren* - Gebirgskette von Feuerland bis Alaska\n*Metamorphes Gestein* - umgewandeltes Gestein durch Druck\n*Magmatisches Gestein* - Gestein aus erstarrtem Magma oder erstarrter Lava",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Sedimentgestein* - aus Ablagerungen entstandenes Gestein\n*Laramische Orogenese* - Gebirgsbildung vor 70 Millionen Jahren\n*Wasserscheide* - trennt Flüsse in verschiedene Ozeane\n*Alpine Tundra* - Vegetation oberhalb von 3800 Metern",
+                "textField": "*Sedimentgestein* - aus Ablagerungen entstandenes Gestein\n*Laramische Orogenese* - Phase der Gebirgsbildung, die Teile der Rocky Mountains prägte\n*Wasserscheide* - Grenze zwischen den Einzugsgebieten von Flüssen\n*Alpine Tundra* - baumlose Vegetationszone oberhalb der örtlichen Baumgrenze",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Rocky Mountains ...* - ... erstrecken sich über 5000 Kilometer.\n*Im Süden wachsen ...* - ... jüngeres Sedimentgestein und Vulkangestein.\n*Der Westwind bringt ...* - ... Wolken vom Pazifik heran.",
+                "textField": "Die Rocky Mountains erstrecken sich über Teile von Kanada und *den USA*.\nAlpine Tundra kommt im Gebirge typischerweise *oberhalb der Baumgrenze* vor.\nDer Missouri hat sein Quellgebiet in den Rocky Mountains im Bundesstaat *Montana*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Im Winter fällt ...* - ... Schnee bis zu 18 Meter.\n*Die Hochebenen im Norden ...* - ... sind flach und trocken.\n*Touristen besuchen ...* - ... den Pikes Peak im Sommer gern.",
+                "textField": "Der höchste Gipfel der Rocky Mountains ist *Mount Elbert*.\nDer *Banff-Nationalpark* liegt in den kanadischen Rocky Mountains.\nEine *Wasserscheide* trennt Einzugsgebiete von Flüssen.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Die Rocky Mountains erstrecken sich bis nach Kanada.",
-                      "Die Rockies liegen nur in Kanada."
+                      "Die Rocky Mountains erstrecken sich über Teile von Kanada und den USA.",
+                      "Die Rocky Mountains erstrecken sich über Teile von Kanada und Brasilien."
                     ],
                     "subContentId": "c4799260-8aff-405e-8ae9-197099e37b54",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Mount Elbert ist der höchste Berg der Rockies.",
-                      "Alle Rocky Mountains bestehen aus Sandstein."
+                      "Alpine Tundra kommt im Gebirge typischerweise oberhalb der Baumgrenze vor.",
+                      "Alpine Tundra kommt im Gebirge typischerweise auf dem Meeresboden vor."
                     ],
                     "subContentId": "4f7922e8-1a73-4da3-85be-edf634b6311f",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die Berge bestehen aus metamorphem und magmatischem Gestein.",
-                      "Der Mount Everest ist in den Rockies."
+                      "Der Missouri hat sein Quellgebiet in den Rocky Mountains im Bundesstaat Montana.",
+                      "Der Missouri hat sein Quellgebiet in den Rocky Mountains im Bundesstaat Florida."
                     ],
                     "subContentId": "607abeaa-7b2e-444c-9f2e-8e35fa1eb2e6",
                     "tip": ""
@@ -697,38 +697,38 @@
                 },
                 "choices": [
                   {
-                    "question": "Wie lang sind die Rocky Mountains?",
+                    "question": "Die Rocky Mountains erstrecken sich über Teile von Kanada und ___.",
                     "answers": [
-                      "3100 bis 5100 Kilometer",
-                      "1000 bis 2000 Kilometer",
-                      "500 bis 1000 Kilometer"
+                      "den USA",
+                      "Brasilien",
+                      "Argentinien"
                     ],
                     "subContentId": "7ffc21e4-0651-4282-b8e0-3bf33b4a8e2e"
                   },
                   {
-                    "question": "Welcher Berg ist der höchste?",
+                    "question": "Der Mount Elbert ist der höchste Berg der ___.",
                     "answers": [
-                      "Mount Elbert",
-                      "Mount Everest",
-                      "Pikes Peak"
+                      "Rocky Mountains",
+                      "Sierra Nevada",
+                      "Kaskadenkette"
                     ],
                     "subContentId": "a01777c9-5235-4f90-a48f-53a1bf6d9a36"
                   },
                   {
-                    "question": "Welche Vegetation wächst oberhalb 3800 Metern?",
+                    "question": "Alpine Tundra kommt im Gebirge typischerweise ___ vor.",
                     "answers": [
-                      "Alpine Tundra",
-                      "Douglasien",
-                      "Kiefern"
+                      "oberhalb der Baumgrenze",
+                      "auf dem Meeresboden",
+                      "in tropischen Flussauen"
                     ],
                     "subContentId": "0f49e47c-6666-4d19-8e93-ecb777b18b26"
                   },
                   {
-                    "question": "Welcher Fluss entspringt den Rockies?",
+                    "question": "Der Missouri hat sein Quellgebiet in den Rocky Mountains im Bundesstaat ___.",
                     "answers": [
-                      "Missouri River",
-                      "Nil",
-                      "Donau"
+                      "Montana",
+                      "Florida",
+                      "Louisiana"
                     ],
                     "subContentId": "61837d52-2f96-4614-9b10-1183439735bf"
                   },
@@ -742,11 +742,11 @@
                     "subContentId": "e9767ee6-1e6c-4ce9-a203-8e29a39e3d88"
                   },
                   {
-                    "question": "Welches Metall wird in Colorado abgebaut?",
+                    "question": "Colorado hat bedeutende Vorkommen des Metalls ___.",
                     "answers": [
                       "Molybdän",
-                      "Kupfer",
-                      "Zink"
+                      "Natrium in elementarer Form",
+                      "Osmium als Hauptprodukt"
                     ],
                     "subContentId": "05cc90d2-7805-403f-a9dc-00cc24457267"
                   }

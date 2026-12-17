@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Philosophy of science* - study of fundamental questions about science\n*Empiricism* - knowledge gained through experience and observation\n*Rationalism* - knowledge gained through logical reasoning\n*Induction* - deriving general rules from individual observations",
+                "textField": "*Philosophy of science* - study of fundamental questions about science\n*Empiricism* - an approach that gives experience a central role in knowledge\n*Rationalism* - an approach that treats reason as a source of knowledge not wholly dependent on experience\n*Induction* - inference in which evidence supports a conclusion without logically guaranteeing it",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Falsificationism* - theory stating scientific theories must be testable\n*Hypotheses* - proposed explanations to be tested\n*Verification* - process of confirming theories or ideas\n*Experiments* - controlled tests to explore hypotheses",
+                "textField": "*Falsificationism* - the view that a scientific theory must be open to possible refutation by observations\n*Hypotheses* - proposed explanations to be tested\n*Verification* - checking a claim against evidence, which need not establish it conclusively\n*Experiments* - controlled tests to explore hypotheses",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Science ...* - ... examines how knowledge is gained.\n*Empiricists ...* - ... believe knowledge comes from experiences.\n*Induction ...* - ... derives general conclusions from individual cases.",
+                "textField": "Empirical evidence includes what researchers observe or *measure*.\nInduction can support a claim about unobserved cases without making the conclusion deductively *certain*.\nFor Popper, a scientific claim should be open to possible *refutation* by evidence.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Falsificationism ...* - ... requires theories to be testable and falsifiable.\n*Theories ...* - ... predict phenomena and are continuously updated.\n*Science  ...* - ...  seeks accurate and reliable explanations.",
+                "textField": "Two models can fit the same existing data, so a useful experiment tests where their predictions *differ*.\nRepeating a study with a relevant method and fresh data to see whether its finding holds is a *replication*.\nNew evidence can lead researchers to *revise* an explanation without showing that all prior observations were worthless.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Science is based on systematic approaches.",
-                      "Empiricists rely only on logical reasoning."
+                      "Empirical evidence includes what researchers observe or measure.",
+                      "Empirical evidence includes what researchers observe or imagine without checking."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Evidence is central in scientific tests and experiments.",
-                      "Induction is always a reliable method in science."
+                      "For Popper, a scientific claim should be open to possible refutation by evidence.",
+                      "For Popper, a scientific claim should be open to possible confirmation alone with no possible conflict by evidence."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Rationalists believe in knowledge through logical reasoning.",
-                      "Scientific revolutions rarely change basic assumptions."
+                      "Repeating a study with a relevant method and fresh data to see whether its finding holds is a replication.",
+                      "Repeating a study with a relevant method and fresh data to see whether its finding holds is a citation."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What is the primary focus of philosophy of science?",
+                    "question": "Empirical evidence includes what researchers observe or ___.",
                     "answers": [
-                      "Understanding how science works and its assumptions",
-                      "Understanding individual experiences",
-                      "Analyzing personal beliefs"
+                      "measure",
+                      "imagine without checking",
+                      "prefer to be true"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What does empiricism emphasize?",
+                    "question": "Induction can support a claim about unobserved cases without making the conclusion deductively ___.",
                     "answers": [
-                      "Knowledge gained through experience and observation",
-                      "Knowledge derived from logic",
-                      "Knowledge through abstract reasoning"
+                      "certain",
+                      "relevant",
+                      "useful"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What is the main concern of the problem of induction?",
+                    "question": "For Popper, a scientific claim should be open to possible ___ by evidence.",
                     "answers": [
-                      "Inductive conclusions may not always be reliable",
-                      "General rules are always true from observations",
-                      "Induction is not used in science"
+                      "refutation",
+                      "confirmation alone with no possible conflict",
+                      "approval by authority alone"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What is falsificationism?",
+                    "question": "Two models can fit the same existing data, so a useful experiment tests where their predictions ___.",
                     "answers": [
-                      "Theories must be testable and falsifiable",
-                      "Theories are always true",
-                      "Theories should never be questioned"
+                      "differ",
+                      "are identical in every respect",
+                      "are never stated"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What causes scientific revolutions?",
+                    "question": "Repeating a study with a relevant method and fresh data to see whether its finding holds is a ___.",
                     "answers": [
-                      "New discoveries or new thinking",
-                      "Increased funding in research",
-                      "Technological advancements"
+                      "replication",
+                      "citation",
+                      "reanalysis of the original data alone"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "How is truth in science viewed?",
+                    "question": "New evidence can lead researchers to ___ an explanation without showing that all prior observations were worthless.",
                     "answers": [
-                      "Truth is provisional and always subject to verification",
-                      "Truth is fixed and unchangeable",
-                      "Truth is based on individual belief"
+                      "revise",
+                      "shield",
+                      "declare infallible"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

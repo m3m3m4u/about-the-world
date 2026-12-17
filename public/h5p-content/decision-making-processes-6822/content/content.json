@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Decision* - process of choosing between options\n*Preferences* - personal likes or dislikes\n*Intuition* - feeling without conscious reasoning\n*Rational thinking* - logical analysis of facts",
+                "textField": "*Decision* - choice made between options\n*Preferences* - personal likes or dislikes\n*Intuition* - feeling without conscious reasoning\n*Rational thinking* - logical analysis of facts",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Uncertainty* - lack of complete information\n*Consequences* - results or effects of actions\n*Responsibility* - duty to accept outcomes\n*Information* - facts needed for understanding",
+                "textField": "*Uncertainty* - lack of certainty about a situation, outcome or its likelihood\n*Consequences* - results or effects of actions\n*Responsibility* - duty to accept outcomes\n*Information* - facts needed for understanding",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*You gather information ...* - ... before making a decision.\n*Weigh advantages ...* - ... and disadvantages of options carefully.\n*Feelings and intuition ...* - ... often influence final choices.",
+                "textField": "A decision is easier to evaluate when the desired *outcome* is clear before comparing options.\nThe value of the best alternative you give up is its opportunity *cost*.\nIf a poor outcome matters even though it is unlikely, decisions should consider both severity and *likelihood*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Rational thinking ...* - ... avoids emotional decision influences.\n*Decisions under uncertainty ...* - ... require estimating possible risks.\n*Reflection after decision ...* - ... helps you learn better outcomes.",
+                "textField": "Looking only for information that supports an existing view is an example of confirmation *bias*.\nA small reversible trial can provide *evidence* before making a difficult-to-reverse decision.\nReviewing what happened after a decision can improve future *choices* without assuming that good luck proves good judgment.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Decisions involve choosing between different options.",
-                      "Decisions never require information gathering."
+                      "A decision is easier to evaluate when the desired outcome is clear before comparing options.",
+                      "A decision is easier to evaluate when the desired font is clear before comparing options."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Gathering information is the first decision step.",
-                      "Intuition is always objective and clear."
+                      "If a poor outcome matters even though it is unlikely, decisions should consider both severity and likelihood.",
+                      "If a poor outcome matters even though it is unlikely, decisions should consider both severity and alphabetical order."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Feelings can influence decisions alongside facts.",
-                      "Uncertainty means all information is available."
+                      "A small reversible trial can provide evidence before making a difficult-to-reverse decision.",
+                      "A small reversible trial can provide permanent commitment before making a difficult-to-reverse decision."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What is the first step in making a decision?",
+                    "question": "A decision is easier to evaluate when the desired ___ is clear before comparing options.",
                     "answers": [
-                      "Gathering information",
-                      "Ignoring options",
-                      "Choosing randomly"
+                      "outcome",
+                      "font",
+                      "page number"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "How should you weigh options?",
+                    "question": "The value of the best alternative you give up is its opportunity ___.",
                     "answers": [
-                      "By comparing pros and cons",
-                      "By guessing outcomes",
-                      "By following others"
+                      "cost",
+                      "gain",
+                      "probability"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What role do feelings play in decisions?",
+                    "question": "If a poor outcome matters even though it is unlikely, decisions should consider both severity and ___.",
                     "answers": [
-                      "They influence choices alongside facts",
-                      "They are always ignored",
-                      "They replace rational thinking"
+                      "likelihood",
+                      "alphabetical order",
+                      "temperature"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What does rational thinking do?",
+                    "question": "Looking only for information that supports an existing view is an example of confirmation ___.",
                     "answers": [
-                      "Analyzes facts logically",
-                      "Focuses only on feelings",
-                      "Ignores consequences"
+                      "bias",
+                      "randomisation",
+                      "correction"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "How should decisions under uncertainty be made?",
+                    "question": "A small reversible trial can provide ___ before making a difficult-to-reverse decision.",
                     "answers": [
-                      "Estimate risks and rely on experience",
-                      "Wait for all facts",
-                      "Choose without thinking"
+                      "evidence",
+                      "permanent commitment",
+                      "absolute certainty"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What is important after making a decision?",
+                    "question": "Reviewing what happened after a decision can improve future ___ without assuming that good luck proves good judgment.",
                     "answers": [
-                      "Reflect on consequences",
-                      "Forget about it",
-                      "Ignore results"
+                      "choices",
+                      "date formats",
+                      "room numbers"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

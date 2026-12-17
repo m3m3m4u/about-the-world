@@ -399,7 +399,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*La science repose sur des hypothèses vérifiables ...* - ... et des tests expérimentaux rigoureux.\n*Les révolutions scientifiques modifient les concepts ...* - ... fondamentaux de la science.\n*L&#039;empirisme est basé sur l&#039;expérience et l&#039;observation ...* - ... pour comprendre le monde.",
+                "textField": "Une démarche scientifique permet de discuter une explication en confrontant *ses conséquences attendues aux données*.\nL’induction conduit de cas observés à une conclusion *qui dépasse ces cas sans être garantie*.\nUne hypothèse bien étayée reste *révisable en présence de données nouvelles*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*La falsification est essentielle pour tester des théories ...* - ... en science et les rendre fiables.\n*Les théories scientifiques peuvent être adaptées ...* - ... selon de nouvelles observations expérimentales.\n*Le rationalisme met l&#039;accent sur la logique et la raison ...* - ... pour obtenir des connaissances fiables.",
+                "textField": "Karl *Popper* a fait de la réfutabilité un critère de scientificité.\nUne *observation* mesurée sert à mettre une hypothèse à l’épreuve.\nUn *modèle* scientifique peut être remplacé si un autre explique mieux les observations.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La science repose sur des expériences vérifiables.",
-                      "Le rationalisme rejette les expériences comme sources de connaissance."
+                      "Une démarche scientifique permet de discuter une explication en confrontant ses conséquences attendues aux données.",
+                      "Une démarche scientifique permet de discuter une explication en confrontant les préférences des chercheurs à leur réputation."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "L'empirisme valorise les observations comme source de connaissance.",
-                      "Les révolutions scientifiques ne changent pas les hypothèses fondamentales."
+                      "L’induction conduit de cas observés à une conclusion qui dépasse ces cas sans être garantie.",
+                      "L’induction conduit de cas observés à une conclusion vraie indépendamment de toute observation."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Les théories en science évoluent avec de nouvelles découvertes.",
-                      "Les théories scientifiques ne sont jamais modifiables."
+                      "Une hypothèse bien étayée reste révisable en présence de données nouvelles.",
+                      "Une hypothèse bien étayée reste vraie par définition, quelles que soient les observations."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,11 +712,11 @@
                 },
                 "choices": [
                   {
-                    "question": "Qu'est-ce qui distingue la science des autres connaissances ?",
+                    "question": "Une démarche scientifique permet de discuter une explication en confrontant ___.",
                     "answers": [
-                      "La méthode systématique",
-                      "Les observations personnelles",
-                      "Les hypothèses logiques"
+                      "ses conséquences attendues aux données",
+                      "les préférences des chercheurs à leur réputation",
+                      "le nombre d’adeptes à l’ancienneté de la théorie"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
@@ -748,20 +748,20 @@
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Qu'est-ce que l'induction ?",
+                    "question": "L’induction conduit de cas observés à ___.",
                     "answers": [
-                      "Un raisonnement généralisé",
-                      "Une analyse des preuves disponibles",
-                      "Un test d'une hypothèse scientifique"
+                      "une conclusion qui dépasse ces cas sans être garantie",
+                      "une conclusion vraie indépendamment de toute observation",
+                      "une définition qui ne change rien aux informations de départ"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Que cherche la science à atteindre ?",
+                    "question": "Une hypothèse bien étayée reste ___.",
                     "answers": [
-                      "La vérité provisoire",
-                      "Une certitude absolue",
-                      "Des conclusions inchangeables"
+                      "révisable en présence de données nouvelles",
+                      "vraie par définition, quelles que soient les observations",
+                      "une opinion sans rapport avec les mesures"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

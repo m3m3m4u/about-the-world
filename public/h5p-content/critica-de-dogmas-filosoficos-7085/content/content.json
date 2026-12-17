@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Dogmas filosóficos* - creencias fijas sin cuestionar\n*Verificación* - comprobar si algo es válido\n*Pensamiento crítico* - analizar ideas de forma reflexiva\n*Estabilidad* - seguridad y orden sin cambios",
+                "textField": "*Dogmas filosóficos* - creencias o principios que se tratan como indiscutibles\n*Verificación* - comprobación de una afirmación mediante criterios o evidencias pertinentes\n*Pensamiento crítico* - analizar ideas de forma reflexiva\n*Estabilidad* - seguridad y orden sin cambios",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El pensamiento crítico es esencial ...* - ... para cuestionar los dogmas filosóficos.\n*Las creencias firmes pueden bloquear ...* - ... nuevas perspectivas en la filosofía.\n*Los dogmas filosóficos surgen ...* - ... del deseo de seguridad y estabilidad.",
+                "textField": "Un dogma se trata como una verdad que no debe *cuestionarse*.\nApelar solo al prestigio de quien afirma algo no sustituye la presentación de *razones*.\nUn caso que contradice una afirmación general se llama *contraejemplo*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Es importante cuestionar ...* - ... los fundamentos de las ideas aceptadas.\n*La tradición puede reforzar ...* - ... los dogmas en la filosofía.\n*Los dogmas limitan ...* - ... el pensamiento y el descubrimiento filosófico.",
+                "textField": "Cambiar una creencia a la luz de mejores argumentos es un ejemplo de *revisión* crítica.\nUna crítica rigurosa distingue entre examinar una idea y atacar a la *persona* que la sostiene.\nLa apertura intelectual implica estar dispuesto a *revisar* una postura cuando aparecen buenas razones en su contra.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Los dogmas filosóficos rara vez se verifican en cuanto a su validez.",
-                      "Los dogmas siempre se cuestionan de manera constante."
+                      "Un dogma se trata como una verdad que no debe cuestionarse.",
+                      "Un dogma se trata como una verdad que no debe repetirse."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La crítica a los dogmas puede generar nuevas ideas.",
-                      "Los dogmas filosóficos promueven el pensamiento flexible."
+                      "Un caso que contradice una afirmación general se llama contraejemplo.",
+                      "Un caso que contradice una afirmación general se llama confirmación."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La tradición y la autoridad originan frecuentemente los dogmas.",
-                      "Los dogmas no limitan el desarrollo del conocimiento."
+                      "Una crítica rigurosa distingue entre examinar una idea y atacar a la persona que la sostiene.",
+                      "Una crítica rigurosa distingue entre examinar una idea y atacar a la premisa que la sostiene."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Cómo se originan los dogmas filosóficos?",
+                    "question": "Un dogma se trata como una verdad que no debe ___.",
                     "answers": [
-                      "Por la tradición y la autoridad (r)",
-                      "Por la influencia de la tecnología",
-                      "Por la ciencia experimental"
+                      "cuestionarse",
+                      "repetirse",
+                      "aprenderse"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué significa criticar los dogmas?",
+                    "question": "Apelar solo al prestigio de quien afirma algo no sustituye la presentación de ___.",
                     "answers": [
-                      "Cuestionar su validez y relevancia (r)",
-                      "Aceptar sin duda las creencias establecidas",
-                      "Defender las ideas sin cambios"
+                      "razones",
+                      "títulos académicos",
+                      "nombres"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué efectos tiene la crítica a los dogmas?",
+                    "question": "Un caso que contradice una afirmación general se llama ___.",
                     "answers": [
-                      "Facilita un análisis profundo de preguntas filosóficas (r)",
-                      "Estanca el progreso en el conocimiento",
-                      "Hace que las ideas sean más rígidas"
+                      "contraejemplo",
+                      "confirmación",
+                      "paráfrasis"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Por qué son problemáticos los dogmas en la filosofía?",
+                    "question": "Cambiar una creencia a la luz de mejores argumentos es un ejemplo de ___ crítica.",
                     "answers": [
-                      "Restringen la posibilidad de nuevos descubrimientos (r)",
-                      "Fomentan la creatividad en la filosofía",
-                      "Amplían el horizonte del pensamiento"
+                      "revisión",
+                      "obediencia",
+                      "resistencia a escuchar"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Cómo se pueden superar los dogmas?",
+                    "question": "Una crítica rigurosa distingue entre examinar una idea y atacar a la ___ que la sostiene.",
                     "answers": [
-                      "Enfrentándose a diferentes perspectivas (r)",
-                      "Manteniendo una visión rígida del pensamiento",
-                      "Siguiendo siempre las ideas tradicionales"
+                      "persona",
+                      "premisa",
+                      "conclusión"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué significa un pensamiento abierto en filosofía?",
+                    "question": "La apertura intelectual implica estar dispuesto a ___ una postura cuando aparecen buenas razones en su contra.",
                     "answers": [
-                      "Aceptar nuevas ideas y reconsiderar creencias (r)",
-                      "Aferrarse firmemente a las ideas previas",
-                      "Rechazar las ideas contrarias sin analizarlas"
+                      "revisar",
+                      "repetir sin cambios",
+                      "declarar indiscutible"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

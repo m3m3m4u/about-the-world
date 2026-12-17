@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*County* - Verwaltungsbezirk in den USA\n*Community District* - Lokale Verwaltungsunterteilung eines County\n*Fläche* - Ausdehnung eines Gebiets in Quadratkilometern\n*Bevölkerungsdichte* - Einwohner pro Quadratkilometer",
+                "textField": "*County* - Verwaltungsbezirk in den USA\n*Community District* - städtischer Verwaltungsbezirk unterhalb der Ebene der fünf New Yorker Stadtbezirke\n*Fläche* - Ausdehnung eines Gebiets in Quadratkilometern\n*Bevölkerungsdichte* - Einwohner pro Quadratkilometer",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Wahrzeichen* - Bekanntes Symbol einer Stadt oder Region\n*Flughafen* - Ort für Start und Landung von Flugzeugen\n*Bahnhof* - Haltepunkt für Züge und U-Bahnen\n*Halbinsel* - Land, das fast vollständig vom Wasser umgeben ist",
+                "textField": "*Wahrzeichen* - Bekanntes Symbol einer Stadt oder Region\n*Flughafen* - Ort für Start und Landung von Flugzeugen\n*Bahnhof* - Haltepunkt für Züge und U-Bahnen\n*Halbinsel* - Landfläche, die größtenteils von Wasser umgeben und mit dem Festland verbunden ist",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Queens liegt im Westen ...* - ... der Insel Long Island.\n*Der East River trennt ...* - ... Queens von Manhattan.\n*Die Bevölkerung von Queens ...* - ... kommt aus über 100 Ländern.",
+                "textField": "Queens liegt zusammen mit Brooklyn auf *Long Island*.\nIn Queens werden aufgrund seiner vielfältigen Einwanderungsgeschichte *viele verschiedene Sprachen* gesprochen.\nDas Queens Museum liegt im *Flushing Meadows Corona Park*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*John F. Kennedy Airport ...* - ... ist einer der großen Flughäfen.\n*Das Arthur Ashe Stadium ...* - ... ist das größte Tennisstadion.\n*Flushing-Meadows-Park hat ...* - ... die bekannte Unisphere als Wahrzeichen.",
+                "textField": "Queens ist einer der *fünf* Stadtbezirke von New York City.\nDie New York Mets tragen ihre Heimspiele im *Citi Field* aus.\nDer Flughafen *LaGuardia* liegt in Queens.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Queens liegt im Westen von Long Island.",
-                      "Queens liegt auf Manhattan."
+                      "Queens liegt zusammen mit Brooklyn auf Long Island.",
+                      "Queens liegt zusammen mit Brooklyn auf Manhattan Island."
                     ],
                     "subContentId": "ceaed4a8-468b-45ef-b340-2d3dd3aba52b",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Queens grenzt an Brooklyn und Nassau County.",
-                      "Queens hat keine Inseln vor der Küste."
+                      "In Queens werden aufgrund seiner vielfältigen Einwanderungsgeschichte viele verschiedene Sprachen gesprochen.",
+                      "In Queens werden aufgrund seiner vielfältigen Einwanderungsgeschichte nur Englisch und Spanisch gesprochen."
                     ],
                     "subContentId": "ce19e0b6-96ed-427d-ad06-752aecec0298",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die Einwohnerzahl 2020 beträgt 2.405.464 Menschen.",
-                      "Die Unisphere ist kleiner als 20 Meter."
+                      "Das Queens Museum liegt im Flushing Meadows Corona Park.",
+                      "Das Queens Museum liegt im Central Park."
                     ],
                     "subContentId": "b393188c-2b72-4493-809c-4b35d1a5f2a8",
                     "tip": ""
@@ -697,11 +697,11 @@
                 },
                 "choices": [
                   {
-                    "question": "Welche Insel liegt westlich von Queens?",
+                    "question": "Queens liegt zusammen mit Brooklyn auf ___.",
                     "answers": [
                       "Long Island",
-                      "Manhattan",
-                      "Roosevelt Island"
+                      "Manhattan Island",
+                      "Staten Island"
                     ],
                     "subContentId": "82c1a68b-e986-4ed2-81aa-4a7b4e18ec36"
                   },
@@ -715,38 +715,38 @@
                     "subContentId": "dd2ca75b-f97f-4160-b2bc-2caf6f21439e"
                   },
                   {
-                    "question": "Wie viele Community Districts hat Queens?",
+                    "question": "Queens zählt zu den fünf New Yorker ___.",
                     "answers": [
-                      "19",
-                      "10",
-                      "25"
+                      "Stadtbezirken",
+                      "Bundesstaaten",
+                      "Gemeinden auf Staten Island"
                     ],
                     "subContentId": "c5b15cd3-99c3-4467-97ad-196163b7b895"
                   },
                   {
-                    "question": "Welche Sprache sprechen Einwohner von Queens?",
+                    "question": "In Queens werden aufgrund seiner vielfältigen Einwanderungsgeschichte ___ gesprochen.",
                     "answers": [
-                      "168 Sprachen",
-                      "100 Sprachen",
-                      "50 Sprachen"
+                      "viele verschiedene Sprachen",
+                      "nur Englisch und Spanisch",
+                      "nur die Sprachen der früheren niederländischen Kolonie"
                     ],
                     "subContentId": "6267d62d-466e-419f-8dcd-68ad7283b99e"
                   },
                   {
-                    "question": "Wie heißt das Baseballstadion in Queens?",
+                    "question": "Die New York Mets spielen im ___.",
                     "answers": [
                       "Citi Field",
-                      "Arthur Ashe Stadium",
-                      "Flushing Park Stadium"
+                      "Yankee Stadium",
+                      "Madison Square Garden"
                     ],
                     "subContentId": "c688d90b-00d1-476e-b093-e0fc4003de1c"
                   },
                   {
-                    "question": "Welches Museum liegt in Queens?",
+                    "question": "Das Queens Museum liegt im ___.",
                     "answers": [
-                      "Queens Museum of Art",
-                      "Metropolitan Museum",
-                      "Museum of Modern Art"
+                      "Flushing Meadows Corona Park",
+                      "Central Park",
+                      "Prospect Park"
                     ],
                     "subContentId": "2a636e13-4365-4f76-9c19-6a726f060d69"
                   }

@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Electoral College* - Wahlleute-System für Präsidentenwahl\n*Nationalgarde* - Militärische Reserve der USA\n*Capitol Hill* - Anhöhe mit dem Kapitolgebäude\n*U.S. Capitol Police* - Polizei für Kapitol-Schutz",
+                "textField": "*Electoral College* - Gremium der Wahlleute, die in den Bundesstaaten und in Washington, D.C. für Präsident und Vizepräsident abstimmen\n*Nationalgarde* - militärische Reservekomponente der USA, die unter Bundes- oder bundesstaatlichem Kommando eingesetzt werden kann\n*Capitol Hill* - Anhöhe mit dem Kapitolgebäude\n*U.S. Capitol Police* - Polizei für Kapitol-Schutz",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Washington, D.C. liegt ...* - ... direkt an der Ostküste der USA.\n*Das Kapitol steht ...* - ... auf einer Anhöhe namens Capitol Hill.\n*Der Kongress tagt ...* - ... regelmäßig im großen Kapitolgebäude.",
+                "textField": "Der Kongress war am 6. Januar 2021 zusammengetreten, um die Stimmen der *Wahlleute zur Präsidentschaftswahl auszuzählen*.\nDie Kapitol-Erstürmung unterbrach die gemeinsame Sitzung; die Auszählung wurde nach der Wiederaufnahme *in der Nacht zum 7. Januar 2021* abgeschlossen.\nDie Unterbrechung der Sitzung bedeutete nicht, dass die Stimmen *verworfen wurden*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Nationalgarde kam ...* - ... um das Kapitol zu sichern.\n*Viele Polizisten wurden ...* - ... während der Erstürmung verletzt und attackiert.\n*Das Weiße Haus befindet sich ...* - ... nahe dem Kapitol in Washington.",
+                "textField": "Senat und Repräsentantenhaus traten für die *Auszählung* gemeinsam zusammen.\nDie *Erstürmung* des Kapitols fand am 6. Januar 2021 statt.\nDer Kongress schloss die Auszählung nach der *Wiederaufnahme* in der Nacht ab.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Washington, D.C. liegt an der Ostküste.",
-                      "Washington ist ein Bundesstaat der USA."
+                      "Der Kongress war am 6. Januar 2021 zusammengetreten, um die Stimmen der Wahlleute zur Präsidentschaftswahl auszuzählen.",
+                      "Der Kongress war am 6. Januar 2021 zusammengetreten, um die Präsidentschaftswahl erstmals anzusetzen."
                     ],
                     "subContentId": "8c668b72-97e7-451a-8998-fdfaccd725ff",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Das Kapitol liegt auf dem Capitol Hill.",
-                      "Die Erstürmung begann um 10 Uhr morgens."
+                      "Die Kapitol-Erstürmung unterbrach die gemeinsame Sitzung; die Auszählung wurde nach der Wiederaufnahme in der Nacht zum 7. Januar 2021 abgeschlossen.",
+                      "Die Kapitol-Erstürmung unterbrach die gemeinsame Sitzung; die Auszählung wurde nach der Wiederaufnahme erst mehrere Wochen später abgeschlossen."
                     ],
                     "subContentId": "9b907c43-ec3a-4db8-a258-7b207441c01f",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Am 6. Januar 2021 gab es eine Erstürmung.",
-                      "Joe Biden wurde dort entführt."
+                      "Die Unterbrechung der Sitzung bedeutete nicht, dass die Stimmen verworfen wurden.",
+                      "Die Unterbrechung der Sitzung bedeutete nicht, dass die Stimmen zu einem gemeinsamen Verfahren der beiden Kammern gehörten."
                     ],
                     "subContentId": "1482b348-1d06-4e18-b04c-17ae433233c2",
                     "tip": ""
@@ -697,11 +697,11 @@
                 },
                 "choices": [
                   {
-                    "question": "Wer ist Namensgeber von Washington, D.C.?",
+                    "question": "Der Kongress war am 6. Januar 2021 zusammengetreten, um ___.",
                     "answers": [
-                      "George Washington",
-                      "Thomas Jefferson",
-                      "Abraham Lincoln"
+                      "die Stimmen der Wahlleute zur Präsidentschaftswahl auszuzählen",
+                      "die Präsidentschaftswahl erstmals anzusetzen",
+                      "am selben Tag einen neuen Supreme Court zu wählen"
                     ],
                     "subContentId": "761a3f3f-e8e2-4ea0-9b6a-3459581f58f5"
                   },
@@ -724,29 +724,29 @@
                     "subContentId": "4b8aa2ea-6f6d-452d-91c5-0d1855c7a24e"
                   },
                   {
-                    "question": "Wie viele Menschen starben bei der Erstürmung?",
+                    "question": "Die Kapitol-Erstürmung unterbrach die gemeinsame Sitzung; die Auszählung wurde nach der Wiederaufnahme ___ abgeschlossen.",
                     "answers": [
-                      "Fünf",
-                      "Zehn",
-                      "Zwanzig"
+                      "in der Nacht zum 7. Januar 2021",
+                      "erst mehrere Wochen später",
+                      "bereits am Morgen des 6. Januar"
                     ],
                     "subContentId": "65ae56f2-7ebf-4d8c-b7e1-d20adb2b97a3"
                   },
                   {
-                    "question": "Welche Organisation versuchte zuerst die Demonstranten zu stoppen?",
+                    "question": "Die Unterbrechung der Sitzung bedeutete nicht, dass die Stimmen ___.",
                     "answers": [
-                      "U.S. Capitol Police",
-                      "Nationalgarde",
-                      "FBI"
+                      "verworfen wurden",
+                      "zu einem gemeinsamen Verfahren der beiden Kammern gehörten",
+                      "nach der Wiederaufnahme weiter ausgezählt wurden"
                     ],
                     "subContentId": "3eb447eb-d07b-42d0-bfd8-d117c5ffadd7"
                   },
                   {
-                    "question": "Was verbindet die Pennsylvania Avenue?",
+                    "question": "Die Pennsylvania Avenue verbindet Kapitol und Weißes Haus; der Kongress tagte am 6. Januar 2021 jedoch ___.",
                     "answers": [
-                      "Kapitol und Weißes Haus",
-                      "Lincoln Memorial und Kapitol",
-                      "Washington Monument und Senat"
+                      "im Kapitol",
+                      "im Oval Office",
+                      "im Obersten Gerichtshof"
                     ],
                     "subContentId": "bc4791e3-ed71-4c0a-9ddc-e29fb6ae2ae3"
                   }

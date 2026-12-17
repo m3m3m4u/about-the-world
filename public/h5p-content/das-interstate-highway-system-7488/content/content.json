@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Nummernsystem* - Regel zur Kennzeichnung der Highways\n*Zubringer* - kurze Strecke zu Hauptautobahn\n*Autobahnringe* - Straßen um Städte herum\n*Business Routes* - Straßen durch Stadtzentren",
+                "textField": "*Nummernsystem* - Regel zur Kennzeichnung der Highways\n*Zubringer* - kurze Strecke zu Hauptautobahn\n*Autobahnringe* - Straßen um Städte herum\n*Business Routes* - gekennzeichnete Geschäftsverbindungen, die eine Stadt oder ihr Zentrum erschließen",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Interstate verbindet New York ...* - ... mit Los Angeles.\n*Jeder Bundesstaat hat ...* - ... mindestens eine Hauptstrecke.\n*Autobahnringe um Städte ...* - ... erleichtern den Stadtverkehr sehr.",
+                "textField": "Dreistellige Interstate-Nummern kennzeichnen im Regelfall Verbindungs- *oder Umgehungsstrecken zu einer Hauptachse*.\nGerade Nummern zweistelliger Interstates bezeichnen vorwiegend Ost-West-Achsen; ihre Nummern steigen von *Süden nach Norden*.\nDer Federal-Aid Highway Act von 1956 schuf zur Finanzierung unter anderem *den Highway Trust Fund*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die blaue Beschilderung ...* - ... zeigt die Straßenummer deutlich an.\n*Business Routes führen ...* - ... durch viele Stadtzentren direkt.\n*Frontage Roads laufen ...* - ... parallel zu Interstates in Städten.",
+                "textField": "Einstellige und zweistellige *ungerade* Interstate-Nummern weisen im Allgemeinen auf eine Nord-Süd-Achse hin.\nFrontage Roads verlaufen neben einer Hauptstraße und erschließen angrenzende *Grundstücke*.\nDas Interstate-Schild hat ein blaues Feld und einen *roten* oberen Streifen.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Interstates verbinden Städte und Bundesstaaten.",
-                      "Interstates sind nur in Kalifornien vorhanden."
+                      "Dreistellige Interstate-Nummern kennzeichnen im Regelfall Verbindungs- oder Umgehungsstrecken zu einer Hauptachse.",
+                      "Dreistellige Interstate-Nummern kennzeichnen im Regelfall die Länge der Strecke in Meilen."
                     ],
                     "subContentId": "306df88e-f75a-4a24-baff-5ed6eb98dce3",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die ersten Highways entstanden in den 1950er Jahren.",
-                      "Alle Highways haben ein Limit von 55 Meilen."
+                      "Gerade Nummern zweistelliger Interstates bezeichnen vorwiegend Ost-West-Achsen; ihre Nummern steigen von Süden nach Norden.",
+                      "Gerade Nummern zweistelliger Interstates bezeichnen vorwiegend Ost-West-Achsen; ihre Nummern steigen von Westen nach Osten."
                     ],
                     "subContentId": "069e5ab4-3032-4ecf-9617-6fe42caf0ec4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Gerade Nummern verlaufen von West nach Ost.",
-                      "Zweistellige Nummern zeigen Autobahnringe an."
+                      "Der Federal-Aid Highway Act von 1956 schuf zur Finanzierung unter anderem den Highway Trust Fund.",
+                      "Der Federal-Aid Highway Act von 1956 schuf zur Finanzierung unter anderem ein ausschließlich durch private Spenden getragenes Bauprogramm."
                     ],
                     "subContentId": "a0a97207-3e1d-40ae-b054-1edb8fe79349",
                     "tip": ""
@@ -706,47 +706,47 @@
                     "subContentId": "016eef63-e56d-45bb-a7ad-8a7ed9096505"
                   },
                   {
-                    "question": "Welche Stadt liegt an vielen wichtigen Interstates?",
+                    "question": "Dreistellige Interstate-Nummern kennzeichnen im Regelfall ___.",
                     "answers": [
-                      "Chicago",
-                      "Miami",
-                      "Dallas"
+                      "Verbindungs- oder Umgehungsstrecken zu einer Hauptachse",
+                      "die Länge der Strecke in Meilen",
+                      "das Jahr der Eröffnung"
                     ],
                     "subContentId": "d293c364-aeb3-484e-a5f8-77b430dcfc6b"
                   },
                   {
-                    "question": "Wie werden gerade Nummern der Interstates genutzt?",
+                    "question": "Gerade Nummern zweistelliger Interstates bezeichnen vorwiegend Ost-West-Achsen; ihre Nummern steigen von ___.",
                     "answers": [
-                      "West nach Ost",
-                      "Ost nach West",
-                      "Nord nach Süd"
+                      "Süden nach Norden",
+                      "Westen nach Osten",
+                      "Norden nach Süden"
                     ],
                     "subContentId": "d40bd448-832a-419d-95d7-5000cd0a1341"
                   },
                   {
-                    "question": "Welche Farbe haben die Haupt-Interstate-Schilder?",
+                    "question": "Das typische Interstate-Schild zeigt die Nummer auf ___.",
                     "answers": [
-                      "Blau",
-                      "Grün",
-                      "Gelb"
+                      "blauem Grund unter einem roten Feld",
+                      "gelbem Grund in einem schwarzen Kreis",
+                      "grünem Grund ohne weitere Farbe"
                     ],
                     "subContentId": "bf8d4f4c-f278-4a15-90c8-8e23b1279469"
                   },
                   {
-                    "question": "Wie finanziert sich der Bau der Interstates?",
+                    "question": "Der Federal-Aid Highway Act von 1956 schuf zur Finanzierung unter anderem ___.",
                     "answers": [
-                      "Mautgebühren und Mineralölsteuern",
-                      "Nur durch Bundeszuschüsse",
-                      "Durch private Investoren"
+                      "den Highway Trust Fund",
+                      "ein ausschließlich durch private Spenden getragenes Bauprogramm",
+                      "eine einheitliche Nutzungsgebühr für jede Interstate"
                     ],
                     "subContentId": "a54d8967-8522-45dc-92f8-78c8550fc4d3"
                   },
                   {
-                    "question": "Welche Funktion haben Frontage Roads?",
+                    "question": "Eine Frontage Road verläuft neben einer Hauptstraße und ermöglicht vor allem ___.",
                     "answers": [
-                      "Erleichtern Abfahrten parallel zu Highways",
-                      "Verbinden nur Bundesstaaten",
-                      "Sind alternative Fernstraßen"
+                      "Zugang zu angrenzenden Grundstücken",
+                      "kreuzungsfreie Zufahrt von jeder Einfahrt direkt auf die Hauptfahrbahn",
+                      "die Umnummerierung einer Hauptstrecke"
                     ],
                     "subContentId": "7aa7bce7-0a12-4bfb-965c-fd89ef519c19"
                   }

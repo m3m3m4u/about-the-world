@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Das Kapitol wurde 1793 ...* - ... erstmals erbaut.\n*Senatoren werden alle sechs Jahre ...* - ... gewählt.\n*Der Kongress beschließt Gesetze ...* - ... gemeinsam in beiden Kammern.",
+                "textField": "Im Senat ist jeder Bundesstaat durch *zwei Senatoren* vertreten.\nDie neue Amtsperiode des Kongresses beginnt nach dem 20. Verfassungszusatz regulär am *3. Januar um 12 Uhr mittags*.\nEin Vermittlungsausschuss erarbeitet bei Bedarf einen gemeinsamen Text *zu unterschiedlichen Fassungen einer Vorlage*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Washington, D.C. wurde um das Kapitol ...* - ... gebaut.\n*Abgeordnete des Repräsentantenhauses ...* - ... werden direkt gewählt.\n*Der Vermittlungsausschuss löst ...* - ... Gesetzeskonflikte zwischen Kammern.",
+                "textField": "Senat und *Repräsentantenhaus* bilden zusammen den Kongress.\nFür die Bundesstaaten gibt es regulär 435 *stimmberechtigte* Sitze im Repräsentantenhaus.\nSitz des Kongresses ist das *Kapitol* in Washington, D.C.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Washington, D.C. ist seit 1800 Hauptstadt.",
-                      "Das Kapitol liegt in New York City."
+                      "Im Senat ist jeder Bundesstaat durch zwei Senatoren vertreten.",
+                      "Im Senat ist jeder Bundesstaat durch einen Senator vertreten."
                     ],
                     "subContentId": "b1a6f6f0-dd74-46d7-96b0-2018317a1558",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Kongress besteht aus zwei Kammern.",
-                      "Der Kongress kontrolliert keine Regierung."
+                      "Die neue Amtsperiode des Kongresses beginnt nach dem 20. Verfassungszusatz regulär am 3. Januar um 12 Uhr mittags.",
+                      "Die neue Amtsperiode des Kongresses beginnt nach dem 20. Verfassungszusatz regulär am 1. Oktober um 12 Uhr mittags."
                     ],
                     "subContentId": "55377333-d17a-46a1-bb9b-63003bfad1b5",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Das Kapitol hat eine zentrale Kuppel.",
-                      "Alle Abgeordneten werden neun Jahre gewählt."
+                      "Ein Vermittlungsausschuss erarbeitet bei Bedarf einen gemeinsamen Text zu unterschiedlichen Fassungen einer Vorlage.",
+                      "Ein Vermittlungsausschuss erarbeitet bei Bedarf eine Änderung eines Gerichtsurteils."
                     ],
                     "subContentId": "629027ef-5608-410d-848b-a27534cc7e69",
                     "tip": ""
@@ -715,38 +715,38 @@
                     "subContentId": "466e2ab8-4361-4cc5-9631-d79a8e7c4e84"
                   },
                   {
-                    "question": "Wie viele Senatoren hat der Senat insgesamt?",
+                    "question": "Im Senat ist jeder Bundesstaat durch ___ vertreten.",
                     "answers": [
-                      "100",
-                      "435",
-                      "50"
+                      "zwei Senatoren",
+                      "einen Senator",
+                      "so viele Senatoren wie Sitze im Repräsentantenhaus"
                     ],
                     "subContentId": "468fd765-c676-4abc-94d0-658cb03dd51b"
                   },
                   {
-                    "question": "Wie viele Abgeordnete hat das Repräsentantenhaus?",
+                    "question": "Die Zahl 435 bezeichnet im Repräsentantenhaus die ___.",
                     "answers": [
-                      "435",
-                      "100",
-                      "200"
+                      "regulären stimmberechtigten Sitze",
+                      "Anzahl der Senatoren",
+                      "Summe der Mitglieder beider Kammern"
                     ],
                     "subContentId": "1b3d75b0-49dc-4737-b21c-39e29faec9d4"
                   },
                   {
-                    "question": "Wann beginnen die Arbeiten des neuen Kongresses?",
+                    "question": "Die neue Amtsperiode des Kongresses beginnt nach dem 20. Verfassungszusatz regulär am ___.",
                     "answers": [
-                      "am 3. Januar",
-                      "am 1. November",
-                      "am 17. November"
+                      "3. Januar um 12 Uhr mittags",
+                      "1. Oktober um 12 Uhr mittags",
+                      "ersten Montag im Mai"
                     ],
                     "subContentId": "d5c620df-4a13-4a63-8f3b-558e0b707627"
                   },
                   {
-                    "question": "Welche Funktion hat der Vermittlungsausschuss?",
+                    "question": "Ein Vermittlungsausschuss erarbeitet bei Bedarf ___.",
                     "answers": [
-                      "klärt Unterschiede zwischen Kammern",
-                      "kontrolliert Präsidentenentscheidungen",
-                      "entscheidet über Haushaltsgesetze"
+                      "einen gemeinsamen Text zu unterschiedlichen Fassungen einer Vorlage",
+                      "eine Änderung eines Gerichtsurteils",
+                      "eine Einzelentscheidung des Präsidenten"
                     ],
                     "subContentId": "8e5b83ad-2b24-4043-bc3e-0a92b61c8d09"
                   }

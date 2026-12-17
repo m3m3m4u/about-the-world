@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Engagement* - active involvement with something\n*Fundamental* - basic, essential, foundational\n*Identity* - self-awareness, recognition of oneself\n*Perception* - the way we interpret sensory information",
+                "textField": "*Engagement* - active involvement with something\n*Fundamental* - basic, essential, foundational\n*Identity* - what makes a person who they are, including questions about continuity over time\n*Perception* - the way we interpret sensory information",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Neuroscience* - study of the nervous system\n*Consciousness* - awareness of self and surroundings\n*Philosophy* - study of life, mind, and existence\n*Self-consciousness* - awareness of oneself as an individual",
+                "textField": "*Neuroscience* - study of the nervous system\n*Consciousness* - awareness or subjective experience, which need not include explicit awareness of oneself\n*Philosophy* - study of life, mind, and existence\n*Self-consciousness* - awareness of oneself as an individual",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Consciousness ...* - ... influences our thoughts and actions daily.\n*Philosophers ...* - ... study fundamental questions about life and mind.\n*Perception ...* - ... helps us understand the world around us.",
+                "textField": "Conscious experience includes what it feels like to have a sensation, not just a description of its physical *causes*.\nPhilosophy of mind asks how mental states relate to the *body*, among other questions.\nHearing a sound and noticing that you are the one hearing it illustrates the difference between awareness and *self-awareness*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Self-consciousness ...* - ... is a step beyond normal consciousness.\n*Consciousness ...* - ... connects the mind with the body’s actions.\n*Philosophers  ...* - ...  explore consciousness and its mysteries deeply.",
+                "textField": "An experiment can relate a report of pain to brain activity; the relation measured is a *correlation*, not an explanation by itself.\nA process can affect performance even when a person is not consciously *aware* of it.\nQuestions about what makes someone the same person over time concern personal *identity*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Philosophy tries to deepen human understanding.",
-                      "Consciousness only refers to sensory experiences."
+                      "Conscious experience includes what it feels like to have a sensation, not just a description of its physical causes.",
+                      "Conscious experience includes what it feels like to have a sensation, not just a description of its physical spelling."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Consciousness influences decisions and behavior.",
-                      "Philosophers believe consciousness has no biological basis."
+                      "Hearing a sound and noticing that you are the one hearing it illustrates the difference between awareness and self-awareness.",
+                      "Hearing a sound and noticing that you are the one hearing it illustrates the difference between awareness and auditory acuity."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Self-consciousness is a more advanced form of consciousness.",
-                      "Self-consciousness is the same as normal consciousness."
+                      "A process can affect performance even when a person is not consciously aware of it.",
+                      "A process can affect performance even when a person is not consciously proud of it."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What does philosophy focus on?",
+                    "question": "Conscious experience includes what it feels like to have a sensation, not just a description of its physical ___.",
                     "answers": [
-                      "Life, mind, and existence",
-                      "The structure of society",
-                      "The study of animals"
+                      "causes",
+                      "spelling",
+                      "price"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What does consciousness allow us to do?",
+                    "question": "Philosophy of mind asks how mental states relate to the ___, among other questions.",
                     "answers": [
-                      "Be aware of ourselves and surroundings",
-                      "Think only about the future",
-                      "Control our thoughts completely"
+                      "body",
+                      "alphabet",
+                      "calendar"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "Where does consciousness come from, according to philosophers?",
+                    "question": "Hearing a sound and noticing that you are the one hearing it illustrates the difference between awareness and ___.",
                     "answers": [
-                      "It has biological and other possible origins",
-                      "It only comes from the brain",
-                      "It arises from the heart"
+                      "self-awareness",
+                      "auditory acuity",
+                      "recall"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What role does consciousness play in identity?",
+                    "question": "An experiment can relate a report of pain to brain activity; the relation measured is a ___, not an explanation by itself.",
                     "answers": [
-                      "Helps form and recognize identity",
-                      "It has no effect on identity",
-                      "Only shapes physical identity"
+                      "correlation",
+                      "proof of identity",
+                      "deductive definition"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What is self-consciousness?",
+                    "question": "A process can affect performance even when a person is not consciously ___ of it.",
                     "answers": [
-                      "Awareness of oneself as an individual",
-                      "A basic level of consciousness",
-                      "Unawareness of thoughts and feelings"
+                      "aware",
+                      "proud",
+                      "certain about its future effects"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "Which field studies the connection of mind and body?",
+                    "question": "Questions about what makes someone the same person over time concern personal ___.",
                     "answers": [
-                      "Philosophy of mind",
-                      "Social science",
-                      "Biology"
+                      "identity",
+                      "postcodes",
+                      "handwriting only"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Druckluftbremse* - Bremssystem mit komprimierter Luft\n*Kupplung* - Vorrichtung zum Verbinden von Zügen\n*Fusionieren* - Zusammenschluss von Unternehmen\n*Dampflokomotive* - Lokomotive mit Dampfantrieb",
+                "textField": "*Druckluftbremse* - Bremssystem mit komprimierter Luft\n*Kupplung* - Vorrichtung, die einzelne Eisenbahnwagen miteinander verbindet\n*fusionieren* - sich zu einem Unternehmen zusammenschließen\n*Dampflokomotive* - Lokomotive mit Dampfantrieb",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Eisenbahn verband New York ...* - ... mit San Francisco.\n*George Westinghouse erfand ...* - ... die Druckluftbremse in Pittsburgh.\n*Der Erie-Kanal verband ...* - ... den Hudson River mit Eriesee.",
+                "textField": "Die Granite Railway in Massachusetts wurde 1826 vor allem zum Transport von *Granit* eröffnet.\nDie Baltimore and Ohio Railroad war eine frühe öffentliche Eisenbahn in den *Vereinigten Staaten*.\nFür die erste transkontinentale Eisenbahn baute die Union Pacific von Omaha aus nach *Westen*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Central Pacific baute ...* - ... von Sacramento nach Osten.\n*Die Baldwin Locomotive Works ...* - ... produzierte 70.541 Lokomotiven.\n*Die Reise von New York ...* - ... nach Sacramento dauerte siebeneinhalb Tage.",
+                "textField": "Die Strecken der Union Pacific und Central Pacific trafen 1869 in *Utah* zusammen.\nGeorge Westinghouse entwickelte eine *Druckluftbremse* für Eisenbahnen.\nEine *Kupplung* verbindet Eisenbahnwagen miteinander.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Die erste Eisenbahnstrecke in den USA öffnete 1826.",
-                      "Die erste Bahn in Mexiko öffnete 1826."
+                      "Die Granite Railway in Massachusetts wurde 1826 vor allem zum Transport von Granit eröffnet.",
+                      "Die Granite Railway in Massachusetts wurde 1826 vor allem zum Transport von Postsendungen eröffnet."
                     ],
                     "subContentId": "11bb2ce6-469a-4231-8ee5-2f7105f5a747",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Baltimore and Ohio Railroad transportierte Menschen und Güter.",
-                      "Kanäle waren im 20. Jahrhundert die Hauptverkehrswege."
+                      "Die Baltimore and Ohio Railroad war eine frühe öffentliche Eisenbahn in den Vereinigten Staaten.",
+                      "Die Baltimore and Ohio Railroad war eine frühe öffentliche Eisenbahn in den kanadischen Prärieprovinzen."
                     ],
                     "subContentId": "2b06fed0-d168-46ee-b689-6236b93c1150",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Erie-Kanal verband Hudson River mit Eriesee.",
-                      "Die Union Pacific baute von Sacramento nach Westen."
+                      "Für die erste transkontinentale Eisenbahn baute die Union Pacific von Omaha aus nach Westen.",
+                      "Für die erste transkontinentale Eisenbahn baute die Union Pacific von Omaha aus nach Osten."
                     ],
                     "subContentId": "5ce5f15f-a724-49e5-8fb7-585ed9aef2af",
                     "tip": ""
@@ -697,20 +697,20 @@
                 },
                 "choices": [
                   {
-                    "question": "Wann öffnete die erste Eisenbahnstrecke in den USA?",
+                    "question": "Die Granite Railway in Massachusetts wurde 1826 vor allem zum Transport von ___ eröffnet.",
                     "answers": [
-                      "1826",
-                      "1827",
-                      "1865"
+                      "Granit",
+                      "Postsendungen",
+                      "Reisenden"
                     ],
                     "subContentId": "c329279a-9994-4ff6-bdbd-7126ee467e5c"
                   },
                   {
-                    "question": "Welche Bahn transportierte zuerst Menschen und Güter?",
+                    "question": "Die Baltimore and Ohio Railroad war eine frühe öffentliche Eisenbahn in den ___.",
                     "answers": [
-                      "Baltimore and Ohio Railroad",
-                      "Union Pacific",
-                      "Central Pacific"
+                      "Vereinigten Staaten",
+                      "kanadischen Prärieprovinzen",
+                      "mexikanischen Küstenstaaten"
                     ],
                     "subContentId": "44f328e3-4a5e-446e-a97c-0f9ba55ddc5a"
                   },
@@ -724,11 +724,11 @@
                     "subContentId": "90e021a8-721e-4542-a459-c950ac44a3cf"
                   },
                   {
-                    "question": "Welche Städte verband die Union Pacific?",
+                    "question": "Für die erste transkontinentale Eisenbahn baute die Union Pacific von Omaha aus nach ___.",
                     "answers": [
-                      "Omaha nach Westen",
-                      "Sacramento nach Westen",
-                      "Toronto nach Vancouver"
+                      "Westen",
+                      "Osten",
+                      "Norden"
                     ],
                     "subContentId": "9724591e-95a6-42db-bf6e-3d2a6c3d9426"
                   },
@@ -742,11 +742,11 @@
                     "subContentId": "64b84ac8-1cad-4fd3-b3f4-e2c1ac552d64"
                   },
                   {
-                    "question": "Welche Bahn verband Montreal mit Winnipeg?",
+                    "question": "Am historischen Ort ___ wird an den Zusammenschluss der Bahnstrecken von 1869 erinnert.",
                     "answers": [
-                      "Canadian National Railway",
-                      "Canadian Pacific Railway",
-                      "Baltimore and Ohio Railroad"
+                      "Promontory Summit",
+                      "Mount Rushmore",
+                      "Niagara Falls"
                     ],
                     "subContentId": "b8949fc7-a173-4101-b3f5-4b3a7bb2274f"
                   }

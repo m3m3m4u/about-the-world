@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Sahara* - desierto cálido más grande del mundo\n*Dunas* - montañas de arena formadas por el viento\n*Sahel* - zona de transición entre desierto y tropical\n*Oasis* - área con agua en medio del desierto",
+                "textField": "*Sahara* - desierto cálido más grande del mundo\n*Dunas* - acumulaciones de arena modeladas por el viento\n*Sahel* - franja semiárida situada al sur del Sahara\n*Oasis* - área con agua en medio del desierto",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Nómadas* - personas que se desplazan sin asentarse\n*Fauna* - conjunto de animales en una región\n*Flora* - conjunto de plantas en una región\n*Tormentas de polvo* - nubes de arena en el aire",
+                "textField": "*Nómadas* - personas que se desplazan sin asentarse\n*Fauna* - conjunto de animales en una región\n*Flora* - conjunto de plantas en una región\n*Tormentas de polvo* - episodios en los que vientos fuertes levantan y transportan partículas finas del suelo",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El Sahara es el desierto más cálido ...* - ... y extenso del mundo.\n*Las plantas del Sahara tienen raíces profundas ...* - ... para alcanzar el agua.\n*Los nómadas se desplazan entre oasis ...* - ... buscando agua y alimento.",
+                "textField": "El Sahara es el mayor desierto *cálido* del mundo; los desiertos polares pertenecen a otra categoría.\nEn un oasis, la presencia de agua *subterránea* puede sostener vegetación y cultivos en un entorno seco.\nMuchos animales desérticos son activos durante la noche, cuando las temperaturas suelen ser más *bajas*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Las tormentas de polvo afectan el clima ...* - ... en regiones muy lejanas.\n*Los camellos sobreviven largas semanas ...* - ... sin consumir agua alguna.\n*El Sahara limita al sur con ...* - ... la zona del Sahel.",
+                "textField": "El Sahara dificultaba los viajes por la falta de agua, pero existieron rutas de *caravanas* entre oasis.\nEl cinturón semiárido situado al sur del Sahara se llama *Sahel*.\nEl viento puede llevar partículas de *polvo* sahariano a través del Atlántico.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "El Sahara está en el norte de África.",
-                      "El Sahara es un desierto frío y pequeño."
+                      "El Sahara es el mayor desierto cálido del mundo; los desiertos polares pertenecen a otra categoría.",
+                      "El Sahara es el mayor desierto polar del mundo; los desiertos polares pertenecen a otra categoría."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El Sahara tiene temperaturas extremas diurnas.",
-                      "El Sahara limita al norte con el Sahel."
+                      "Muchos animales desérticos son activos durante la noche, cuando las temperaturas suelen ser más bajas.",
+                      "Muchos animales desérticos son activos durante la noche, cuando las temperaturas suelen ser más altas que al mediodía."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Existen oasis con agua subterránea en el Sahara.",
-                      "La lluvia es frecuente en todo el Sahara."
+                      "El cinturón semiárido situado al sur del Sahara se llama Sahel.",
+                      "El cinturón semiárido situado al sur del Sahara se llama Magreb costero."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Cuál es el clima del Sahara?",
+                    "question": "El Sahara es el mayor desierto ___ del mundo; los desiertos polares pertenecen a otra categoría.",
                     "answers": [
-                      "Muy seco y cálido",
-                      "Frío y húmedo",
-                      "Templado y lluvioso"
+                      "cálido",
+                      "polar",
+                      "de altura"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Dónde se encuentran los oasis?",
+                    "question": "En un oasis, la presencia de agua ___ puede sostener vegetación y cultivos en un entorno seco.",
                     "answers": [
-                      "En áreas con agua subterránea",
-                      "En las dunas de arena",
-                      "En la costa del Atlántico"
+                      "subterránea",
+                      "marina sin tratar",
+                      "procedente de glaciares actuales"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué animales viven en el Sahara?",
+                    "question": "Muchos animales desérticos son activos durante la noche, cuando las temperaturas suelen ser más ___.",
                     "answers": [
-                      "Serpientes, lagartos y camellos",
-                      "Osos polares y pingüinos",
-                      "Tiburones y delfines"
+                      "bajas",
+                      "altas que al mediodía",
+                      "idénticas a las del día"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Por qué el Sahara es una barrera?",
+                    "question": "El Sahara dificultaba los viajes por la falta de agua, pero existieron rutas de ___ entre oasis.",
                     "answers": [
-                      "Poca agua y comida",
-                      "Altas montañas",
-                      "Clima templado"
+                      "caravanas",
+                      "ferrocarriles polares",
+                      "transporte por ríos permanentes en todo el desierto"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué influencia tiene el Sahara en el clima global?",
+                    "question": "El cinturón semiárido situado al sur del Sahara se llama ___.",
                     "answers": [
-                      "Distribuye nutrientes y polvo",
-                      "Genera lluvias intensas",
-                      "Produce huracanes"
+                      "Sahel",
+                      "Magreb costero",
+                      "delta del Congo"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué pueblos habitan el Sahara?",
+                    "question": "El viento puede llevar partículas de ___ sahariano a través del Atlántico.",
                     "answers": [
-                      "Bereberes y tuareg",
-                      "Aztecas y mayas",
-                      "Incas y mapuches"
+                      "polvo",
+                      "nieve",
+                      "lava"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Filosofía* - ocupación con preguntas fundamentales de la vida\n*Verdad* - lo que es real y correcto\n*Bien* - lo que es moralmente adecuado\n*Bello* - lo que produce admiración estética",
+                "textField": "*Filosofía* - ocupación con preguntas fundamentales de la vida\n*Verdad* - propiedad de un enunciado o una creencia cuando es verdadero; su explicación es objeto de debate filosófico\n*Bien* - lo que es moralmente adecuado\n*Bello* - lo que produce admiración estética",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Naturaleza* - todo lo que nos rodea: plantas, animales, tierra\n*Cultura* - valores, tradiciones y normas compartidas de una sociedad\n*Ética* - estudio sobre lo correcto e incorrecto\n*Responsabilidad* - obligación de tomar decisiones correctas",
+                "textField": "*Naturaleza* - mundo físico y viviente, incluidos procesos que no son producto exclusivo de la acción humana\n*Cultura* - valores, tradiciones y normas compartidas de una sociedad\n*Ética* - estudio sobre lo correcto e incorrecto\n*Responsabilidad* - deber de responder por actos, decisiones u obligaciones",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La filosofía nos ayuda a cuestionar|y entender las cosas de la vida. ...* - ... 0\n*La naturaleza abarca plantas, animales|y todo lo que nos rodea. ...* - ... 0\n*El arte expresa emociones humanas|y refleja la cultura de la sociedad. ...* - ... 0",
+                "textField": "Justificar una conducta solo porque aparece en la naturaleza es una apelación a la *naturaleza*.\nUna costumbre que se transmite por imitación en el hogar es un ejemplo de aprendizaje *social*.\nLa agricultura modifica ecosistemas; este ejemplo muestra la interacción entre la cultura y el *entorno*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La ética trata sobre lo correcto|y cómo las personas deben actuar. ...* - ... 0\n*La libertad es la capacidad de tomar decisiones|pero conlleva responsabilidad. ...* - ... 0\n*La verdad es la búsqueda de lo real|y es fundamental en la filosofía. ...* - ... 0",
+                "textField": "Distintos grupos pueden atribuir diferentes *significados* al mismo paisaje.\nEl mismo clima puede ser compatible con varias formas de vida, por lo que no determina una sola *cultura*.\nPreguntar qué debemos a quienes vivirán después de nosotros introduce una cuestión de ética entre *generaciones*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La filosofía cuestiona las grandes preguntas de la vida.",
-                      "La naturaleza no tiene ningún sentido detrás."
+                      "Justificar una conducta solo porque aparece en la naturaleza es una apelación a la naturaleza.",
+                      "Justificar una conducta solo porque aparece en la naturaleza es una apelación a la autoridad jurídica."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El ser humano es parte de la naturaleza.",
-                      "La ética se ocupa de la belleza y el arte."
+                      "La agricultura modifica ecosistemas; este ejemplo muestra la interacción entre la cultura y el entorno.",
+                      "La agricultura modifica ecosistemas; este ejemplo muestra la interacción entre la cultura y el alfabeto."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La cultura influye en la identidad de un pueblo.",
-                      "El conocimiento no es importante en filosofía."
+                      "El mismo clima puede ser compatible con varias formas de vida, por lo que no determina una sola cultura.",
+                      "El mismo clima puede ser compatible con varias formas de vida, por lo que no determina una sola temperatura."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué pregunta la filosofía sobre la naturaleza?",
+                    "question": "Justificar una conducta solo porque aparece en la naturaleza es una apelación a la ___.",
                     "answers": [
-                      "Si hay un sentido detrás de la naturaleza (r)",
-                      "Si la naturaleza es completamente aleatoria",
-                      "Si la naturaleza está desconectada de la humanidad"
+                      "naturaleza",
+                      "autoridad jurídica",
+                      "opinión de la mayoría"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué influye la cultura en una sociedad?",
+                    "question": "Una costumbre que se transmite por imitación en el hogar es un ejemplo de aprendizaje ___.",
                     "answers": [
-                      "En la identidad del pueblo (r)",
-                      "En la ciencia y la tecnología",
-                      "En las leyes del gobierno"
+                      "social",
+                      "genético",
+                      "estrictamente innato"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Cuál es el tema central de la filosofía sobre el ser humano?",
+                    "question": "La agricultura modifica ecosistemas; este ejemplo muestra la interacción entre la cultura y el ___.",
                     "answers": [
-                      "La relación del ser humano con la naturaleza (r)",
-                      "La importancia de la política en la sociedad",
-                      "Las diferencias culturales entre pueblos"
+                      "entorno",
+                      "alfabeto",
+                      "calendario solamente"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué investiga la filosofía sobre el arte?",
+                    "question": "Distintos grupos pueden atribuir diferentes ___ al mismo paisaje.",
                     "answers": [
-                      "Qué lo hace bello y conmovedor (r)",
-                      "Cómo se crea el arte",
-                      "Qué medios utiliza para expresarse"
+                      "significados",
+                      "leyes gravitatorias",
+                      "coordenadas por obligación"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué pregunta la filosofía sobre la libertad?",
+                    "question": "El mismo clima puede ser compatible con varias formas de vida, por lo que no determina una sola ___.",
                     "answers": [
-                      "Cuánta libertad debe tener un individuo (r)",
-                      "Cómo obtener la libertad financiera",
-                      "Qué significa ser libre físicamente"
+                      "cultura",
+                      "temperatura",
+                      "medición"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué estudia la ética en la filosofía?",
+                    "question": "Preguntar qué debemos a quienes vivirán después de nosotros introduce una cuestión de ética entre ___.",
                     "answers": [
-                      "Lo correcto e incorrecto en las acciones humanas (r)",
-                      "La creación de nuevas leyes sociales",
-                      "Las diferentes formas de arte"
+                      "generaciones",
+                      "zonas horarias",
+                      "estaciones de tren"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

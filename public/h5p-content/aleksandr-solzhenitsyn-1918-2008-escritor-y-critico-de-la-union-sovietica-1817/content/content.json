@@ -247,7 +247,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "a7:a10\n*Fauvismo - Estilo artístico con énfasis en colores puros y vívidos* - \n*Cubismo - Tendencia artística que rompe con la perspectiva tradicional* - \n*Textura - Característica táctil y visual de una superficie en el arte* - \n*Simbolismo - Uso de símbolos para representar ideas o cualidades* -",
+                "textField": "*Kislovodsk* - ¿En qué ciudad nació Solzhenitsyn según la biografía?\n*matemáticas* - ¿Qué estudió en la Universidad de Rostov?\n*Un día en la vida de Iván Denísovich* - ¿Qué relato describe un solo día en un campo de trabajo?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -341,7 +341,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Abstracto - Arte que no representa objetos de la realidad de manera directa* - \n*Cerámica - Arte de crear objetos de arcilla endurecida por el calor* - \n*Constelaciones - Serie famosa de obras de Joan Miró* - \n*Folklore - Tradición y cultura popular de una comunidad* -",
+                "textField": "*El Archipiélago Gulag* - ¿Qué obra examina de forma más amplia el sistema de campos?\n*1974* - ¿En qué año fue expulsado de la Unión Soviética?\n*1994* - ¿En qué año regresó a Rusia?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -435,7 +435,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Joan Miró nació en Barcelona ...* - ... el 20 de abril de 1893.\n*Estudió en la Escuela de Bellas ...* - ... Artes de Barcelona.\n*Miró fue influido por el surrealismo ...* - ... y el cubismo.",
+                "textField": "Solzhenitsyn nació en *Kislovodsk*.\nEn Rostov estudió *matemáticas*.\nLa obra que relata una jornada de prisión es *Un día en la vida de Iván Denísovich*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -529,7 +529,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Sus obras incluyen texturas ...* - ... y materiales no convencionales.\n*Miró expandió los límites ...* - ... del surrealismo.\n*Recibió reconocimientos y ...* - ... exposiciones internacionales.\n*Su legado sigue inspirando ...* - ... a artistas contemporáneos.",
+                "textField": "La crítica del sistema de campos soviético se amplía en *El Archipiélago Gulag*.\nLa expulsión de la Unión Soviética se produjo en *1974*.\nSolzhenitsyn volvió a Rusia en *1994*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -635,32 +635,32 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Miró es conocido por su estilo surrealista y abstracto.",
-                      "Joan Miró nunca experimentó con técnicas no convencionales."
+                      "Solzhenitsyn nació en Kislovodsk.",
+                      "Solzhenitsyn nació en Moscú."
                     ],
                     "subContentId": "fd0098bb-48bd-423a-98d1-a8047d610eff",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Contribuyó al arte con pinturas, esculturas y cerámicas.",
-                      "Su estilo se mantuvo constante a lo largo de su carrera."
+                      "En Rostov estudió matemáticas.",
+                      "En Rostov estudió medicina."
                     ],
                     "subContentId": "f2063ae4-e744-44bc-8e14-42042092364b",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Su primera exposición individual fue en Barcelona en 1918.",
-                      "Miró no tuvo influencia en la cultura popular."
+                      "La obra que relata una jornada de prisión es Un día en la vida de Iván Denísovich.",
+                      "La obra que relata una jornada de prisión es Doctor Zhivago."
                     ],
                     "subContentId": "4c54fd23-7848-498c-acbb-060b590d047d",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Incorporó elementos de la cultura catalana en su obra.",
-                      "Rechazó la abstracción y el simbolismo en su arte."
+                      "La crítica del sistema de campos soviético se amplía en El Archipiélago Gulag.",
+                      "La crítica del sistema de campos soviético se amplía en Un héroe de nuestro tiempo."
                     ],
                     "subContentId": "0cbfed60-14c2-4374-a7a9-4f2b69c0dd27",
                     "tip": ""
@@ -756,62 +756,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿En qué ciudad nació Joan Miró?",
+                    "question": "¿En qué ciudad nació Solzhenitsyn según la biografía?",
                     "answers": [
-                      "Barcelona",
-                      "Madrid",
-                      "París",
-                      "Roma"
+                      "Kislovodsk",
+                      "Moscú",
+                      "San Petersburgo"
                     ],
                     "subContentId": "7ab893c0-49f6-4567-afe8-255dc1ce6a56"
                   },
                   {
-                    "question": "¿Qué movimiento artístico influenció fuertemente a Miró?",
+                    "question": "¿Qué estudió en la Universidad de Rostov?",
                     "answers": [
-                      "Surrealismo",
-                      "Impresionismo",
-                      "Realismo",
-                      "Expresionismo"
+                      "matemáticas",
+                      "medicina",
+                      "arquitectura"
                     ],
                     "subContentId": "e4712fba-8256-4d48-8d05-e1c3a8b5e92a"
                   },
                   {
-                    "question": "¿Cuál es una serie famosa de Miró?",
+                    "question": "¿Qué relato describe un solo día en un campo de trabajo?",
                     "answers": [
-                      "Constelaciones",
-                      "Naturalezas muertas",
-                      "Paisajes urbanos",
-                      "Retratos"
+                      "Un día en la vida de Iván Denísovich",
+                      "Doctor Zhivago",
+                      "El maestro y Margarita"
                     ],
                     "subContentId": "4e7e038c-288a-4d4b-8016-24dc9bb903d3"
                   },
                   {
-                    "question": "¿Qué técnica es notable en la obra de Miró?",
+                    "question": "¿Qué obra examina de forma más amplia el sistema de campos?",
                     "answers": [
-                      "Uso de texturas y materiales inusuales",
-                      "Pinceladas gruesas",
-                      "Dibujo detallado",
-                      "Pintura al óleo tradicional"
+                      "El Archipiélago Gulag",
+                      "Un héroe de nuestro tiempo",
+                      "Padres e hijos"
                     ],
                     "subContentId": "29d0eb90-9228-4ec3-b496-d7a779c8c894"
                   },
                   {
-                    "question": "¿Dónde se encuentra la Fundación Joan Miró?",
+                    "question": "¿En qué año fue expulsado de la Unión Soviética?",
                     "answers": [
-                      "Barcelona",
-                      "Madrid",
-                      "Londres",
-                      "Nueva York"
+                      "1974",
+                      "1964",
+                      "1984"
                     ],
                     "subContentId": "c96f7df7-a84c-4f38-9be3-c33b358c3f87"
                   },
                   {
-                    "question": "¿En qué se destacó Miró además de la pintura?",
+                    "question": "¿En qué año regresó a Rusia?",
                     "answers": [
-                      "Escultura y cerámica",
-                      "Fotografía",
-                      "Arquitectura",
-                      "Música"
+                      "1994",
+                      "1984",
+                      "2004"
                     ],
                     "subContentId": "f486ba3b-bd12-4011-bdf0-96ec573a1f6a"
                   }

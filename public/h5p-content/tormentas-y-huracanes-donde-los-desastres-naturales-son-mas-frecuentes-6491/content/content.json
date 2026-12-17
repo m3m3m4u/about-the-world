@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Escala Saffir-Simpson* - clasifica huracanes por daño\n*Mareas de tormenta* - subida del nivel del mar\n*Frentes meteorológicos* - límites entre masas de aire\n*Tornado* - viento fuerte y pequeño, zona estrecha",
+                "textField": "*Escala de Saffir-Simpson* - clasifica huracanes por la velocidad máxima sostenida del viento\n*Marejada ciclónica* - subida anormal del nivel del agua causada por una tormenta, sobre todo por su viento\n*Frentes meteorológicos* - límites entre masas de aire\n*Tornado* - columna de aire que gira violentamente y conecta la base de una nube con el suelo",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Los huracanes giran en espiral ...* - ... causando gran destrucción.\n*El viento sopla desde alta presión ...* - ... hacia baja presión.\n*Las tormentas ocurren en todo el mundo ...* - ... pero son más comunes en zonas tropicales.",
+                "textField": "Los huracanes suelen desarrollarse sobre aguas tropicales *cálidas*, si otras condiciones atmosféricas son favorables.\nLa escala de Saffir-Simpson clasifica huracanes según su *viento* máximo sostenido.\nEl ascenso anormal del nivel del agua por el empuje del viento de una tormenta se denomina *marejada ciclónica*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Los tornados tienen velocidades ...* - ... que alcanzan hasta quinientos kilómetros por hora.\n*Los meteorólogos usan la escala Beaufort ...* - ... para medir la fuerza del viento.\n*Las tormentas pueden provocar inundaciones ...* - ... debido a lluvias intensas y mareas.",
+                "textField": "La categoría de viento no basta para saber cuánto puede llover; para ello se consulta el pronóstico de *precipitación*.\nUn ciclón tropical suele abarcar un área mucho *mayor* que la trayectoria de un tornado.\nLos nombres «huracán» y «tifón» se usan en distintas cuencas para el mismo tipo de fenómeno: el *ciclón tropical intenso*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Los huracanes tienen vientos que superan 100 km-h.",
-                      "Los huracanes ocurren sólo en Europa."
+                      "Los huracanes suelen desarrollarse sobre aguas tropicales cálidas, si otras condiciones atmosféricas son favorables.",
+                      "Los huracanes suelen desarrollarse sobre aguas tropicales cubiertas de hielo, si otras condiciones atmosféricas son favorables."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Las tormentas se forman con aire frío y caliente.",
-                      "Los tornados afectan grandes áreas como huracanes."
+                      "El ascenso anormal del nivel del agua por el empuje del viento de una tormenta se denomina marejada ciclónica.",
+                      "El ascenso anormal del nivel del agua por el empuje del viento de una tormenta se denomina marea astronómica normal."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los huracanes ocurren principalmente en regiones tropicales.",
-                      "Las tormentas no causan inundaciones."
+                      "Un ciclón tropical suele abarcar un área mucho mayor que la trayectoria de un tornado.",
+                      "Un ciclón tropical suele abarcar un área mucho menor que la trayectoria de un tornado."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Cómo se forman las tormentas?",
+                    "question": "Los huracanes suelen desarrollarse sobre aguas tropicales ___, si otras condiciones atmosféricas son favorables.",
                     "answers": [
-                      "Cuando masas de aire frío y caliente se encuentran",
-                      "Por cambios en la presión del suelo",
-                      "Cuando llueve intensamente sin viento"
+                      "cálidas",
+                      "cubiertas de hielo",
+                      "frías por afloramiento polar"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Dónde se forman principalmente los huracanes?",
+                    "question": "La escala de Saffir-Simpson clasifica huracanes según su ___ máximo sostenido.",
                     "answers": [
-                      "Sobre aguas cálidas en regiones tropicales",
-                      "En zonas frías y secas",
-                      "En el interior de continentes"
+                      "viento",
+                      "caudal fluvial",
+                      "nivel de alerta municipal"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué escala se usa para clasificar huracanes?",
+                    "question": "El ascenso anormal del nivel del agua por el empuje del viento de una tormenta se denomina ___.",
                     "answers": [
-                      "Escala Saffir-Simpson",
-                      "Escala Richter",
-                      "Escala Beaufort"
+                      "marejada ciclónica",
+                      "marea astronómica normal",
+                      "tsunami tectónico"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Cuál es una consecuencia común de huracanes?",
+                    "question": "La categoría de viento no basta para saber cuánto puede llover; para ello se consulta el pronóstico de ___.",
                     "answers": [
-                      "Inundaciones por lluvias y mareas",
-                      "Sequías prolongadas",
-                      "Nevadas fuertes"
+                      "precipitación",
+                      "radiación ultravioleta",
+                      "salinidad"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Cómo son los tornados comparados con huracanes?",
+                    "question": "Un ciclón tropical suele abarcar un área mucho ___ que la trayectoria de un tornado.",
                     "answers": [
-                      "Pequeños pero con viento muy fuerte",
-                      "Grandes y lentos",
-                      "Forman frentes meteorológicos"
+                      "mayor",
+                      "menor",
+                      "idéntica"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué se recomienda antes de una tormenta?",
+                    "question": "Los nombres «huracán» y «tifón» se usan en distintas cuencas para el mismo tipo de fenómeno: el ___.",
                     "answers": [
-                      "Almacenar agua, alimentos y baterías",
-                      "Salir sin preparación",
-                      "Ignorar alertas meteorológicas"
+                      "ciclón tropical intenso",
+                      "frente frío polar",
+                      "tormenta de polvo"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

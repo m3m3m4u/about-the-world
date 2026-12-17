@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Existencia* - el hecho de que algo es o está ahí\n*Esencia* - naturaleza fundamental que define algo\n*Filosofía* - estudio de cuestiones fundamentales de la realidad\n*Inmutable* - que no cambia con el tiempo",
+                "textField": "*Existencia* - el hecho de que algo existe, distinto de la pregunta por lo que es\n*Esencia* - aquello que, en una teoría determinada, hace que algo sea el tipo de cosa que es\n*Filosofía* - estudio de cuestiones fundamentales de la realidad\n*Inmutable* - que no cambia con el tiempo",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La existencia se refiere al hecho de ...* - ... que algo simplemente está en el mundo.\n*La esencia de una silla describe su ...* - ... función como objeto para sentarse.\n*En la filosofía, la existencia es una ...* - ... cuestión central que se estudia ampliamente.",
+                "textField": "Preguntar qué hace que algo sea el tipo de cosa que es plantea una cuestión sobre su *esencia*.\nDistinguir qué es algo de si ese algo existe separa la esencia de la *existencia*.\nUn atributo que puede variar sin que la cosa deje de ser del mismo tipo puede considerarse *accidental*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La esencia de las cosas puede cambiar ...* - ... según las creencias de algunos filósofos.\n*El arte explora la esencia de los ...* - ... objetos y las emociones de manera creativa.\n*Las religiones tratan de entender la ...* - ... existencia y la esencia de la vida humana.",
+                "textField": "Para Sartre, la existencia precede a la esencia porque no hay una naturaleza individual que determine todas nuestras *elecciones* de antemano.\nDefinir qué sería un unicornio no demuestra que exista un ejemplar *real*.\nPreguntar si un rasgo es necesario o si podría faltar ayuda a distinguir lo esencial de lo *contingente*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La existencia es la base de todo lo que conocemos.",
-                      "La existencia se refiere a lo que define a algo."
+                      "Preguntar qué hace que algo sea el tipo de cosa que es plantea una cuestión sobre su esencia.",
+                      "Preguntar qué hace que algo sea el tipo de cosa que es plantea una cuestión sobre su ubicación."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La esencia describe lo que define a un objeto.",
-                      "El arte no explora los conceptos de existencia."
+                      "Un atributo que puede variar sin que la cosa deje de ser del mismo tipo puede considerarse accidental.",
+                      "Un atributo que puede variar sin que la cosa deje de ser del mismo tipo puede considerarse esencial por definición."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La filosofía estudia la naturaleza de la realidad.",
-                      "La esencia de un objeto no puede cambiar."
+                      "Definir qué sería un unicornio no demuestra que exista un ejemplar real.",
+                      "Definir qué sería un unicornio no demuestra que exista un ejemplar imaginado."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué describe la existencia?",
+                    "question": "Preguntar qué hace que algo sea el tipo de cosa que es plantea una cuestión sobre su ___.",
                     "answers": [
-                      "El hecho de que algo simplemente es (r)",
-                      "La naturaleza de lo que define a algo",
-                      "Las características inmutables de un objeto"
+                      "esencia",
+                      "ubicación",
+                      "fecha de fabricación"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué se pregunta la filosofía sobre la existencia?",
+                    "question": "Distinguir qué es algo de si ese algo existe separa la esencia de la ___.",
                     "answers": [
-                      "¿Qué significa existir? (r)",
-                      "Cómo percibimos los objetos en el mundo",
-                      "Si la esencia de algo es inmutable"
+                      "existencia",
+                      "pronunciación",
+                      "medición"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué describe la esencia?",
+                    "question": "Un atributo que puede variar sin que la cosa deje de ser del mismo tipo puede considerarse ___.",
                     "answers": [
-                      "Lo que hace a algo lo que es (r)",
-                      "El hecho de que algo exista",
-                      "La naturaleza de la realidad"
+                      "accidental",
+                      "esencial por definición",
+                      "necesario para su identidad en todo caso"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué se explora en el arte?",
+                    "question": "Para Sartre, la existencia precede a la esencia porque no hay una naturaleza individual que determine todas nuestras ___ de antemano.",
                     "answers": [
-                      "Los conceptos de existencia y esencia (r)",
-                      "Las creencias religiosas sobre la vida",
-                      "La manera de percibir los objetos concretos"
+                      "elecciones",
+                      "fechas de nacimiento",
+                      "condiciones sociales"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué creen algunos filósofos sobre la esencia?",
+                    "question": "Definir qué sería un unicornio no demuestra que exista un ejemplar ___.",
                     "answers": [
-                      "Es inmutable (r)",
-                      "Siempre cambia con el tiempo",
-                      "No tiene relación con la existencia"
+                      "real",
+                      "imaginado",
+                      "descrito en el ejemplo"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Cuál es el propósito de la existencia en las religiones?",
+                    "question": "Preguntar si un rasgo es necesario o si podría faltar ayuda a distinguir lo esencial de lo ___.",
                     "answers": [
-                      "Parte de un plan mayor (r)",
-                      "Saber lo que es la esencia humana",
-                      "Comprender la naturaleza de la realidad"
+                      "contingente",
+                      "inalterable",
+                      "imprescindible"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Determinismo* - concepto filosófico sobre causas previas\n*Libertad* - capacidad de tomar decisiones sin restricciones\n*Compatibilismo* - teoría que defiende la compatibilidad entre libertad y determinismo\n*Incompatibilismo* - teoría que rechaza la compatibilidad entre libertad y determinismo",
+                "textField": "*Determinismo* - tesis según la cual las leyes y el estado anterior del mundo fijan lo que ocurre después\n*Libertad* - capacidad de actuar o elegir, cuyo significado depende del tipo de restricciones y controles que se consideren\n*Compatibilismo* - teoría que defiende la compatibilidad entre libertad y determinismo\n*Incompatibilismo* - teoría que rechaza la compatibilidad entre libertad y determinismo",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Causas previas* - hechos o eventos que determinan el futuro\n*Responsabilidad* - aceptar las consecuencias de las propias acciones\n*Azar* - evento que no está determinado por causas anteriores\n*Fenómenos naturales* - eventos explicados por la ciencia",
+                "textField": "*Causas previas* - condiciones o hechos anteriores que contribuyen a producir un resultado\n*Responsabilidad* - aceptar las consecuencias de las propias acciones\n*Azar* - carácter aleatorio atribuido a un suceso; no equivale por sí solo a control o libertad\n*Fenómenos naturales* - eventos explicados por la ciencia",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El determinismo está relacionado ...* - ... con la idea de causas previas.\n*La libertad es fundamental ...* - ... para que las personas tomen decisiones.\n*El compatibilismo defiende ...* - ... la compatibilidad entre libertad y determinismo.",
+                "textField": "Según el determinismo causal, el estado anterior del mundo y las leyes, tomados en conjunto, *fijan* lo que ocurre después.\nLa postura que considera compatibles la libertad y el determinismo se llama *compatibilismo*.\nQuienes sostienen que no puede haber libre albedrío en un mundo determinista defienden el *incompatibilismo*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El incompatibilismo rechaza ...* - ... la coexistencia de libertad y determinismo.\n*El azar puede influir ...* - ... en los eventos del mundo natural.\n*La reflexión es clave ...* - ... para tomar decisiones responsables.",
+                "textField": "Actuar bajo una amenaza es un caso de *coacción*, incluso si la persona delibera.\nSi una acción resulta de un suceso puramente aleatorio, eso no prueba que haya sido fruto de una *decisión* propia.\nEl fatalismo supone que un desenlace ocurrirá hagamos lo que hagamos; en el determinismo, actuar puede ser parte de la *causa* del desenlace.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "El determinismo establece que todo está condicionado por causas previas.",
-                      "El determinismo niega que las decisiones humanas estén predeterminadas."
+                      "Según el determinismo causal, el estado anterior del mundo y las leyes, tomados en conjunto, fijan lo que ocurre después.",
+                      "Según el determinismo causal, el estado anterior del mundo y las leyes, tomados en conjunto, no condicionan lo que ocurre después."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El compatibilismo busca un punto medio entre determinismo y libertad.",
-                      "La ciencia natural rechaza cualquier forma de determinismo."
+                      "Quienes sostienen que no puede haber libre albedrío en un mundo determinista defienden el incompatibilismo.",
+                      "Quienes sostienen que no puede haber libre albedrío en un mundo determinista defienden el compatibilismo."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La libertad implica responsabilidad sobre las propias decisiones.",
-                      "El incompatibilismo cree que libertad y determinismo son compatibles."
+                      "Si una acción resulta de un suceso puramente aleatorio, eso no prueba que haya sido fruto de una decisión propia.",
+                      "Si una acción resulta de un suceso puramente aleatorio, eso no prueba que haya sido fruto de una incertidumbre propia."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué sostiene el determinismo?",
+                    "question": "Según el determinismo causal, el estado anterior del mundo y las leyes, tomados en conjunto, ___ lo que ocurre después.",
                     "answers": [
-                      "Todo evento tiene causas previas (r)",
-                      "Las decisiones son completamente libres",
-                      "La libertad está limitada por el azar"
+                      "fijan",
+                      "no condicionan",
+                      "son modificados retroactivamente por"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué defiende el compatibilismo?",
+                    "question": "La postura que considera compatibles la libertad y el determinismo se llama ___.",
                     "answers": [
-                      "La compatibilidad entre libertad y determinismo (r)",
-                      "Que la libertad no existe",
-                      "Que el determinismo es erróneo"
+                      "compatibilismo",
+                      "fatalismo",
+                      "escepticismo"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué afirma el incompatibilismo?",
+                    "question": "Quienes sostienen que no puede haber libre albedrío en un mundo determinista defienden el ___.",
                     "answers": [
-                      "Que determinismo y libertad no son compatibles (r)",
-                      "Que la libertad está completamente determinada",
-                      "Que la libertad depende del azar"
+                      "incompatibilismo",
+                      "compatibilismo",
+                      "utilitarismo"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Cuál es la relación entre libertad y responsabilidad?",
+                    "question": "Actuar bajo una amenaza es un caso de ___, incluso si la persona delibera.",
                     "answers": [
-                      "La libertad implica responsabilidad sobre las decisiones (r)",
-                      "La libertad no tiene nada que ver con la responsabilidad",
-                      "La responsabilidad limita la libertad"
+                      "coacción",
+                      "autonomía plena",
+                      "azar puro"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿De qué trata el concepto de azar?",
+                    "question": "Si una acción resulta de un suceso puramente aleatorio, eso no prueba que haya sido fruto de una ___ propia.",
                     "answers": [
-                      "Es un evento que no está determinado (r)",
-                      "Es el principio que guía el determinismo",
-                      "Es el origen de las decisiones humanas"
+                      "decisión",
+                      "incertidumbre",
+                      "coincidencia"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Cuál es el impacto de la sociedad en la libertad?",
+                    "question": "El fatalismo supone que un desenlace ocurrirá hagamos lo que hagamos; en el determinismo, actuar puede ser parte de la ___ del desenlace.",
                     "answers": [
-                      "La sociedad puede limitar la libertad individual (r)",
-                      "La sociedad no tiene influencia sobre la libertad",
-                      "La sociedad nunca limita las decisiones de los individuos"
+                      "causa",
+                      "traducción",
+                      "medición"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

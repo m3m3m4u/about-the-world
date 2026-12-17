@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Memoria* - capacidad de guardar y recuperar información\n*Almacenamiento* - guardar información en el cerebro\n*Recuperación* - recordar información almacenada\n*Corto plazo* - memoria que dura poco tiempo",
+                "textField": "*Memoria* - procesos que permiten codificar, conservar y recuperar información\n*Almacenamiento* - conservación de información a lo largo del tiempo\n*Recuperación* - recordar información almacenada\n*Memoria a corto plazo* - retención temporal de una cantidad limitada de información",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Largo plazo* - memoria que dura mucho tiempo\n*Atención* - concentración para captar información\n*Repetición espaciada* - repetir información con intervalos\n*Olvido* - no recordar información almacenada",
+                "textField": "*Memoria a largo plazo* - retención de conocimientos, experiencias o habilidades durante intervalos prolongados\n*Atención* - concentración para captar información\n*Repetición espaciada* - repetir información con intervalos\n*Olvido* - pérdida o dificultad de acceso a información previamente aprendida",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La memoria a largo plazo guarda nuestras experiencias ...* - ... y vivencias durante mucho tiempo.\n*La repetición espaciada ayuda a fortalecer la memoria ...* - ... a largo plazo de manera efectiva.\n*La atención es fundamental para captar y recordar ...* - ... la información de forma precisa.",
+                "textField": "Convertir una experiencia o información nueva en un recuerdo que pueda conservarse forma parte de la *codificación*.\nMantener datos activos mientras se resuelve una operación utiliza la memoria de *trabajo*.\nRecordar una fiesta concreta a la que asistimos es un ejemplo de memoria *episódica*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El olvido es un proceso normal del sistema ...* - ... de memoria que ocurre de vez en cuando.\n*La memoria de trabajo permite procesar varias ...* - ... piezas de información al mismo tiempo.\n*La memoria de corto plazo solo retiene datos ...* - ... por un tiempo limitado antes de olvidarlos.",
+                "textField": "Distribuir el estudio entre varios días en vez de concentrarlo en una sesión es práctica *espaciada*.\nIntentar recordar una respuesta sin mirar la solución es práctica de *recuperación*.\nRecordar no equivale a reproducir una grabación; el recuerdo puede sufrir *reconstrucciones*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La memoria ayuda a guardar experiencias y conocimiento.",
-                      "La memoria a largo plazo solo retiene información brevemente."
+                      "Convertir una experiencia o información nueva en un recuerdo que pueda conservarse forma parte de la codificación.",
+                      "Convertir una experiencia o información nueva en un recuerdo que pueda conservarse forma parte de la recuperación."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La memoria a corto plazo guarda información por un tiempo breve.",
-                      "La atención no afecta la capacidad de recordar."
+                      "Recordar una fiesta concreta a la que asistimos es un ejemplo de memoria episódica.",
+                      "Recordar una fiesta concreta a la que asistimos es un ejemplo de memoria semántica."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La memoria de trabajo ayuda a procesar información temporal.",
-                      "El olvido no es una parte normal de la memoria."
+                      "Intentar recordar una respuesta sin mirar la solución es práctica de recuperación.",
+                      "Intentar recordar una respuesta sin mirar la solución es práctica de relectura."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Cómo se llama la capacidad de recordar información?",
+                    "question": "Convertir una experiencia o información nueva en un recuerdo que pueda conservarse forma parte de la ___.",
                     "answers": [
-                      "memoria (r)",
-                      "atención",
-                      "corto plazo"
+                      "codificación",
+                      "recuperación",
+                      "interferencia"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué ayuda a fortalecer la memoria a largo plazo?",
+                    "question": "Mantener datos activos mientras se resuelve una operación utiliza la memoria de ___.",
                     "answers": [
-                      "repetición espaciada (r)",
-                      "atención",
-                      "errores de memoria"
+                      "trabajo",
+                      "hábitos motores exclusivamente",
+                      "reconocimiento autobiográfico"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué tipo de memoria retiene información durante largo tiempo?",
+                    "question": "Recordar una fiesta concreta a la que asistimos es un ejemplo de memoria ___.",
                     "answers": [
-                      "memoria a largo plazo (r)",
-                      "memoria de trabajo",
-                      "memoria a corto plazo"
+                      "episódica",
+                      "semántica",
+                      "procedimental"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Cuál es la función principal de la memoria de trabajo?",
+                    "question": "Distribuir el estudio entre varios días en vez de concentrarlo en una sesión es práctica ___.",
                     "answers": [
-                      "procesar información temporalmente (r)",
-                      "almacenar recuerdos permanentemente",
-                      "reconocer estímulos sensoriales"
+                      "espaciada",
+                      "masiva",
+                      "sin repaso"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué sucede cuando no nos concentramos en algo?",
+                    "question": "Intentar recordar una respuesta sin mirar la solución es práctica de ___.",
                     "answers": [
-                      "no lo recordamos bien (r)",
-                      "recordamos todo perfectamente",
-                      "lo almacenamos mejor"
+                      "recuperación",
+                      "relectura",
+                      "copia"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué ocurre cuando repetimos algo varias veces?",
+                    "question": "Recordar no equivale a reproducir una grabación; el recuerdo puede sufrir ___.",
                     "answers": [
-                      "se guarda mejor en la memoria (r)",
-                      "se olvida más rápido",
-                      "se guarda en la memoria a corto plazo"
+                      "reconstrucciones",
+                      "congelación exacta",
+                      "duplicación literal obligatoria"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

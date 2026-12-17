@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Dialéctica* - proceso de pensamiento que relaciona opuestos\n*Síntesis* - reunir diferentes ideas en una nueva unidad\n*Tesis* - afirmación inicial en el proceso dialéctico\n*Antítesis* - contradicción u oposición a la tesis",
+                "textField": "*Dialéctica* - proceso de pensamiento que relaciona opuestos\n*Síntesis* - reunir diferentes ideas en una nueva unidad\n*Tesis* - afirmación o posición sometida a examen\n*Antítesis* - en el esquema simplificado, posición opuesta a la tesis",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Contradicciones* - elementos opuestos que generan cambio\n*Filósofos* - pensadores que desarrollan teorías filosóficas\n*Hegel* - filósofo que amplió la dialéctica en el siglo XIX\n*Marx* - filósofo que aplicó la dialéctica a la historia",
+                "textField": "*Contradicciones* - elementos opuestos que generan cambio\n*Filósofos* - pensadores que desarrollan teorías filosóficas\n*Hegel* - filósofo que desarrolló un método dialéctico no reducible a una fórmula fija de tres pasos\n*Marx* - filósofo que aplicó la dialéctica a la historia",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La dialéctica se usa para resolver problemas complejos ...* - ... en filosofía y sociedad.\n*El proceso dialéctico ayuda a desarrollar nuevas ideas ...* - ... y comprender contradicciones sociales.\n*Hegel y Marx ampliaron la dialéctica ...* - ... para explicar el desarrollo de la sociedad.",
+                "textField": "Una síntesis puede integrar aportes de posiciones distintas en una formulación *nueva*.\nEn el esquema simplificado, la posición que se opone a la tesis se llama *antítesis*.\nSi dos posturas explican aspectos diferentes de un problema, una síntesis puede intentar *articular* ambos aspectos.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La síntesis representa una nueva unidad ...* - ... que surge del enfrentamiento entre opuestos.\n*La dialéctica permite ver el cambio constante ...* - ... entre pensamiento y realidad.\n*La contradicción puede generar transformaciones sociales ...* - ... a través de nuevos movimientos políticos.",
+                "textField": "Marx utilizó ideas dialécticas para estudiar cambios en la organización *social* y económica.\nUna síntesis no es necesariamente una posición intermedia: puede *replantear* los términos del problema.\nPara evaluar una propuesta de síntesis, conviene comprobar si responde a las *objeciones* que motivaron el debate.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La dialéctica ayuda a identificar contradicciones.",
-                      "La dialéctica no tiene relación con la filosofía."
+                      "Una síntesis puede integrar aportes de posiciones distintas en una formulación nueva.",
+                      "Una síntesis puede integrar aportes de posiciones distintas en una formulación idéntica a uno de los extremos."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La síntesis representa una nueva perspectiva.",
-                      "La síntesis es un concepto sin contradicción."
+                      "Si dos posturas explican aspectos diferentes de un problema, una síntesis puede intentar articular ambos aspectos.",
+                      "Si dos posturas explican aspectos diferentes de un problema, una síntesis puede intentar descartar ambos aspectos."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Hegel y Marx ampliaron la dialéctica en el XIX.",
-                      "Sócrates no usó la dialéctica en su filosofía."
+                      "Una síntesis no es necesariamente una posición intermedia: puede replantear los términos del problema.",
+                      "Una síntesis no es necesariamente una posición intermedia: puede mantener siempre intactos los términos del problema."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué filósofo no amplió la dialéctica?",
+                    "question": "Una síntesis puede integrar aportes de posiciones distintas en una formulación ___.",
                     "answers": [
-                      "Sócrates (r)",
-                      "Platón",
-                      "Hegel"
+                      "nueva",
+                      "idéntica a uno de los extremos",
+                      "sin relación con ninguna postura"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿De qué consta el proceso dialéctico?",
+                    "question": "En el esquema simplificado, la posición que se opone a la tesis se llama ___.",
                     "answers": [
-                      "De tesis, antítesis y síntesis (r)",
-                      "De preguntas, respuestas y análisis",
-                      "De historia, sociedad y crítica"
+                      "antítesis",
+                      "síntesis",
+                      "premisa final"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué representa la síntesis en la dialéctica?",
+                    "question": "Si dos posturas explican aspectos diferentes de un problema, una síntesis puede intentar ___ ambos aspectos.",
                     "answers": [
-                      "Una solución a la contradicción (r)",
-                      "Un conflicto entre diferentes puntos",
-                      "Una crítica a una idea establecida"
+                      "articular",
+                      "descartar",
+                      "ignorar"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Quién usó la dialéctica para estudiar el cambio social?",
+                    "question": "Marx utilizó ideas dialécticas para estudiar cambios en la organización ___ y económica.",
                     "answers": [
-                      "Marx (r)",
-                      "Sócrates",
-                      "Platón"
+                      "social",
+                      "gráfica",
+                      "lingüística únicamente"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Cuál es el papel de la dialéctica en la filosofía?",
+                    "question": "Una síntesis no es necesariamente una posición intermedia: puede ___ los términos del problema.",
                     "answers": [
-                      "Entender y resolver problemas complejos (r)",
-                      "Promover la crítica sin solución",
-                      "Rechazar contradicciones entre ideas"
+                      "replantear",
+                      "mantener siempre intactos",
+                      "declarar intocables"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿En qué áreas ayuda la síntesis?",
+                    "question": "Para evaluar una propuesta de síntesis, conviene comprobar si responde a las ___ que motivaron el debate.",
                     "answers": [
-                      "Ciencia y política (r)",
-                      "Deportes y cultura",
-                      "Arte y música"
+                      "objeciones",
+                      "firmas",
+                      "fechas de impresión"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

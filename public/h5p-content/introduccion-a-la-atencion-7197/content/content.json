@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Atención plena* - estado de conciencia plena y enfocada\n*Meditación* - práctica mental para la concentración\n*Bienestar* - estado de salud física y emocional\n*Estrés* - tensión física y mental excesiva",
+                "textField": "*Atención plena* - atención al momento presente sin juzgar de inmediato lo que se experimenta\n*Meditación* - conjunto de prácticas que pueden implicar concentración u observación de la experiencia\n*Bienestar* - estado de salud física y emocional\n*Estrés* - respuesta física o psicológica ante demandas o amenazas percibidas",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Concentración* - atención fijada en algo específico\n*Emociones* - reacciones afectivas ante situaciones\n*Percepción* - proceso de captar información sensorial\n*Reacción* - respuesta física o emocional ante un estímulo",
+                "textField": "*Concentración* - atención fijada en algo específico\n*Emociones* - reacciones afectivas ante situaciones\n*Percepción* - organización e interpretación de la información sensorial\n*Reacción* - respuesta física o emocional ante un estímulo",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La atención plena te ayuda a reducir el estrés ...* - ... y a sentirte más equilibrado.\n*La práctica de la meditación aumenta la concentración ...* - ... y mejora el bienestar emocional.\n*Al practicar atención plena, reconoces tus emociones ...* - ... y puedes gestionarlas mejor.",
+                "textField": "Concentrarse en una voz entre varias conversaciones es un ejemplo de atención *selectiva*.\nMantener el foco en una tarea durante un intervalo exige atención *sostenida*.\nLa atención plena implica observar la experiencia presente sin *juzgar* de inmediato lo que se nota.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*En las relaciones, la atención plena fomenta la comprensión ...* - ... y mejora la comunicación.\n*Escuchar a tu cuerpo con atención plena ...* - ... ayuda a prevenir problemas de salud.\n*La atención plena en la escuela mejora la concentración ...* - ... y facilita la resolución de problemas.",
+                "textField": "En algunas prácticas de atención plena, la respiración funciona como *ancla* para volver al presente.\nCambiar repetidamente entre dos tareas exigentes puede generar un costo en tiempo y *precisión*.\nUn ejercicio de atención plena puede resultar útil en ciertos contextos, pero no garantiza el mismo *beneficio* para todas las personas.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La atención plena te ayuda a reducir el estrés.",
-                      "La atención plena solo se practica en la meditación."
+                      "Concentrarse en una voz entre varias conversaciones es un ejemplo de atención selectiva.",
+                      "Concentrarse en una voz entre varias conversaciones es un ejemplo de atención difusa sin selección."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La meditación es una forma de practicarla.",
-                      "El estrés aumenta cuando practicamos atención plena."
+                      "La atención plena implica observar la experiencia presente sin juzgar de inmediato lo que se nota.",
+                      "La atención plena implica observar la experiencia presente sin percibir de inmediato lo que se nota."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La atención plena mejora el manejo emocional.",
-                      "La atención plena no influye en las emociones."
+                      "Cambiar repetidamente entre dos tareas exigentes puede generar un costo en tiempo y precisión.",
+                      "Cambiar repetidamente entre dos tareas exigentes puede generar un costo en tiempo y tamaño del monitor."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué ayuda a mejorar la atención plena?",
+                    "question": "Concentrarse en una voz entre varias conversaciones es un ejemplo de atención ___.",
                     "answers": [
-                      "La meditación (r)",
-                      "El uso de redes sociales",
-                      "El estrés constante"
+                      "selectiva",
+                      "difusa sin selección",
+                      "exclusivamente involuntaria"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Cómo mejora la atención plena el bienestar?",
+                    "question": "Mantener el foco en una tarea durante un intervalo exige atención ___.",
                     "answers": [
-                      "Disminuye el estrés y aumenta la calma (r)",
-                      "Aumenta la ansiedad y el miedo",
-                      "Hace que las emociones sean más intensas"
+                      "sostenida",
+                      "dividida por definición",
+                      "ausente"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué influye la atención plena en las relaciones?",
+                    "question": "La atención plena implica observar la experiencia presente sin ___ de inmediato lo que se nota.",
                     "answers": [
-                      "Fomenta la comprensión y confianza (r)",
-                      "Hace que los conflictos aumenten",
-                      "Genera malentendidos y frustración"
+                      "juzgar",
+                      "percibir",
+                      "advertir"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué efecto tiene la atención plena en las emociones?",
+                    "question": "En algunas prácticas de atención plena, la respiración funciona como ___ para volver al presente.",
                     "answers": [
-                      "Ayuda a comprender y controlar las emociones (r)",
-                      "Hace que las emociones sean incontrolables",
-                      "Reduce la conciencia emocional"
+                      "ancla",
+                      "diagnóstico",
+                      "resultado garantizado"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Cuál es una forma de practicar la atención plena?",
+                    "question": "Cambiar repetidamente entre dos tareas exigentes puede generar un costo en tiempo y ___.",
                     "answers": [
-                      "Prestar atención a la respiración (r)",
-                      "Evitar pensar en el presente",
-                      "Hablar de tus emociones a otras personas"
+                      "precisión",
+                      "tamaño del monitor",
+                      "fecha de inicio"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué favorece la atención plena en la escuela?",
+                    "question": "Un ejercicio de atención plena puede resultar útil en ciertos contextos, pero no garantiza el mismo ___ para todas las personas.",
                     "answers": [
-                      "Mejora la concentración y paciencia (r)",
-                      "Causa mayores distracciones",
-                      "Aumenta el estrés antes de los exámenes"
+                      "beneficio",
+                      "nombre",
+                      "formato"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

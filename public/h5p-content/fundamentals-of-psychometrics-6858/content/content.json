@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Psychometrics* - science of measuring psychological traits\n*Reliability* - consistency of test results over time\n*Validity* - test measures what it intends\n*Norming* - creating a comparison group for tests",
+                "textField": "*Psychometrics* - science of measuring psychological traits\n*Reliability* - consistency or precision of scores under relevant conditions, such as across occasions or raters\n*Validity* - degree to which evidence and theory support a specific interpretation and use of scores\n*Norming* - collecting reference scores from a defined group to aid interpretation",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Personality tests* - assess character traits of people\n*Performance tests* - evaluate specific skills or abilities\n*Cognitive level* - a person&#039;s mental ability or intelligence\n*Extraversion* - personality trait of sociability",
+                "textField": "*Personality tests* - assess character traits of people\n*Performance tests* - evaluate specific skills or abilities\n*Cognitive performance* - observed performance on tasks involving abilities such as memory or reasoning\n*Extraversion* - personality trait of sociability",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Psychologists ...* - ... develop tests to measure traits precisely.\n*A reliable test ...* - ... produces stable results repeatedly.\n*Personality tests ...* - ... assess traits like extraversion or neuroticism.",
+                "textField": "Psychometrics studies how to develop and evaluate psychological *measures*.\nA test that gives very different scores under comparable conditions may have low *reliability*.\nValidity concerns whether evidence supports how a score is *interpreted* and used.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Norming creates ...* - ... a comparison group for test results.\n*Cultural background ...* - ... affects performance on some tests.\n*Psychometrics applies  ...* - ...  in education, work, and clinical psychology.",
+                "textField": "A comparison group whose scores provide a reference is called a *normative* sample.\nA test may be consistent without measuring the intended *construct*.\nIf results are used across language groups, researchers should check for *bias* rather than assume the test works equally well for all.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Psychometrics measures intelligence and personality traits.",
-                      "Psychometric tests always give perfect results."
+                      "Psychometrics studies how to develop and evaluate psychological measures.",
+                      "Psychometrics studies how to develop and evaluate psychological treatments only."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Reliable tests give consistent results over time.",
-                      "Validity means tests are easy to complete."
+                      "Validity concerns whether evidence supports how a score is interpreted and used.",
+                      "Validity concerns whether evidence supports how a score is printed and used."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Norming involves a comparison group for tests.",
-                      "Norming excludes diverse groups of people."
+                      "A test may be consistent without measuring the intended construct.",
+                      "A test may be consistent without measuring the intended response sheet."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What does psychometrics study?",
+                    "question": "Psychometrics studies how to develop and evaluate psychological ___.",
                     "answers": [
-                      "measuring psychological traits",
-                      "treating mental illnesses",
-                      "teaching psychology students"
+                      "measures",
+                      "treatments only",
+                      "medications"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What shows a test's reliability?",
+                    "question": "A test that gives very different scores under comparable conditions may have low ___.",
                     "answers": [
-                      "consistent results when repeated",
-                      "fast completion time",
-                      "easy questions"
+                      "reliability",
+                      "page count",
+                      "duration"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What is the purpose of norming?",
+                    "question": "Validity concerns whether evidence supports how a score is ___ and used.",
                     "answers": [
-                      "creating a comparison group",
-                      "making tests shorter",
-                      "removing cultural bias"
+                      "interpreted",
+                      "printed",
+                      "sorted by name"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "Which test measures personality traits?",
+                    "question": "A comparison group whose scores provide a reference is called a ___ sample.",
                     "answers": [
-                      "personality test",
-                      "performance test",
-                      "IQ test"
+                      "normative",
+                      "clinical diagnosis",
+                      "response-scale"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "Why must culture be considered?",
+                    "question": "A test may be consistent without measuring the intended ___.",
                     "answers": [
-                      "it influences test results",
-                      "it changes test length",
-                      "it increases test speed"
+                      "construct",
+                      "response sheet",
+                      "testing date"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What is important ethically?",
+                    "question": "If results are used across language groups, researchers should check for ___ rather than assume the test works equally well for all.",
                     "answers": [
-                      "fairness and confidentiality",
-                      "speed and accuracy",
-                      "popularity of tests"
+                      "bias",
+                      "chapter titles",
+                      "test length alone"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Discourse* - exchange of ideas or theories\n*Argumentation* - presenting reasons to support statements\n*Logic* - method of reasoning to draw conclusions\n*Concepts* - abstract ideas or categories",
+                "textField": "*Discourse* - exchange of ideas or theories\n*Argumentation* - presenting reasons to support statements\n*Logic* - the study of inference and what follows from premises\n*Concepts* - abstract ideas or categories",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Criticism* - evaluation or analysis of arguments\n*Dialectics* - method of opposing ideas for development\n*Perspective* - individual worldview influencing thinking\n*Conclusion* - summary of the discourse&#039;s results",
+                "textField": "*Criticism* - evaluation or analysis of arguments\n*Dialectics* - a family of approaches that develop or test positions through tensions and objections\n*Perspective* - individual worldview influencing thinking\n*Conclusion* - the statement that the premises of an argument are offered to support",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Philosophical discourses ...* - ... help develop new perspectives.\n*Argumentation in philosophy ...* - ... relies on clear reasoning.\n*Logic in discussions ...* - ... ensures valid conclusions are drawn.",
+                "textField": "The statements offered in support of a conclusion are its *premises*.\nAn example that satisfies the stated conditions but not the proposed result is a *counterexample*.\nA rule requiring the conclusion to be true whenever the premises are true is a rule of deductive *validity*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*A central question ...* - ... guides philosophical debates.\n*Criticism of arguments ...* - ... sharpens the overall discussion.\n*Philosophers analyze concepts  ...* - ...  to avoid misunderstandings.",
+                "textField": "Clarifying a word can reveal whether apparent disagreement comes from using it in different *senses*.\nIn some uses, dialectical inquiry develops a view by considering positions and their *objections*.\nResponding to someone's strongest plausible argument rather than a caricature is an exercise in interpretive *charity*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "A philosophical discourse exchanges different ideas and theories.",
-                      "Philosophical discourses only focus on one idea."
+                      "The statements offered in support of a conclusion are its premises.",
+                      "The statements offered in support of a conclusion are its counterexamples."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Philosophical discourses often begin with a central question.",
-                      "The conclusion of a discourse ends all debates."
+                      "A rule requiring the conclusion to be true whenever the premises are true is a rule of deductive validity.",
+                      "A rule requiring the conclusion to be true whenever the premises are true is a rule of deductive popularity."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Logic helps to ensure clear and structured reasoning.",
-                      "Dialectics is not relevant in philosophical discourse."
+                      "In some uses, dialectical inquiry develops a view by considering positions and their objections.",
+                      "In some uses, dialectical inquiry develops a view by considering positions and their publication formats."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What is a philosophical discourse?",
+                    "question": "The statements offered in support of a conclusion are its ___.",
                     "answers": [
-                      "a conversation with exchanged ideas",
-                      "a debate with fixed answers",
-                      "a one-sided argument"
+                      "premises",
+                      "counterexamples",
+                      "consequences"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What does argumentation rely on in philosophy?",
+                    "question": "An example that satisfies the stated conditions but not the proposed result is a ___.",
                     "answers": [
-                      "clear reasoning with support",
-                      "personal opinions without evidence",
-                      "emotional appeals"
+                      "counterexample",
+                      "supporting instance",
+                      "restatement"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What does logic help philosophers do?",
+                    "question": "A rule requiring the conclusion to be true whenever the premises are true is a rule of deductive ___.",
                     "answers": [
-                      "draw correct conclusions",
-                      "engage in personal reflection",
-                      "avoid contradiction in ideas"
+                      "validity",
+                      "popularity",
+                      "certainty about every premise"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What does a central question do in a discourse?",
+                    "question": "Clarifying a word can reveal whether apparent disagreement comes from using it in different ___.",
                     "answers": [
-                      "guides the discussion",
-                      "limits the conversation",
-                      "avoids confusion in debate"
+                      "senses",
+                      "fonts",
+                      "languages only"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What is dialectics?",
+                    "question": "In some uses, dialectical inquiry develops a view by considering positions and their ___.",
                     "answers": [
-                      "method of contrasting ideas",
-                      "a form of argument without evidence",
-                      "focused solely on one idea"
+                      "objections",
+                      "publication formats",
+                      "popularity alone"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "Why are concepts carefully analyzed in philosophy?",
+                    "question": "Responding to someone's strongest plausible argument rather than a caricature is an exercise in interpretive ___.",
                     "answers": [
-                      "to prevent misunderstandings",
-                      "to avoid personal opinions",
-                      "to create confusion in debates"
+                      "charity",
+                      "distortion",
+                      "avoidance"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

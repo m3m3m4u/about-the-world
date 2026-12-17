@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Himalaya* - cadena montañosa más alta de la Tierra\n*Altitud* - altura sobre el nivel del mar\n*Oasis* - lugar con agua en el desierto\n*Precipitaciones* - cantidad de lluvia o nieve",
+                "textField": "*Himalaya* - cadena montañosa más alta de la Tierra\n*Altitud* - altura sobre el nivel del mar\n*Oasis* - lugar con agua en el desierto\n*Precipitaciones* - caídas de agua atmosférica, como lluvia, nieve o granizo",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Monzónicas* - lluvias estacionales fuertes\n*Ganadería* - cría de animales domésticos\n*Barreras geográficas* - obstáculos naturales al acceso\n*Vegetación* - plantas de una región",
+                "textField": "*Monzónicas* - asociadas con los vientos que cambian de dirección según la estación\n*Ganadería* - cría de animales domésticos\n*Barreras geográficas* - obstáculos naturales al acceso\n*Vegetación* - plantas de una región",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El Himalaya ...* - ... modifica el clima de Asia.\n*Las montañas ...* - ... dificultan el acceso a ríos.\n*Los pueblos ...* - ... viven en valles montañosos bajos.",
+                "textField": "El Himalaya se elevó por la colisión de las placas India y *Euroasiática*.\nAl subir por la ladera meridional de una cordillera, el aire húmedo puede enfriarse y producir *precipitaciones*.\nDespués de perder humedad en barlovento, el aire puede dejar una *sombra de lluvia* en la ladera opuesta.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El desierto ...* - ... presenta temperaturas extremas y áridas.\n*Las lluvias ...* - ... llegan gracias al Himalaya.\n*Los oasis ...* - ... permiten la agricultura en el desierto.",
+                "textField": "El desierto de Taklamakán se encuentra en la cuenca del *Tarim*, en el oeste de China.\nLa nieve estacional y los glaciares almacenan agua que puede alimentar ríos durante el *deshielo*.\nEn algunas rutas desérticas, los *oasis* permitían abastecerse de agua.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "El Himalaya separa India del resto de Asia.",
-                      "El Himalaya es una cordillera en Europa."
+                      "El Himalaya se elevó por la colisión de las placas India y Euroasiática.",
+                      "El Himalaya se elevó por la colisión de las placas India y de Nazca."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "En las cumbres hay nieve todo el año.",
-                      "Los desiertos tienen mucha vegetación."
+                      "Después de perder humedad en barlovento, el aire puede dejar una sombra de lluvia en la ladera opuesta.",
+                      "Después de perder humedad en barlovento, el aire puede dejar una llanura aluvial en la ladera opuesta."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los desiertos tienen temperaturas extremas.",
-                      "En las alturas del Himalaya vive mucha gente."
+                      "La nieve estacional y los glaciares almacenan agua que puede alimentar ríos durante el deshielo.",
+                      "La nieve estacional y los glaciares almacenan agua que puede alimentar ríos durante el máximo congelamiento por sí solo."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué cadena montañosa es la más alta?",
+                    "question": "El Himalaya se elevó por la colisión de las placas India y ___.",
                     "answers": [
-                      "El Himalaya",
-                      "Los Andes",
-                      "Los Alpes"
+                      "Euroasiática",
+                      "de Nazca",
+                      "del Pacífico"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Cómo es el clima en las cumbres del Himalaya?",
+                    "question": "Al subir por la ladera meridional de una cordillera, el aire húmedo puede enfriarse y producir ___.",
                     "answers": [
-                      "Muy frío con nieve todo el año",
-                      "Templado y seco",
-                      "Caluroso y húmedo"
+                      "precipitaciones",
+                      "mareas",
+                      "subducción"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué caracteriza a los desiertos de Asia?",
+                    "question": "Después de perder humedad en barlovento, el aire puede dejar una ___ en la ladera opuesta.",
                     "answers": [
-                      "Temperaturas extremas y escasa vegetación",
-                      "Clima templado y lluvioso",
-                      "Abundante agua y vegetación densa"
+                      "sombra de lluvia",
+                      "llanura aluvial",
+                      "marea de tormenta"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Dónde es posible la agricultura en los desiertos?",
+                    "question": "El desierto de Taklamakán se encuentra en la cuenca del ___, en el oeste de China.",
                     "answers": [
-                      "En oasis y a lo largo de ríos",
-                      "En todas las zonas desérticas",
-                      "Solo en las cumbres montañosas"
+                      "Tarim",
+                      "Mekong",
+                      "Ganges"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué función tiene el Himalaya en el clima?",
+                    "question": "La nieve estacional y los glaciares almacenan agua que puede alimentar ríos durante el ___.",
                     "answers": [
-                      "Permite lluvias monzónicas en India",
-                      "Bloquea toda la lluvia en Asia",
-                      "Provoca sequías en India"
+                      "deshielo",
+                      "máximo congelamiento por sí solo",
+                      "oleaje marino"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Por qué los desiertos fueron rutas comerciales importantes?",
+                    "question": "En algunas rutas desérticas, los ___ permitían abastecerse de agua.",
                     "answers": [
-                      "Porque permitían intercambio de bienes y culturas",
-                      "Porque eran fáciles de cruzar",
-                      "Porque tenían mucha agua"
+                      "oasis",
+                      "glaciares costeros",
+                      "cumbres sin fuentes"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

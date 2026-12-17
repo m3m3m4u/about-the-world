@@ -247,7 +247,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "a7:a10\n*Fauvismo - Estilo artístico con énfasis en colores puros y vívidos* - \n*Cubismo - Tendencia artística que rompe con la perspectiva tradicional* - \n*Textura - Característica táctil y visual de una superficie en el arte* - \n*Simbolismo - Uso de símbolos para representar ideas o cualidades* -",
+                "textField": "*Corfú* - ¿En qué isla nació el príncipe Felipe?\n*Marina Real Británica* - ¿En qué cuerpo sirvió durante la Segunda Guerra Mundial?\n*1947* - ¿En qué año se casó con la princesa Isabel?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -341,7 +341,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Abstracto - Arte que no representa objetos de la realidad de manera directa* - \n*Cerámica - Arte de crear objetos de arcilla endurecida por el calor* - \n*Constelaciones - Serie famosa de obras de Joan Miró* - \n*Folklore - Tradición y cultura popular de una comunidad* -",
+                "textField": "*Duque de Edimburgo* - ¿Qué título recibió en 1947?\n*cuatro* - ¿Cuántos hijos tuvieron Felipe e Isabel?\n*2021* - ¿En qué año murió el príncipe Felipe?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -435,7 +435,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Joan Miró nació en Barcelona ...* - ... el 20 de abril de 1893.\n*Estudió en la Escuela de Bellas ...* - ... Artes de Barcelona.\n*Miró fue influido por el surrealismo ...* - ... y el cubismo.",
+                "textField": "Felipe nació en *Corfú*.\nFelipe sirvió en la *Marina Real Británica* durante la Segunda Guerra Mundial.\nFelipe se casó con Isabel en *1947*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -529,7 +529,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Sus obras incluyen texturas ...* - ... y materiales no convencionales.\n*Miró expandió los límites ...* - ... del surrealismo.\n*Recibió reconocimientos y ...* - ... exposiciones internacionales.\n*Su legado sigue inspirando ...* - ... a artistas contemporáneos.",
+                "textField": "El título otorgado a Felipe en 1947 fue *Duque de Edimburgo*.\nIsabel y Felipe tuvieron *cuatro* hijos.\nEl príncipe Felipe murió en *2021*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -635,32 +635,32 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Miró es conocido por su estilo surrealista y abstracto.",
-                      "Joan Miró nunca experimentó con técnicas no convencionales."
+                      "Felipe nació en Corfú.",
+                      "Felipe nació en Creta."
                     ],
                     "subContentId": "cc63b29c-f6ac-4615-af69-434111618d68",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Contribuyó al arte con pinturas, esculturas y cerámicas.",
-                      "Su estilo se mantuvo constante a lo largo de su carrera."
+                      "Felipe sirvió en la Marina Real Británica durante la Segunda Guerra Mundial.",
+                      "Felipe sirvió en la Marina mercante griega durante la Segunda Guerra Mundial."
                     ],
                     "subContentId": "cd24aea7-db44-40f1-8542-353d081c89a5",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Su primera exposición individual fue en Barcelona en 1918.",
-                      "Miró no tuvo influencia en la cultura popular."
+                      "Felipe se casó con Isabel en 1947.",
+                      "Felipe se casó con Isabel en 1937."
                     ],
                     "subContentId": "5c9644a2-a137-4f44-8ac6-10ea9ff82527",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Incorporó elementos de la cultura catalana en su obra.",
-                      "Rechazó la abstracción y el simbolismo en su arte."
+                      "El título otorgado a Felipe en 1947 fue Duque de Edimburgo.",
+                      "El título otorgado a Felipe en 1947 fue Duque de York."
                     ],
                     "subContentId": "1b36db4b-8252-461b-8ce5-abeda55701bd",
                     "tip": ""
@@ -756,62 +756,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿En qué ciudad nació Joan Miró?",
+                    "question": "¿En qué isla nació el príncipe Felipe?",
                     "answers": [
-                      "Barcelona",
-                      "Madrid",
-                      "París",
-                      "Roma"
+                      "Corfú",
+                      "Creta",
+                      "Malta"
                     ],
                     "subContentId": "8e6ddb02-8579-4044-9d15-86d13bf1fcfb"
                   },
                   {
-                    "question": "¿Qué movimiento artístico influenció fuertemente a Miró?",
+                    "question": "¿En qué cuerpo sirvió durante la Segunda Guerra Mundial?",
                     "answers": [
-                      "Surrealismo",
-                      "Impresionismo",
-                      "Realismo",
-                      "Expresionismo"
+                      "Marina Real Británica",
+                      "Marina mercante griega",
+                      "Real Fuerza Aérea canadiense"
                     ],
                     "subContentId": "63dc5081-18be-4d5f-8e4a-40d2aa949727"
                   },
                   {
-                    "question": "¿Cuál es una serie famosa de Miró?",
+                    "question": "¿En qué año se casó con la princesa Isabel?",
                     "answers": [
-                      "Constelaciones",
-                      "Naturalezas muertas",
-                      "Paisajes urbanos",
-                      "Retratos"
+                      "1947",
+                      "1937",
+                      "1957"
                     ],
                     "subContentId": "b09fc50e-5826-4b71-9c4a-360a1a577ab5"
                   },
                   {
-                    "question": "¿Qué técnica es notable en la obra de Miró?",
+                    "question": "¿Qué título recibió en 1947?",
                     "answers": [
-                      "Uso de texturas y materiales inusuales",
-                      "Pinceladas gruesas",
-                      "Dibujo detallado",
-                      "Pintura al óleo tradicional"
+                      "Duque de Edimburgo",
+                      "Duque de York",
+                      "Príncipe de Gales"
                     ],
                     "subContentId": "a8130774-6bd9-421d-af96-a2bacab1eed0"
                   },
                   {
-                    "question": "¿Dónde se encuentra la Fundación Joan Miró?",
+                    "question": "¿Cuántos hijos tuvieron Felipe e Isabel?",
                     "answers": [
-                      "Barcelona",
-                      "Madrid",
-                      "Londres",
-                      "Nueva York"
+                      "cuatro",
+                      "dos",
+                      "seis"
                     ],
                     "subContentId": "14882f1b-957e-4086-9edb-24ac386d7cdf"
                   },
                   {
-                    "question": "¿En qué se destacó Miró además de la pintura?",
+                    "question": "¿En qué año murió el príncipe Felipe?",
                     "answers": [
-                      "Escultura y cerámica",
-                      "Fotografía",
-                      "Arquitectura",
-                      "Música"
+                      "2021",
+                      "2011",
+                      "2001"
                     ],
                     "subContentId": "7eaf87fb-2053-4138-8612-c5365ea41857"
                   }

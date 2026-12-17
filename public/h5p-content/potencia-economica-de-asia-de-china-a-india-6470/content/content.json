@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Economía* - sistema de producción y consumo de bienes\n*Industria* - actividad productiva con máquinas y trabajadores\n*Exportador* - país que vende productos al extranjero\n*Tecnologías* - conocimientos aplicados para crear productos",
+                "textField": "*Economía* - sistema de producción, distribución y consumo de bienes y servicios\n*Industria* - actividad productiva con máquinas y trabajadores\n*Exportador* - persona, empresa o país que vende bienes o servicios al extranjero\n*Tecnologías* - conocimientos aplicados para crear productos",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*TIC* - tecnologías de información y comunicación\n*Productividad* - cantidad producida en un tiempo dado\n*Robótica* - uso de robots para tareas automáticas\n*ASEAN* - asociación económica de países del sudeste asiático",
+                "textField": "*TIC* - tecnologías de información y comunicación\n*Productividad* - relación entre la producción y los recursos utilizados para obtenerla\n*Robótica* - uso de robots para tareas automáticas\n*ASEAN* - asociación regional de países del Sudeste Asiático que cooperan en varios ámbitos",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Asia crece rápidamente ...* - ... y domina el mercado global.\n*China exporta mercancías ...* - ... y tecnologías avanzadas hoy.\n*India avanza mucho ...* - ... en sectores de tecnología.",
+                "textField": "Para comparar dos cifras del PIB de un mismo año, primero hay que comprobar si ambas usan la misma *unidad monetaria*.\nEn China, la fabricación de aparatos electrónicos pertenece al sector *industrial*.\nEn India, prestar soporte informático a una empresa extranjera es una exportación de *servicios*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Japón destaca siempre ...* - ... por su alta productividad.\n*Corea del Sur desarrolla ...* - ... robótica e inteligencia artificial.\n*Los países ASEAN fomentan ...* - ... el comercio entre ellos.",
+                "textField": "Cuando una empresa reparte el suministro de un componente entre varios fabricantes para no depender de uno solo, está *diversificando* su abastecimiento.\nLa participación de una empresa en una cadena mundial de producción no implica que realice *todas las etapas* en un mismo país.\nPara pasar del montaje a tareas de diseño, una empresa suele necesitar personal con otras *competencias* técnicas.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Asia es crucial en la economía global.",
-                      "China sigue siendo una economía agrícola."
+                      "Para comparar dos cifras del PIB de un mismo año, primero hay que comprobar si ambas usan la misma unidad monetaria.",
+                      "Para comparar dos cifras del PIB de un mismo año, primero hay que comprobar si ambas usan la misma zona horaria."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "China es la segunda economía más grande.",
-                      "India no tiene empresas internacionales."
+                      "En India, prestar soporte informático a una empresa extranjera es una exportación de servicios.",
+                      "En India, prestar soporte informático a una empresa extranjera es una exportación de minerales."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "India ha cambiado a economía de servicios.",
-                      "Corea del Sur no tiene industrias fuertes."
+                      "La participación de una empresa en una cadena mundial de producción no implica que realice todas las etapas en un mismo país.",
+                      "La participación de una empresa en una cadena mundial de producción no implica que realice una parte del proceso en un mismo país."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Cuál es la segunda economía mundial?",
+                    "question": "Para comparar dos cifras del PIB de un mismo año, primero hay que comprobar si ambas usan la misma ___.",
                     "answers": [
-                      "China",
-                      "India",
-                      "Japón"
+                      "unidad monetaria",
+                      "zona horaria",
+                      "densidad de población"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué sector impulsa la economía de India?",
+                    "question": "En China, la fabricación de aparatos electrónicos pertenece al sector ___.",
                     "answers": [
-                      "Servicios y tecnología",
-                      "Agricultura",
-                      "Minería"
+                      "industrial",
+                      "agrícola",
+                      "extractivo"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué industria es fuerte en Japón?",
+                    "question": "En India, prestar soporte informático a una empresa extranjera es una exportación de ___.",
                     "answers": [
-                      "Automotriz y electrónica",
-                      "Minería y agricultura",
-                      "Textil y construcción"
+                      "servicios",
+                      "minerales",
+                      "productos agrícolas"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué marcas surcoreanas se mencionan?",
+                    "question": "Cuando una empresa reparte el suministro de un componente entre varios fabricantes para no depender de uno solo, está ___ su abastecimiento.",
                     "answers": [
-                      "Samsung y Hyundai",
-                      "Sony y Toyota",
-                      "LG y Kia"
+                      "diversificando",
+                      "concentrando",
+                      "eliminando"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué es la ASEAN?",
+                    "question": "La participación de una empresa en una cadena mundial de producción no implica que realice ___ en un mismo país.",
                     "answers": [
-                      "Asociación del Sudeste Asiático",
-                      "Asociación Europea",
-                      "Alianza Africana"
+                      "todas las etapas",
+                      "una parte del proceso",
+                      "una actividad concreta"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Cuál es un desafío económico de Asia?",
+                    "question": "Para pasar del montaje a tareas de diseño, una empresa suele necesitar personal con otras ___ técnicas.",
                     "answers": [
-                      "Contaminación y desigualdad",
-                      "Abundancia de recursos",
-                      "Crecimiento lento"
+                      "competencias",
+                      "monedas",
+                      "barreras comerciales"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

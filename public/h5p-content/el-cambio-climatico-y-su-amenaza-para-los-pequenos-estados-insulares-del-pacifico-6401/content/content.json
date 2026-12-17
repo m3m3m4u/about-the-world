@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Cambio climático* - variación prolongada del clima global\n*Gases de efecto invernadero* - gases que atrapan calor atmosférico\n*Calentamiento de la Tierra* - aumento de temperatura planetaria\n*Arrecifes de coral* - ecosistemas marinos formados por corales",
+                "textField": "*Cambio climático* - variación prolongada del clima global\n*Gases de efecto invernadero* - gases que absorben y emiten radiación infrarroja\n*Calentamiento de la Tierra* - aumento de temperatura planetaria\n*Arrecifes de coral* - ecosistemas marinos formados por corales",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Salinización* - aumento de sal en el suelo o agua\n*Desastres naturales* - eventos naturales con daños importantes\n*Biodiversidad* - variedad de especies en un ecosistema\n*Infraestructura* - instalaciones físicas para actividades humanas",
+                "textField": "*Salinización* - aumento de sal en el suelo o agua\n*Desastres* - daños y trastornos graves cuando una amenaza afecta a una sociedad expuesta y vulnerable\n*Biodiversidad* - variedad de especies en un ecosistema\n*Infraestructura* - instalaciones físicas para actividades humanas",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El cambio climático afecta ...* - ... profundamente a las islas del Pacífico.\n*Las tormentas fuertes ...* - ... destruyen casas y cultivos isleños.\n*Los arrecifes de coral ...* - ... son muy sensibles al agua salada.",
+                "textField": "La subida del nivel medio del mar aumenta el riesgo de *inundación* en costas bajas de las islas del Pacífico.\nLa entrada de agua salada en pozos o suelos se denomina *salinización*.\nTemperaturas marinas altas durante períodos prolongados pueden provocar *blanqueamiento de corales* en los arrecifes.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Los habitantes pierden ...* - ... hogares debido al aumento del mar.\n*La biodiversidad disminuye ...* - ... por el daño a los ecosistemas marinos.\n*Los costos de vida ...* - ... aumentan por la dependencia en importaciones.",
+                "textField": "Los atoles bajos disponen de poca *tierra elevada* a la que trasladar viviendas expuestas a inundaciones.\nUn clima más cálido puede favorecer ciclones intensos sin que aumente su número total. Una medida de intensidad es la *velocidad máxima sostenida del viento*.\nConservar manglares y adaptar edificios son medidas locales de *adaptación*, distintas de reducir las emisiones globales.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "El cambio climático provoca aumento del nivel del mar.",
-                      "Los estados insulares del Pacífico son inmunes al cambio."
+                      "La subida del nivel medio del mar aumenta el riesgo de inundación en costas bajas de las islas del Pacífico.",
+                      "La subida del nivel medio del mar aumenta el riesgo de retroceso de glaciares alpinos en costas bajas de las islas del Pacífico."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Las tormentas en el Pacífico son más frecuentes.",
-                      "Las temperaturas bajas benefician la agricultura isleña."
+                      "Temperaturas marinas altas durante períodos prolongados pueden provocar blanqueamiento de corales en los arrecifes.",
+                      "Temperaturas marinas altas durante períodos prolongados pueden provocar crecimiento garantizado de todos los corales en los arrecifes."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El agua salada destruye cosechas en las islas.",
-                      "Los arrecifes de coral no se ven afectados."
+                      "Un clima más cálido puede favorecer ciclones intensos sin que aumente su número total. Una medida de intensidad es la velocidad máxima sostenida del viento.",
+                      "Un clima más cálido puede favorecer ciclones intensos sin que aumente su número total. Una medida de intensidad es la cantidad de ciclones por temporada."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué causa principalmente el cambio climático?",
+                    "question": "La subida del nivel medio del mar aumenta el riesgo de ___ en costas bajas de las islas del Pacífico.",
                     "answers": [
-                      "El aumento de gases de efecto invernadero",
-                      "La contaminación plástica en los océanos",
-                      "La deforestación en regiones frías"
+                      "inundación",
+                      "retroceso de glaciares alpinos",
+                      "descenso del nivel del agua"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Cómo afecta el aumento del nivel del mar a las islas?",
+                    "question": "La entrada de agua salada en pozos o suelos se denomina ___.",
                     "answers": [
-                      "Provoca inundaciones y pérdida de tierras",
-                      "Mejora la fertilidad del suelo",
-                      "Reduce la frecuencia de tormentas"
+                      "salinización",
+                      "recarga con agua dulce",
+                      "desalinización"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Por qué es difícil cultivar en las islas?",
+                    "question": "Temperaturas marinas altas durante períodos prolongados pueden provocar ___ en los arrecifes.",
                     "answers": [
-                      "El agua salada destruye los cultivos",
-                      "Las temperaturas son muy bajas",
-                      "No hay suficiente sol para las plantas"
+                      "blanqueamiento de corales",
+                      "crecimiento garantizado de todos los corales",
+                      "enfriamiento del agua superficial"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué aumenta la frecuencia de tifones y ciclones?",
+                    "question": "Los atoles bajos disponen de poca ___ a la que trasladar viviendas expuestas a inundaciones.",
                     "answers": [
-                      "El cambio climático",
-                      "La actividad volcánica",
-                      "La contaminación del aire"
+                      "tierra elevada",
+                      "superficie marina",
+                      "llanura costera baja"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué problemas enfrenta la infraestructura isleña?",
+                    "question": "Un clima más cálido puede favorecer ciclones intensos sin que aumente su número total. Una medida de intensidad es la ___.",
                     "answers": [
-                      "No está protegida contra inundaciones",
-                      "Tiene tecnología avanzada para tormentas",
-                      "Es autosuficiente en recursos"
+                      "velocidad máxima sostenida del viento",
+                      "cantidad de ciclones por temporada",
+                      "fecha del primer ciclón del año"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Por qué migran algunos habitantes?",
+                    "question": "Conservar manglares y adaptar edificios son medidas locales de ___, distintas de reducir las emisiones globales.",
                     "answers": [
-                      "Las condiciones de vida se vuelven difíciles",
-                      "Buscan mejores trabajos en la ciudad",
-                      "Quieren explorar otras culturas"
+                      "adaptación",
+                      "medición únicamente estadística",
+                      "mitigación del calentamiento mediante recortes de emisiones"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

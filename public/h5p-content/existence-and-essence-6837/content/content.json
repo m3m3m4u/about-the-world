@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Existence* - the state of being or presence\n*Essence* - core or fundamental nature of something\n*Philosophy* - study of fundamental questions about existence\n*Immutable* - unable to change over time",
+                "textField": "*Existence* - the fact that something is, rather than a description of what it is\n*Essence* - properties regarded as necessary for something to be the kind of thing it is\n*Philosophy* - study of fundamental questions about existence\n*Immutable* - unable to change over time",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Existence is the foundation of everything we know. ...* - ... Essence defines what makes something truly itself.\n*Philosophers ask what it means to exist. ...* - ... Existence is central to many philosophical discussions.\n*Many religions consider essence as divine. ...* - ... In literature, existence is often questioned by characters.",
+                "textField": "An existence question asks whether something is real; an essence question asks *what* it is.\nCalling a property essential means the thing could not *lack* that property and still count as the same kind of thing.\nThe colour of a particular triangle is usually an *accidental* feature: the triangle can have a different colour and remain a triangle.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Essence helps to understand the true nature of things. ...* - ... Artists represent the essence of people in their works.\n*Reflection on existence leads to a better understanding of life. ...* - ... Essence is often seen as an unchanging truth.\n*In art, existence and essence are explored creatively.  ...* - ...  Religious discussions often focus on the meaning of existence.",
+                "textField": "A description of what a unicorn would be does not establish that unicorns *exist*.\nWhen Sartre says that existence precedes essence, he argues that a person's identity is shaped through *choices and actions*.\nThe question of whether an object can change yet remain the same concerns *identity* over time.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Existence refers to the fact that something is.",
-                      "Essence refers to the fact that something exists."
+                      "An existence question asks whether something is real; an essence question asks what it is.",
+                      "An existence question asks whether something is real; an essence question asks where it is."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Essence describes the core nature of an object.",
-                      "Philosophy mainly discusses only material existence."
+                      "The colour of a particular triangle is usually an accidental feature: the triangle can have a different colour and remain a triangle.",
+                      "The colour of a particular triangle is usually an essential feature: the triangle can have a different colour and remain a triangle."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "In philosophy, existence helps understand reality.",
-                      "Art rarely explores questions of existence and essence."
+                      "When Sartre says that existence precedes essence, he argues that a person's identity is shaped through choices and actions.",
+                      "When Sartre says that existence precedes essence, he argues that a person's identity is shaped through a role fixed before birth."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What is the definition of existence?",
+                    "question": "An existence question asks whether something is real; an essence question asks ___ it is.",
                     "answers": [
-                      "The state of being or presence",
-                      "A philosophical concept of being",
-                      "The ability to change over time"
+                      "what",
+                      "where",
+                      "when"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What does essence describe?",
+                    "question": "Calling a property essential means the thing could not ___ that property and still count as the same kind of thing.",
                     "answers": [
-                      "The core nature of something",
-                      "The physical appearance of an object",
-                      "The relationship between different objects"
+                      "lack",
+                      "have",
+                      "display"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What is a common theme in philosophy?",
+                    "question": "The colour of a particular triangle is usually an ___ feature: the triangle can have a different colour and remain a triangle.",
                     "answers": [
-                      "Understanding the nature of existence",
-                      "Exploring physical attributes of objects",
-                      "Focusing on material needs and desires"
+                      "accidental",
+                      "essential",
+                      "defining"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "In many religions, what is essence often considered?",
+                    "question": "A description of what a unicorn would be does not establish that unicorns ___.",
                     "answers": [
-                      "Divine or spiritual",
-                      "A physical characteristic of humans",
-                      "A concept unrelated to life purpose"
+                      "exist",
+                      "have a definition",
+                      "can be imagined"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What does essence help us understand?",
+                    "question": "When Sartre says that existence precedes essence, he argues that a person's identity is shaped through ___.",
                     "answers": [
-                      "The true nature of things",
-                      "The scientific properties of objects",
-                      "The future of existence"
+                      "choices and actions",
+                      "a role fixed before birth",
+                      "a definition imposed on every person"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "How does art relate to existence and essence?",
+                    "question": "The question of whether an object can change yet remain the same concerns ___ over time.",
                     "answers": [
-                      "By representing the nature of things",
-                      "By focusing on abstract concepts only",
-                      "By avoiding philosophical questions entirely"
+                      "identity",
+                      "spelling",
+                      "latitude"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

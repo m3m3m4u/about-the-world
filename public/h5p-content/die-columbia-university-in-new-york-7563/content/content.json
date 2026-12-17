@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Universität ist berühmt ...* - ... für ihre Architektur und Lage.\n*Viele Studenten kommen ...* - ... aus China, Indien oder Kanada.\n*Die Lions spielen ...* - ... erfolgreich in der Ivy League.",
+                "textField": "Die spätere Columbia University wurde 1754 als *King’s College* gegründet.\nBei einer Zahl der mit einer Universität verbundenen Nobelpreisträger muss klar sein, *welche Formen der Zugehörigkeit gezählt werden*.\nBarnard College ist *ein mit Columbia verbundenes College für Frauen*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*McKim, Mead und White ...* - ... gestalteten den Hauptcampus 1896.\n*Das Barnard College ...* - ... ist mit Columbia University verbunden.\n*Die Butler Library ...* - ... gehört zu den wichtigen Universitätsgebäuden.",
+                "textField": "Der Hauptcampus liegt in *Morningside Heights* auf Manhattan.\nColumbia gehört im Hochschulsport zur *Ivy League*.\nDas lateinische *Motto* beginnt mit den Worten „In lumine Tuo“.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Columbia University wurde 1754 gegründet.",
-                      "Columbia University befindet sich in Washington D.C."
+                      "Die spätere Columbia University wurde 1754 als King’s College gegründet.",
+                      "Die spätere Columbia University wurde 1754 als Barnard College gegründet."
                     ],
                     "subContentId": "9b87692a-e7ca-4634-8a52-a865e7c42adf",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Sie liegt in Manhattan, New York City.",
-                      "Der Campus ist 50 Hektar groß."
+                      "Bei einer Zahl der mit einer Universität verbundenen Nobelpreisträger muss klar sein, welche Formen der Zugehörigkeit gezählt werden.",
+                      "Bei einer Zahl der mit einer Universität verbundenen Nobelpreisträger muss klar sein, welche Buslinien den Campus anfahren."
                     ],
                     "subContentId": "4eb207f0-7114-4fb9-8fee-f1d78a1dbff1",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Hauptcampus ist 10,5 Hektar groß.",
-                      "Barack Obama hat nie dort studiert."
+                      "Barnard College ist ein mit Columbia verbundenes College für Frauen.",
+                      "Barnard College ist ein früherer Name der gesamten Columbia University."
                     ],
                     "subContentId": "8f7fb8cf-ba3c-42f8-9e38-6a46ba71968b",
                     "tip": ""
@@ -697,11 +697,11 @@
                 },
                 "choices": [
                   {
-                    "question": "Wann wurde Columbia University gegründet?",
+                    "question": "Die spätere Columbia University wurde 1754 als ___ gegründet.",
                     "answers": [
-                      "1754",
-                      "1801",
-                      "1700"
+                      "King’s College",
+                      "Barnard College",
+                      "New York University"
                     ],
                     "subContentId": "baced2c2-097f-4673-8562-fdc5ae09f62d"
                   },
@@ -724,29 +724,29 @@
                     "subContentId": "cdd1cfb4-424a-4ddd-9b06-04c351a21c22"
                   },
                   {
-                    "question": "Wie viele Nobelpreisträger hat die Universität?",
+                    "question": "Bei einer Zahl der mit einer Universität verbundenen Nobelpreisträger muss klar sein, ___.",
                     "answers": [
-                      "103",
-                      "50",
-                      "200"
+                      "welche Formen der Zugehörigkeit gezählt werden",
+                      "welche Buslinien den Campus anfahren",
+                      "wie alt der heutige Campus ist"
                     ],
                     "subContentId": "2f210336-1ae6-47e3-8867-85bf5e61694d"
                   },
                   {
-                    "question": "Welches College ist für Frauen verbunden?",
+                    "question": "Barnard College ist ___.",
                     "answers": [
-                      "Barnard College",
-                      "Harvard College",
-                      "Princeton College"
+                      "ein mit Columbia verbundenes College für Frauen",
+                      "ein früherer Name der gesamten Columbia University",
+                      "eine Fakultät der New York University"
                     ],
                     "subContentId": "e3560057-e960-4479-bf4b-808fd8dd1429"
                   },
                   {
-                    "question": "Was ist das Motto der Universität?",
+                    "question": "Die Inschrift „In lumine Tuo videbimus lumen“ bedeutet ___.",
                     "answers": [
-                      "„In deinem Licht werden wir Licht sehen“",
-                      "„Wissen ist Macht“",
-                      "„Bildung für alle“"
+                      "In deinem Licht werden wir Licht sehen",
+                      "Im Wissen liegt alle Macht",
+                      "Aus der Vielfalt wird Einheit"
                     ],
                     "subContentId": "f4cc832d-ac9d-4e97-a269-d441973c71bb"
                   }

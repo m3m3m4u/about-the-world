@@ -211,7 +211,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*troubles alimentaires* - maladies mentales liées au comportement alimentaire\n*anorexie* - trouble alimentaire caractérisé par la restriction alimentaire\n*boulimie* - trouble alimentaire avec crises et purges\n*hyperphagie boulimique* - troubles alimentaires sans purge, crises de surconsommation",
+                "textField": "*troubles alimentaires* - maladies mentales liées au comportement alimentaire\n*anorexie* - trouble alimentaire caractérisé par la restriction alimentaire\n*boulimie* - trouble avec crises alimentaires récurrentes et comportements compensatoires répétés\n*hyperphagie boulimique* - trouble avec crises récurrentes, perte de contrôle et détresse, sans compensation régulière",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*purge* - action de se débarrasser de la nourriture, souvent par vomissements\n*calories* - unité de mesure de l&#039;énergie des aliments\n*dépression* - trouble mental caractérisé par une grande tristesse\n*angoisse* - sentiment de peur intense et irrationnel",
+                "textField": "*purge* - comportement compensatoire visant à agir sur le poids après avoir mangé, par exemple un vomissement provoqué\n*calories* - unité de mesure de l&#039;énergie des aliments\n*dépression* - trouble mental caractérisé par une grande tristesse\n*angoisse* - sentiment de peur intense et irrationnel",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*Les troubles alimentaires affectent le comportement alimentaire ...* - ... et la santé mentale des individus.\n*L&#039;anorexie entraîne un poids corporel excessivement bas ...* - ... avec un désir intense de maigrir.\n*Les crises de boulimie sont suivies de vomissements ...* - ... ou d&#039;une activité physique excessive.",
+                "textField": "Chez une personne dont le poids paraît habituel, l’aspect physique seul *ne permet pas d’exclure un trouble alimentaire*.\nLa boulimie associe des crises alimentaires à *des comportements compensatoires répétés*.\nL’hyperphagie boulimique peut comporter des crises avec perte de contrôle mais, contrairement à la boulimie, sans *comportements compensatoires réguliers*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*La détection précoce est cruciale ...* - ... pour éviter des dommages physiques ou psychiques.\n*Les troubles alimentaires sont souvent associés à des angoisses ...* - ... et une faible estime de soi.\n*La boulimie cause des variations de poids importantes ...* - ... en raison des crises récurrentes.",
+                "textField": "Une restriction alimentaire importante peut justifier une *évaluation* professionnelle.\nPlusieurs *facteurs* peuvent contribuer à un trouble des conduites alimentaires.\nLes proches peuvent *écouter* sans juger et encourager la demande d’aide.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "L'anorexie se caractérise par un poids corporel bas.",
-                      "La boulimie se caractérise par une absence de crises alimentaires."
+                      "Chez une personne dont le poids paraît habituel, l’aspect physique seul ne permet pas d’exclure un trouble alimentaire.",
+                      "Chez une personne dont le poids paraît habituel, l’aspect physique seul permet d’écarter tous les troubles alimentaires."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Les troubles alimentaires affectent à la fois le corps et l'esprit.",
-                      "L’hyperphagie boulimique implique systématiquement des vomissements."
+                      "La boulimie associe des crises alimentaires à des comportements compensatoires répétés.",
+                      "La boulimie associe des crises alimentaires à un choix alimentaire isolé."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Les crises de boulimie sont suivies de vomissements.",
-                      "Les troubles alimentaires ne concernent que les jeunes femmes."
+                      "L’hyperphagie boulimique peut comporter des crises avec perte de contrôle mais, contrairement à la boulimie, sans comportements compensatoires réguliers.",
+                      "L’hyperphagie boulimique peut comporter des crises avec perte de contrôle mais, contrairement à la boulimie, sans détresse liée aux crises."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,29 +712,29 @@
                 },
                 "choices": [
                   {
-                    "question": "Quel est le principal symptôme de l’anorexie ?",
+                    "question": "Chez une personne dont le poids paraît habituel, l’aspect physique seul ___.",
                     "answers": [
-                      "un poids corporel extrêmement bas",
-                      "une surconsommation de nourriture",
-                      "des vomissements réguliers"
+                      "ne permet pas d’exclure un trouble alimentaire",
+                      "permet d’écarter tous les troubles alimentaires",
+                      "suffit à déterminer le type de trouble"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Quels sont les signes de la boulimie ?",
+                    "question": "La boulimie associe des crises alimentaires à ___.",
                     "answers": [
-                      "des crises alimentaires suivies de vomissements",
-                      "des crises alimentaires sans vomissements",
-                      "une perte de poids importante"
+                      "des comportements compensatoires répétés",
+                      "un choix alimentaire isolé",
+                      "une préférence durable pour un aliment"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Que cause l'hyperphagie boulimique à long terme ?",
+                    "question": "L’hyperphagie boulimique peut comporter des crises avec perte de contrôle mais, contrairement à la boulimie, sans ___.",
                     "answers": [
-                      "surpoids et troubles du métabolisme",
-                      "des carences alimentaires graves",
-                      "des vomissements excessifs"
+                      "comportements compensatoires réguliers",
+                      "détresse liée aux crises",
+                      "prise alimentaire inhabituelle"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
@@ -748,11 +748,11 @@
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Pourquoi la détection précoce des troubles alimentaires est-elle importante ?",
+                    "question": "Reconnaître tôt une difficulté alimentaire peut aider à ___.",
                     "answers": [
-                      "pour éviter des conséquences graves",
-                      "pour augmenter les crises alimentaires",
-                      "pour causer une prise de poids rapide"
+                      "demander une évaluation avant une aggravation visible",
+                      "confirmer tout diagnostic sans entretien",
+                      "attendre que le poids soit très bas avant d’agir"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },

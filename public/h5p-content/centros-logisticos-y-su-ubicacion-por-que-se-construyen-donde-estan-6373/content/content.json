@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Centros logísticos* - instalaciones para almacenar y distribuir productos\n*Cadena de suministro* - proceso de entrega de productos al cliente final\n*Nodos de transporte* - puntos clave para el traslado de mercancías\n*Infraestructura* - conjunto de servicios y estructuras necesarias",
+                "textField": "*Centros logísticos* - instalaciones para almacenar y distribuir productos\n*Cadena de suministro* - red de procesos y organizaciones que conecta proveedores, productores y clientes\n*Nodos de transporte* - puntos clave para el traslado de mercancías\n*Infraestructura* - conjunto de servicios y estructuras necesarias",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Los centros logísticos ...* - ... optimizan el transporte de productos.\n*La mano de obra ...* - ... debe ser especializada y suficiente.\n*La infraestructura ...* - ... garantiza conexiones rápidas y eficientes.",
+                "textField": "Un centro logístico puede recibir, clasificar y distribuir *mercancías*.\nLa proximidad a una autopista, un puerto o una terminal ferroviaria facilita el acceso a un *nodo de transporte*.\nUna terminal intermodal facilita el *transbordo* de carga entre distintos modos, como tren y camión.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Las leyes locales ...* - ... afectan los costos y tiempos.\n*La cercanía a proveedores ...* - ... reduce costos y tiempos.\n*La digitalización ...* - ... mejora la velocidad de los procesos.",
+                "textField": "Un almacén cercano a sus clientes puede acortar el tramo *final* de la entrega.\nAl elegir una ubicación, se debe considerar el tráfico y el *ruido* que las operaciones pueden generar en barrios cercanos.\nUn sistema digital de seguimiento ayuda a localizar existencias y detectar posibles *retrasos*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Los centros logísticos almacenan productos antes de distribuirlos.",
-                      "Los centros logísticos no necesitan conexión a internet."
+                      "Un centro logístico puede recibir, clasificar y distribuir mercancías.",
+                      "Un centro logístico puede recibir, clasificar y distribuir rutas de vuelo como servicio principal."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La ubicación depende de la proximidad a nodos de transporte.",
-                      "Los costos no influyen en la elección del lugar."
+                      "Una terminal intermodal facilita el transbordo de carga entre distintos modos, como tren y camión.",
+                      "Una terminal intermodal facilita el cultivo de carga entre distintos modos, como tren y camión."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Una red de transporte bien desarrollada es esencial.",
-                      "La digitalización no mejora la eficiencia logística."
+                      "Al elegir una ubicación, se debe considerar el tráfico y el ruido que las operaciones pueden generar en barrios cercanos.",
+                      "Al elegir una ubicación, se debe considerar el tráfico y el descenso de la latitud que las operaciones pueden generar en barrios cercanos."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué función tienen los centros logísticos?",
+                    "question": "Un centro logístico puede recibir, clasificar y distribuir ___.",
                     "answers": [
-                      "Almacenar y distribuir productos",
-                      "Solo producir productos",
-                      "Solo transportar productos"
+                      "mercancías",
+                      "rutas de vuelo como servicio principal",
+                      "datos del censo como actividad principal"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué factor es clave para la ubicación?",
+                    "question": "La proximidad a una autopista, un puerto o una terminal ferroviaria facilita el acceso a un ___.",
                     "answers": [
-                      "Proximidad a nodos de transporte",
-                      "Altura del edificio",
-                      "Color de las instalaciones"
+                      "nodo de transporte",
+                      "mercado sin conexiones físicas",
+                      "límite municipal sin acceso vial"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué conexiones son importantes en un centro logístico?",
+                    "question": "Una terminal intermodal facilita el ___ de carga entre distintos modos, como tren y camión.",
                     "answers": [
-                      "Carretera, ferrocarril y puertos",
-                      "Solo aeropuertos",
-                      "Solo trenes"
+                      "transbordo",
+                      "cultivo",
+                      "consumo final"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Por qué es importante la mano de obra?",
+                    "question": "Un almacén cercano a sus clientes puede acortar el tramo ___ de la entrega.",
                     "answers": [
-                      "Para realizar tareas especializadas",
-                      "Para decorar el centro",
-                      "Para crear productos"
+                      "final",
+                      "transoceánico en todos los casos",
+                      "anterior a la producción"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué influencia tienen las leyes locales?",
+                    "question": "Al elegir una ubicación, se debe considerar el tráfico y el ___ que las operaciones pueden generar en barrios cercanos.",
                     "answers": [
-                      "Pueden aumentar costos y tiempos",
-                      "No tienen ninguna influencia",
-                      "Solo afectan el transporte"
+                      "ruido",
+                      "descenso de la latitud",
+                      "aumento de la duración del día"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué tecnología se usa en centros modernos?",
+                    "question": "Un sistema digital de seguimiento ayuda a localizar existencias y detectar posibles ___.",
                     "answers": [
-                      "Automatización y sistemas digitales",
-                      "Solo teléfonos móviles",
-                      "Solo papel y lápiz"
+                      "retrasos",
+                      "cambios de huso horario causados por el almacén",
+                      "tormentas que todavía no se han formado"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

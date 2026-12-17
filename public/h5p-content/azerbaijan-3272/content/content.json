@@ -82,7 +82,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:3em;\"><strong>Azerbaijan</strong></span></p>\n\n<p><strong><span style=\"font-size:1.5em;\">Information and exercises</span></strong></p>\n"
+                "text": "<p><span style=\"font-size:3em;\"><strong>Azerbaijan</strong></span></p>\n\n<p><strong><span style=\"font-size:1.5em;\">Information and exercises</span></strong></p>\n<p>Azerbaijan lies in the South Caucasus. Its capital, Baku, is on the Caspian Sea. The country regained independence in 1991. Nakhchivan is part of Azerbaijan but is separated from its main territory.</p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -138,7 +138,7 @@
                 },
                 "sources": [
                   {
-                    "path": "https://youtu.be/dGG-fAhuubM",
+                    "path": "https://youtu.be/o-vbUcYNM5w",
                     "mime": "video/YouTube",
                     "copyright": {
                       "license": "U"
@@ -150,7 +150,7 @@
               "metadata": {
                 "contentType": "Video",
                 "license": "U",
-                "title": "Unbenannt: Video"
+                "title": "Azerbaijan (EN)"
               }
             },
             "alwaysDisplayComments": false,
@@ -208,7 +208,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Art Song* - vocal performances accompanied by piano, often thematic  \n*Opera* - comprehensive artistic expressions, combining music, poetry, and drama  \n*Programme Music* - music aiming to convey narratives or depict non-musical themes  \n*Timbre* - quality and color of sound in musical context",
+                "textField": "*Baku* – capital of Azerbaijan\n*Caspian Sea* – inland body of water east of Azerbaijan\n*South Caucasus* – region where Azerbaijan lies\n*Coast* – land along the edge of a sea",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -302,7 +302,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Romanticism* - emphasis on emotions, nature, and themes of mortality  \n*Bourgeois Salons* - venues for musical performances, patronized by affluent bourgeoisie  \n*Orchestral Evolution* - expansion in size, focus on richness and color of sound  \n*Virtuosos* - exceptionally skilled musicians performing intricate compositions  \n*Strauss Dynasty* - Viennese family famous for waltzes, marches, and polkas",
+                "textField": "*Nakhchivan* – part of Azerbaijan separated from its main territory\n*Exclave* – part of a country separated from its main territory\n*Azerbaijani* – the official language of Azerbaijan\n*Manat* – the currency of Azerbaijan\n*Independence* – the ability of a country to govern itself",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -396,7 +396,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Romanticism delves deep ...* - ... into emotions and nature.  \n*Bourgeois salons hosted ...* - ... musical performances frequently.  \n*Orchestras grew larger ...* - ... with a focus on timbre.",
+                "textField": "*The capital of Azerbaijan ...* – ... is Baku.\n*The Caspian Sea lies ...* – ... to the east.\n*Azerbaijan regained independence ...* – ... in 1991.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -490,7 +490,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Virtuosos like Paganini ...* - ... captivated audiences easily.  \n*The Strauss family ...* - ... was popular in Vienna.  \n*Art song features ...* - ... piano-accompanied vocal performances.  \n*Verdi and Wagner ...* - ... led opera in the Romantic era.",
+                "textField": "*Nakhchivan is separated ...* – ... from Azerbaijan’s main territory.\n*The manat is ...* – ... the currency of Azerbaijan.\n*The official language ...* – ... is Azerbaijani.\n*Azerbaijan is located ...* – ... in the South Caucasus.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -596,7 +596,35 @@
                 "summaries": [
                   {
                     "subContentId": "b50b1952-92ef-4d35-a0a4-876e6622faec",
-                    "tip": ""
+                    "tip": "",
+                    "summary": [
+                      "Baku is the capital of Azerbaijan.",
+                      "Baku is the capital of Georgia."
+                    ]
+                  },
+                  {
+                    "subContentId": "ae116239-6cfa-45e8-8894-8874a54845fd",
+                    "tip": "",
+                    "summary": [
+                      "Azerbaijan has a coast on the Caspian Sea.",
+                      "Azerbaijan has a coast on the Baltic Sea."
+                    ]
+                  },
+                  {
+                    "subContentId": "66213ae8-64ce-4928-8f80-7e3c54f96143",
+                    "tip": "",
+                    "summary": [
+                      "Nakhchivan is part of Azerbaijan.",
+                      "Nakhchivan is on the shores of the Baltic Sea."
+                    ]
+                  },
+                  {
+                    "subContentId": "ac1fa1e6-b7af-4516-a357-9e287f782ffd",
+                    "tip": "",
+                    "summary": [
+                      "Azerbaijan regained independence in 1991.",
+                      "Azerbaijan regained independence in 1951."
+                    ]
                   }
                 ]
               },
@@ -689,10 +717,64 @@
                 },
                 "choices": [
                   {
-                    "subContentId": "c209fae4-efcc-4195-8b13-7d7742f7759a"
+                    "subContentId": "c209fae4-efcc-4195-8b13-7d7742f7759a",
+                    "question": "What is the capital of Azerbaijan?",
+                    "answers": [
+                      "Baku",
+                      "Tbilisi",
+                      "Yerevan",
+                      "Ankara"
+                    ]
                   },
                   {
-                    "subContentId": "8a62f24a-cf56-44dd-9a7a-fbb9673b312f"
+                    "subContentId": "8a62f24a-cf56-44dd-9a7a-fbb9673b312f",
+                    "question": "Which body of water is east of Azerbaijan?",
+                    "answers": [
+                      "Caspian Sea",
+                      "Black Sea",
+                      "Adriatic Sea",
+                      "Baltic Sea"
+                    ]
+                  },
+                  {
+                    "subContentId": "fb2fdac2-8bd8-402a-868a-617bb7534b96",
+                    "question": "When did Azerbaijan regain independence?",
+                    "answers": [
+                      "1991",
+                      "1971",
+                      "1981",
+                      "2001"
+                    ]
+                  },
+                  {
+                    "subContentId": "f806d4fb-ac7d-4fa5-9780-7d07eb116162",
+                    "question": "Which part of Azerbaijan is separated from its main territory?",
+                    "answers": [
+                      "Nakhchivan",
+                      "Baku",
+                      "Ganja",
+                      "Sumgait"
+                    ]
+                  },
+                  {
+                    "subContentId": "3df5809a-84d2-4455-a675-4d1babfb7ee1",
+                    "question": "What is the currency of Azerbaijan?",
+                    "answers": [
+                      "Manat",
+                      "Lari",
+                      "Dram",
+                      "Lira"
+                    ]
+                  },
+                  {
+                    "subContentId": "a389b363-07aa-4f12-b774-efe4b168681a",
+                    "question": "Which language is official in Azerbaijan?",
+                    "answers": [
+                      "Azerbaijani",
+                      "Georgian",
+                      "Armenian",
+                      "Persian"
+                    ]
                   }
                 ]
               },

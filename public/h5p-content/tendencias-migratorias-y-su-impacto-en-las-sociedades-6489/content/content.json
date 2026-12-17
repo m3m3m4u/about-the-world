@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Tendencias migratorias* - movimientos de personas entre países\n*Estado económico* - situación financiera de un país\n*Desastres naturales* - eventos naturales que causan daño\n*Calidad de vida* - bienestar material y social",
+                "textField": "*Tendencias migratorias* - cambios en la dirección, magnitud o composición de las migraciones a lo largo del tiempo\n*Estado económico* - situación financiera de un país\n*Desastres naturales* - eventos naturales que causan daño\n*Calidad de vida* - bienestar material y social",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Integración* - adaptación de migrantes a nueva cultura\n*Asilo* - protección legal a refugiados\n*Estructura demográfica* - distribución de población por edades\n*Globalización* - interconexión mundial de economías y culturas",
+                "textField": "*Integración* - participación en la sociedad con acceso a derechos, servicios y oportunidades\n*Asilo* - protección que un Estado concede frente a riesgos como la persecución en el país de origen\n*Estructura demográfica* - distribución de población por edades\n*Globalización* - interconexión mundial de economías y culturas",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La migración cambia la estructura demográfica ...* - ... de los países.\n*Los migrantes aportan mano de obra ...* - ... al mercado laboral.\n*La integración cultural necesita ...* - ... tiempo y esfuerzo conjunto.",
+                "textField": "Las tendencias migratorias se estudian comparando los desplazamientos que implican un cambio de *residencia habitual* a lo largo del tiempo.\nLa diferencia entre inmigraciones y emigraciones durante un período es el saldo *migratorio*.\nLas oportunidades de trabajo y la presencia de familiares pueden influir en la elección del lugar de *destino*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Los desastres naturales causan ...* - ... movimientos migratorios forzados.\n*El cambio climático impulsa ...* - ... nuevas tendencias migratorias.\n*Las sociedades deben prepararse ...* - ... para los desafíos futuros.",
+                "textField": "Quienes emigran y envían dinero a su hogar de origen realizan *remesas*.\nReconocer títulos obtenidos en otro país puede facilitar el acceso a empleos acordes con la *formación* de la persona.\nUna persona que solicita protección internacional y espera una decisión es solicitante de *asilo*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Las guerras influyen en las tendencias migratorias.",
-                      "La migración siempre debilita la economía del país."
+                      "Las tendencias migratorias se estudian comparando los desplazamientos que implican un cambio de residencia habitual a lo largo del tiempo.",
+                      "Las tendencias migratorias se estudian comparando los desplazamientos que implican un cambio de destino turístico a lo largo del tiempo."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La migración puede fortalecer la economía local.",
-                      "Los migrantes no afectan la cultura local."
+                      "Las oportunidades de trabajo y la presencia de familiares pueden influir en la elección del lugar de destino.",
+                      "Las oportunidades de trabajo y la presencia de familiares pueden influir en la elección del lugar de nacimiento."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los migrantes traen sus propias tradiciones culturales.",
-                      "La migración no tiene relación con el cambio climático."
+                      "Reconocer títulos obtenidos en otro país puede facilitar el acceso a empleos acordes con la formación de la persona.",
+                      "Reconocer títulos obtenidos en otro país puede facilitar el acceso a empleos acordes con la edad legal de jubilación de la persona."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué describen las tendencias migratorias?",
+                    "question": "Las tendencias migratorias se estudian comparando los desplazamientos que implican un cambio de ___ a lo largo del tiempo.",
                     "answers": [
-                      "movimientos de personas entre países",
-                      "políticas económicas internas",
-                      "cambios en la natalidad"
+                      "residencia habitual",
+                      "destino turístico",
+                      "medio de transporte"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Cuál es una causa común de migración?",
+                    "question": "La diferencia entre inmigraciones y emigraciones durante un período es el saldo ___.",
                     "answers": [
-                      "mejores oportunidades laborales",
-                      "clima estable",
-                      "aumento de natalidad"
+                      "migratorio",
+                      "comercial",
+                      "natural"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Cómo afecta la migración a la economía?",
+                    "question": "Las oportunidades de trabajo y la presencia de familiares pueden influir en la elección del lugar de ___.",
                     "answers": [
-                      "fortalece con nueva mano de obra",
-                      "reduce empleos en todos los sectores",
-                      "elimina la escasez de trabajadores"
+                      "destino",
+                      "nacimiento",
+                      "censo anterior"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué puede generar la diversidad cultural?",
+                    "question": "Quienes emigran y envían dinero a su hogar de origen realizan ___.",
                     "answers": [
-                      "nuevas perspectivas y enriquecimiento",
-                      "eliminación de tradiciones locales",
-                      "conflictos religiosos constantes"
+                      "remesas",
+                      "inversiones públicas",
+                      "cobros aduaneros"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué requieren los migrantes para integrarse?",
+                    "question": "Reconocer títulos obtenidos en otro país puede facilitar el acceso a empleos acordes con la ___ de la persona.",
                     "answers": [
-                      "apoyo y tiempo suficiente",
-                      "exclusión social permanente",
-                      "ausencia de adaptación cultural"
+                      "formación",
+                      "edad legal de jubilación",
+                      "duración del viaje"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Por qué buscan asilo muchas personas?",
+                    "question": "Una persona que solicita protección internacional y espera una decisión es solicitante de ___.",
                     "answers": [
-                      "peligros como guerra o persecución",
-                      "mejores salarios únicamente",
-                      "vacaciones largas"
+                      "asilo",
+                      "un permiso de turismo",
+                      "una beca de estudios"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

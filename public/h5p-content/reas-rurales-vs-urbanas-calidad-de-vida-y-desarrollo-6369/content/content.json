@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Densidad de población* - cantidad de personas por área\n*Infraestructura* - servicios básicos y equipamiento urbano\n*Ocio* - actividades recreativas y de entretenimiento\n*Calidad de vida* - bienestar físico y emocional general",
+                "textField": "*Densidad de población* - cantidad de personas por área\n*Infraestructura* - redes e instalaciones que sostienen servicios, tanto en el campo como en la ciudad\n*Ocio* - actividades recreativas y de entretenimiento\n*Calidad de vida* - bienestar físico y emocional general",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Innovación* - creación de nuevas ideas o métodos\n*Urbanización* - proceso de crecimiento de ciudades\n*Emigración* - traslado de personas a otro lugar\n*Energías renovables* - fuentes de energía sostenibles",
+                "textField": "*Innovación* - creación de nuevas ideas o métodos\n*Urbanización* - proceso de crecimiento de ciudades\n*Emigración* - salida de personas de un lugar para establecer su residencia en otro\n*Energías renovables* - fuentes de energía sostenibles",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La infraestructura rural ...* - ... es menos desarrollada y básica.\n*Las ciudades ofrecen ...* - ... más oportunidades de empleo.\n*La calidad del aire ...* - ... es mejor en zonas rurales.",
+                "textField": "La densidad de población indica cuántas personas viven por unidad de *superficie*.\nVivir lejos de un centro regional puede aumentar el tiempo para llegar a servicios *especializados*.\nLa facilidad para llegar a un centro de salud depende de la distancia y de las opciones de *transporte*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El desarrollo urbano ...* - ... es más rápido y dinámico.\n*La emigración rural ...* - ... afecta la infraestructura local.\n*La naturaleza en el campo ...* - ... mejora el bienestar general.",
+                "textField": "Las ciudades pueden ofrecer más tipos de empleo, pero el encarecimiento de la *vivienda* puede dificultar el acceso a esas oportunidades.\nLas ciudades dependen de áreas rurales para obtener alimentos y servicios como la regulación del *agua*.\nPara comparar la calidad de vida, resultan más útiles indicadores como el acceso a la vivienda y la salud que la *etiqueta de «rural» o «urbano» por sí sola*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Las áreas rurales tienen menos población.",
-                      "Las áreas rurales tienen alta contaminación."
+                      "La densidad de población indica cuántas personas viven por unidad de superficie.",
+                      "La densidad de población indica cuántas personas viven por unidad de tiempo."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Las ciudades ofrecen más oportunidades de trabajo.",
-                      "Las ciudades tienen menos opciones educativas."
+                      "La facilidad para llegar a un centro de salud depende de la distancia y de las opciones de transporte.",
+                      "La facilidad para llegar a un centro de salud depende de la distancia y de las opciones de renta de locales comerciales."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La naturaleza es importante en las zonas rurales.",
-                      "La densidad de población es mayor en áreas rurales."
+                      "Las ciudades dependen de áreas rurales para obtener alimentos y servicios como la regulación del agua.",
+                      "Las ciudades dependen de áreas rurales para obtener alimentos y servicios como la regulación del precio de todos los billetes por igual."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Cuál es la densidad de población en áreas rurales?",
+                    "question": "La densidad de población indica cuántas personas viven por unidad de ___.",
                     "answers": [
-                      "baja",
-                      "alta",
-                      "igual a la urbana"
+                      "superficie",
+                      "tiempo",
+                      "ingreso"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué tipo de oportunidades faltan en áreas rurales?",
+                    "question": "Vivir lejos de un centro regional puede aumentar el tiempo para llegar a servicios ___.",
                     "answers": [
-                      "ocio",
-                      "educación superior",
-                      "trabajo agrícola"
+                      "especializados",
+                      "necesariamente idénticos en todos los lugares",
+                      "que ya se prestan dentro de la vivienda"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Por qué las áreas urbanas son culturalmente diversas?",
+                    "question": "La facilidad para llegar a un centro de salud depende de la distancia y de las opciones de ___.",
                     "answers": [
-                      "mayor población y servicios",
-                      "menos gente y naturaleza",
-                      "menos empleos disponibles"
+                      "transporte",
+                      "renta de locales comerciales",
+                      "almacenamiento de alimentos"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué fenómeno provoca la urbanización en áreas rurales?",
+                    "question": "Las ciudades pueden ofrecer más tipos de empleo, pero el encarecimiento de la ___ puede dificultar el acceso a esas oportunidades.",
                     "answers": [
-                      "emigración",
-                      "industrialización",
-                      "reforestación"
+                      "vivienda",
+                      "demarcación administrativa",
+                      "precipitación"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Cuál es una ventaja de vivir en áreas urbanas?",
+                    "question": "Las ciudades dependen de áreas rurales para obtener alimentos y servicios como la regulación del ___.",
                     "answers": [
-                      "acceso rápido a escuelas",
-                      "menos ruido ambiental",
-                      "menos contaminación"
+                      "agua",
+                      "precio de todos los billetes por igual",
+                      "tiempo de trabajo en oficinas"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Cuál es un problema del rápido crecimiento urbano?",
+                    "question": "Para comparar la calidad de vida, resultan más útiles indicadores como el acceso a la vivienda y la salud que la ___.",
                     "answers": [
-                      "sobrepoblación",
-                      "falta de ocio",
-                      "menos infraestructura"
+                      "etiqueta de «rural» o «urbano» por sí sola",
+                      "extensión del municipio sin información sobre sus habitantes",
+                      "latitud sin datos sobre los servicios"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

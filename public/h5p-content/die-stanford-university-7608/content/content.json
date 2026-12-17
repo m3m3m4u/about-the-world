@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Stanford University ...* - ... liegt südöstlich von San Francisco.\n*Leland Stanford ...* - ... gründete die Universität 1891 gemeinsam.\n*Der Campus hat ...* - ... viele Gebäude aus gelbem Sandstein.",
+                "textField": "Die Stanford University nahm den Lehrbetrieb im Jahr *1891* auf.\nDer Hauptcampus der Stanford University liegt in *Kalifornien*.\nLarry Page und Sergey Brin begannen ihre Zusammenarbeit an Google als *Doktoranden* in Stanford.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Palo Alto ist ...* - ... ein Zentrum des Silicon Valley.\n*Viele Studenten ...* - ... wohnen direkt auf dem großen Campus.\n*Die Universität forscht ...* - ... in Medizin, Physik und Chemie.",
+                "textField": "Leland und *Jane* Stanford gründeten die Universität.\nDie Sportteams heißen *Stanford Cardinal*.\nStanford liegt im *Silicon Valley*, einer Region mit vielen Technologieunternehmen.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Die Stanford University liegt in Kalifornien.",
-                      "Die Universität liegt in New York."
+                      "Die Stanford University nahm den Lehrbetrieb im Jahr 1891 auf.",
+                      "Die Stanford University nahm den Lehrbetrieb im Jahr 1791 auf."
                     ],
                     "subContentId": "0d9ef50a-f3d7-4ac3-b64e-0b242b4e3507",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Campus ist 3310 Hektar groß.",
-                      "Der Campus ist sehr bergig."
+                      "Der Hauptcampus der Stanford University liegt in Kalifornien.",
+                      "Der Hauptcampus der Stanford University liegt in Massachusetts."
                     ],
                     "subContentId": "be12854f-cba1-42c7-8a30-612987e7ef96",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Palo Alto hat etwa 70.000 Einwohner.",
-                      "Palo Alto ist eine Kleinstadt ohne Geschäfte."
+                      "Larry Page und Sergey Brin begannen ihre Zusammenarbeit an Google als Doktoranden in Stanford.",
+                      "Larry Page und Sergey Brin begannen ihre Zusammenarbeit an Google als Besucher eines Fußballspiels in Stanford."
                     ],
                     "subContentId": "6b8a2120-f9b5-4883-a7d8-a0a64bdfa147",
                     "tip": ""
@@ -697,11 +697,11 @@
                 },
                 "choices": [
                   {
-                    "question": "Wann wurde die Stanford University gegründet?",
+                    "question": "Die Stanford University nahm den Lehrbetrieb im Jahr ___ auf.",
                     "answers": [
                       "1891",
-                      "1901",
-                      "1881"
+                      "1791",
+                      "1991"
                     ],
                     "subContentId": "272d3cf1-a250-4e0e-8dd4-95f8bbd25c80"
                   },
@@ -715,11 +715,11 @@
                     "subContentId": "082d84d0-620c-4a60-8410-a6c457e73fb8"
                   },
                   {
-                    "question": "Wie groß ist der Campus der Stanford University?",
+                    "question": "Der Hauptcampus der Stanford University liegt in ___.",
                     "answers": [
-                      "3310 Hektar",
-                      "500 Hektar",
-                      "1500 Hektar"
+                      "Kalifornien",
+                      "Massachusetts",
+                      "Connecticut"
                     ],
                     "subContentId": "aadde282-4aca-4106-a0f7-264112640efc"
                   },
@@ -733,20 +733,20 @@
                     "subContentId": "6abfabc6-0a82-4692-a9db-345676dc6fbf"
                   },
                   {
-                    "question": "Welche bekannte Region liegt neben Stanford?",
+                    "question": "Die Stanford University liegt in der Technologieregion ___.",
                     "answers": [
                       "Silicon Valley",
-                      "Hollywood",
-                      "Napa Valley"
+                      "Napa Valley",
+                      "Death Valley"
                     ],
                     "subContentId": "d73298c8-d43c-4c56-8b83-3a86ebe84fd5"
                   },
                   {
-                    "question": "Welche berühmten Absolventen haben Google gegründet?",
+                    "question": "Larry Page und Sergey Brin begannen ihre Zusammenarbeit an Google als ___ in Stanford.",
                     "answers": [
-                      "Larry Page und Sergey Brin",
-                      "Herbert Hoover und Steve Jobs",
-                      "Mark Zuckerberg und Elon Musk"
+                      "Doktoranden",
+                      "Besucher eines Fußballspiels",
+                      "Angestellte der Universitätsbibliothek"
                     ],
                     "subContentId": "144ce4c9-ef83-4059-8440-6dc95f40a022"
                   }

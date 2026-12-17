@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Topografía* - estudio de la superficie terrestre\n*Carriles bici* - vías para bicicletas separadas\n*Clima templado* - clima ni frío ni caliente\n*Densidad del tráfico* - cantidad de vehículos en área",
+                "textField": "*Topografía* - forma del terreno, con sus desniveles y pendientes\n*Carriles bici* - espacios de circulación reservados para bicicletas, con o sin separación física\n*Clima templado* - clima ni frío ni caliente\n*Densidad del tráfico* - cantidad de vehículos en área",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Las ciudades planas ...* - ... favorecen la movilidad en bicicleta.\n*Un clima moderado ...* - ... aumenta el uso de bicicletas.\n*Carriles bici seguros ...* - ... protegen a los ciclistas urbanos.",
+                "textField": "Las pendientes pronunciadas pueden dificultar algunos trayectos ciclistas; son una característica de la *topografía*.\nPara desplazamientos cortos en bicicleta, ayuda que comercios y escuelas estén *cerca entre sí*.\nEn una vía con mucho tráfico, un carril protegido ofrece *separación* física respecto a los vehículos motorizados.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La gestión del tráfico ...* - ... mejora la seguridad vial ciclista.\n*La conexión de carriles ...* - ... facilita el transporte diario.\n*El apoyo político ...* - ... impulsa la infraestructura ciclista local.",
+                "textField": "Una red *continua* evita que la ciclovía termine de golpe y obligue a mezclarse con tráfico rápido.\nLos cruces seguros son importantes porque las trayectorias ciclistas y motorizadas se encuentran en *intersecciones*.\nEl aparcamiento seguro de bicicletas en estaciones facilita combinarlas con el *transporte público*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Ciudades planas son mejores para ciclistas.",
-                      "Climas fríos aumentan el número de ciclistas."
+                      "Las pendientes pronunciadas pueden dificultar algunos trayectos ciclistas; son una característica de la topografía.",
+                      "Las pendientes pronunciadas pueden dificultar algunos trayectos ciclistas; son una característica de la densidad de población."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Clima moderado favorece el uso de bicicletas.",
-                      "Carriles bici en mal estado son seguros."
+                      "En una vía con mucho tráfico, un carril protegido ofrece separación física respecto a los vehículos motorizados.",
+                      "En una vía con mucho tráfico, un carril protegido ofrece prioridad sin protección física respecto a los vehículos motorizados."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Carriles bici amplios garantizan mayor seguridad.",
-                      "Más tráfico motiva el uso de bicicleta."
+                      "Los cruces seguros son importantes porque las trayectorias ciclistas y motorizadas se encuentran en intersecciones.",
+                      "Los cruces seguros son importantes porque las trayectorias ciclistas y motorizadas se encuentran en estacionamientos privados sin acceso."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué factor afecta la facilidad para montar bicicleta?",
+                    "question": "Las pendientes pronunciadas pueden dificultar algunos trayectos ciclistas; son una característica de la ___.",
                     "answers": [
-                      "Topografía",
-                      "Economía",
-                      "Idioma"
+                      "topografía",
+                      "densidad de población",
+                      "red de tarifas"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Por qué las ciudades planas son preferidas?",
+                    "question": "Para desplazamientos cortos en bicicleta, ayuda que comercios y escuelas estén ___.",
                     "answers": [
-                      "Porque tienen menos colinas",
-                      "Porque tienen más tráfico",
-                      "Porque el clima es frío"
+                      "cerca entre sí",
+                      "separados por largas distancias",
+                      "accesibles solo por autopista"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué reduce el uso de la bicicleta?",
+                    "question": "En una vía con mucho tráfico, un carril protegido ofrece ___ física respecto a los vehículos motorizados.",
                     "answers": [
-                      "Climas muy fríos o calurosos",
-                      "Clima templado",
-                      "Carriles bici amplios"
+                      "separación",
+                      "prioridad sin protección",
+                      "exposición"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué permite una buena gestión del tráfico?",
+                    "question": "Una red ___ evita que la ciclovía termine de golpe y obligue a mezclarse con tráfico rápido.",
                     "answers": [
-                      "Más seguridad para ciclistas",
-                      "Menos bicicletas en la ciudad",
-                      "Más coches en las calles"
+                      "continua",
+                      "fragmentada",
+                      "sin cruces conectados"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Por qué es importante la conexión de carriles bici?",
+                    "question": "Los cruces seguros son importantes porque las trayectorias ciclistas y motorizadas se encuentran en ___.",
                     "answers": [
-                      "Facilita viajes seguros y fluidos",
-                      "Aumenta el tráfico de coches",
-                      "Disminuye el espacio para peatones"
+                      "intersecciones",
+                      "estacionamientos privados sin acceso",
+                      "tramos sin cruces"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Cómo ayuda el transporte público a ciclistas?",
+                    "question": "El aparcamiento seguro de bicicletas en estaciones facilita combinarlas con el ___.",
                     "answers": [
-                      "Permite llevar bicicletas en trayectos largos",
-                      "Impide el uso de bicicletas",
-                      "Obliga a dejar bicicletas afuera"
+                      "transporte público",
+                      "estacionamiento exclusivo de automóviles",
+                      "transporte aéreo cotidiano"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

@@ -399,7 +399,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*L’émetteur choisit ses mots ...* - ... pour transmettre un message clair.\n*Le récepteur doit écouter activement ...* - ... pour comprendre correctement le message.\n*La communication non verbale ...* - ... peut en dire plus que les mots.",
+                "textField": "Dans un modèle simple, l’émetteur *formule et transmet un message*.\nQuand une consigne paraît ambiguë, l’écoute active consiste notamment à *la reformuler et demander confirmation*.\nFace à un silence dont le sens n’est pas clair, il vaut mieux vérifier le sens *plutôt que l’attribuer à une culture entière*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*Les perturbations sont courantes ...* - ... et peuvent fausser la communication.\n*La culture influence la communication ...* - ... en modifiant les attentes et comportements.\n*Les médias numériques sont utilisés ...* - ... pour transmettre des informations modernes.",
+                "textField": "Le récepteur interprète le message à partir du *contexte*.\nUn *geste* peut accompagner les mots sans les remplacer.\nUn *bruit* de fond peut rendre une consigne plus difficile à entendre.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "L’émetteur décide de ce qu’il communique.",
-                      "Les perturbations ne peuvent pas affecter la communication."
+                      "Dans un modèle simple, l’émetteur formule et transmet un message.",
+                      "Dans un modèle simple, l’émetteur détermine seul comment il sera compris."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La communication peut être verbale ou non verbale.",
-                      "La communication est toujours parfaite dans un groupe."
+                      "Quand une consigne paraît ambiguë, l’écoute active consiste notamment à la reformuler et demander confirmation.",
+                      "Quand une consigne paraît ambiguë, l’écoute active consiste notamment à supposer qu’elle est claire pour les deux personnes."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Les médias influencent notre perception du monde.",
-                      "Le récepteur ne joue aucun rôle dans la communication."
+                      "Face à un silence dont le sens n’est pas clair, il vaut mieux vérifier le sens plutôt que l’attribuer à une culture entière.",
+                      "Face à un silence dont le sens n’est pas clair, il vaut mieux conclure qu’il exprime toujours un refus."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,20 +712,20 @@
                 },
                 "choices": [
                   {
-                    "question": "Quel est le rôle de l’émetteur dans la communication ?",
+                    "question": "Dans un modèle simple, l’émetteur ___.",
                     "answers": [
-                      "Il transmet un message et le formule clairement",
-                      "Il reçoit le message et l’interprète.",
-                      "Il écoute les autres sans répondre."
+                      "formule et transmet un message",
+                      "détermine seul comment il sera compris",
+                      "ne peut jamais devenir récepteur"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Pourquoi l’écoute active est-elle importante ?",
+                    "question": "Quand une consigne paraît ambiguë, l’écoute active consiste notamment à ___.",
                     "answers": [
-                      "Elle aide à comprendre correctement le message",
-                      "Elle permet de poser des questions.",
-                      "Elle ne joue aucun rôle dans la communication."
+                      "la reformuler et demander confirmation",
+                      "supposer qu’elle est claire pour les deux personnes",
+                      "répéter son propre avis sans l’écouter"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
@@ -757,11 +757,11 @@
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Que signifie comprendre la culture dans la communication ?",
+                    "question": "Face à un silence dont le sens n’est pas clair, il vaut mieux ___.",
                     "answers": [
-                      "C’est savoir reconnaître les différences dans les styles",
-                      "Cela n’a aucun impact sur la communication.",
-                      "Cela permet de parler plus rapidement."
+                      "vérifier le sens plutôt que l’attribuer à une culture entière",
+                      "conclure qu’il exprime toujours un refus",
+                      "considérer qu’il n’a aucun rôle dans l’échange"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

@@ -399,7 +399,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*La logique aide à éviter ...* - ... les erreurs de raisonnement.\n*Le raisonnement inductif aboutit ...* - ... à une conclusion probablement vraie.\n*Les prémisses fausses ...* - ... n&#039;invalident pas un raisonnement valide.",
+                "textField": "Un raisonnement déductif valide assure que sa conclusion *est vraie si ses prémisses sont vraies*.\nVérifier la validité d’un argument, c’est examiner *si sa conclusion suit de ses prémisses*.\nDes prémisses vraies peuvent mener à un raisonnement incorrect si *la conclusion ne découle pas de ces prémisses*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*La philosophie utilise la logique ...* - ... pour clarifier des questions complexes.\n*Les erreurs logiques rendent difficile ...* - ... une pensée claire et précise.\n*La logique des probabilités est utilisée ...* - ... pour traiter des situations incertaines.",
+                "textField": "Un raisonnement *inductif* peut rendre une conclusion plausible sans la garantir.\nLes *prémisses* sont les énoncés dont part un argument.\nLa *validité* d’un raisonnement ne suffit pas à établir la vérité des prémisses.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La logique aide à éviter les erreurs de pensée.",
-                      "La validité dépend uniquement de la vérité des prémisses."
+                      "Un raisonnement déductif valide assure que sa conclusion est vraie si ses prémisses sont vraies.",
+                      "Un raisonnement déductif valide assure que sa conclusion est vraie même si ses prémisses sont fausses."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Les arguments inductifs conduisent à une conclusion probable.",
-                      "Le raisonnement inductif conduit toujours à une conclusion certaine."
+                      "Vérifier la validité d’un argument, c’est examiner si sa conclusion suit de ses prémisses.",
+                      "Vérifier la validité d’un argument, c’est examiner si la conclusion est populaire."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Les prémisses doivent être vraies pour une conclusion correcte.",
-                      "Les erreurs logiques ne sont pas importantes en philosophie."
+                      "Des prémisses vraies peuvent mener à un raisonnement incorrect si la conclusion ne découle pas de ces prémisses.",
+                      "Des prémisses vraies peuvent mener à un raisonnement incorrect si la conclusion est formulée avec précision."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,11 +712,11 @@
                 },
                 "choices": [
                   {
-                    "question": "Quel type de raisonnement conduit à une conclusion certaine ?",
+                    "question": "Un raisonnement déductif valide assure que sa conclusion ___.",
                     "answers": [
-                      "le raisonnement déductif",
-                      "le raisonnement inductif",
-                      "le raisonnement probabiliste"
+                      "est vraie si ses prémisses sont vraies",
+                      "est vraie même si ses prémisses sont fausses",
+                      "est probable parce que le raisonnement est court"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
@@ -730,20 +730,20 @@
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Qu'est-ce qu'un argument valide ?",
+                    "question": "Vérifier la validité d’un argument, c’est examiner ___.",
                     "answers": [
-                      "une conclusion correctement déduite des prémisses",
-                      "une conclusion qui est vraie",
-                      "un raisonnement basé sur des prémisses vraies"
+                      "si sa conclusion suit de ses prémisses",
+                      "si la conclusion est populaire",
+                      "si toutes les prémisses sont historiquement établies"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Qu'est-ce qu'une erreur logique ?",
+                    "question": "Des prémisses vraies peuvent mener à un raisonnement incorrect si ___.",
                     "answers": [
-                      "un raisonnement incorrect avec des prémisses vraies",
-                      "un raisonnement dont la conclusion est correcte",
-                      "un raisonnement basé sur la vérité"
+                      "la conclusion ne découle pas de ces prémisses",
+                      "la conclusion est formulée avec précision",
+                      "les prémisses sont toutes pertinentes"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },

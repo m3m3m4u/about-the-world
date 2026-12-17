@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Stile educativo autoritario* - educazione rigida e controllata\n*Stile educativo permissivo* - educazione con poca regola\n*Stile educativo democratico* - educazione con dialogo e rispetto\n*Stile educativo trascurante* - disinteresse per il comportamento dei figli",
+                "textField": "*Stile educativo autoritario* - educazione rigida e controllata\n*Stile educativo permissivo* - stile con disponibilità affettiva ma pochi limiti imposti o fatti rispettare\n*Stile educativo autorevole* - stile che combina sostegno, dialogo e limiti coerenti\n*Stile educativo trascurante* - stile caratterizzato da poco coinvolgimento e poca supervisione",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Obbedienza* - rispetto delle regole senza discussione\n*Autostima* - fiducia in se stessi e nelle proprie capacità\n*Responsabilità* - prendersi cura dei propri doveri\n*Comunicazione* - scambio di informazioni e opinioni",
+                "textField": "*Obbedienza* - rispetto delle regole senza discussione\n*Autostima* - valutazione che una persona dà di sé\n*Responsabilità* - prendersi cura dei propri doveri\n*Comunicazione* - scambio di informazioni e opinioni",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*I genitori autoritari aspettano obbedienza senza discussioni ...* - ... ma a volte reprimono le emozioni dei bambini.\n*Lo stile educativo democratico incoraggia il dialogo tra genitori e figli ...* - ... che porta a una maggiore responsabilità.\n*I bambini educati con regole rigide ...* - ... possono sviluppare bassa autostima nel lungo termine.",
+                "textField": "Uno stile educativo autoritario tende a combinare richieste elevate con *poco spazio per il dialogo*.\nLo stile permissivo è spesso caratterizzato da calore nei rapporti ma da *pochi limiti chiari*.\nLo stile autorevole, detto anche democratico, unisce ascolto e *limiti coerenti*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Nel modello permissivo i bambini decidono liberamente ...* - ... ma spesso mancano di orientamento e disciplina.\n*Lo stile trascurante è poco attento ai bisogni ...* - ... e può causare insicurezza nei bambini.\n*Le regole chiare sono importanti per il benessere ...* - ... ma devono essere adattate alle necessità del bambino.",
+                "textField": "Lo stile trascurante si caratterizza per scarso *coinvolgimento* e poche indicazioni.\nLe categorie degli stili educativi descrivono *tendenze*, non esiti inevitabili.\nSpiegare una regola aiuta a comprenderne il *motivo*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "I genitori autoritari si aspettano obbedienza senza discussioni.",
-                      "I genitori permissivi impongono molte regole."
+                      "Uno stile educativo autoritario tende a combinare richieste elevate con poco spazio per il dialogo.",
+                      "Uno stile educativo autoritario tende a combinare richieste elevate con assenza di regole."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Lo stile educativo democratico promuove l'autonomia e la responsabilità.",
-                      "Lo stile trascurante promuove una buona comunicazione."
+                      "Lo stile permissivo è spesso caratterizzato da calore nei rapporti ma da pochi limiti chiari.",
+                      "Lo stile permissivo è spesso caratterizzato da calore nei rapporti ma da punizioni rigide e frequenti."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Lo stile permissivo non impone molte regole.",
-                      "Lo stile democratico non prevede regole chiare."
+                      "Lo stile autorevole, detto anche democratico, unisce ascolto e limiti coerenti.",
+                      "Lo stile autorevole, detto anche democratico, unisce ascolto e obbedienza senza spiegazioni."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Che cosa caratterizza lo stile educativo autoritario?",
+                    "question": "Uno stile educativo autoritario tende a combinare richieste elevate con ___.",
                     "answers": [
-                      "Regole rigide e controllo (r)",
-                      "Libertà e poca disciplina",
-                      "Dialogo e coinvolgimento dei figli"
+                      "poco spazio per il dialogo",
+                      "assenza di regole",
+                      "decisioni sempre negoziate"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Qual è uno degli effetti negativi dello stile educativo permissivo?",
+                    "question": "Lo stile permissivo è spesso caratterizzato da calore nei rapporti ma da ___.",
                     "answers": [
-                      "Mancanza di confini chiari (r)",
-                      "Autonomia e responsabilità",
-                      "Alti livelli di disciplina"
+                      "pochi limiti chiari",
+                      "punizioni rigide e frequenti",
+                      "assenza di ogni legame affettivo"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "In quale stile educativo il dialogo tra genitori e figli è fondamentale?",
+                    "question": "Lo stile autorevole, detto anche democratico, unisce ascolto e ___.",
                     "answers": [
-                      "Stile educativo democratico (r)",
-                      "Stile educativo permissivo",
-                      "Stile educativo trascurante"
+                      "limiti coerenti",
+                      "obbedienza senza spiegazioni",
+                      "totale mancanza di regole"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Cosa favorisce lo stile educativo democratico?",
+                    "question": "Spiegare le regole e lasciare scelte adatte all’età può favorire lo sviluppo dell’___.",
                     "answers": [
-                      "Autonomia e responsabilità (r)",
-                      "Obbedienza senza discussioni",
-                      "Confini poco chiari"
+                      "autonomia",
+                      "isolamento",
+                      "assenza di responsabilità"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Cosa accade quando i genitori adottano uno stile educativo trascurante?",
+                    "question": "Lo stile trascurante si distingue per una scarsa ___ alla vita del figlio.",
                     "answers": [
-                      "I bambini si sentono abbandonati (r)",
-                      "I bambini diventano più autonomi",
-                      "I bambini si sentono sempre amati"
+                      "partecipazione",
+                      "indifferenza",
+                      "distanza"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Che effetto ha la comunicazione aperta nello stile educativo democratico?",
+                    "question": "In un dialogo educativo aperto, il figlio può esprimere il proprio punto di vista e ___.",
                     "answers": [
-                      "Rafforza la fiducia e riduce i conflitti (r)",
-                      "Crea malintesi tra genitori e figli",
-                      "Insegna ai bambini a rispettare regole rigide"
+                      "conoscere i motivi di una regola",
+                      "annullare ogni regola da solo",
+                      "evitare ogni confronto"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

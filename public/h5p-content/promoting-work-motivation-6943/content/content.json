@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Motivation* - the reason behind actions or behaviors\n*Setbacks* - obstacles or difficulties encountered\n*Self-confidence* - belief in one’s own abilities\n*Recognition* - acknowledgment of achievements or efforts",
+                "textField": "*Motivation* - processes that direct and sustain effort towards a goal\n*Setbacks* - obstacles or difficulties encountered\n*Self-confidence* - belief in one’s own abilities\n*Recognition* - acknowledgement of a person's contribution, effort or achievement",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Goals ...* - ... help you stay focused on tasks.\n*Positive thinking ...* - ... can strongly influence work motivation.\n*Rewards ...* - ... can help you stay motivated at work.",
+                "textField": "Doing a task because the work itself is interesting is an example of *intrinsic* motivation.\nWorking toward a bonus illustrates motivation tied to a separate *reward*.\nA well-defined goal makes it easier to tell whether someone is making *progress*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Self-confidence ...* - ... is crucial for boosting work motivation.\n*A pleasant work environment ...* - ... helps you concentrate better.\n*Short breaks  ...* - ...  help you gather your thoughts and recharge.",
+                "textField": "Workplace conditions such as workload and unclear roles can reduce motivation even when employees make a strong *effort*.\nGiving workers meaningful choices about how to organise a task can support *autonomy*.\nFeedback is more actionable when it identifies a specific next *step* rather than merely labelling the employee.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Goals help you stay focused.",
-                      "Breaks are unnecessary when working on tasks."
+                      "Doing a task because the work itself is interesting is an example of intrinsic motivation.",
+                      "Doing a task because the work itself is interesting is an example of extrinsic motivation."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Positive thinking influences your work motivation.",
-                      "You cannot motivate yourself without collaboration."
+                      "A well-defined goal makes it easier to tell whether someone is making progress.",
+                      "A well-defined goal makes it easier to tell whether someone is making no effort."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Recognition boosts your motivation.",
-                      "Self-confidence weakens motivation when faced with setbacks."
+                      "Giving workers meaningful choices about how to organise a task can support autonomy.",
+                      "Giving workers meaningful choices about how to organise a task can support micromanagement."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What helps you stay motivated?",
+                    "question": "Doing a task because the work itself is interesting is an example of ___ motivation.",
                     "answers": [
-                      "Setting clear goals",
-                      "Having a clean workspace",
-                      "Taking long breaks"
+                      "intrinsic",
+                      "extrinsic",
+                      "purely accidental"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What is important for positive thinking?",
+                    "question": "Working toward a bonus illustrates motivation tied to a separate ___.",
                     "answers": [
-                      "Believing in your success",
-                      "Ignoring setbacks",
-                      "Thinking negatively"
+                      "reward",
+                      "personal interest in the activity",
+                      "rest break by definition"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What does an organized work approach ensure?",
+                    "question": "A well-defined goal makes it easier to tell whether someone is making ___.",
                     "answers": [
-                      "You don’t feel overwhelmed",
-                      "You work faster",
-                      "You take no breaks"
+                      "progress",
+                      "no effort",
+                      "the same decision every time"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "How can you recharge your energy?",
+                    "question": "Workplace conditions such as workload and unclear roles can reduce motivation even when employees make a strong ___.",
                     "answers": [
-                      "By taking breaks",
-                      "By working non-stop",
-                      "By ignoring your needs"
+                      "effort",
+                      "excuse",
+                      "claim to identical preferences"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What boosts your motivation in a work environment?",
+                    "question": "Giving workers meaningful choices about how to organise a task can support ___.",
                     "answers": [
-                      "A pleasant atmosphere",
-                      "Loud music",
-                      "Distractions"
+                      "autonomy",
+                      "micromanagement",
+                      "role ambiguity"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What helps with time management?",
+                    "question": "Feedback is more actionable when it identifies a specific next ___ rather than merely labelling the employee.",
                     "answers": [
-                      "Knowing how much time you need",
-                      "Ignoring time limits",
-                      "Working without breaks"
+                      "step",
+                      "personality type",
+                      "salary grade"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

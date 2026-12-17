@@ -11,7 +11,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:3em;\"><strong>Eritrea</strong></span></p>\n\n<p><strong><span style=\"font-size:1.5em;\">Informationen und Übungen</span></strong></p>\n"
+                "text": "<p><span style=\"font-size:2em;\"><strong>Eritrea</strong></span></p>\n<p><strong>Quellen:</strong> <a href=\"https://data.un.org/legacy/en/iso/er.html\" target=\"_blank\" rel=\"noopener noreferrer\">United Nations: Eritrea</a> · <a href=\"https://peacekeeping.un.org/en/united-nations-observer-mission-to-verify-the-referendum-in-eritrea-unover-1992-1993\" target=\"_blank\" rel=\"noopener noreferrer\">United Nations: Independence referendum of 1993</a> · <a href=\"https://www.fao.org/4/ab902e/AB902E01.htm\" target=\"_blank\" rel=\"noopener noreferrer\">FAO: Eritrea’s Red Sea coast and its islands</a> · <a href=\"https://whc.unesco.org/en/list/1550/\" target=\"_blank\" rel=\"noopener noreferrer\">UNESCO: Asmara: A Modernist African City</a></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -136,7 +136,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Eritrea* - Land in Ostafrika, grenzt an Sudan, Äthiopien, Dschibuti\n*Klimazonen* - unterschiedliche Wettermuster, abhängig von Lage und Höhe\n*Unabhängigkeitskampf* - 30 Jahre dauernder Kampf, Unabhängigkeit von Äthiopien\n*ethnische Gruppen* -  Menschen mit gemeinsamer Kultur, Sprache, Herkunft",
+                "textField": "*Asmara* – Wie heißt die Hauptstadt?\n*Nakfa* – Welche Währung wird verwendet?\n*am Roten Meer* – An welchem Meer oder Ozean liegt die Küste des Landes?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -228,7 +228,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Landwirtschaft* - Anbau von Pflanzen, Tierhaltung zur Lebensmittelproduktion, hier Kaffee und Hirse\n*Hauptreligionen* - häufigste Religion in einem Land, hier Christentum und Islam, aber auch afrikanische Religionen\n*Kolonialarchitektur* - italienischer Baustil, in Asmara präsent\n*Dahlak-Archipel* - Taucherparadies, gehört zu Eritrea",
+                "textField": "*Dahlak* – Wie heißt die eritreische Inselgruppe im Roten Meer vor Massaua?\n*1993* – Wann wurde das Land unabhängig?\n*die modernistische Architektur Asmaras* – Welche UNESCO-Welterbestätte liegt in diesem Land?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -320,7 +320,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Eritrea liegt im ...* - ... Osten Afrikas.\n*Die Hauptstadt des Landes ist ...* - ... Asmara.\n*Die Wirtschaft basiert auf ...* - ... Landwirtschaft und Fischerei.",
+                "textField": "Die Hauptstadt heißt *Asmara*.\nDie Währung heißt *Nakfa*.\nDas Land hat eine Küste *am Roten Meer*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -412,7 +412,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Eritrea wurde 1993 ...* - ... unabhängig von Äthiopien.\n*Im Hochland ist das Klima ...* - ... gemäßigter.\n*Die Mehrheit der Bevölkerung ist ...* - ... christlich oder muslimisch.\n*Das Land hat eine Küste am ...* - ... Roten Meer.",
+                "textField": "Vor der eritreischen Küste bei Massaua liegt die Inselgruppe *Dahlak*.\nDie Unabhängigkeit erlangte das Land im Jahr *1993*.\nEin Beispiel aus der UNESCO-Welterbeliste: *die modernistische Architektur Asmaras*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -470,7 +470,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:1.5em;\"><strong>Wahr oder falsch?</strong></span></p>\n"
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Richtig oder falsch?</strong></span></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -515,32 +515,32 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Eritrea grenzt an den Sudan.",
-                      "Eritrea war nie eine italienische Kolonie."
+                      "Die Hauptstadt heißt Asmara.",
+                      "Die Hauptstadt heißt Massaua."
                     ],
                     "subContentId": "971e442c-a48b-446b-9f1a-94a60b356f85",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Asmara hat etwa 800.000 Einwohner.",
-                      "Das Klima ist im gesamten Land heiß und trocken."
+                      "Die Währung heißt Nakfa.",
+                      "Die Währung heißt Kenia-Schilling."
                     ],
                     "subContentId": "afc49cb1-df96-4523-b068-9213baca6239",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Musik und Tanz sind in der Kultur wichtig.",
-                      "Die Wirtschaft wächst schnell."
+                      "Das Land hat eine Küste am Roten Meer.",
+                      "Das Land hat eine Küste am Mittelmeer."
                     ],
                     "subContentId": "0935919c-e185-41ee-add6-02efe88a3c4c",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Kaffee ist ein wichtiges Exportprodukt.",
-                      "Tigrinya und Englisch sind die Amtssprachen."
+                      "Vor der eritreischen Küste bei Massaua liegt die Inselgruppe Dahlak.",
+                      "Vor der eritreischen Küste bei Massaua liegt die Inselgruppe Sansibar."
                     ],
                     "subContentId": "cf50113f-5af2-44a6-876b-5ecc3f7c5501",
                     "tip": ""
@@ -634,62 +634,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Was ist die Hauptstadt von Eritrea?",
+                    "question": "Wie heißt die Hauptstadt?",
                     "answers": [
                       "Asmara",
-                      "Dschibuti",
-                      "Addis Abeba",
-                      "Khartum"
+                      "Massaua",
+                      "Keren"
                     ],
                     "subContentId": "0104c613-a208-4648-963d-725390a687e9"
                   },
                   {
-                    "question": "Wann wurde Eritrea unabhängig?",
+                    "question": "Welche Währung wird verwendet?",
                     "answers": [
-                      "1993",
-                      "1941",
-                      "1980",
-                      "2001"
+                      "Nakfa",
+                      "Kenia-Schilling",
+                      "Somalia-Schilling"
                     ],
                     "subContentId": "85f14b3d-92ef-45cf-9e46-d71360fafd61"
                   },
                   {
-                    "question": "Wie viele ethnische Gruppen gibt es in Eritrea?",
+                    "question": "An welchem Meer oder Ozean liegt die Küste des Landes?",
                     "answers": [
-                      "neun",
-                      "fünf",
-                      "zwölf",
-                      "zwei"
+                      "am Roten Meer",
+                      "am Mittelmeer",
+                      "am Schwarzen Meer"
                     ],
                     "subContentId": "27b250d5-6adc-472b-94f4-4d817e58ee0f"
                   },
                   {
-                    "question": "Welche Exportprodukte sind wichtig für Eritrea?",
+                    "question": "Wie heißt die eritreische Inselgruppe im Roten Meer vor Massaua?",
                     "answers": [
-                      "Kaffee und Hirse",
-                      "Öl und Gas",
-                      "Diamanten und Rubine",
-                      "Bananen und Orangen"
+                      "Dahlak",
+                      "Sansibar",
+                      "Lofoten"
                     ],
                     "subContentId": "42e73492-d915-4127-9b17-543824b3118f"
                   },
                   {
-                    "question": "Welches Meer grenzt an Eritrea?",
+                    "question": "Wann wurde das Land unabhängig?",
                     "answers": [
-                      "Rotes Meer",
-                      "Indischer Ozean",
-                      "Atlantischer Ozean",
-                      "Mittelmeer"
+                      "1993",
+                      "1975",
+                      "1962"
                     ],
                     "subContentId": "0b9a89da-fe96-4f3d-b130-99be53b85848"
                   },
                   {
-                    "question": "Wie ist das Klima im Hochland?",
+                    "question": "Welche UNESCO-Welterbestätte liegt in diesem Land?",
                     "answers": [
-                      "gemäßigter",
-                      "arktisch",
-                      "tropisch",
-                      "alpin"
+                      "die modernistische Architektur Asmaras",
+                      "der Nationalpark Tikal",
+                      "der Mesa-Verde-Nationalpark"
                     ],
                     "subContentId": "b255f360-9a2a-4dcb-ab24-769d99c77d58"
                   }

@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Sistema montañoso* - conjunto de cadenas montañosas conectadas\n*Placas tectónicas* - grandes bloques rígidos de la corteza terrestre\n*Pliegue* - doblamiento de capas de roca\n*Falla* - ruptura en las rocas por presión",
+                "textField": "*Sistema montañoso* - conjunto de cadenas montañosas conectadas\n*Placas tectónicas* - bloques rígidos de la litosfera que se desplazan lentamente\n*Pliegue* - doblamiento de capas de roca\n*Falla* - fractura de las rocas a lo largo de la cual ha habido desplazamiento",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Cadenas montañosas* - series de montañas unidas\n*Colisión* - choque entre placas tectónicas\n*Minerales* - sustancias naturales formadas en la Tierra\n*Actividad sísmica* - movimientos y terremotos en la corteza",
+                "textField": "*Cadenas montañosas* - series de montañas unidas\n*Colisión* - choque entre placas tectónicas\n*Minerales* - sustancias naturales formadas en la Tierra\n*Actividad sísmica* - ocurrencia de terremotos en una zona durante un período",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Los sistemas montañosos ...* - ... están formados por placas tectónicas.\n*Las montañas grandes ...* - ... se originan por colisiones lentas.\n*Los Alpes en Europa ...* - ... son cadenas montañosas altas.",
+                "textField": "Una serie de estratos plegados puede indicar que actuaron fuerzas de *compresión*.\nEncontrar fósiles marinos en estratos de alta montaña indica que esas capas se formaron en un medio *marino* antes de elevarse.\nComparar la *edad* de estratos y rocas permite reconstruir el orden de algunos acontecimientos geológicos.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El Himalaya crece ...* - ... varios milímetros cada año.\n*Los pliegues de roca ...* - ... muestran presión tectónica antigua.\n*Las montañas afectan ...* - ... el clima y las precipitaciones.",
+                "textField": "Si una roca cambia por presión y temperatura sin fundirse por completo, ese proceso se llama *metamorfismo*.\nLos fragmentos retirados de una ladera pueden acumularse en otra zona mediante la *sedimentación*.\nLa nieve estacional puede almacenar temporalmente *agua* que, al fundirse, alimenta arroyos de montaña.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Los sistemas montañosos están en todos los continentes.",
-                      "Las montañas no tienen influencia en los terremotos."
+                      "Una serie de estratos plegados puede indicar que actuaron fuerzas de compresión.",
+                      "Una serie de estratos plegados puede indicar que actuaron fuerzas de evaporación."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Las montañas se forman por colisión de placas tectónicas.",
-                      "El Himalaya dejó de crecer hace millones de años."
+                      "Comparar la edad de estratos y rocas permite reconstruir el orden de algunos acontecimientos geológicos.",
+                      "Comparar la precipitación anual sobre ellos de estratos y rocas permite reconstruir el orden de algunos acontecimientos geológicos."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los Alpes se formaron hace 40 millones de años.",
-                      "Los pliegues son rupturas en las rocas."
+                      "Los fragmentos retirados de una ladera pueden acumularse en otra zona mediante la sedimentación.",
+                      "Los fragmentos retirados de una ladera pueden acumularse en otra zona mediante la subducción obligatoria."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué forman los sistemas montañosos?",
+                    "question": "Una serie de estratos plegados puede indicar que actuaron fuerzas de ___.",
                     "answers": [
-                      "cadenas montañosas conectadas",
-                      "ríos y lagos",
-                      "planicies elevadas"
+                      "compresión",
+                      "evaporación",
+                      "enfriamiento del aire"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Cómo se forman las montañas?",
+                    "question": "Encontrar fósiles marinos en estratos de alta montaña indica que esas capas se formaron en un medio ___ antes de elevarse.",
                     "answers": [
-                      "por colisión de placas tectónicas",
-                      "por erosión del viento",
-                      "por actividad volcánica solo"
+                      "marino",
+                      "glaciar de alta montaña",
+                      "desértico continental"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Cuánto tiempo puede durar la formación montañosa?",
+                    "question": "Comparar la ___ de estratos y rocas permite reconstruir el orden de algunos acontecimientos geológicos.",
                     "answers": [
-                      "millones de años",
-                      "unos pocos días",
-                      "cientos de años"
+                      "edad",
+                      "precipitación anual sobre ellos",
+                      "altura de la vegetación actual"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué placas chocaron para formar los Alpes?",
+                    "question": "Si una roca cambia por presión y temperatura sin fundirse por completo, ese proceso se llama ___.",
                     "answers": [
-                      "placa africana y europea",
-                      "placa india y asiática",
-                      "placa australiana y pacífica"
+                      "metamorfismo",
+                      "evaporación",
+                      "precipitación meteorológica"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Por qué hay terremotos en montañas activas?",
+                    "question": "Los fragmentos retirados de una ladera pueden acumularse en otra zona mediante la ___.",
                     "answers": [
-                      "movimiento de placas tectónicas",
-                      "vientos fuertes y tormentas",
-                      "caída de rocas solamente"
+                      "sedimentación",
+                      "subducción obligatoria",
+                      "rotación terrestre"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Cómo influyen las montañas en el ciclo del agua?",
+                    "question": "La nieve estacional puede almacenar temporalmente ___ que, al fundirse, alimenta arroyos de montaña.",
                     "answers": [
-                      "fuente de ríos y arroyos",
-                      "bloquean todo el agua",
-                      "evitan que llueva"
+                      "agua",
+                      "lava",
+                      "gas volcánico"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

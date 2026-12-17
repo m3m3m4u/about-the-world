@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Das Empire State Building ...* - ... prägt die Skyline von New York.\n*Touristen besuchen gern ...* - ... die Aussichtsplattformen des Gebäudes.\n*Die Antenne dient ...* - ... als Sendemast für Radio und Fernsehen.",
+                "textField": "Die architektonische Höhe des Empire State Building ohne die spätere Sendeantenne beträgt *381 Meter*.\nDie bekannten Aussichtsplattformen des Empire State Building befinden sich im *86. und 102. Stock*.\nDie Antenne auf dem Empire State Building dient *als Sendemast für Rundfunk*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Bauzeit war ...* - ... in nur achtzehn Monaten abgeschlossen.\n*Die Fassade besteht ...* - ... aus Kalkstein und edlem Granitmaterial.\n*Das Gebäude wurde ...* - ... nach dem Spitznamen von New York benannt.",
+                "textField": "Das Empire State Building wurde *1931* eröffnet.\nDer Wolkenkratzer liegt an der *Fifth Avenue* in Midtown Manhattan.\nDie abgestufte Form und zahlreiche Details sind dem *Art déco* zuzuordnen.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Das Empire State Building steht in Manhattan.",
-                      "Es befindet sich in Los Angeles."
+                      "Die architektonische Höhe des Empire State Building ohne die spätere Sendeantenne beträgt 381 Meter.",
+                      "Die architektonische Höhe des Empire State Building ohne die spätere Sendeantenne beträgt 443 Meter."
                     ],
                     "subContentId": "3cd687c0-13ce-44c7-8167-229cc58b340b",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die Höhe beträgt 381 Meter ohne Antenne.",
-                      "Die Antenne wurde 1931 hinzugefügt."
+                      "Die bekannten Aussichtsplattformen des Empire State Building befinden sich im 86. und 102. Stock.",
+                      "Die bekannten Aussichtsplattformen des Empire State Building befinden sich im 22. und 28. Stock."
                     ],
                     "subContentId": "67195969-1778-4a53-bd0a-b97bc13d5e11",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die Fassade besteht aus Kalkstein und Granit.",
-                      "Die Bauzeit betrug fünf Jahre."
+                      "Die Antenne auf dem Empire State Building dient als Sendemast für Rundfunk.",
+                      "Die Antenne auf dem Empire State Building dient als Aufzugsschacht zur U-Bahn."
                     ],
                     "subContentId": "0494e061-2c1d-457a-934a-f89e9135574c",
                     "tip": ""
@@ -706,11 +706,11 @@
                     "subContentId": "c7c5b8c9-9232-4375-86bd-b40649c37a21"
                   },
                   {
-                    "question": "Wie hoch ist das Gebäude ohne Antenne?",
+                    "question": "Die architektonische Höhe des Empire State Building ohne die spätere Sendeantenne beträgt ___.",
                     "answers": [
                       "381 Meter",
                       "443 Meter",
-                      "320 Meter"
+                      "319 Meter"
                     ],
                     "subContentId": "e1b09f4f-4ffa-423f-bb79-a7b7a9287efb"
                   },
@@ -726,27 +726,27 @@
                   {
                     "question": "Wann wurde das Empire State Building eröffnet?",
                     "answers": [
-                      "11444",
-                      "7793",
-                      "15099"
+                      "1. Mai 1931",
+                      "2. Mai 1921",
+                      "3. Mai 1941"
                     ],
                     "subContentId": "72d70de9-859f-46ec-b70c-33e12849c72f"
                   },
                   {
-                    "question": "Wie viele Stockwerke hat das Gebäude?",
+                    "question": "Die bekannten Aussichtsplattformen des Empire State Building befinden sich im ___.",
                     "answers": [
-                      "102",
-                      "86",
-                      "73"
+                      "86. und 102. Stock",
+                      "22. und 28. Stock",
+                      "4. und 12. Stock"
                     ],
                     "subContentId": "f358a39e-d240-4cb1-9bf5-da839740c89e"
                   },
                   {
-                    "question": "Wozu dient die Antenne?",
+                    "question": "Die Antenne auf dem Empire State Building dient ___.",
                     "answers": [
-                      "Als Sendemast",
-                      "Als Aussichtspunkt",
-                      "Zur Dekoration"
+                      "als Sendemast für Rundfunk",
+                      "als Aufzugsschacht zur U-Bahn",
+                      "als Blitzableiter ohne Sendefunktion"
                     ],
                     "subContentId": "d630729f-a082-456c-b273-24cd0160125c"
                   }

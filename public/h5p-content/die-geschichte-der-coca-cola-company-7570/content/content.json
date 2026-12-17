@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Coca-Cola wurde erfunden ...* - ... von John Stith Pemberton.\n*Asa Candler kaufte die Rechte ...* - ... an Coca-Cola frühzeitig.\n*Die Firma expandierte schnell ...* - ... in die ganzen USA.",
+                "textField": "John Pemberton entwickelte das Getränk; die Coca-Cola Company wurde später von *Asa Griggs Candler* mitgegründet.\nEin Unternehmen mit mehreren Getränkemarken ist von seiner bekanntesten Marke zu unterscheiden: *Sprite* gehört ebenfalls zur Coca-Cola Company.\nEin angegebener Jahresumsatz ist nur nachvollziehbar, wenn Geschäftsjahr, Währung und *das berichtende Unternehmen* genannt werden.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Coca-Cola ist vertreten ...* - ... in über 200 Ländern.\n*Die Produktion erfolgt ...* - ... meist durch Lizenzabfüllbetriebe.\n*Der Hauptsitz befindet sich ...* - ... in Atlanta, Georgia.",
+                "textField": "Coca-Cola wurde 1886 in *Atlanta* erstmals verkauft.\nPemberton war *Apotheker* und entwickelte den ursprünglichen Sirup.\nBei einer Getränkemarke sind Markeninhaber und örtlicher *Abfüller* nicht immer identisch.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Coca-Cola wurde 1886 in Atlanta erfunden.",
-                      "Coca-Cola wurde zuerst in der Schweiz erfunden."
+                      "John Pemberton entwickelte das Getränk; die Coca-Cola Company wurde später von Asa Griggs Candler mitgegründet.",
+                      "John Pemberton entwickelte das Getränk; die Coca-Cola Company wurde später von Robert Woodruff als erstem Apotheker mitgegründet."
                     ],
                     "subContentId": "06b5a5b8-bcbe-4a76-ba85-ee06dae9eea1",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Asa Candler gründete 1892 die Coca-Cola Company.",
-                      "Vita Cola ist weltweit Marktführer."
+                      "Ein Unternehmen mit mehreren Getränkemarken ist von seiner bekanntesten Marke zu unterscheiden: Sprite gehört ebenfalls zur Coca-Cola Company.",
+                      "Ein Unternehmen mit mehreren Getränkemarken ist von seiner bekanntesten Marke zu unterscheiden: Pepsi gehört ebenfalls zur Coca-Cola Company."
                     ],
                     "subContentId": "bcba3777-a839-434a-bf08-f79236bc0b96",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Coca-Cola ist in über 200 Ländern aktiv.",
-                      "Die Coca-Cola Company verkauft nur Cola."
+                      "Ein angegebener Jahresumsatz ist nur nachvollziehbar, wenn Geschäftsjahr, Währung und das berichtende Unternehmen genannt werden.",
+                      "Ein angegebener Jahresumsatz ist nur nachvollziehbar, wenn Geschäftsjahr, Währung und die Zahl der örtlichen Automaten genannt werden."
                     ],
                     "subContentId": "5a8c04fe-ce8d-4459-a604-72e768168847",
                     "tip": ""
@@ -706,20 +706,20 @@
                     "subContentId": "918bb32f-a992-4f80-9453-a668765d32c1"
                   },
                   {
-                    "question": "Wer gründete die Coca-Cola Company?",
+                    "question": "John Pemberton entwickelte das Getränk; die Coca-Cola Company wurde später von ___ mitgegründet.",
                     "answers": [
                       "Asa Griggs Candler",
-                      "John Stith Pemberton",
-                      "Valser Mineralquellen"
+                      "Robert Woodruff als erstem Apotheker",
+                      "John S. Pemberton allein im Jahr 1886"
                     ],
                     "subContentId": "5faac920-551a-44fd-a361-1d92f8d6bceb"
                   },
                   {
-                    "question": "Welche Produkte gehören zur Coca-Cola Company?",
+                    "question": "Ein Unternehmen mit mehreren Getränkemarken ist von seiner bekanntesten Marke zu unterscheiden: ___ gehört ebenfalls zur Coca-Cola Company.",
                     "answers": [
-                      "Fanta, Sprite, Minute Maid",
-                      "Vita Cola, Almdudler, Apollinaris",
-                      "Nestea, Apollinaris, Vita Cola"
+                      "Sprite",
+                      "Pepsi",
+                      "Gatorade"
                     ],
                     "subContentId": "6c64795f-d4f5-4766-a3c8-4aea3b728ba7"
                   },
@@ -733,20 +733,20 @@
                     "subContentId": "76318544-5cc7-4c12-a71e-579caa623514"
                   },
                   {
-                    "question": "Seit wann gibt es Coca-Cola in Deutschland?",
+                    "question": "Coca-Cola wurde in Deutschland erstmals 1929 abgefüllt, und zwar in ___.",
                     "answers": [
-                      "1929",
-                      "1936",
-                      "2003"
+                      "Essen",
+                      "Berlin",
+                      "Hamburg"
                     ],
                     "subContentId": "fe292968-d70c-4954-a99d-f13e8e41a3fd"
                   },
                   {
-                    "question": "Wie hoch war der Umsatz 2023?",
+                    "question": "Ein angegebener Jahresumsatz ist nur nachvollziehbar, wenn Geschäftsjahr, Währung und ___ genannt werden.",
                     "answers": [
-                      "45,8 Milliarden US-Dollar",
-                      "266 Milliarden US-Dollar",
-                      "79.100 US-Dollar"
+                      "das berichtende Unternehmen",
+                      "die Zahl der örtlichen Automaten",
+                      "die Jahreszeit der Produkteinführung"
                     ],
                     "subContentId": "d1ebd4be-aac6-4fb1-a56a-2684408ade7b"
                   }

@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Route 66* - historische Fernstraße in den USA\n*Bundesstaat* - Verwaltungsgebiet eines Landes\n*Pazifik* - großer Ozean im Westen Amerikas\n*Wahrzeichen* - symbolisches Bauwerk oder Denkmal",
+                "textField": "*Route 66* - historische Fernstraße in den USA\n*Bundesstaat* - Gliedstaat eines föderalen Landes mit eigenen Zuständigkeiten\n*Pazifik* - großer Ozean im Westen Amerikas\n*Wahrzeichen* - symbolisches Bauwerk oder Denkmal",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Chicago ist bekannt ...* - ... für seinen Startpunkt der Route.\n*Die Route 66 verläuft ...* - ... diagonal durch acht Bundesstaaten.\n*Der höchste Punkt liegt ...* - ... bei Santa Fe über zweitausend Meter.",
+                "textField": "Die historische Route 66 führte über eine Strecke von rund *4000 Kilometern*.\nDer höchste Punkt der Route 66 liegt laut National Park Service bei der *Continental Divide* in New Mexico.\nDas bekannte „End of the Trail“-Schild für die Route 66 steht auf dem *Santa Monica Pier*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Cadillac Ranch zeigt ...* - ... zehn schräg vergrabene Autos in Texas.\n*Gemini Giant steht ...* - ... in Wilmington als große Astronauten-Figur.\n*Santa Monica Pier markiert ...* - ... das Ende der historischen Route 66.",
+                "textField": "Die Route 66 begann in *Chicago*.\n*Kansas* hat den kürzesten Abschnitt der historischen Route 66.\n*Motels* boten Reisenden entlang der Route Übernachtungsmöglichkeiten.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Die Route 66 beginnt in Chicago.",
-                      "Die Route 66 liegt nur in Kalifornien."
+                      "Die historische Route 66 führte über eine Strecke von rund 4000 Kilometern.",
+                      "Die historische Route 66 führte über eine Strecke von rund 400 Kilometern."
                     ],
                     "subContentId": "b1b2d249-1c45-40b3-9a8a-3ac234ab76cb",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Sie endet in Santa Monica am Pazifik.",
-                      "Sie verläuft von Südwest nach Nordost."
+                      "Der höchste Punkt der Route 66 liegt laut National Park Service bei der Continental Divide in New Mexico.",
+                      "Der höchste Punkt der Route 66 liegt laut National Park Service bei der Stadtgrenze von Santa Fe in New Mexico."
                     ],
                     "subContentId": "9f5f2c7e-26dc-40f0-980a-4b54146949a3",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die Straße durchquert acht Bundesstaaten.",
-                      "Kansas hat den längsten Abschnitt."
+                      "Das bekannte „End of the Trail“-Schild für die Route 66 steht auf dem Santa Monica Pier.",
+                      "Das bekannte „End of the Trail“-Schild für die Route 66 steht auf dem Navy Pier."
                     ],
                     "subContentId": "36256f82-9746-4445-b5dd-a75176964646",
                     "tip": ""
@@ -697,11 +697,11 @@
                 },
                 "choices": [
                   {
-                    "question": "Wie lang war die Route 66 ungefähr?",
+                    "question": "Die historische Route 66 führte über eine Strecke von rund ___.",
                     "answers": [
-                      "3945 Kilometer",
-                      "2500 Kilometer",
-                      "5000 Kilometer"
+                      "4000 Kilometern",
+                      "400 Kilometern",
+                      "9000 Kilometern"
                     ],
                     "subContentId": "5645a289-bae3-49ed-98dd-7fdf7ffece0b"
                   },
@@ -724,11 +724,11 @@
                     "subContentId": "aac616e0-3edb-4afe-8813-69525439f151"
                   },
                   {
-                    "question": "Wo befindet sich der höchste Punkt der Route 66?",
+                    "question": "Der höchste Punkt der Route 66 liegt laut National Park Service bei der ___ in New Mexico.",
                     "answers": [
-                      "Santa Fe",
-                      "St. Louis",
-                      "Amarillo"
+                      "Continental Divide",
+                      "Stadtgrenze von Santa Fe",
+                      "Stadtgrenze von Tucumcari"
                     ],
                     "subContentId": "ead1e649-5aee-4052-ac90-367c1e764040"
                   },
@@ -742,11 +742,11 @@
                     "subContentId": "46b44fd5-3a8e-4d6f-b32e-c03812f64f80"
                   },
                   {
-                    "question": "Was markiert das Ende der Route 66?",
+                    "question": "Das bekannte „End of the Trail“-Schild für die Route 66 steht auf dem ___.",
                     "answers": [
                       "Santa Monica Pier",
-                      "Bagdad Cafe",
-                      "Wigwam Motel"
+                      "Navy Pier",
+                      "Brooklyn Bridge Park Pier"
                     ],
                     "subContentId": "22c6f0c9-7c22-4feb-ba8a-5fd232771534"
                   }

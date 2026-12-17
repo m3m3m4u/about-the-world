@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Epistemologia* - studio su come otteniamo la conoscenza\n*Conoscenza* - comprensione basata su prove e fatti\n*Percezione* - capacità di percepire il mondo tramite i sensi\n*Fede* - convinzione senza prove concrete",
+                "textField": "*Epistemologia* - studio della conoscenza, delle sue fonti e della giustificazione\n*Conoscenza* - comprensione basata su prove e fatti\n*Percezione* - capacità di percepire il mondo tramite i sensi\n*Fede* - fiducia o adesione a credenze, in particolare religiose",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Esperienza* - acquisizione di conoscenza tramite osservazione\n*Verità* - corrispondenza alla realtà oggettiva\n*Razionalismo* - conoscenza ottenuta tramite ragione e pensiero\n*Empirismo* - conoscenza derivante dalle esperienze sensoriali",
+                "textField": "*Esperienza* - acquisizione di conoscenza tramite osservazione\n*Verità* - qualità di ciò che è vero, spiegata in modi diversi dalle teorie filosofiche\n*Razionalismo* - conoscenza ottenuta tramite ragione e pensiero\n*Empirismo* - conoscenza derivante dalle esperienze sensoriali",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*La percezione può ingannare ...* - ... impedendo di conoscere la verità.\n*Le prove sono essenziali ...* - ... per distinguere la conoscenza dalle opinioni.\n*L’esperienza gioca un ruolo importante ...* - ... nell’acquisizione della conoscenza.",
+                "textField": "L’epistemologia studia la conoscenza, le sue fonti e la sua *giustificazione*.\nUn problema dell’epistemologia è che cosa distingua il sapere da una credenza vera ottenuta *per caso*.\nLo scetticismo filosofico chiede se e fino a che punto le nostre credenze possano essere *giustificate*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Lo scetticismo mette in discussione ...* - ... la certezza delle nostre conoscenze.\n*La conoscenza si basa su prove ...* - ... e non su convinzioni personali.\n*Il razionalismo privilegia ...* - ... l’uso della ragione per acquisire conoscenza.",
+                "textField": "L’*empirismo* attribuisce all’esperienza un ruolo centrale nella conoscenza.\nUna *testimonianza* può essere una fonte di conoscenza senza essere infallibile.\nLa *verità* di una credenza non dipende dal numero di persone che la condividono.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La conoscenza si fonda su prove concrete.",
-                      "La percezione non è una fonte di conoscenza."
+                      "L’epistemologia studia la conoscenza, le sue fonti e la sua giustificazione.",
+                      "L’epistemologia studia la conoscenza, le sue fonti e la sua pronuncia."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "L’epistemologia si occupa della certezza della conoscenza.",
-                      "La fede è basata su prove concrete."
+                      "Un problema dell’epistemologia è che cosa distingua il sapere da una credenza vera ottenuta per caso.",
+                      "Un problema dell’epistemologia è che cosa distingua il sapere da una credenza vera ottenuta con ragioni adeguate."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Le esperienze sensoriali sono sempre affidabili per conoscere la realtà.",
-                      "L’empirismo nega l’importanza delle esperienze sensoriali."
+                      "Lo scetticismo filosofico chiede se e fino a che punto le nostre credenze possano essere giustificate.",
+                      "Lo scetticismo filosofico chiede se e fino a che punto le nostre credenze possano essere contate in centimetri."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,54 +712,54 @@
                 },
                 "choices": [
                   {
-                    "question": "Cos'è l’epistemologia?",
+                    "question": "L’epistemologia studia la conoscenza, le sue fonti e la sua ___.",
                     "answers": [
-                      "Si occupa della conoscenza e della sua acquisizione (r)",
-                      "È una branca della psicologia",
-                      "Studia solo le percezioni sensoriali"
+                      "giustificazione",
+                      "pronuncia",
+                      "impaginazione"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Che ruolo ha l’esperienza nell’acquisizione della conoscenza?",
+                    "question": "Secondo l’empirismo, l’osservazione contribuisce alla formazione e alla verifica ___.",
                     "answers": [
-                      "L’esperienza gioca un ruolo importante (r)",
-                      "Non ha alcun ruolo",
-                      "È completamente fallibile"
+                      "di molte credenze",
+                      "delle sole definizioni convenzionali",
+                      "delle sole regole ortografiche"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Come viene descritta la conoscenza nel testo?",
+                    "question": "Quando si dice di sapere qualcosa, una domanda è quali ___ sostengano quella pretesa.",
                     "answers": [
-                      "Si fonda su prove e fatti concreti (r)",
-                      "È una convinzione personale",
-                      "È relativa alla percezione soggettiva"
+                      "ragioni",
+                      "decorazioni",
+                      "preferenze"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Qual è la differenza tra conoscenza e fede?",
+                    "question": "Un problema dell’epistemologia è che cosa distingua il sapere da una credenza vera ottenuta ___.",
                     "answers": [
-                      "La conoscenza si basa su prove (r)",
-                      "La fede è più affidabile della conoscenza",
-                      "La conoscenza è sempre soggettiva"
+                      "per caso",
+                      "con ragioni adeguate",
+                      "con una verifica accurata"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Cosa dice lo scetticismo?",
+                    "question": "Lo scetticismo filosofico chiede se e fino a che punto le nostre credenze possano essere ___.",
                     "answers": [
-                      "Non possiamo essere certi della conoscenza (r)",
-                      "Tutte le conoscenze sono sicure",
-                      "Lo scetticismo è una forma di fede"
+                      "giustificate",
+                      "contate in centimetri",
+                      "tradotte soltanto in latino"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
                     "question": "Cosa sostiene l’empirismo?",
                     "answers": [
-                      "La conoscenza deriva dalle esperienze sensoriali (r)",
+                      "La conoscenza deriva dalle esperienze sensoriali",
                       "La conoscenza viene solo dalla ragione",
                       "Non è necessaria alcuna esperienza"
                     ],

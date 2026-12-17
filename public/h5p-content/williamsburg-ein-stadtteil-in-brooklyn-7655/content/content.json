@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Williamsburg* - Stadtteil im Norden von Brooklyn\n*East River* - Fluss neben Williamsburg\n*Northside* - nördlicher Teil des Stadtteils\n*Southside* - südlicher Teil des Stadtteils",
+                "textField": "*Williamsburg* - Stadtteil im Norden von Brooklyn\n*East River* - Gezeiten-Meeresarm zwischen Manhattan und Long Island\n*Northside* - nördlicher Teil des Stadtteils\n*Southside* - südlicher Teil des Stadtteils",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Metropolitan Avenue* - Straße trennt Northside und Southside\n*Williamsburg Bridge* - Brücke verbindet Brooklyn mit Manhattan\n*Community District 1* - Verwaltungsbezirk von Brooklyn\n*Interstate 278* - Stadtautobahn durch Williamsburg",
+                "textField": "*Metropolitan Avenue* - Straße trennt Northside und Southside\n*Williamsburg Bridge* - Brücke über den East River zwischen Brooklyn und Manhattan\n*Community District 1* - Verwaltungsbezirk von Brooklyn\n*Interstate 278* - Stadtautobahn durch Williamsburg",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Williamsburg wurde 1661 gegründet ...* - ... als niederländische Siedlung Boswijck.\n*Die Williamsburg Bridge verbindet ...* - ... den Stadtteil mit Manhattan.\n*South Williamsburg liegt südlich ...* - ... der Division Avenue und Broadway.",
+                "textField": "Williamsburg wurde 1855 Teil der damaligen Stadt *Brooklyn*.\nDie 1903 eröffnete Williamsburg Bridge überspannt den *East River*.\nDie Williamsburg Bridge hat neben Straßenfahrbahnen auch Gleise für die *U-Bahn*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Viele Fabriken entstanden ...* - ... im 19. Jahrhundert am East River.\n*Karl Pfizer wurde geboren ...* - ... im Stadtteil Williamsburg in Brooklyn.\n*Die U-Bahn-Linien durchqueren ...* - ... den nördlichen und südlichen Stadtteil.",
+                "textField": "Williamsburg ist ein Stadtteil von *Brooklyn*.\nDer Name des Viertels erinnert an den Landvermesser *Jonathan Williams*.\nDie Williamsburg Bridge verbindet das Viertel mit der *Lower East Side*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Williamsburg liegt am East River.",
-                      "Williamsburg liegt im Süden von Brooklyn."
+                      "Williamsburg wurde 1855 Teil der damaligen Stadt Brooklyn.",
+                      "Williamsburg wurde 1855 Teil der damaligen Stadt Newark."
                     ],
                     "subContentId": "eed83528-533a-4b02-8b61-422b5c04b8e9",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Northside und Southside werden getrennt.",
-                      "Die Brücke verbindet Brooklyn mit Queens."
+                      "Die 1903 eröffnete Williamsburg Bridge überspannt den East River.",
+                      "Die 1903 eröffnete Williamsburg Bridge überspannt den Hudson River."
                     ],
                     "subContentId": "8a2068d6-1e68-4040-b1be-1f74a4a2779c",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Williamsburg wurde 1661 gegründet.",
-                      "Williamsburg wurde 1903 gegründet."
+                      "Die Williamsburg Bridge hat neben Straßenfahrbahnen auch Gleise für die U-Bahn.",
+                      "Die Williamsburg Bridge hat neben Straßenfahrbahnen auch Gleise für die Fernbahn nach Boston."
                     ],
                     "subContentId": "b0242ff6-2e9e-4d3d-882c-590831401455",
                     "tip": ""
@@ -697,11 +697,11 @@
                 },
                 "choices": [
                   {
-                    "question": "Wann wurde Williamsburg gegründet?",
+                    "question": "Williamsburg wurde 1855 Teil der damaligen Stadt ___.",
                     "answers": [
-                      "1661",
-                      "1792",
-                      "1855"
+                      "Brooklyn",
+                      "Newark",
+                      "Jersey City"
                     ],
                     "subContentId": "a0f25553-63b6-4359-aab6-8332b2b700cf"
                   },
@@ -724,29 +724,29 @@
                     "subContentId": "1d7b013f-cac8-418d-bd66-6ba28b3a6d37"
                   },
                   {
-                    "question": "Wie hoch war die Einwohnerzahl 2020?",
+                    "question": "Die 1903 eröffnete Williamsburg Bridge überspannt den ___.",
                     "answers": [
-                      "152.531",
-                      "27,238",
-                      "47,703"
+                      "East River",
+                      "Hudson River",
+                      "Harlem River"
                     ],
                     "subContentId": "4fd18e20-403c-4510-892d-903d35f6c5ea"
                   },
                   {
-                    "question": "Welche Straße trennt Northside und Southside?",
+                    "question": "Die ___ verläuft durch Williamsburg und markiert die übliche Trennung zwischen Northside und Southside.",
                     "answers": [
                       "Metropolitan Avenue",
-                      "Broadway",
-                      "Division Avenue"
+                      "Fifth Avenue",
+                      "Wall Street"
                     ],
                     "subContentId": "f390bcc9-780c-4514-8a4a-3fbd2d2db2eb"
                   },
                   {
-                    "question": "Welche U-Bahn-Linie verläuft durch Williamsburg?",
+                    "question": "Die Williamsburg Bridge hat neben Straßenfahrbahnen auch Gleise für die ___.",
                     "answers": [
-                      "BMT Jamaica Line",
-                      "LIRR",
-                      "7 Line"
+                      "U-Bahn",
+                      "Fernbahn nach Boston",
+                      "Hafenbahn für Güterzüge"
                     ],
                     "subContentId": "85da5360-d2fd-4bad-987f-f0d2093b53c3"
                   }

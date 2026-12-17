@@ -211,7 +211,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*neuropsychologie* - étude du lien entre cerveau et comportement\n*lobe frontal* - région responsable de la prise de décisions\n*système nerveux central* - cerveau et moelle épinière\n*neurotransmetteurs* - messagers chimiques du cerveau",
+                "textField": "*neuropsychologie* - étude du lien entre cerveau et comportement\n*lobe frontal* - partie du cerveau impliquée notamment dans la planification et le contrôle de l’action\n*système nerveux central* - ensemble formé par l’encéphale et la moelle épinière\n*neurotransmetteurs* - messagers chimiques du cerveau",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*lésions cérébrales* - dommages causés au cerveau\n*cerveau* - organe central du contrôle corporel\n*tronc cérébral* - partie du cerveau contrôlant les fonctions vitales\n*tests neuropsychologiques* - évaluation des fonctions cérébrales",
+                "textField": "*lésions cérébrales* - dommages causés au cerveau\n*cerveau* - organe central du contrôle corporel\n*tronc cérébral* - partie du cerveau contrôlant les fonctions vitales\n*tests neuropsychologiques* - épreuves qui évaluent des fonctions cognitives précises",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*La neuropsychologie aide à ...* - ... mieux comprendre les troubles cérébraux.\n*Les tests neuropsychologiques ...* - ... mesurent les capacités cognitives humaines.\n*Le lobe frontal est lié à ...* - ... la prise de décisions.",
+                "textField": "Le lobe frontal contribue notamment *à la planification et à la prise de décision*.\nLe tronc cérébral participe à la régulation *de la respiration*.\nUn bilan neuropsychologique évalue notamment la mémoire, *l’attention et d’autres fonctions cognitives*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*Les lésions cérébrales peuvent ...* - ... affecter plusieurs fonctions du corps.\n*Le cerveau travaille avec d’autres ...* - ... zones pour soutenir l’activité mentale.\n*Les neurotransmetteurs influencent ...* - ... l’humeur et les actions humaines.",
+                "textField": "Le cervelet joue un rôle dans la *coordination* des mouvements.\nUne *lésion* cérébrale peut perturber certaines fonctions sans les affecter toutes.\nLes résultats des tests s’interprètent en tenant compte du *contexte* de la personne.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La neuropsychologie étudie le lien entre le cerveau et le comportement.",
-                      "Le cerveau contrôle uniquement les fonctions physiques du corps."
+                      "Le lobe frontal contribue notamment à la planification et à la prise de décision.",
+                      "Le lobe frontal contribue notamment à la détection initiale de la lumière par l’œil."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Les lésions cérébrales peuvent affecter des fonctions comme la mémoire.",
-                      "Les neurotransmetteurs n'ont aucun impact sur nos émotions."
+                      "Le tronc cérébral participe à la régulation de la respiration.",
+                      "Le tronc cérébral participe à la régulation de l’acuité visuelle de la rétine."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Le cervelet aide à la coordination des mouvements.",
-                      "Le système nerveux central ne joue aucun rôle dans les fonctions mentales."
+                      "Un bilan neuropsychologique évalue notamment la mémoire, l’attention et d’autres fonctions cognitives.",
+                      "Un bilan neuropsychologique évalue notamment la taille du cerveau sans examen d’imagerie."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -721,11 +721,11 @@
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Quel est le rôle du lobe frontal ?",
+                    "question": "Le lobe frontal contribue notamment ___.",
                     "answers": [
-                      "La prise de décisions",
-                      "La coordination des mouvements",
-                      "L’audition et la compréhension du langage"
+                      "à la planification et à la prise de décision",
+                      "à la détection initiale de la lumière par l’œil",
+                      "au transport de l’oxygène dans le sang"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
@@ -748,20 +748,20 @@
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Quel organe contrôle les fonctions vitales comme la respiration ?",
+                    "question": "Le tronc cérébral participe à la régulation ___.",
                     "answers": [
-                      "Le tronc cérébral",
-                      "Le cervelet",
-                      "Le lobe frontal"
+                      "de la respiration",
+                      "de l’acuité visuelle de la rétine",
+                      "de la production des globules rouges"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Les tests neuropsychologiques servent à…",
+                    "question": "Un bilan neuropsychologique évalue notamment ___.",
                     "answers": [
-                      "Évaluer le fonctionnement cérébral",
-                      "Analyser les rêves",
-                      "Mesurer la taille du cerveau"
+                      "la mémoire, l’attention et d’autres fonctions cognitives",
+                      "la taille du cerveau sans examen d’imagerie",
+                      "la cause d’une difficulté à partir d’un seul score"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

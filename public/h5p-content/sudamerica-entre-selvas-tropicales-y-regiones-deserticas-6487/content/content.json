@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Selva tropical* - bosque húmedo con alta biodiversidad\n*Biodiversidad* - variedad de especies vivas\n*CO2* - dióxido de carbono atmosférico\n*Sistema montañoso* - cadena de montañas conectadas",
+                "textField": "*Selva tropical* - bosque húmedo con alta biodiversidad\n*Biodiversidad* - variedad de seres vivos, que comprende genes, especies y ecosistemas\n*CO2* - dióxido de carbono atmosférico\n*Sistema montañoso* - cadena de montañas conectadas",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Glaciares* - masas de hielo permanente\n*Precipitaciones* - caída de agua en forma de lluvia\n*Humedales* - áreas inundadas con agua dulce\n*Altitud* - altura sobre el nivel del mar",
+                "textField": "*Glaciares* - masas de hielo terrestre que se desplazan lentamente por su propio peso\n*Precipitaciones* - agua que cae de la atmósfera como lluvia, nieve o granizo, entre otras formas\n*Humedales* - áreas inundadas o saturadas de agua de forma permanente o temporal\n*Altitud* - altura sobre el nivel del mar",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La selva amazónica ...* - ... absorbe grandes cantidades de CO2.\n*Los Andes tienen ...* - ... volcanes y glaciares importantes.\n*El desierto de Atacama ...* - ... carece de precipitaciones años.",
+                "textField": "La cuenca del Amazonas se reconoce por la red de ríos que vierte sus aguas en el *Atlántico*.\nEl Atacama se sitúa principalmente en el norte de *Chile*.\nLa aridez del Atacama se relaciona, entre otros factores, con la influencia de la corriente fría de *Humboldt*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Las pampas son ...* - ... importantes para la agricultura regional.\n*El Pantanal se inunda ...* - ... durante la temporada de lluvias.\n*La región costera ...* - ... es clave para la pesca económica.",
+                "textField": "En el Pantanal cambia mucho la superficie cubierta de agua a lo largo del año por el ciclo de *inundación estacional*.\nLas llanuras de las pampas se utilizan en parte para el cultivo de cereales y la *ganadería*.\nLos bosques del Gran Chaco no tienen las mismas condiciones que la selva amazónica: gran parte de la región tiene una estación *seca*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La selva tropical amazónica es la más grande.",
-                      "El Pantanal es un desierto seco."
+                      "La cuenca del Amazonas se reconoce por la red de ríos que vierte sus aguas en el Atlántico.",
+                      "La cuenca del Amazonas se reconoce por la red de ríos que vierte sus aguas en el Pacífico."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los Andes son el sistema montañoso más largo.",
-                      "Las islas del Atlántico son solo rocosas."
+                      "La aridez del Atacama se relaciona, entre otros factores, con la influencia de la corriente fría de Humboldt.",
+                      "La aridez del Atacama se relaciona, entre otros factores, con la influencia de la corriente fría de Brasil."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El desierto de Atacama es muy seco.",
-                      "El Gran Chaco tiene clima frío y húmedo."
+                      "Las llanuras de las pampas se utilizan en parte para el cultivo de cereales y la ganadería.",
+                      "Las llanuras de las pampas se utilizan en parte para el cultivo de cereales y la pesca de altura."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Cuál es la selva tropical más grande del mundo?",
+                    "question": "La cuenca del Amazonas se reconoce por la red de ríos que vierte sus aguas en el ___.",
                     "answers": [
-                      "La selva tropical amazónica",
-                      "El Pantanal",
-                      "Las pampas"
+                      "Atlántico",
+                      "Pacífico",
+                      "Índico"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Cuántos países abarcan los Andes?",
+                    "question": "El Atacama se sitúa principalmente en el norte de ___.",
                     "answers": [
-                      "Siete países",
-                      "Cinco países",
-                      "Cuatro países"
+                      "Chile",
+                      "Argentina",
+                      "Brasil"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Dónde se encuentra el desierto de Atacama?",
+                    "question": "La aridez del Atacama se relaciona, entre otros factores, con la influencia de la corriente fría de ___.",
                     "answers": [
-                      "En el norte de Chile",
-                      "En el sur de Argentina",
-                      "En el este de Brasil"
+                      "Humboldt",
+                      "Brasil",
+                      "Guinea"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué caracteriza al Pantanal durante la temporada seca?",
+                    "question": "En el Pantanal cambia mucho la superficie cubierta de agua a lo largo del año por el ciclo de ___.",
                     "answers": [
-                      "Disminución del nivel del agua",
-                      "Inundación total",
-                      "Nieve y hielo"
+                      "inundación estacional",
+                      "mareas oceánicas",
+                      "congelación invernal"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué tipo de clima tiene el Gran Chaco?",
+                    "question": "Las llanuras de las pampas se utilizan en parte para el cultivo de cereales y la ___.",
                     "answers": [
-                      "Caluroso y seco",
-                      "Frío y húmedo",
-                      "Templado y lluvioso"
+                      "ganadería",
+                      "pesca de altura",
+                      "extracción de sal marina"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Cuál es la actividad principal en las pampas?",
+                    "question": "Los bosques del Gran Chaco no tienen las mismas condiciones que la selva amazónica: gran parte de la región tiene una estación ___.",
                     "answers": [
-                      "Ganadería y agricultura",
-                      "Pesca y minería",
-                      "Turismo y pesca"
+                      "seca",
+                      "polar",
+                      "sin cambios de humedad"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

@@ -211,7 +211,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*hypnothérapie* - méthode thérapeutique par hypnose\n*subconscient* - partie cachée de la pensée\n*suggestions* - propositions pour influencer le comportement\n*état hypnotique* - relaxation profonde et concentrée",
+                "textField": "*hypnothérapie* - méthode thérapeutique par hypnose\n*suggestion hypnotique* - énoncé proposé dans le cadre d’une séance d’hypnose\n*suggestions* - propositions qui invitent la personne à porter attention à des sensations, pensées ou actions\n*état hypnotique* - état d’attention focalisée et de réceptivité aux suggestions, distinct du sommeil",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*Le thérapeute guide le client ...* - ... vers l’état hypnotique.\n*L’état hypnotique est une relaxation ...* - ... profonde et concentrée.\n*Le client reste conscient ...* - ... pendant toute la séance.",
+                "textField": "L’hypnose met en jeu *une attention focalisée et des suggestions*.\nPour le sevrage tabagique, les études sur l’hypnothérapie n’établissent *pas de supériorité claire sur les autres aides*.\nSous hypnose, une personne *peut refuser une suggestion*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*L’hypnothérapie aide ...* - ... à changer les comportements.\n*Les suggestions influencent ...* - ... la pensée du client.\n*Cette méthode ne nécessite ...* - ... pas de médicaments.",
+                "textField": "La *relaxation* peut accompagner une séance, mais elle n’est pas indispensable à l’hypnose.\nLe recours à l’hypnothérapie dépend du *contexte clinique* et des données disponibles.\nLe *consentement* reste nécessaire pendant la séance.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "L'hypnose utilise la relaxation profonde.",
-                      "L'hypnose est un état de sommeil."
+                      "L’hypnose met en jeu une attention focalisée et des suggestions.",
+                      "L’hypnose met en jeu une perte systématique de conscience."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Le client reste conscient pendant l'hypnose.",
-                      "Le client perd le contrôle total."
+                      "Pour le sevrage tabagique, les études sur l’hypnothérapie n’établissent pas de supériorité claire sur les autres aides.",
+                      "Pour le sevrage tabagique, les études sur l’hypnothérapie montrent qu’elle doit remplacer les autres aides."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Le thérapeute guide vers l'état hypnotique.",
-                      "L'hypnothérapie remplace toujours les médicaments."
+                      "Sous hypnose, une personne peut refuser une suggestion.",
+                      "Sous hypnose, une personne doit accepter les instructions."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Quelle est la fonction principale de l'hypnothérapie ?",
+                    "question": "L’hypnothérapie désigne ___.",
                     "answers": [
-                      "Traiter certains troubles",
-                      "Endormir le client",
-                      "Modifier la personnalité"
+                      "l’usage de l’hypnose dans un cadre thérapeutique",
+                      "une méthode pour endormir une personne à son insu",
+                      "une manière de modifier toute personnalité"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Comment se sent le client dans l’état hypnotique ?",
+                    "question": "L’hypnose met en jeu ___.",
                     "answers": [
-                      "Profondément relaxé",
-                      "Totalement endormi",
-                      "Inconscient"
+                      "une attention focalisée et des suggestions",
+                      "une perte systématique de conscience",
+                      "un sommeil profond obligatoire"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Que peut aider à arrêter l’hypnothérapie ?",
+                    "question": "Pour le sevrage tabagique, les études sur l’hypnothérapie ___.",
                     "answers": [
-                      "Le tabagisme",
-                      "La fièvre",
-                      "Le diabète"
+                      "n’établissent pas de supériorité claire sur les autres aides",
+                      "montrent qu’elle doit remplacer les autres aides",
+                      "démontrent une réussite après une séance"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Que garde le client pendant l’hypnose ?",
+                    "question": "Sous hypnose, l’accord de la personne ___.",
                     "answers": [
-                      "Le contrôle",
-                      "L’inconscience",
-                      "La mémoire effacée"
+                      "reste nécessaire",
+                      "cesse d’être pertinent dès la première suggestion",
+                      "n’est utile que si la personne s’endort"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Quelle est la différence principale avec d'autres thérapies ?",
+                    "question": "Sous hypnose, une personne ___.",
                     "answers": [
-                      "Focus sur le subconscient",
-                      "Parole uniquement",
-                      "Usage de médicaments"
+                      "peut refuser une suggestion",
+                      "doit accepter les instructions",
+                      "oublie nécessairement ce qui se passe"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Quand l’hypnothérapie ne convient-elle pas ?",
+                    "question": "Avant de proposer l’hypnothérapie, un professionnel évalue ___.",
                     "answers": [
-                      "Troubles psychiques sévères",
-                      "Stress léger",
-                      "Manque de sommeil"
+                      "la demande, la situation et les options de soin",
+                      "la seule capacité de la personne à se détendre",
+                      "l’idée que la méthode convient à toutes les situations"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

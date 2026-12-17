@@ -247,7 +247,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "a7:a10\n*Fauvismo - Estilo artístico con énfasis en colores puros y vívidos* - \n*Cubismo - Tendencia artística que rompe con la perspectiva tradicional* - \n*Textura - Característica táctil y visual de una superficie en el arte* - \n*Simbolismo - Uso de símbolos para representar ideas o cualidades* -",
+                "textField": "*Detroit* - ¿En qué ciudad nació Coppola?\n*Hofstra* - ¿En qué universidad estudió teatro?\n*Patton* - ¿Qué película le valió un Óscar por su trabajo de guion?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -341,7 +341,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Abstracto - Arte que no representa objetos de la realidad de manera directa* - \n*Cerámica - Arte de crear objetos de arcilla endurecida por el calor* - \n*Constelaciones - Serie famosa de obras de Joan Miró* - \n*Folklore - Tradición y cultura popular de una comunidad* -",
+                "textField": "*El padrino* - ¿Cuál fue su primer gran éxito como director según el texto?\n*Apocalypse Now* - ¿Qué película retoma una novela de Joseph Conrad?\n*Irving G. Thalberg* - ¿Qué nombre lleva la distinción de la Academia mencionada en la lectura?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -435,7 +435,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Joan Miró nació en Barcelona ...* - ... el 20 de abril de 1893.\n*Estudió en la Escuela de Bellas ...* - ... Artes de Barcelona.\n*Miró fue influido por el surrealismo ...* - ... y el cubismo.",
+                "textField": "Coppola nació en *Detroit*.\nCoppola estudió teatro en la Universidad *Hofstra*.\nCoppola fue premiado por el guion de *Patton*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -529,7 +529,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Sus obras incluyen texturas ...* - ... y materiales no convencionales.\n*Miró expandió los límites ...* - ... del surrealismo.\n*Recibió reconocimientos y ...* - ... exposiciones internacionales.\n*Su legado sigue inspirando ...* - ... a artistas contemporáneos.",
+                "textField": "Su primer gran éxito como director fue *El padrino*.\nEl corazón de las tinieblas inspiró *Apocalypse Now*.\nEntre sus reconocimientos figura el premio *Irving G. Thalberg*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -635,32 +635,32 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Miró es conocido por su estilo surrealista y abstracto.",
-                      "Joan Miró nunca experimentó con técnicas no convencionales."
+                      "Coppola nació en Detroit.",
+                      "Coppola nació en Chicago."
                     ],
                     "subContentId": "7280beed-32dc-4d97-9daf-0372925738a3",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Contribuyó al arte con pinturas, esculturas y cerámicas.",
-                      "Su estilo se mantuvo constante a lo largo de su carrera."
+                      "Coppola estudió teatro en la Universidad Hofstra.",
+                      "Coppola estudió teatro en la Universidad de Nueva York."
                     ],
                     "subContentId": "8be2d5d0-4c3f-4ea4-8839-509f81e80005",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Su primera exposición individual fue en Barcelona en 1918.",
-                      "Miró no tuvo influencia en la cultura popular."
+                      "Coppola fue premiado por el guion de Patton.",
+                      "Coppola fue premiado por el guion de El cazador."
                     ],
                     "subContentId": "00f9acb6-e83c-473d-ac97-b2fb9ffd3456",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Incorporó elementos de la cultura catalana en su obra.",
-                      "Rechazó la abstracción y el simbolismo en su arte."
+                      "Su primer gran éxito como director fue El padrino.",
+                      "Su primer gran éxito como director fue Patton."
                     ],
                     "subContentId": "5e2e9e7b-4de2-4ffc-be80-56c74de74936",
                     "tip": ""
@@ -756,62 +756,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿En qué ciudad nació Joan Miró?",
+                    "question": "¿En qué ciudad nació Coppola?",
                     "answers": [
-                      "Barcelona",
-                      "Madrid",
-                      "París",
-                      "Roma"
+                      "Detroit",
+                      "Chicago",
+                      "Los Ángeles"
                     ],
                     "subContentId": "c42d200b-918e-45e1-b1d2-32fcfe8e4627"
                   },
                   {
-                    "question": "¿Qué movimiento artístico influenció fuertemente a Miró?",
+                    "question": "¿En qué universidad estudió teatro?",
                     "answers": [
-                      "Surrealismo",
-                      "Impresionismo",
-                      "Realismo",
-                      "Expresionismo"
+                      "Hofstra",
+                      "de Nueva York",
+                      "de Columbia"
                     ],
                     "subContentId": "ab1773c8-0071-43c7-a231-73f661e751b8"
                   },
                   {
-                    "question": "¿Cuál es una serie famosa de Miró?",
+                    "question": "¿Qué película le valió un Óscar por su trabajo de guion?",
                     "answers": [
-                      "Constelaciones",
-                      "Naturalezas muertas",
-                      "Paisajes urbanos",
-                      "Retratos"
+                      "Patton",
+                      "El cazador",
+                      "La conversación"
                     ],
                     "subContentId": "d5fd0fee-e190-4efe-a866-c94a7b9b6167"
                   },
                   {
-                    "question": "¿Qué técnica es notable en la obra de Miró?",
+                    "question": "¿Cuál fue su primer gran éxito como director según el texto?",
                     "answers": [
-                      "Uso de texturas y materiales inusuales",
-                      "Pinceladas gruesas",
-                      "Dibujo detallado",
-                      "Pintura al óleo tradicional"
+                      "El padrino",
+                      "Patton",
+                      "La ley de la calle"
                     ],
                     "subContentId": "fa59136a-906f-4fa5-91b4-41082cf94397"
                   },
                   {
-                    "question": "¿Dónde se encuentra la Fundación Joan Miró?",
+                    "question": "¿Qué película retoma una novela de Joseph Conrad?",
                     "answers": [
-                      "Barcelona",
-                      "Madrid",
-                      "Londres",
-                      "Nueva York"
+                      "Apocalypse Now",
+                      "El padrino II",
+                      "Drácula de Bram Stoker"
                     ],
                     "subContentId": "061f774b-081e-46a5-b0c2-e9ab3e03d371"
                   },
                   {
-                    "question": "¿En qué se destacó Miró además de la pintura?",
+                    "question": "¿Qué nombre lleva la distinción de la Academia mencionada en la lectura?",
                     "answers": [
-                      "Escultura y cerámica",
-                      "Fotografía",
-                      "Arquitectura",
-                      "Música"
+                      "Irving G. Thalberg",
+                      "Jean Hersholt",
+                      "Cecil B. DeMille"
                     ],
                     "subContentId": "de9fead1-7bd9-473d-8774-05cbf0876d91"
                   }

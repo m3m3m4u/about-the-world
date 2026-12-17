@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Nordosten* - nordöstlicher Teil der USA\n*Neuengland* - Gruppe von sechs nordöstlichen Staaten\n*Mittelatlantikstaaten* - Staaten zwischen Neuengland und Süden\n*Megalopolis Boswash* - großer Ballungsraum von Boston bis Washington",
+                "textField": "*Nordosten* - nordöstlicher Teil der USA\n*Neuengland* - Gruppe von sechs nordöstlichen Staaten\n*Mittelatlantikstaaten* - in der Census-Region Nordosten die Staaten New York, New Jersey und Pennsylvania\n*Megalopolis Boswash* - Ballungsraumkette von Boston bis Washington, D.C.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Boston liegt im Nordosten ...* - ... der USA am Atlantik.\n*Viele Menschen wohnen ...* - ... in großen Städten der Region.\n*Harvard und Yale ...* - ... zählen zu den Ivy-League-Universitäten.",
+                "textField": "Für einen Vergleich der Einwohnerzahlen des Nordostens braucht man Angaben zum Erhebungsjahr und zur *Abgrenzung der Region*.\nDie Census-Region Nordosten setzt sich aus Neuengland und den drei Bundesstaaten *New York, New Jersey und Pennsylvania* zusammen.\nDer Begriff „BosWash“ bezeichnet einen Ballungsraum, der über die Census-Region Nordosten hinausreicht, bis nach *Washington, D.C.*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Maryland hat ein hohes ...* - ... durchschnittliches Haushaltseinkommen in USA.\n*New York City ...* - ... ist die größte Stadt im Nordosten.\n*Die Region unterstützt ...* - ... oft die Demokratische Partei bei Wahlen.",
+                "textField": "Die sechs *Neuenglandstaaten* liegen im Nordosten der USA.\n*New York City* ist die größte Stadt im Nordosten.\nDer Begriff *Megalopolis* beschreibt eine Folge eng miteinander verflochtener Ballungsräume.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Der Nordosten grenzt im Norden an Kanada.",
-                      "Florida liegt im Nordosten der USA."
+                      "Für einen Vergleich der Einwohnerzahlen des Nordostens braucht man Angaben zum Erhebungsjahr und zur Abgrenzung der Region.",
+                      "Für einen Vergleich der Einwohnerzahlen des Nordostens braucht man Angaben zum Erhebungsjahr und zur Zahl der Universitäten."
                     ],
                     "subContentId": "cbfd5f40-331e-401f-bd30-1a8b8da9c7a7",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "New York gehört zum Nordosten der USA.",
-                      "Evangelikale Protestanten sind in allen Staaten dominant."
+                      "Die Census-Region Nordosten setzt sich aus Neuengland und den drei Bundesstaaten New York, New Jersey und Pennsylvania zusammen.",
+                      "Die Census-Region Nordosten setzt sich aus Neuengland und den drei Bundesstaaten Maryland, Delaware und Virginia zusammen."
                     ],
                     "subContentId": "873e8147-4207-4217-8582-8200a691edd7",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Washington, D.C. ist die Hauptstadt der USA.",
-                      "Die Megalopolis reicht bis Kalifornien."
+                      "Der Begriff „BosWash“ bezeichnet einen Ballungsraum, der über die Census-Region Nordosten hinausreicht, bis nach Washington, D.C..",
+                      "Der Begriff „BosWash“ bezeichnet einen Ballungsraum, der über die Census-Region Nordosten hinausreicht, bis nach Chicago."
                     ],
                     "subContentId": "050a2ccc-64d4-4ced-8804-4493cbffaadc",
                     "tip": ""
@@ -697,20 +697,20 @@
                 },
                 "choices": [
                   {
-                    "question": "Welche Staaten gehören zu Neuengland?",
+                    "question": "Zu den sechs Neuenglandstaaten gehören Maine, New Hampshire, Vermont, Massachusetts sowie ___.",
                     "answers": [
-                      "Maine, New Hampshire, Vermont, Massachusetts, Rhode Island, Connecticut",
-                      "New York, New Jersey, Pennsylvania",
-                      "Maryland, Delaware, Washington, D.C."
+                      "Rhode Island und Connecticut",
+                      "New York und Pennsylvania",
+                      "New Jersey und Delaware"
                     ],
                     "subContentId": "ec70d117-af52-4382-981a-e673b8144591"
                   },
                   {
-                    "question": "Wie viele Menschen lebten 2008 im Nordosten?",
+                    "question": "Für einen Vergleich der Einwohnerzahlen des Nordostens braucht man Angaben zum Erhebungsjahr und zur ___.",
                     "answers": [
-                      "Etwa 55,9 Millionen",
-                      "Etwa 35 Millionen",
-                      "Etwa 75 Millionen"
+                      "Abgrenzung der Region",
+                      "Zahl der Universitäten",
+                      "Landeshauptstadt jedes Bundesstaats"
                     ],
                     "subContentId": "b003f226-025e-487a-bb26-53ee20040e76"
                   },
@@ -724,29 +724,29 @@
                     "subContentId": "cd81eddf-3644-408b-b351-ca170886fbbf"
                   },
                   {
-                    "question": "Was ist die Megalopolis Boswash?",
+                    "question": "Die Megalopolis BosWash ist nach zwei Städten an ihren Enden benannt: Boston und ___.",
                     "answers": [
-                      "Großer Ballungsraum Boston bis Washington",
-                      "Ein Nationalpark in New York",
-                      "Ein Fluss in Pennsylvania"
+                      "Washington, D.C.",
+                      "Worcester",
+                      "Wilmington"
                     ],
                     "subContentId": "4b923ea9-38a8-4af2-9812-d27a3b3b3cca"
                   },
                   {
-                    "question": "Welche Religion ist am weitesten verbreitet?",
+                    "question": "Die Census-Region Nordosten setzt sich aus Neuengland und den drei Bundesstaaten ___ zusammen.",
                     "answers": [
-                      "Römisch-katholisch",
-                      "Evangelikal",
-                      "Judentum"
+                      "New York, New Jersey und Pennsylvania",
+                      "Maryland, Delaware und Virginia",
+                      "Ohio, Indiana und Illinois"
                     ],
                     "subContentId": "d4420ce6-c9c9-41eb-9804-c0ea11ccc906"
                   },
                   {
-                    "question": "Welche Partei gewinnt oft im Nordosten?",
+                    "question": "Der Begriff „BosWash“ bezeichnet einen Ballungsraum, der über die Census-Region Nordosten hinausreicht, bis nach ___.",
                     "answers": [
-                      "Demokratische Partei",
-                      "Republikanische Partei",
-                      "Libertäre Partei"
+                      "Washington, D.C.",
+                      "Chicago",
+                      "Miami"
                     ],
                     "subContentId": "0309877e-daab-4cc5-a899-9616ee1edccd"
                   }

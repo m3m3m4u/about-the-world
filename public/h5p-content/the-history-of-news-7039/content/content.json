@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Oral tradition* - passing news by spoken word\n*Clay tablets* - ancient writing surfaces in Mesopotamia\n*Cursus Publicus* - Roman messenger and road system\n*Telegraph* - sending coded messages over wires",
+                "textField": "*Oral tradition* - transmission of stories, knowledge or news by spoken word\n*Clay tablets* - ancient writing surfaces in Mesopotamia\n*Cursus Publicus* - the Roman state system for carrying officials, messages and goods\n*Telegraph* - sending coded messages over wires",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Broadcasting* - transmitting news via radio or TV\n*Satellite* - technology enabling global live reports\n*Paywalls* - online news access requiring payment\n*Citizen journalism* - ordinary people reporting news",
+                "textField": "*Broadcasting* - transmitting news via radio or TV\n*Satellite* - an orbiting object; communications satellites relay signals between distant places\n*Paywalls* - online news access requiring payment\n*Citizen journalism* - ordinary people reporting news",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*News traveled slowly ...* - ... in ancient oral times.\n*Samuel Morse ...* - ... invented the telegraph in eighteen thirty-seven.\n*The BBC ...* - ... broadcast news live on the radio.",
+                "textField": "Johann Carolus began printing the Relation in Strasbourg in *1605*.\nAlexander Graham Bell received a major US telephone patent in *1876*.\nThe Roman state courier network was called the Cursus *Publicus*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Satellites enabled ...* - ... simultaneous news worldwide in the sixties.\n*Social media ...* - ... changed news sharing since two thousand four.\n*Podcasts make news ...* - ... more personal and popular today.",
+                "textField": "Live television broadcasts between continents became easier in the 1960s with communications *satellites*.\nBefore reposting a breaking story, readers can check whether it has been confirmed by an independent *source*.\nJournalists who analyse datasets to investigate and explain a story are doing *data* journalism.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "News traveled slowly in oral tradition.",
-                      "Telephones were invented before the telegraph."
+                      "Johann Carolus began printing the Relation in Strasbourg in 1605.",
+                      "Johann Carolus began printing the Relation in Strasbourg in 1805."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Only elites read early written messages.",
-                      "The internet started news in the nineteen fifties."
+                      "The Roman state courier network was called the Cursus Publicus.",
+                      "The Roman state courier network was called the Cursus Honorum."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Newspapers appeared in Europe in seventeen hundred.",
-                      "News was always accurate in ancient times."
+                      "Before reposting a breaking story, readers can check whether it has been confirmed by an independent source.",
+                      "Before reposting a breaking story, readers can check whether it has been confirmed by an independent share counter."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,16 +712,16 @@
                 },
                 "choices": [
                   {
-                    "question": "When did newspapers first appear in Europe?",
+                    "question": "In which year did Johann Carolus begin printing his newspaper Relation in Strasbourg?",
                     "answers": [
-                      "Seventeen hundred and five",
-                      "Eighteen hundred and five",
-                      "Sixteen hundred and five"
+                      "1605",
+                      "1705",
+                      "1805"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "Who invented the telephone?",
+                    "question": "Who received a US patent for the telephone in 1876?",
                     "answers": [
                       "Alexander Graham Bell",
                       "Samuel Morse",
@@ -730,7 +730,7 @@
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What system did the Romans use for news?",
+                    "question": "What was the official Roman courier and transport network called?",
                     "answers": [
                       "Cursus Publicus",
                       "Telegraph",
@@ -739,29 +739,29 @@
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "Which technology enabled live global news in the 1960s?",
+                    "question": "Live television broadcasts between continents became easier in the 1960s with communications ___.",
                     "answers": [
-                      "Satellites",
-                      "Telephones",
-                      "Blogs"
+                      "satellites",
+                      "printing presses",
+                      "telegraph cables alone"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What did social media change in news since 2004?",
+                    "question": "How can social media change the way a news report spreads?",
                     "answers": [
-                      "News became faster and shorter",
-                      "News became slower and longer",
-                      "News became printed only"
+                      "People can share it with many others almost immediately",
+                      "It can only reach readers of print editions",
+                      "Readers cannot comment on it"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What is data journalism?",
+                    "question": "Journalists who analyse datasets to investigate and explain a story are doing ___ journalism.",
                     "answers": [
-                      "Using data to tell stories",
-                      "Writing news by hand",
-                      "Only publishing weather reports"
+                      "data",
+                      "opinion-only",
+                      "celebrity"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

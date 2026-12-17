@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Epistemology* - study of knowledge acquisition and certainty\n*Perception* - the way we perceive the world around us\n*Belief* - conviction without evidence or proof\n*Experience* - knowledge gained through personal encounters",
+                "textField": "*Epistemology* - branch of philosophy concerned with knowledge, justification and evidence\n*Perception* - the way we perceive the world around us\n*Belief* - accepting a claim as true, with or without evidence\n*Experience* - knowledge gained through personal encounters",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Truth* - something that aligns with reality\n*Rationalism* - gaining knowledge primarily through reason\n*Empiricism* - gaining knowledge primarily through sensory experience\n*Skepticism* - doubt about the certainty of knowledge",
+                "textField": "*Correspondence theory of truth* - view that a statement is true when it fits the facts\n*Rationalism* - gaining knowledge primarily through reason\n*Empiricism* - gaining knowledge primarily through sensory experience\n*Skepticism* - doubt about the certainty of knowledge",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Knowledge ...* - ... is based on solid evidence and facts.\n*Our perception ...* - ... sometimes deceives us about reality.\n*Rationalism ...* - ... emphasizes knowledge gained through reasoning.",
+                "textField": "Epistemology studies knowledge, evidence and what makes a belief *justified*.\nEmpiricism emphasises the role of sensory *experience* in acquiring knowledge.\nRationalists give significant weight to *reasoning* as a source of at least some knowledge.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Skeptics ...* - ... question whether knowledge can be certain.\n*Experience ...* - ... can lead us to false conclusions.\n*Truth  ...* - ...  is central to epistemological discussions.",
+                "textField": "On a correspondence account, a statement is true when it fits the *facts*.\nA belief that happens to be true by sheer *luck* is a challenge to the idea that true belief alone is knowledge.\nA sceptical argument can ask whether the available evidence rules out a competing *explanation*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Epistemology explores the nature of knowledge and certainty.",
-                      "Belief is always based on strong evidence."
+                      "Epistemology studies knowledge, evidence and what makes a belief justified.",
+                      "Epistemology studies knowledge, evidence and what makes a belief expensive."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Experience plays a significant role in acquiring knowledge.",
-                      "Empiricism focuses on knowledge gained through reasoning."
+                      "Rationalists give significant weight to reasoning as a source of at least some knowledge.",
+                      "Rationalists give significant weight to popularity as a source of at least some knowledge."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Rationalism focuses on knowledge gained through reasoning.",
-                      "Skeptics believe we can always be certain about knowledge."
+                      "A belief that happens to be true by sheer luck is a challenge to the idea that true belief alone is knowledge.",
+                      "A belief that happens to be true by sheer evidence is a challenge to the idea that true belief alone is knowledge."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What is epistemology primarily concerned with?",
+                    "question": "Epistemology studies knowledge, evidence and what makes a belief ___.",
                     "answers": [
-                      "how we acquire knowledge",
-                      "how to create knowledge",
-                      "how to debate knowledge"
+                      "justified",
+                      "expensive",
+                      "popular"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What does rationalism emphasize?",
+                    "question": "Empiricism emphasises the role of sensory ___ in acquiring knowledge.",
                     "answers": [
-                      "knowledge gained through reasoning",
-                      "knowledge gained through experience",
-                      "knowledge based on belief"
+                      "experience",
+                      "notation",
+                      "status"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What is the main focus of empiricism?",
+                    "question": "Rationalists give significant weight to ___ as a source of at least some knowledge.",
                     "answers": [
-                      "knowledge gained through sensory experience",
-                      "knowledge gained through reasoning",
-                      "knowledge based on perception"
+                      "reasoning",
+                      "popularity",
+                      "authority alone"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What is the relationship between truth and reality?",
+                    "question": "On a correspondence account, a statement is true when it fits the ___.",
                     "answers": [
-                      "truth aligns with reality",
-                      "truth can contradict reality",
-                      "truth is based on opinion"
+                      "facts",
+                      "speaker's wishes",
+                      "most common response"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What does skepticism question about knowledge?",
+                    "question": "A belief that happens to be true by sheer ___ is a challenge to the idea that true belief alone is knowledge.",
                     "answers": [
-                      "the certainty of knowing something",
-                      "the existence of knowledge",
-                      "the importance of evidence"
+                      "luck",
+                      "evidence",
+                      "careful observation"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What is the role of evidence in epistemology?",
+                    "question": "A sceptical argument can ask whether the available evidence rules out a competing ___.",
                     "answers": [
-                      "evidence confirms the truth of knowledge",
-                      "evidence is irrelevant in knowledge",
-                      "evidence is only based on belief"
+                      "explanation",
+                      "page number",
+                      "pronunciation"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

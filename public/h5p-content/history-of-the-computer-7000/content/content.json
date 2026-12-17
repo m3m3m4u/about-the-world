@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Abacus* - ancient counting device with beads\n*Microprocessor* - tiny chip that processes data\n*Transistor* - switch that controls electricity flow\n*Mainframe* - large central computer for organizations",
+                "textField": "*Abacus* - a manual calculation device with movable counters, often beads\n*Microprocessor* - a central processing unit implemented on an integrated circuit\n*Transistor* - switch that controls electricity flow\n*Mainframe* - large central computer for organizations",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Punch cards* - paper with coded holes for data\n*FORTRAN* - early programming language for scientists\n*ARPANET* - first version of the internet\n*Vacuum tubes* - electronic components in early computers",
+                "textField": "*Punch cards* - paper with coded holes for data\n*FORTRAN* - early programming language for scientists\n*ARPANET* - an early computer network that helped lay the groundwork for the internet\n*Vacuum tubes* - electronic devices that early computers used to control electrical signals",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Children use abacuses today ...* - ... to learn basic math skills.\n*The IBM PC changed offices forever ...* - ... with its simple design.\n*Bill Gates created Altair software ...* - ... before founding Microsoft later.",
+                "textField": "In 1843 Ada Lovelace published notes that included an algorithm for Babbage's proposed Analytical *Engine*.\nIntel released the 4004 microprocessor in *1971*.\nOn punched cards, information was encoded by the positions of *holes*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*The Apple Two had color graphics ...* - ... and became a classroom hit.\n*Vacuum tubes powered Colossus ...* - ... during the second world war.\n*The first internet message was “LO” ...* - ... then the system crashed.",
+                "textField": "Babbage's proposed Analytical Engine was intended to be powered by *steam*.\nENIAC used *vacuum tubes* as its main electronic switching components.\nColossus was built in *Britain* during the Second World War.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Pascal invented a machine that could add.",
-                      "The abacus needed electricity to work."
+                      "In 1843 Ada Lovelace published notes that included an algorithm for Babbage's proposed Analytical Engine.",
+                      "In 1843 Ada Lovelace published notes that included an algorithm for Babbage's proposed Analytical Calculator."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Ada Lovelace wrote the first computer code.",
-                      "Game Boy was released in 1975."
+                      "On punched cards, information was encoded by the positions of holes.",
+                      "On punched cards, information was encoded by the positions of ink drops."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Google started in a garage in 1998.",
-                      "IBM launched the iPhone in 2007."
+                      "ENIAC used vacuum tubes as its main electronic switching components.",
+                      "ENIAC used transistors as its main electronic switching components."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,7 +712,7 @@
                 },
                 "choices": [
                   {
-                    "question": "Who invented the first computer code?",
+                    "question": "Who published an algorithm for Babbage’s proposed Analytical Engine in 1843?",
                     "answers": [
                       "Ada Lovelace",
                       "Bill Gates",
@@ -721,25 +721,25 @@
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What was the first microprocessor?",
+                    "question": "Which microprocessor did Intel release in 1971?",
                     "answers": [
                       "Intel 4004",
-                      "IBM PC",
-                      "Altair 8800"
+                      "Intel 8080",
+                      "Intel 8086"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What did punch cards store?",
+                    "question": "On punched cards, information was encoded by the positions of ___.",
                     "answers": [
-                      "Information like age or job",
-                      "Electrical charges",
-                      "Photos and videos"
+                      "holes",
+                      "ink drops",
+                      "magnetic tape"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What powered Babbage’s machine?",
+                    "question": "What was intended to power Babbage’s proposed Analytical Engine?",
                     "answers": [
                       "Steam",
                       "Electricity",
@@ -748,11 +748,11 @@
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What did ENIAC calculate?",
+                    "question": "ENIAC used ___ as its main electronic switching components.",
                     "answers": [
-                      "Bomb trajectories",
-                      "Stock prices",
-                      "Weather reports"
+                      "vacuum tubes",
+                      "transistors",
+                      "mechanical gears"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },

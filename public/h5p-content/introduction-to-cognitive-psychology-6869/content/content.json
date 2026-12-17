@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Cognitive psychology* - study of thinking and learning\n*Perception* - receiving and interpreting sensory stimuli\n*Stimuli* - external signals that trigger responses\n*Recall* - retrieval of stored information",
+                "textField": "*Cognitive psychology* - study of thinking and learning\n*Perception* - receiving and interpreting sensory stimuli\n*Stimuli* - detectable changes inside or outside an organism that can affect a response\n*Recall* - retrieval of stored information",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Short-term memory* - brief storage of information\n*Problem solving* - finding solutions to challenges\n*Attention* - focusing on relevant information\n*Illusions* - false interpretations of reality",
+                "textField": "*Short-term memory* - brief storage of information\n*Problem solving* - finding solutions to challenges\n*Attention* - focusing on relevant information\n*Perceptual illusions* - systematic differences between how a stimulus appears and how it can be physically measured",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Thinking uses information to solve problems ...* - ... and make decisions.\n*Attention filters out distractions ...* - ... and focuses the mind.\n*Memory stores learned information ...* - ... for future recall or use.",
+                "textField": "Cognitive psychology studies processes such as perception, memory and *reasoning*.\nPerception involves organising and *interpreting* sensory information, not merely registering it.\nAttention helps select some information for processing while other inputs may be *missed*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Perception begins the process ...* - ... of understanding our world.\n*Language allows humans to communicate ...* - ... and express ideas.\n*Cognitive development shapes behavior ...* - ... through life-long learning.",
+                "textField": "Working memory holds information temporarily while we *use* it, such as when calculating mentally.\nLooking for information that supports an existing view is an example of confirmation *bias*.\nAn experiment can vary one factor and measure its effect on *performance*, such as response time or accuracy.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Cognitive psychology explores mental processes and learning.",
-                      "Cognitive psychology ignores memory and learning."
+                      "Cognitive psychology studies processes such as perception, memory and reasoning.",
+                      "Cognitive psychology studies processes such as perception, memory and rock formation."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Perception affects how we behave daily.",
-                      "Perception is always a slow process."
+                      "Attention helps select some information for processing while other inputs may be missed.",
+                      "Attention helps select some information for processing while other inputs may be always recalled in full."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Memory stores what we perceive and learn.",
-                      "Long-term memory lasts a few seconds."
+                      "Looking for information that supports an existing view is an example of confirmation bias.",
+                      "Looking for information that supports an existing view is an example of confirmation random assignment."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What does cognitive psychology study?",
+                    "question": "Cognitive psychology studies processes such as perception, memory and ___.",
                     "answers": [
-                      "mental processes like thinking and learning",
-                      "physical strength and coordination",
-                      "political systems and behavior"
+                      "reasoning",
+                      "rock formation",
+                      "blood circulation alone"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What is perception?",
+                    "question": "Perception involves organising and ___ sensory information, not merely registering it.",
                     "answers": [
-                      "receiving and interpreting sensory information",
-                      "remembering facts from school",
-                      "talking and writing in public"
+                      "interpreting",
+                      "ignoring",
+                      "destroying"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What does memory do?",
+                    "question": "Attention helps select some information for processing while other inputs may be ___.",
                     "answers": [
-                      "stores learned and perceived information",
-                      "blocks all sensory experiences",
-                      "removes useless information instantly"
+                      "missed",
+                      "always recalled in full",
+                      "processed with equal detail"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "Why is attention important?",
+                    "question": "Working memory holds information temporarily while we ___ it, such as when calculating mentally.",
                     "answers": [
-                      "it filters and selects information",
-                      "it blocks all communication",
-                      "it stores past experiences"
+                      "use",
+                      "store permanently",
+                      "never access it"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What are cognitive biases?",
+                    "question": "Looking for information that supports an existing view is an example of confirmation ___.",
                     "answers": [
-                      "errors in thinking and judgment",
-                      "correct decisions from experts",
-                      "visual distortions only"
+                      "bias",
+                      "random assignment",
+                      "sensory adaptation"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What is confirmation bias?",
+                    "question": "An experiment can vary one factor and measure its effect on ___, such as response time or accuracy.",
                     "answers": [
-                      "favoring info that supports beliefs",
-                      "ignoring all emotional input",
-                      "enhancing creativity in writing"
+                      "performance",
+                      "gravity",
+                      "time-zone boundaries"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

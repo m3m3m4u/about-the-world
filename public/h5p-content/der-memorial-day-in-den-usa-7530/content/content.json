@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Memorial Day* - US-Feiertag für gefallene Soldaten\n*Amerikanischer Bürgerkrieg* - Krieg zwischen Nord- und Südstaaten\n*Decoration Day* - ursprünglicher Name des Memorial Day\n*Soldatenfriedhof* - Friedhof für gefallene Soldaten",
+                "textField": "*Memorial Day* - US-Gedenktag für Menschen, die im Militärdienst ums Leben kamen\n*Amerikanischer Bürgerkrieg* - Krieg zwischen Nord- und Südstaaten\n*Decoration Day* - ursprünglicher Name des Memorial Day\n*Soldatenfriedhof* - Friedhof für gefallene Soldaten",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Arlington National Cemetery* - berühmter Friedhof in Virginia\n*Veterans Day* - Feiertag für alle US-Veteranen\n*Armed Forces Day* - Feiertag für aktive US-Soldaten\n*Halbmast* - Flagge auf halber Höhe hissen",
+                "textField": "*Arlington National Cemetery* - berühmter Friedhof in Virginia\n*Veterans Day* - Feiertag für alle US-Veteranen\n*Armed Forces Day* - Feiertag für aktive US-Soldaten\n*Halbmast* - abgesenkte Position einer Flagge als Zeichen des Gedenkens",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Memorial Day ...* - ... beginnt jedes Jahr im Mai.\n*Menschen schmücken Gräber ...* - ... auf den Soldatenfriedhöfen.\n*Arlington National Cemetery ...* - ... liegt nahe der Hauptstadt Washington.",
+                "textField": "Der frühere Name Decoration Day verweist auf *das Schmücken von Gräbern*.\nAnders als der Veterans Day erinnert der Memorial Day besonders an Menschen, *die im US-Militärdienst ums Leben kamen*.\nDie heutige Regelung mit einem festen Montag gilt auf Bundesebene seit *1971*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Viele Städte ...* - ... veranstalten Paraden zum Memorial Day.\n*Das Autorennen Indianapolis 500 ...* - ... findet meist am Feiertag statt.\n*Freibäder öffnen ...* - ... oft an diesem langen Wochenende.",
+                "textField": "Der Memorial Day fällt auf den *letzten Montag* im Mai.\nDer Nationalfriedhof Arlington liegt in *Virginia*.\nDas Niederlegen von Blumen oder Flaggen ist Teil des *Gedenkens*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Der Memorial Day findet im Mai statt.",
-                      "Der Memorial Day wird im Januar gefeiert."
+                      "Der frühere Name Decoration Day verweist auf das Schmücken von Gräbern.",
+                      "Der frühere Name Decoration Day verweist auf das Aufstellen von Flaggen zu Weihnachten."
                     ],
                     "subContentId": "f6d921aa-3c13-48bc-a4fb-913c31ee33a6",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Menschen gedenken der im Krieg gestorbenen Soldaten.",
-                      "Er begann nach dem Zweiten Weltkrieg."
+                      "Anders als der Veterans Day erinnert der Memorial Day besonders an Menschen, die im US-Militärdienst ums Leben kamen.",
+                      "Anders als der Veterans Day erinnert der Memorial Day besonders an alle Personen, die irgendwann Militärdienst leisteten."
                     ],
                     "subContentId": "a691d510-d2ac-4d88-9f87-72fd63f8e21c",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die US-Flagge wird bis Mittag auf halbmast gesetzt.",
-                      "Arlington National Cemetery liegt in New York."
+                      "Die heutige Regelung mit einem festen Montag gilt auf Bundesebene seit 1971.",
+                      "Die heutige Regelung mit einem festen Montag gilt auf Bundesebene seit 1776."
                     ],
                     "subContentId": "afb72f96-f788-40ff-bea3-f6df881793d0",
                     "tip": ""
@@ -699,18 +699,18 @@
                   {
                     "question": "Wann wird der Memorial Day gefeiert?",
                     "answers": [
-                      "letzter Montag im Mai",
-                      "45807",
-                      "3. Samstag im Mai"
+                      "Am letzten Montag im Mai",
+                      "Am ersten Montag im Mai",
+                      "Am dritten Samstag im Mai"
                     ],
                     "subContentId": "5b8e92fe-199d-4870-8c41-bb3151f12913"
                   },
                   {
-                    "question": "Wie hieß der Memorial Day ursprünglich?",
+                    "question": "Der frühere Name Decoration Day verweist auf ___.",
                     "answers": [
-                      "Decoration Day",
-                      "Veterans Day",
-                      "Armed Forces Day"
+                      "das Schmücken von Gräbern",
+                      "das Aufstellen von Flaggen zu Weihnachten",
+                      "die Eröffnung der Sommersaison als offizielles Ziel"
                     ],
                     "subContentId": "967af5be-c68f-42a0-835d-f1824884d235"
                   },
@@ -724,29 +724,29 @@
                     "subContentId": "3b3ea4dc-9427-4ab3-84e0-28e3293d2484"
                   },
                   {
-                    "question": "Welche Tradition gehört zum Memorial Day?",
+                    "question": "Beim Memorial Day werden an vielen Orten ___.",
                     "answers": [
-                      "Gräber schmücken",
-                      "Bäume pflanzen",
-                      "Geschenke austauschen"
+                      "Gräber mit Blumen oder Flaggen geschmückt",
+                      "Bewerbungen für Veteranenverbände gesammelt als einzige Gedenkform",
+                      "die ersten Stimmzettel zur Präsidentschaftswahl ausgegeben"
                     ],
                     "subContentId": "73f3eb89-5ebb-4cec-927f-e86ec296b777"
                   },
                   {
-                    "question": "Welcher Tag markiert den Beginn der Sommersaison?",
+                    "question": "Anders als der Veterans Day erinnert der Memorial Day besonders an ___.",
                     "answers": [
-                      "Memorial Day",
-                      "Veterans Day",
-                      "Armed Forces Day"
+                      "Menschen, die im US-Militärdienst ums Leben kamen",
+                      "alle Personen, die irgendwann Militärdienst leisteten",
+                      "die Unterzeichnung der amerikanischen Verfassung"
                     ],
                     "subContentId": "3995a3d0-01b6-4b28-bc1c-0c67f1e753d9"
                   },
                   {
-                    "question": "Wann wurde der Memorial Day auf den Montag verlegt?",
+                    "question": "Die heutige Regelung mit einem festen Montag gilt auf Bundesebene seit ___.",
                     "answers": [
                       "1971",
-                      "1868",
-                      "1882"
+                      "1776",
+                      "1991"
                     ],
                     "subContentId": "8470e887-5be8-4ff8-b6f3-ba983bd4a658"
                   }

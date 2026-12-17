@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Geografía del transporte* - estudio del tráfico y transporte urbano\n*Infraestructura* - calles y sistemas para transporte\n*Contaminación* - presencia de sustancias nocivas en el aire\n*Gases de escape* - emisiones tóxicas de vehículos",
+                "textField": "*Geografía del transporte* - estudio espacial de redes y flujos de personas y mercancías\n*Infraestructura* - calles y sistemas para transporte\n*Contaminación* - presencia o emisión de sustancias u otras formas de energía que deterioran el ambiente\n*Gases de escape* - emisiones tóxicas de vehículos",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La contaminación del aire ...* - ... afecta la salud humana.\n*El transporte público ...* - ... ofrece alternativas ecológicas diarias.\n*Las bicicletas en la ciudad ...* - ... mejoran la calidad ambiental.",
+                "textField": "La ubicación de viviendas y empleos afecta el origen y destino de los *viajes* urbanos.\nCuando la demanda de vehículos supera la capacidad de una calle aparece *congestión*.\nAutobuses frecuentes y estaciones bien conectadas pueden aumentar el *acceso* a empleos para personas sin coche.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La planificación urbana ...* - ... organiza flujos de tráfico urbanos.\n*La digitalización ...* - ... facilita información para medios de transporte.\n*El ruido en ciudades ...* - ... puede causar trastornos y estrés.",
+                "textField": "Los vehículos de reparto y los autobuses pueden competir por el espacio junto al *bordillo*.\nUn barrio cercano a paradas que combina vivienda y tiendas tiene un uso del suelo *mixto*.\nUna aplicación puede informar sobre retrasos, pero no sustituye la existencia de un *servicio* fiable.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La geografía del transporte estudia el tráfico urbano.",
-                      "El ruido urbano no afecta la salud humana."
+                      "La ubicación de viviendas y empleos afecta el origen y destino de los viajes urbanos.",
+                      "La ubicación de viviendas y empleos afecta el origen y destino de los motores urbanos."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Las bicicletas ocupan poco espacio en la ciudad.",
-                      "Las bicicletas son perjudiciales para la calidad del aire."
+                      "Autobuses frecuentes y estaciones bien conectadas pueden aumentar el acceso a empleos para personas sin coche.",
+                      "Autobuses frecuentes y estaciones bien conectadas pueden aumentar el control de la propiedad a empleos para personas sin coche."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El transporte público reduce el tráfico en ciudades.",
-                      "La contaminación del aire no proviene del tráfico."
+                      "Un barrio cercano a paradas que combina vivienda y tiendas tiene un uso del suelo mixto.",
+                      "Un barrio cercano a paradas que combina vivienda y tiendas tiene un uso del suelo exclusivamente industrial."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué estudia la geografía del transporte?",
+                    "question": "La ubicación de viviendas y empleos afecta el origen y destino de los ___ urbanos.",
                     "answers": [
-                      "el tráfico y transporte urbano",
-                      "las migraciones rurales",
-                      "el turismo internacional"
+                      "viajes",
+                      "motores",
+                      "carriles por definición"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Por qué ocurren atascos en ciudades grandes?",
+                    "question": "Cuando la demanda de vehículos supera la capacidad de una calle aparece ___.",
                     "answers": [
-                      "porque demasiadas personas se desplazan simultáneamente",
-                      "porque no hay suficientes coches",
-                      "porque las bicicletas son lentas"
+                      "congestión",
+                      "aumento automático de la velocidad",
+                      "menor ocupación de la vía"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué gases emiten automóviles y camiones?",
+                    "question": "Autobuses frecuentes y estaciones bien conectadas pueden aumentar el ___ a empleos para personas sin coche.",
                     "answers": [
-                      "gases de escape nocivos",
-                      "oxígeno puro",
-                      "vapor de agua"
+                      "acceso",
+                      "control de la propiedad",
+                      "costo de todos los billetes por definición"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué problema causa el ruido en las ciudades?",
+                    "question": "Los vehículos de reparto y los autobuses pueden competir por el espacio junto al ___.",
                     "answers": [
-                      "trastornos del sueño y estrés",
-                      "mejora la concentración",
-                      "reduce el tráfico"
+                      "bordillo",
+                      "centro del océano",
+                      "cauce alto de un río"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Por qué es importante el transporte público?",
+                    "question": "Un barrio cercano a paradas que combina vivienda y tiendas tiene un uso del suelo ___.",
                     "answers": [
-                      "alivia el tráfico y es ecológico",
-                      "consume mucho espacio",
-                      "aumenta la contaminación"
+                      "mixto",
+                      "exclusivamente industrial",
+                      "sin actividades comerciales"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Cómo ayuda la digitalización al transporte urbano?",
+                    "question": "Una aplicación puede informar sobre retrasos, pero no sustituye la existencia de un ___ fiable.",
                     "answers": [
-                      "ofrece información y gestión de tráfico",
-                      "reduce el número de vehículos",
-                      "elimina el ruido urbano"
+                      "servicio",
+                      "clima",
+                      "uniforme"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

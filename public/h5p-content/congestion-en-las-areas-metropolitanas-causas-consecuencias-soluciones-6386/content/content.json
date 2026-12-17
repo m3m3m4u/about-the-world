@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Congestión* - acumulación excesiva de vehículos en calles\n*Horas pico* - momentos de máxima afluencia vehicular\n*Densidad del tráfico* - cantidad de vehículos en una vía\n*Cuellos de botella* - puntos donde el tráfico se estrecha",
+                "textField": "*Congestión* - acumulación excesiva de vehículos en calles\n*Horas pico* - momentos de máxima afluencia vehicular\n*Densidad del tráfico* - número de vehículos presentes por unidad de longitud de vía\n*Cuellos de botella* - tramos o puntos de capacidad limitada que pueden generar colas",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El tráfico fluye lento ...* - ... cuando hay accidentes graves.\n*Los conductores esperan mucho ...* - ... en las horas pico.\n*La infraestructura debe mejorar ...* - ... para reducir atascos.",
+                "textField": "Hay congestión cuando en un tramo la demanda de circulación supera su *capacidad* disponible.\nReducir temporalmente el número de carriles por obras puede crear un *cuello de botella*.\nLa congestión puede retrasar tanto viajes de personas como entregas de *mercancías*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Más carriles bici ...* - ... fomentan transporte alternativo urbano.\n*Las obras en calles ...* - ... causan cuellos de botella frecuentes.\n*La nieve y lluvia ...* - ... dificultan la circulación vehicular.",
+                "textField": "Si la población y los empleos se distribuyen lejos unos de otros sin transporte alternativo, puede aumentar la dependencia del *automóvil*.\nAñadir carriles puede atraer viajes adicionales: este fenómeno se llama demanda *inducida*.\nUn autobús lleno y varios coches con una sola persona pueden transportar el mismo número de viajeros, pero por lo general ocupan distinta cantidad de *espacio vial*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Los atascos aumentan con más coches en calles.",
-                      "Los atascos solo ocurren en zonas rurales."
+                      "Hay congestión cuando en un tramo la demanda de circulación supera su capacidad disponible.",
+                      "Hay congestión cuando en un tramo la demanda de circulación supera su altitud disponible."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Las obras en vías públicas dificultan el tráfico.",
-                      "El transporte público siempre reduce la congestión."
+                      "La congestión puede retrasar tanto viajes de personas como entregas de mercancías.",
+                      "La congestión puede retrasar tanto viajes de personas como entregas de ondas de radio."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El mal tiempo ralentiza considerablemente el tráfico.",
-                      "Las condiciones meteorológicas no afectan al tráfico."
+                      "Añadir carriles puede atraer viajes adicionales: este fenómeno se llama demanda inducida.",
+                      "Añadir carriles puede atraer viajes adicionales: este fenómeno se llama demanda evaporada."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Cuál es una causa frecuente de congestión?",
+                    "question": "Hay congestión cuando en un tramo la demanda de circulación supera su ___ disponible.",
                     "answers": [
-                      "gran cantidad de automóviles",
-                      "pocas personas en la ciudad",
-                      "buen sistema de transporte público"
+                      "capacidad",
+                      "altitud",
+                      "cantidad de señales de tráfico únicamente"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Por qué aumenta el tráfico en las ciudades?",
+                    "question": "Reducir temporalmente el número de carriles por obras puede crear un ___.",
                     "answers": [
-                      "más personas se mudan a ellas",
-                      "menos autos circulan",
-                      "menos accidentes ocurren"
+                      "cuello de botella",
+                      "intercambiador multimodal",
+                      "aparcamiento disuasorio"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué efecto tienen las obras en la vía pública?",
+                    "question": "La congestión puede retrasar tanto viajes de personas como entregas de ___.",
                     "answers": [
-                      "ocupan espacio y causan retrasos",
-                      "mejoran el flujo del tráfico",
-                      "disminuyen los atascos inmediatamente"
+                      "mercancías",
+                      "ondas de radio",
+                      "señales de luz"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué pasa cuando el transporte público es insuficiente?",
+                    "question": "Si la población y los empleos se distribuyen lejos unos de otros sin transporte alternativo, puede aumentar la dependencia del ___.",
                     "answers": [
-                      "más personas usan sus coches",
-                      "disminuye la densidad del tráfico",
-                      "las calles quedan despejadas"
+                      "automóvil",
+                      "desplazamiento a pie para trayectos largos",
+                      "transporte público inexistente"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Cómo afecta el mal tiempo al tráfico?",
+                    "question": "Añadir carriles puede atraer viajes adicionales: este fenómeno se llama demanda ___.",
                     "answers": [
-                      "los conductores disminuyen la velocidad",
-                      "los coches aceleran más",
-                      "no cambia el flujo vehicular"
+                      "inducida",
+                      "evaporada",
+                      "eliminada por definición"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué soluciones se proponen para reducir congestión?",
+                    "question": "Un autobús lleno y varios coches con una sola persona pueden transportar el mismo número de viajeros, pero por lo general ocupan distinta cantidad de ___.",
                     "answers": [
-                      "mejorar infraestructura vial",
-                      "eliminar carriles bici",
-                      "aumentar coches particulares"
+                      "espacio vial",
+                      "tiempo de embarque en un aeropuerto",
+                      "espacio en el aparcamiento de bicicletas"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

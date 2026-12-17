@@ -11,7 +11,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:3em;\"><strong>Vanuatu</strong></span></p>\n\n<p><strong><span style=\"font-size:1.5em;\">Informationen und Übungen</span></strong></p>\n"
+                "text": "<p><span style=\"font-size:2em;\"><strong>Vanuatu</strong></span></p>\n<p><strong>Quellen:</strong> <a href=\"https://data.un.org/legacy/en/iso/vu.html\" target=\"_blank\" rel=\"noopener noreferrer\">United Nations: Vanuatu</a> · <a href=\"https://www.dfat.gov.au/geo/vanuatu/vanuatu-country-brief\" target=\"_blank\" rel=\"noopener noreferrer\">Australian Department of Foreign Affairs and Trade: Vanuatu</a> · <a href=\"https://www.gov.vu/images/legislation/constitution-en.pdf#page=4\" target=\"_blank\" rel=\"noopener noreferrer\">Government of Vanuatu: Constitution, Article 3</a> · <a href=\"https://volcano.si.edu/volcano.cfm?vn=257100\" target=\"_blank\" rel=\"noopener noreferrer\">Smithsonian Institution: Yasur</a></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -136,7 +136,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Archipel* - Gruppe von Inseln nahe beieinander\n*Zyklone* - starke, tropische Wirbelstürme\n*Kondominium* - gemeinsame Herrschaft mehrerer Staaten über ein Gebiet\n*Ni-Vanuatu* - indigene Bevölkerungsgruppe in Vanuatu",
+                "textField": "*Port Vila* – Wie heißt die Hauptstadt?\n*Efate* – Auf welcher Insel liegt Port Vila?\n*Vatu* – Welche Währung wird verwendet?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -228,7 +228,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Kava* - traditionelles Getränk, wichtiges Exportgut\n*Yasur* - aktiver Vulkan auf der Insel Tanna\n*Naghol* - Zeremonie, Vorläufer des Bungee-Jumpings\n*Korallenriffe* - Unterwasserstrukturen aus Kalkstein",
+                "textField": "*Bislama, Englisch und Französisch* – Welche drei Amtssprachen nennt die Verfassung Vanuatus?\n*1980* – Wann wurde das Land unabhängig?\n*Yasur* – Welcher Vulkan liegt auf der vanuatuischen Insel Tanna?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -320,7 +320,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Vanuatu liegt ...* - ... östlich von Australien und westlich von Fidschi.\n*Die Regenzeit dauert ...* - ... von November bis April.\n*Port Vila ist ...* - ... das wirtschaftliche und politische Zentrum.",
+                "textField": "Die Hauptstadt heißt *Port Vila*.\nPort Vila liegt auf der Insel *Efate*.\nDie Währung heißt *Vatu*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -412,7 +412,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Kokosnüsse sind ...* - ... ein wichtiges Exportgut in Vanuatu.\n*Yasur ist ...* - ... einer der zugänglichsten aktiven Vulkane.\n*Die Zeremonie Naghol findet ...* - ... auf der Insel Pentecost statt.\n*Das SS President Coolidge Wrack ...* - ... ist ein bekannter Tauchspot.",
+                "textField": "Die Verfassung Vanuatus nennt *Bislama, Englisch und Französisch* als Amtssprachen.\nDie Unabhängigkeit erlangte das Land im Jahr *1980*.\nAuf der Insel Tanna liegt der Vulkan *Yasur*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -470,7 +470,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:1.5em;\"><strong>Wahr oder falsch?</strong></span></p>\n"
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Richtig oder falsch?</strong></span></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -515,32 +515,32 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Vanuatu besteht aus 83 Inseln.",
-                      "Vanuatu liegt im Nordpazifik."
+                      "Die Hauptstadt heißt Port Vila.",
+                      "Die Hauptstadt heißt Luganville."
                     ],
                     "subContentId": "dafde923-5770-4092-929d-ab6400255036",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die Trockenzeit dauert von Mai bis Oktober.",
-                      "Die Hauptstadt ist Efate."
+                      "Port Vila liegt auf der Insel Efate.",
+                      "Port Vila liegt auf der Insel Espiritu Santo."
                     ],
                     "subContentId": "7584fee9-8fb9-43a8-9052-11ac9f1631e4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Vanuatu wurde 1980 unabhängig.",
-                      "Die Wirtschaft ist hauptsächlich von Bergbau abhängig."
+                      "Die Währung heißt Vatu.",
+                      "Die Währung heißt australischer Dollar."
                     ],
                     "subContentId": "b487ac28-a65e-4193-b09f-3a6ce9dffcca",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Bislama ist eine der Amtssprachen von Vanuatu.",
-                      "Die Mehrheit der Bevölkerung sind Europäer."
+                      "Die Verfassung Vanuatus nennt Bislama, Englisch und Französisch als Amtssprachen.",
+                      "Die Verfassung Vanuatus nennt Englisch, Französisch und Spanisch als Amtssprachen."
                     ],
                     "subContentId": "ac05aefa-3b44-4c7f-8c93-e5b28f1ab22b",
                     "tip": ""
@@ -634,62 +634,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Wo liegt Vanuatu?",
+                    "question": "Wie heißt die Hauptstadt?",
                     "answers": [
-                      "Südpazifik",
-                      "Nordatlantik",
-                      "Indischer Ozean",
-                      "Südatlantik"
+                      "Port Vila",
+                      "Luganville",
+                      "Lenakel"
                     ],
                     "subContentId": "34f10649-dcec-4e3d-8d0c-6eb0774701cb"
                   },
                   {
-                    "question": "Was ist ein wichtiges Exportgut?",
+                    "question": "Auf welcher Insel liegt Port Vila?",
                     "answers": [
-                      "Kava",
-                      "Diamanten",
-                      "Öl",
-                      "Baumwolle"
+                      "Efate",
+                      "Espiritu Santo",
+                      "Tanna"
                     ],
                     "subContentId": "adb5f4df-589f-4744-b914-ddc99b04347f"
                   },
                   {
-                    "question": "Welcher Vulkan ist bekannt für seine Zugänglichkeit?",
+                    "question": "Welche Währung wird verwendet?",
                     "answers": [
-                      "Yasur",
-                      "Everest",
-                      "Kilimandscharo",
-                      "Vesuv"
+                      "Vatu",
+                      "australischer Dollar",
+                      "US-Dollar"
                     ],
                     "subContentId": "6f863ff0-c0a0-4239-8074-c7aea5829d2f"
                   },
                   {
-                    "question": "Wie heißt die Hauptstadt?",
+                    "question": "Welche drei Amtssprachen nennt die Verfassung Vanuatus?",
                     "answers": [
-                      "Port Vila",
-                      "Sydney",
-                      "Suva",
-                      "Nuku'alofa"
+                      "Bislama, Englisch und Französisch",
+                      "Englisch, Französisch und Spanisch",
+                      "Bislama, Portugiesisch und Samoanisch"
                     ],
                     "subContentId": "cb6f91fb-1471-4291-bebd-cf21211f4ac1"
                   },
                   {
-                    "question": "Wann wurde Vanuatu unabhängig?",
+                    "question": "Wann wurde das Land unabhängig?",
                     "answers": [
                       "1980",
-                      "1945",
-                      "1960",
-                      "2000"
+                      "1975",
+                      "1994"
                     ],
                     "subContentId": "d3bbe2f5-ea0f-42c2-ae43-2adfb15ebd18"
                   },
                   {
-                    "question": "Was ist die berühmte Zeremonie in Vanuatu?",
+                    "question": "Welcher Vulkan liegt auf der vanuatuischen Insel Tanna?",
                     "answers": [
-                      "Naghol",
-                      "Karneval",
-                      "Diwali",
-                      "Hanami"
+                      "Yasur",
+                      "Ambrym",
+                      "Kīlauea"
                     ],
                     "subContentId": "0b7e8d1d-ea6d-4d70-a7ed-e3529b998e19"
                   }

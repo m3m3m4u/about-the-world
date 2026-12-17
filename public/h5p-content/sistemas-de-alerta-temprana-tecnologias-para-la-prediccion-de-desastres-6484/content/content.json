@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Sistema de alerta temprana* - tecnología que avisa sobre desastres\n*Estación meteorológica* - lugar que mide variables climáticas\n*Satélite* - dispositivo que orbita la Tierra y observa\n*Radar* - sistema que usa ondas de radio para detectar",
+                "textField": "*Sistema de alerta temprana* - conjunto de procesos para conocer el riesgo, vigilar amenazas, difundir avisos y preparar la respuesta\n*Estación meteorológica* - instalación con instrumentos que miden variables de la atmósfera, como viento o temperatura\n*Satélite* - dispositivo que orbita la Tierra y observa\n*Radar* - sistema que emite ondas de radio y analiza sus ecos para detectar objetos o precipitación",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Temperatura* - medida del calor ambiental\n*Humedad* - cantidad de vapor de agua en el aire\n*Presión atmosférica* - fuerza del aire sobre la superficie\n*Alerta* - aviso sobre peligro inminente",
+                "textField": "*Temperatura* - magnitud que indica lo caliente o frío que está el aire u otro medio\n*Humedad* - cantidad de vapor de agua en el aire\n*Presión atmosférica* - fuerza que ejerce el aire por unidad de superficie\n*Alerta* - aviso sobre peligro inminente",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Los sistemas ...* - ... advierten peligros naturales a tiempo.\n*Las estaciones ...* - ... miden temperatura y humedad del aire.\n*Los satélites ...* - ... monitorean grandes áreas con rapidez.",
+                "textField": "Un radar meteorológico se puede usar para seguir la posición y el desplazamiento de zonas de *precipitación*.\nUn sensor que mide la altura del agua en un río permite detectar si sube su *nivel*.\nAntes de diseñar un sistema de alerta hay que conocer quién y qué está *expuesto* al peligro.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Los radares ...* - ... siguen el movimiento de las tormentas.\n*Los expertos ...* - ... evalúan los datos con detalle.\n*Las alertas ...* - ... ayudan a salvar muchas vidas.",
+                "textField": "Un aviso útil no solo informa de la amenaza: también indica qué *medidas* tomar.\nUna alerta sísmica no pronostica terremotos: se activa cuando la ruptura ya ha *comenzado*.\nDifundir el aviso por radio y teléfono, en vez de usar solo uno, amplía la *cobertura* de la comunicación.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Los sistemas usan datos de satélites y estaciones meteorológicas.",
-                      "Los sistemas solo predicen terremotos con precisión absoluta."
+                      "Un radar meteorológico se puede usar para seguir la posición y el desplazamiento de zonas de precipitación.",
+                      "Un radar meteorológico se puede usar para seguir la posición y el desplazamiento de zonas de fallas tectónicas profundas."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los radares miden dirección e intensidad de tormentas.",
-                      "Las estaciones meteorológicas no miden la velocidad del viento."
+                      "Antes de diseñar un sistema de alerta hay que conocer quién y qué está expuesto al peligro.",
+                      "Antes de diseñar un sistema de alerta hay que conocer quién y qué está ya evacuado siempre al peligro."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Las alertas se envían a personas e instituciones afectadas.",
-                      "Los satélites no ayudan a detectar erupciones volcánicas."
+                      "Una alerta sísmica no pronostica terremotos: se activa cuando la ruptura ya ha comenzado.",
+                      "Una alerta sísmica no pronostica terremotos: se activa cuando la ruptura ya ha sido fechada con días de antelación."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué tecnología usa ondas de radio para detectar?",
+                    "question": "Un radar meteorológico se puede usar para seguir la posición y el desplazamiento de zonas de ___.",
                     "answers": [
-                      "Radar",
-                      "Satélite",
-                      "Estación meteorológica"
+                      "precipitación",
+                      "fallas tectónicas profundas",
+                      "crecimiento urbano"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Cuál es un factor medido en estaciones meteorológicas?",
+                    "question": "Un sensor que mide la altura del agua en un río permite detectar si sube su ___.",
                     "answers": [
-                      "Velocidad del viento",
-                      "Presión del radar",
-                      "Temperatura satelital"
+                      "nivel",
+                      "temperatura",
+                      "salinidad"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué permite hacer una alerta temprana?",
+                    "question": "Antes de diseñar un sistema de alerta hay que conocer quién y qué está ___ al peligro.",
                     "answers": [
-                      "Advertir a personas",
-                      "Ignorar el peligro",
-                      "Aumentar daños"
+                      "expuesto",
+                      "ya evacuado siempre",
+                      "fuera del área de estudio por definición"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Por qué los satélites son importantes?",
+                    "question": "Un aviso útil no solo informa de la amenaza: también indica qué ___ tomar.",
                     "answers": [
-                      "Monitorean grandes áreas",
-                      "Solo miden terremotos",
-                      "No envían imágenes"
+                      "medidas",
+                      "nombres dar al fenómeno",
+                      "fechas asignar a desastres pasados"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué dificultad enfrentan los sistemas de alerta?",
+                    "question": "Una alerta sísmica no pronostica terremotos: se activa cuando la ruptura ya ha ___.",
                     "answers": [
-                      "Predecir terremotos",
-                      "Detectar humedad",
-                      "Medir temperatura"
+                      "comenzado",
+                      "sido fechada con días de antelación",
+                      "terminado en todas las zonas"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Quién evalúa las alertas emitidas?",
+                    "question": "Difundir el aviso por radio y teléfono, en vez de usar solo uno, amplía la ___ de la comunicación.",
                     "answers": [
-                      "Expertos",
-                      "Pacientes",
-                      "Robots"
+                      "cobertura",
+                      "magnitud del sismo",
+                      "intensidad de la lluvia"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

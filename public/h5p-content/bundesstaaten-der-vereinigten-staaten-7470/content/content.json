@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die USA erstrecken sich ...* - ... über Nordamerika vollständig.\n*Alaska wurde 1867 ...* - ... von Russland gekauft.\n*Hawaii liegt im Pazifik ...* - ... außerhalb des Kontinents.",
+                "textField": "Die 13 Kolonien, aus denen die ersten US-Bundesstaaten hervorgingen, erklärten ihre Unabhängigkeit im Jahr *1776*.\nDer erste neu aufgenommene Bundesstaat westlich des Mississippi war 1812 *Louisiana*.\nDie Bezeichnung „Commonwealth“ im offiziellen Namen einiger Bundesstaaten verleiht ihnen keinen *eigenen Rang gegenüber anderen Bundesstaaten*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Vermont wurde 1791 ...* - ... als 14. Bundesstaat gebildet.\n*Kalifornien ist ...* - ... der bevölkerungsreichste Bundesstaat der USA.\n*Wyoming hat ...* - ... die geringste Einwohnerzahl aller Bundesstaaten.",
+                "textField": "Alaska und Hawaii wurden *1959* in die Union aufgenommen.\nEin US-*Postkürzel* für einen Bundesstaat besteht aus zwei Buchstaben.\nHawaii liegt im zentralen *Pazifik* und nicht auf dem nordamerikanischen Festland.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Die ersten 13 Bundesstaaten entstanden 1776.",
-                      "Washington, D.C., ist Bundesstaatshauptstadt."
+                      "Die 13 Kolonien, aus denen die ersten US-Bundesstaaten hervorgingen, erklärten ihre Unabhängigkeit im Jahr 1776.",
+                      "Die 13 Kolonien, aus denen die ersten US-Bundesstaaten hervorgingen, erklärten ihre Unabhängigkeit im Jahr 1787."
                     ],
                     "subContentId": "8c4a884f-94ff-4cd7-b22e-42f75fc1d1aa",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die USA bestehen aus 50 Bundesstaaten.",
-                      "Hawaii liegt auf dem amerikanischen Kontinent."
+                      "Der erste neu aufgenommene Bundesstaat westlich des Mississippi war 1812 Louisiana.",
+                      "Der erste neu aufgenommene Bundesstaat westlich des Mississippi war 1812 Missouri."
                     ],
                     "subContentId": "e06d8fd1-0023-4e2e-8003-fd26992847ec",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Alaska liegt im Nordwesten der USA.",
-                      "Missouri war 1850 der erste Staat westlich."
+                      "Die Bezeichnung „Commonwealth“ im offiziellen Namen einiger Bundesstaaten verleiht ihnen keinen eigenen Rang gegenüber anderen Bundesstaaten.",
+                      "Die Bezeichnung „Commonwealth“ im offiziellen Namen einiger Bundesstaaten verleiht ihnen automatisch zwei weitere Sitze im Senat."
                     ],
                     "subContentId": "201eecb9-a796-49a5-9a8c-54a5a99daefc",
                     "tip": ""
@@ -697,20 +697,20 @@
                 },
                 "choices": [
                   {
-                    "question": "Wann entstanden die ersten 13 Bundesstaaten?",
+                    "question": "Die 13 Kolonien, aus denen die ersten US-Bundesstaaten hervorgingen, erklärten ihre Unabhängigkeit im Jahr ___.",
                     "answers": [
                       "1776",
-                      "1789",
+                      "1787",
                       "1812"
                     ],
                     "subContentId": "e2d3962c-9ec7-4f7e-bd27-0a542638f0e1"
                   },
                   {
-                    "question": "Welcher Bundesstaat wurde 1821 der erste westlich des Mississippi?",
+                    "question": "Der erste neu aufgenommene Bundesstaat westlich des Mississippi war 1812 ___.",
                     "answers": [
-                      "Missouri",
                       "Louisiana",
-                      "Texas"
+                      "Missouri",
+                      "Iowa"
                     ],
                     "subContentId": "3a0f59f8-4f10-405b-a12b-6ec1cbdc0028"
                   },
@@ -733,11 +733,11 @@
                     "subContentId": "c87756f2-85e0-412a-9983-9dfbe69f67d8"
                   },
                   {
-                    "question": "Welche Staaten heißen Commonwealth?",
+                    "question": "Die Bezeichnung „Commonwealth“ im offiziellen Namen einiger Bundesstaaten verleiht ihnen ___.",
                     "answers": [
-                      "Kentucky, Massachusetts, Pennsylvania, Virginia",
-                      "Alaska, Hawaii, Texas, Vermont",
-                      "Ohio, Missouri, Louisiana, Tennessee"
+                      "keinen eigenen Rang gegenüber anderen Bundesstaaten",
+                      "automatisch zwei weitere Sitze im Senat",
+                      "den Status eines US-Territoriums"
                     ],
                     "subContentId": "e7412b83-67e5-42e5-9ec2-218ae03feaa1"
                   },

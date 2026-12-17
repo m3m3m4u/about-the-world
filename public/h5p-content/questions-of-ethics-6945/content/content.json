@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Ethics* - study of right and wrong\n*Morality* - society&#039;s idea of right and wrong\n*Responsibility* - standing up for your actions\n*Justice* - treating everyone fairly and equally",
+                "textField": "*Ethics* - study of right and wrong\n*Morality* - beliefs, values and practices concerning how people should act\n*Responsibility* - being answerable for a decision, action or obligation\n*Justice* - fairness in procedures, treatment or the distribution of benefits and burdens",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Golden rule* - treat others as you want treated\n*Dilemma* - choice between two difficult options\n*Consequences* - effects of actions or decisions\n*Empathy* - understanding others&#039; feelings",
+                "textField": "*Golden rule* - treat others as you want treated\n*Dilemma* - a situation in which options conflict and no choice fully satisfies the competing concerns\n*Consequences* - effects of actions or decisions\n*Empathy* - understanding others&#039; feelings",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Ethics helps us determine ...* - ... what is right or wrong.\n*Morality shapes our values ...* - ... and influences social behavior.\n*Taking responsibility means ...* - ... acknowledging the consequences of actions.",
+                "textField": "Asking what someone ought to do is a *normative* question, rather than a description of their behaviour.\nA moral dilemma can occur when duties conflict and it is not possible to *fulfil* both.\nProcedural justice asks whether the *process* used to reach a decision was fair.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*The golden rule encourages us ...* - ... to treat others with respect.\n*Justice ensures everyone has ...* - ... equal rights and opportunities.\n*Ethical dilemmas require us  ...* - ...  to weigh difficult decisions carefully.",
+                "textField": "The golden rule invites people to consider how they would wish to be *treated* in a similar situation.\nAn argument that calls an act right because of its overall effects appeals to its *consequences*.\nThe question “What made them do it?” asks for an explanation; “Were they right to do it?” asks about moral *justification*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Ethics helps us make moral decisions.",
-                      "Ethical dilemmas have easy solutions."
+                      "Asking what someone ought to do is a normative question, rather than a description of their behaviour.",
+                      "Asking what someone ought to do is a descriptive question, rather than a description of their behaviour."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Morality is shaped by cultural and social norms.",
-                      "Justice means giving unequal rights."
+                      "Procedural justice asks whether the process used to reach a decision was fair.",
+                      "Procedural justice asks whether the outcome alone used to reach a decision was fair."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "The golden rule calls for empathy and respect.",
-                      "Morality is only based on laws."
+                      "An argument that calls an act right because of its overall effects appeals to its consequences.",
+                      "An argument that calls an act right because of its overall effects appeals to its independence from outcomes."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What is ethics?",
+                    "question": "Asking what someone ought to do is a ___ question, rather than a description of their behaviour.",
                     "answers": [
-                      "The study of right and wrong",
-                      "A way to make money",
-                      "A type of law"
+                      "normative",
+                      "descriptive",
+                      "historical"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What is morality?",
+                    "question": "A moral dilemma can occur when duties conflict and it is not possible to ___ both.",
                     "answers": [
-                      "Society’s idea of right and wrong",
-                      "Personal beliefs about right and wrong",
-                      "The legal system"
+                      "fulfil",
+                      "identify",
+                      "discuss"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What is justice?",
+                    "question": "Procedural justice asks whether the ___ used to reach a decision was fair.",
                     "answers": [
-                      "Treating everyone equally and fairly",
-                      "Making laws for society",
-                      "Punishing wrongdoers"
+                      "process",
+                      "outcome alone",
+                      "decision-maker's reputation"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What does the golden rule teach us?",
+                    "question": "The golden rule invites people to consider how they would wish to be ___ in a similar situation.",
                     "answers": [
-                      "To treat others as we want to be treated",
-                      "To follow all laws",
-                      "To always tell the truth"
+                      "treated",
+                      "rewarded regardless of circumstances",
+                      "excused from all duties"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What is an ethical dilemma?",
+                    "question": "An argument that calls an act right because of its overall effects appeals to its ___.",
                     "answers": [
-                      "A choice between two difficult options",
-                      "A simple decision",
-                      "A situation with no consequences"
+                      "consequences",
+                      "independence from outcomes",
+                      "wording"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What does taking responsibility mean?",
+                    "question": "The question “What made them do it?” asks for an explanation; “Were they right to do it?” asks about moral ___.",
                     "answers": [
-                      "Acknowledging the consequences of your actions",
-                      "Forgetting about past mistakes",
-                      "Ignoring the impact of your decisions"
+                      "justification",
+                      "chronology",
+                      "motivation alone"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

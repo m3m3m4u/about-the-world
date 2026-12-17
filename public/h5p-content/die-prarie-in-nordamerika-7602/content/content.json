@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Prärie* - großes Grasland in Nordamerika\n*Steppenzone* - trockene Graslandregion der Erde\n*Great Plains* - zentrale Ebene der USA\n*Hochgraspärie* - Prärie mit sehr hohen Gräsern",
+                "textField": "*Prärie* - großes Grasland in Nordamerika\n*Steppenzone* - trockene Graslandregion der Erde\n*Great Plains* - weite Ebenen im Inneren Nordamerikas in den USA und Kanada\n*Hochgraspärie* - Prärie mit sehr hohen Gräsern",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Mischgraspärie* - Prärie mit hohen und kurzen Gräsern\n*Kurzgraspärie* - Prärie mit niedrigen Gräsern\n*Küstenprärie* - feuchte Prärie an der Golfküste\n*Arid* - sehr trockenes Klima",
+                "textField": "*Mischgraspärie* - Prärie mit hohen und kurzen Gräsern\n*Kurzgraspärie* - Prärie mit niedrigen Gräsern\n*Küstenprärie* - feuchte Prärie an der Golfküste\n*arid* - trocken, weil wenig Niederschlag fällt und die mögliche Verdunstung höher ist",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Rocky Mountains blockieren ...* - ... feuchte Luft vom Pazifik.\n*Die Hochgraspärie wächst ...* - ... Gräser bis zu 2,40 Metern.\n*Indianerstämme halfen ...* - ... beim Schutz der Bisonherden.",
+                "textField": "Die nordamerikanische Prärie besteht vor allem aus *weiten Graslandschaften*.\nEin typisches Gras der Hochgrasprärie ist *Andropogon gerardii*.\nGroße Herden des Amerikanischen Bisons prägten einst die *Prärie*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Mischgraspärie liegt ...* - ... zwischen Hoch- und Kurzgraspärie.\n*Die Kurzgraspärie findet man ...* - ... im trockenen Westen der Prärie.\n*Rinderweiden verdrängen oft ...* - ... die natürlichen Gräser der Prärie.",
+                "textField": "In den trockeneren westlichen Great Plains findet sich *Kurzgrasprärie*.\nEin Teil der Prärie wurde in *Ackerland* umgewandelt.\nIn der *Mischgrasprärie* kommen kurze und hohe Gräser gemeinsam vor.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Die Prärie erstreckt sich über Kanada und USA.",
-                      "Die Prärie liegt nur in Kanada."
+                      "Die nordamerikanische Prärie besteht vor allem aus weiten Graslandschaften.",
+                      "Die nordamerikanische Prärie besteht vor allem aus geschlossenen Nadelwäldern."
                     ],
                     "subContentId": "8e072e01-c27c-4fb4-86c5-107ba7c1fa6f",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die Rocky Mountains blockieren feuchte Luft vom Pazifik.",
-                      "Die Kurzgraspärie wächst im Osten sehr hoch."
+                      "Ein typisches Gras der Hochgrasprärie ist Andropogon gerardii.",
+                      "Ein typisches Gras der Hochgrasprärie ist Reis."
                     ],
                     "subContentId": "bee6e2a7-8312-4d9d-8f9b-4d927051fd9b",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die Hochgraspärie hat Gräser bis 2,40 Meter.",
-                      "Bisons leben nie wieder in der Prärie."
+                      "Große Herden des Amerikanischen Bisons prägten einst die Prärie.",
+                      "Große Herden des Amerikanischen Bisons prägten einst die arktische Eiswüste."
                     ],
                     "subContentId": "8b17f80c-1337-4622-b13a-13987520a8e4",
                     "tip": ""
@@ -697,20 +697,20 @@
                 },
                 "choices": [
                   {
-                    "question": "Wo erstreckt sich die Prärie?",
+                    "question": "Die nordamerikanische Prärie besteht vor allem aus ___.",
                     "answers": [
-                      "über die Great Plains",
-                      "nur über die Rocky Mountains",
-                      "nur über den Mittleren Westen"
+                      "weiten Graslandschaften",
+                      "geschlossenen Nadelwäldern",
+                      "felsigen Hochgebirgen"
                     ],
                     "subContentId": "9b809142-f620-472d-b652-23b68b11cedb"
                   },
                   {
-                    "question": "Welche Grasart wächst in der Hochgraspärie?",
+                    "question": "Ein typisches Gras der Hochgrasprärie ist ___.",
                     "answers": [
-                      "Andropogon",
-                      "Buchloe",
-                      "Sorghastrum nutans"
+                      "Andropogon gerardii",
+                      "Reis",
+                      "Bambus"
                     ],
                     "subContentId": "b6c494e7-22fe-404b-935b-cf02a37d920f"
                   },
@@ -724,29 +724,29 @@
                     "subContentId": "71165e5a-26f7-4fca-8937-94c2be792756"
                   },
                   {
-                    "question": "Welches Tier lebte früher in der Prärie?",
+                    "question": "Große Herden des Amerikanischen Bisons prägten einst die ___.",
                     "answers": [
-                      "Bison",
-                      "Känguru",
-                      "Elch"
+                      "Prärie",
+                      "arktische Eiswüste",
+                      "Salzwiesen der Atlantikküste"
                     ],
                     "subContentId": "735e784e-eba4-4fa3-85c1-1cee5577317f"
                   },
                   {
-                    "question": "Welche Prärie hat mehr Niederschlag?",
+                    "question": "Feuchte Prärien an der Küste des Golfs von Mexiko gehören zur ___.",
                     "answers": [
                       "Küstenprärie",
-                      "Kurzgraspärie",
-                      "Mischgraspärie"
+                      "Kurzgrasprärie der westlichen Great Plains",
+                      "alpinen Tundra"
                     ],
                     "subContentId": "e8e2e6df-35dd-40a6-9b3c-e22bdfc81636"
                   },
                   {
-                    "question": "Wofür wird die Prärie heute genutzt?",
+                    "question": "Ein großer Teil der ursprünglichen Hochgrasprärie wurde für ___ umgewandelt.",
                     "answers": [
-                      "Landwirtschaft",
-                      "Industrie",
-                      "Städtebau"
+                      "den Ackerbau",
+                      "den Bau von Hochseehäfen",
+                      "die Gewinnung von Meersalz"
                     ],
                     "subContentId": "68789953-00ea-4613-9c45-f07089b49a6d"
                   }

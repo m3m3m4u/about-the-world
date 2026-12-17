@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Behavior modification* - process of changing a person&#039;s behavior\n*Positive reinforcement* - rewarding desired behavior to encourage repetition\n*Negative reinforcement* - removing unpleasant stimulus after desired behavior\n*Punishment* - unpleasant event following unwanted behavior to reduce it",
+                "textField": "*Behavior modification* - process of changing a person&#039;s behavior\n*Positive reinforcement* - adding a consequence that makes a behaviour more likely to recur\n*Negative reinforcement* - removing or avoiding a condition in a way that makes a behaviour more likely to recur\n*Punishment* - a consequence that makes a behaviour less likely to recur",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Modeling* - learning by observing and imitating others\n*Self-control* - ability to regulate one&#039;s own behavior\n*Systematic desensitization* - gradual exposure to fear-inducing stimuli\n*Contingency management* - linking behaviors with rewards or punishments",
+                "textField": "*Modeling* - learning by observing and imitating others\n*Self-control* - ability to regulate one&#039;s own behavior\n*Systematic desensitization* - therapy that combines gradual exposure to feared situations with relaxation training\n*Contingency management* - the planned use of consequences, often incentives, tied to specified behaviours",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Behavior modification ...* - ... changes a person’s unwanted behavior.\n*Positive reinforcement ...* - ... encourages the repetition of desired behaviors.\n*Punishment ...* - ... is used to stop unwanted behaviors from occurring.",
+                "textField": "A consequence that increases how often a behaviour occurs is called *reinforcement*.\nWhen fastening a seat belt stops a warning sound and makes fastening more likely in future, this illustrates *negative* reinforcement.\nWhen positive feedback after a correct response increases how often it occurs, this illustrates *positive* reinforcement.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Modeling ...* - ... teaches behavior by imitation and observation.\n*Systematic desensitization ...* - ... helps manage anxiety through gradual exposure.\n*Shaping  ...* - ...  breaks down goals into manageable steps.",
+                "textField": "Reinforcing steps that successively approach a desired skill is called *shaping*.\nLearning by watching another person perform a behaviour illustrates *modelling*.\nBefore judging whether a strategy worked, define the behaviour and measure a *baseline* before the change.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Positive reinforcement encourages behavior repetition through rewards.",
-                      "Self-control encourages impulsive, unregulated behavior."
+                      "A consequence that increases how often a behaviour occurs is called reinforcement.",
+                      "A consequence that increases how often a behaviour occurs is called punishment."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Negative reinforcement removes an unpleasant stimulus after a behavior.",
-                      "Systematic desensitization promotes fear in controlled environments."
+                      "When positive feedback after a correct response increases how often it occurs, this illustrates positive reinforcement.",
+                      "When positive feedback after a correct response increases how often it occurs, this illustrates negative reinforcement."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Punishment aims to reduce or prevent unwanted behaviors.",
-                      "Shaping uses large steps to reinforce behavior."
+                      "Learning by watching another person perform a behaviour illustrates modelling.",
+                      "Learning by watching another person perform a behaviour illustrates punishment."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What is positive reinforcement?",
+                    "question": "A consequence that increases how often a behaviour occurs is called ___.",
                     "answers": [
-                      "rewarding desired behavior to encourage it",
-                      "punishing unwanted behavior to reduce it",
-                      "removing unpleasant stimuli after a behavior"
+                      "reinforcement",
+                      "punishment",
+                      "extinction"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What does negative reinforcement involve?",
+                    "question": "When fastening a seat belt stops a warning sound and makes fastening more likely in future, this illustrates ___ reinforcement.",
                     "answers": [
-                      "removing unpleasant stimulus after behavior",
-                      "rewarding positive behavior with a gift",
-                      "punishing unwanted behavior with a penalty"
+                      "negative",
+                      "positive",
+                      "no"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What is punishment aimed at?",
+                    "question": "When positive feedback after a correct response increases how often it occurs, this illustrates ___ reinforcement.",
                     "answers": [
-                      "reducing or preventing unwanted behaviors",
-                      "rewarding a behavior to encourage it",
-                      "increasing the occurrence of positive behaviors"
+                      "positive",
+                      "negative",
+                      "no"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What does modeling teach?",
+                    "question": "Reinforcing steps that successively approach a desired skill is called ___.",
                     "answers": [
-                      "learning by observing and imitating others",
-                      "removing an unpleasant stimulus after a behavior",
-                      "reinforcing behavior in small steps"
+                      "shaping",
+                      "random assignment",
+                      "observational learning alone"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What is self-control?",
+                    "question": "Learning by watching another person perform a behaviour illustrates ___.",
                     "answers": [
-                      "ability to regulate one's behavior consciously",
-                      "rewarding behavior through gifts or praise",
-                      "reducing unwanted behavior through punishment"
+                      "modelling",
+                      "punishment",
+                      "stimulus extinction"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What is shaping used for?",
+                    "question": "Before judging whether a strategy worked, define the behaviour and measure a ___ before the change.",
                     "answers": [
-                      "reinforcing behavior gradually toward a goal",
-                      "punishing unwanted behaviors in small steps",
-                      "teaching self-awareness and discipline"
+                      "baseline",
+                      "guarantee",
+                      "label without observation"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

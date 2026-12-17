@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Bruttoinlandsprodukt* - Wert aller produzierten Güter\n*Bodenschätze* - natürliche Rohstoffe im Boden\n*Wasserstraßen* - schiffbare Flüsse und Kanäle\n*Börsen* - Märkte für Wertpapierhandel",
+                "textField": "*Bruttoinlandsprodukt* - Wert der im Inland in einem Zeitraum für die Endverwendung erzeugten Waren und Dienstleistungen\n*Bodenschätze* - natürliche Rohstoffe im Boden\n*Wasserstraßen* - schiffbare Flüsse und Kanäle\n*Börsen* - Märkte für Wertpapierhandel",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Great Plains* - große Ebene in Zentral-USA\n*Einzelhändler* - Unternehmen, die direkt verkaufen\n*Federal Reserve Bank* - Zentralbank der USA\n*Staatsausgaben* - finanzielle Mittel der Regierung",
+                "textField": "*Great Plains* - weite Ebenen im Inneren Nordamerikas in den USA und Kanada\n*Einzelhändler* - Unternehmen, die direkt verkaufen\n*Federal Reserve Bank* - eine der zwölf regionalen Reservebanken im US-Zentralbanksystem\n*Staatsausgaben* - finanzielle Mittel der Regierung",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Vereinigten Staaten ...* - ... besitzen viele natürliche Ressourcen.\n*Washington D.C. ...* - ... ist das politische Zentrum des Landes.\n*Die Great Plains ...* - ... haben sehr fruchtbare Böden.",
+                "textField": "Zum Bruttoinlandsprodukt zählen die im Inland erzeugten Waren und Dienstleistungen für die *Endverwendung*.\nEin US-Unternehmen, das Waren an Kundschaft im Ausland verkauft, betreibt *Export*.\nDas Zentralbanksystem der USA heißt *Federal Reserve System*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*New York ...* - ... gilt als wichtiges Wirtschaftszentrum.\n*Walmart ...* - ... ist der größte Einzelhändler Amerikas.\n*Die USA ...* - ... haben eine bedeutende Tourismusindustrie.",
+                "textField": "Die *Great Plains* sind eine wichtige Agrarregion der USA.\n*Kanada* ist ein bedeutender Handelspartner der Vereinigten Staaten.\nAn einer Börse werden unter anderem *Aktien* gehandelt.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Die USA haben die größte Volkswirtschaft weltweit.",
-                      "Die USA haben keine natürlichen Ressourcen."
+                      "Zum Bruttoinlandsprodukt zählen die im Inland erzeugten Waren und Dienstleistungen für die Endverwendung.",
+                      "Zum Bruttoinlandsprodukt zählen die im Inland erzeugten Waren und Dienstleistungen für die doppelte Erfassung auf jeder Produktionsstufe."
                     ],
                     "subContentId": "d512f894-d658-4103-92cd-3327f934bfc9",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Washington, D.C. ist das politische Zentrum.",
-                      "Chicago ist die Hauptstadt der Vereinigten Staaten."
+                      "Ein US-Unternehmen, das Waren an Kundschaft im Ausland verkauft, betreibt Export.",
+                      "Ein US-Unternehmen, das Waren an Kundschaft im Ausland verkauft, betreibt Import."
                     ],
                     "subContentId": "4b07c886-9a69-445c-ab9c-57157dc22dc7",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Apple ist das gewinnstärkste US-Unternehmen.",
-                      "Soja wird nicht aus den USA exportiert."
+                      "Das Zentralbanksystem der USA heißt Federal Reserve System.",
+                      "Das Zentralbanksystem der USA heißt New York Stock Exchange."
                     ],
                     "subContentId": "86dca505-0b4e-4e2a-bef6-e7319781cf07",
                     "tip": ""
@@ -697,56 +697,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Welches Land hat die größte Wirtschaft?",
+                    "question": "Zum Bruttoinlandsprodukt zählen die im Inland erzeugten Waren und Dienstleistungen für die ___.",
                     "answers": [
-                      "Die Vereinigten Staaten",
-                      "China",
-                      "Deutschland"
+                      "Endverwendung",
+                      "doppelte Erfassung auf jeder Produktionsstufe",
+                      "ausländische Statistik ohne Inlandsbezug"
                     ],
                     "subContentId": "4f772477-6103-4668-a874-90e1263d72f5"
                   },
                   {
-                    "question": "Welche Stadt ist die Hauptstadt der USA?",
+                    "question": "Das Bruttoinlandsprodukt misst die wirtschaftliche Leistung innerhalb eines ___ und eines bestimmten Zeitraums.",
                     "answers": [
-                      "Washington, D.C.",
-                      "New York",
-                      "Los Angeles"
+                      "Gebiets",
+                      "einzelnen Einkaufswagens",
+                      "einzelnen Börsengangs"
                     ],
                     "subContentId": "22b42a34-3393-4a62-82ba-945c9db07f85"
                   },
                   {
-                    "question": "Welches Unternehmen ist das gewinnstärkste?",
+                    "question": "Ein US-Unternehmen, das Waren an Kundschaft im Ausland verkauft, betreibt ___.",
                     "answers": [
-                      "Apple",
-                      "Microsoft",
-                      "Tesla"
+                      "Export",
+                      "Import",
+                      "Tauschhandel im Inland"
                     ],
                     "subContentId": "e9df86aa-8451-40c6-9150-e5c1fed2eb52"
                   },
                   {
-                    "question": "Welches Land ist ein wichtiges Exportziel?",
+                    "question": "Ein wichtiges nordamerikanisches Exportziel der USA ist ___.",
                     "answers": [
                       "Kanada",
-                      "Brasilien",
-                      "Spanien"
+                      "Japan",
+                      "Australien"
                     ],
                     "subContentId": "b96ef7fc-182f-40b9-9ba7-81afed440aa2"
                   },
                   {
-                    "question": "Wie viel Prozent der Fläche nutzt die Landwirtschaft?",
+                    "question": "Zum Dienstleistungssektor zählen beispielsweise ___.",
                     "answers": [
-                      "44 Prozent",
-                      "25 Prozent",
-                      "60 Prozent"
+                      "Handel und Gesundheitswesen",
+                      "nur der Anbau von Getreide",
+                      "ausschließlich die Förderung von Rohöl"
                     ],
                     "subContentId": "3ff7a7bb-883e-4d52-9aa6-b8b6869d4da5"
                   },
                   {
-                    "question": "Wer kontrolliert den Geldumlauf in den USA?",
+                    "question": "Das Zentralbanksystem der USA heißt ___.",
                     "answers": [
-                      "Die Federal Reserve Bank",
-                      "Der Präsident",
-                      "Der Kongress"
+                      "Federal Reserve System",
+                      "New York Stock Exchange",
+                      "Internal Revenue Service"
                     ],
                     "subContentId": "973064ef-7048-42dc-baeb-822188ab919a"
                   }

@@ -247,7 +247,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "a7:a10\n*Fauvismo - Estilo artístico con énfasis en colores puros y vívidos* - \n*Cubismo - Tendencia artística que rompe con la perspectiva tradicional* - \n*Textura - Característica táctil y visual de una superficie en el arte* - \n*Simbolismo - Uso de símbolos para representar ideas o cualidades* -",
+                "textField": "*Bayonne* - ¿En qué ciudad nació René Cassin?\n*jurista* - ¿Cuál fue su profesión principal?\n*Liga de las Naciones* - ¿En qué organismo trabajó antes de la Segunda Guerra Mundial?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -341,7 +341,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Abstracto - Arte que no representa objetos de la realidad de manera directa* - \n*Cerámica - Arte de crear objetos de arcilla endurecida por el calor* - \n*Constelaciones - Serie famosa de obras de Joan Miró* - \n*Folklore - Tradición y cultura popular de una comunidad* -",
+                "textField": "*Vichy* - ¿A qué régimen francés se opuso durante la guerra?\n*Declaración Universal de los Derechos Humanos* - ¿En qué declaración participó como redactor?\n*1968* - ¿En qué año recibió el Premio Nobel de la Paz?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -435,7 +435,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Joan Miró nació en Barcelona ...* - ... el 20 de abril de 1893.\n*Estudió en la Escuela de Bellas ...* - ... Artes de Barcelona.\n*Miró fue influido por el surrealismo ...* - ... y el cubismo.",
+                "textField": "René Cassin nació en *Bayonne*.\nRené Cassin fue un *jurista* francés.\nAntes de la guerra trabajó en la *Liga de las Naciones*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -529,7 +529,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Sus obras incluyen texturas ...* - ... y materiales no convencionales.\n*Miró expandió los límites ...* - ... del surrealismo.\n*Recibió reconocimientos y ...* - ... exposiciones internacionales.\n*Su legado sigue inspirando ...* - ... a artistas contemporáneos.",
+                "textField": "Durante la guerra se opuso al régimen de *Vichy*.\nCassin contribuyó a la redacción de la *Declaración Universal de los Derechos Humanos*.\nCassin recibió el Nobel de la Paz en *1968*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -635,32 +635,32 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Miró es conocido por su estilo surrealista y abstracto.",
-                      "Joan Miró nunca experimentó con técnicas no convencionales."
+                      "René Cassin nació en Bayonne.",
+                      "René Cassin nació en Bordeaux."
                     ],
                     "subContentId": "43116eb4-850b-40cb-811e-84d0a81d015a",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Contribuyó al arte con pinturas, esculturas y cerámicas.",
-                      "Su estilo se mantuvo constante a lo largo de su carrera."
+                      "René Cassin fue un jurista francés.",
+                      "René Cassin fue un médico francés."
                     ],
                     "subContentId": "5caa2d6e-32d4-4231-ae7c-d0e902debd7f",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Su primera exposición individual fue en Barcelona en 1918.",
-                      "Miró no tuvo influencia en la cultura popular."
+                      "Antes de la guerra trabajó en la Liga de las Naciones.",
+                      "Antes de la guerra trabajó en la Organización de las Naciones Unidas."
                     ],
                     "subContentId": "1d4481a3-663a-43eb-bec5-bbb0850862de",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Incorporó elementos de la cultura catalana en su obra.",
-                      "Rechazó la abstracción y el simbolismo en su arte."
+                      "Durante la guerra se opuso al régimen de Vichy.",
+                      "Durante la guerra se opuso al régimen de París."
                     ],
                     "subContentId": "c8a8cb52-96ff-43e9-8f96-983bc2f5f775",
                     "tip": ""
@@ -756,62 +756,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿En qué ciudad nació Joan Miró?",
+                    "question": "¿En qué ciudad nació René Cassin?",
                     "answers": [
-                      "Barcelona",
-                      "Madrid",
-                      "París",
-                      "Roma"
+                      "Bayonne",
+                      "Bordeaux",
+                      "París"
                     ],
                     "subContentId": "aec93bbb-6044-4ea9-90fb-fd1e6778d524"
                   },
                   {
-                    "question": "¿Qué movimiento artístico influenció fuertemente a Miró?",
+                    "question": "¿Cuál fue su profesión principal?",
                     "answers": [
-                      "Surrealismo",
-                      "Impresionismo",
-                      "Realismo",
-                      "Expresionismo"
+                      "jurista",
+                      "médico",
+                      "arquitecto"
                     ],
                     "subContentId": "11ebcb0b-d476-40fb-b156-3a264c7fd858"
                   },
                   {
-                    "question": "¿Cuál es una serie famosa de Miró?",
+                    "question": "¿En qué organismo trabajó antes de la Segunda Guerra Mundial?",
                     "answers": [
-                      "Constelaciones",
-                      "Naturalezas muertas",
-                      "Paisajes urbanos",
-                      "Retratos"
+                      "Liga de las Naciones",
+                      "Organización de las Naciones Unidas",
+                      "Comunidad Económica Europea"
                     ],
                     "subContentId": "fc196742-a78f-4156-a6b2-a87417ce91db"
                   },
                   {
-                    "question": "¿Qué técnica es notable en la obra de Miró?",
+                    "question": "¿A qué régimen francés se opuso durante la guerra?",
                     "answers": [
-                      "Uso de texturas y materiales inusuales",
-                      "Pinceladas gruesas",
-                      "Dibujo detallado",
-                      "Pintura al óleo tradicional"
+                      "Vichy",
+                      "París",
+                      "Estrasburgo"
                     ],
                     "subContentId": "b9ae34c5-ae9d-472f-ac8f-5d7f56855a8c"
                   },
                   {
-                    "question": "¿Dónde se encuentra la Fundación Joan Miró?",
+                    "question": "¿En qué declaración participó como redactor?",
                     "answers": [
-                      "Barcelona",
-                      "Madrid",
-                      "Londres",
-                      "Nueva York"
+                      "Declaración Universal de los Derechos Humanos",
+                      "Declaración Schuman",
+                      "Carta de los Derechos Fundamentales de la Unión Europea"
                     ],
                     "subContentId": "e6e1026c-aaa6-4245-9729-00bdebc2be95"
                   },
                   {
-                    "question": "¿En qué se destacó Miró además de la pintura?",
+                    "question": "¿En qué año recibió el Premio Nobel de la Paz?",
                     "answers": [
-                      "Escultura y cerámica",
-                      "Fotografía",
-                      "Arquitectura",
-                      "Música"
+                      "1968",
+                      "1958",
+                      "1978"
                     ],
                     "subContentId": "6e95290b-42ea-43a8-a8d6-e406931bfea1"
                   }

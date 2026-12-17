@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Statue erhebt sich majestätisch ...* - ... über die Insel.\n*Gustave Eiffel entwarf ...* - ... das innere Stahlgerüst.\n*Die Kupferplatten wurden geformt ...* - ... in Frankreich.",
+                "textField": "Die Tafel in der linken Hand der Freiheitsstatue trägt das Datum der US-Unabhängigkeitserklärung in *römischen Ziffern*.\nVom Boden bis zur Spitze der Fackel ist die Freiheitsstatue mit Sockel rund *93 Meter* hoch.\nBei der Finanzierung trugen französische Initiativen die Statue; Geld für den Sockel wurde vor allem *in den USA* gesammelt.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Fackel symbolisiert ...* - ... den Fortschritt der Menschheit.\n*Viele kleine Spenden halfen ...* - ... den Sockel zu finanzieren.\n*Die Statue kann besucht werden ...* - ... mit einer Fähre.",
+                "textField": "Frédéric-Auguste *Bartholdi* entwarf die Figur der Freiheitsstatue.\nRichard Morris Hunt entwarf den *Sockel*.\nDie Statue trägt die *Fackel* in der rechten Hand.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Die Freiheitsstatue steht auf Liberty Island.",
-                      "Die Statue wurde in New Jersey gebaut."
+                      "Die Tafel in der linken Hand der Freiheitsstatue trägt das Datum der US-Unabhängigkeitserklärung in römischen Ziffern.",
+                      "Die Tafel in der linken Hand der Freiheitsstatue trägt das Datum der US-Unabhängigkeitserklärung in arabischer Schrift."
                     ],
                     "subContentId": "c557906d-875c-47c4-bca3-7a6a1081a1df",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die Statue wurde 1886 eingeweiht.",
-                      "Libertas trägt ein Schwert in der linken Hand."
+                      "Vom Boden bis zur Spitze der Fackel ist die Freiheitsstatue mit Sockel rund 93 Meter hoch.",
+                      "Vom Boden bis zur Spitze der Fackel ist die Freiheitsstatue mit Sockel rund 46 Meter hoch."
                     ],
                     "subContentId": "58b462c3-36b3-4e2e-a8f8-4ed89dd123d6",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Libertas hält eine Fackel in der rechten Hand.",
-                      "Die Statue ist 150 Meter hoch."
+                      "Bei der Finanzierung trugen französische Initiativen die Statue; Geld für den Sockel wurde vor allem in den USA gesammelt.",
+                      "Bei der Finanzierung trugen französische Initiativen die Statue; Geld für den Sockel wurde vor allem im britischen Parlament gesammelt."
                     ],
                     "subContentId": "1a3c3af1-2edf-4d18-9dc4-c40394b9ae61",
                     "tip": ""
@@ -715,38 +715,38 @@
                     "subContentId": "9c7bb81a-4220-4ed8-a4ea-21bd7cade625"
                   },
                   {
-                    "question": "Welche Hand hält die Tafel?",
+                    "question": "Die Tafel in der linken Hand der Freiheitsstatue trägt das Datum der US-Unabhängigkeitserklärung in ___.",
                     "answers": [
-                      "linke Hand",
-                      "rechte Hand",
-                      "beide Hände"
+                      "römischen Ziffern",
+                      "arabischer Schrift",
+                      "französischer Lautschrift"
                     ],
                     "subContentId": "c612dcc8-f817-4029-a82b-aa51a018af9c"
                   },
                   {
-                    "question": "Wie hoch ist die Statue mit Sockel?",
+                    "question": "Vom Boden bis zur Spitze der Fackel ist die Freiheitsstatue mit Sockel rund ___ hoch.",
                     "answers": [
-                      "92,99 Meter",
-                      "46,05 Meter",
-                      "100 Meter"
+                      "93 Meter",
+                      "46 Meter",
+                      "151 Meter"
                     ],
                     "subContentId": "8fef92ba-48f1-441f-a1f8-a30058177dea"
                   },
                   {
-                    "question": "Wer finanzierte den Sockel?",
+                    "question": "Bei der Finanzierung trugen französische Initiativen die Statue; Geld für den Sockel wurde vor allem ___ gesammelt.",
                     "answers": [
-                      "Amerikaner",
-                      "Franzosen",
-                      "Beide Länder"
+                      "in den USA",
+                      "im britischen Parlament",
+                      "ausschließlich vom französischen Staat"
                     ],
                     "subContentId": "4d72bf4a-ebc3-4328-a56d-2eb9ce293c1c"
                   },
                   {
-                    "question": "Welche Insel kann man mit der Fähre besuchen?",
+                    "question": "Die Fähre bringt Besucher zur Freiheitsstatue auf ___.",
                     "answers": [
                       "Liberty Island",
-                      "Jersey City",
-                      "Manhattan"
+                      "Ellis Island",
+                      "Roosevelt Island"
                     ],
                     "subContentId": "16c32c40-a938-4cc6-bda9-b00d63c7c8a3"
                   }

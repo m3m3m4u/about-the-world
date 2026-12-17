@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Tectónica de placas* - movimiento de placas terrestres\n*Subducción* - placa oceánica bajo placa continental\n*Corteza terrestre* - capa sólida superficial de la Tierra\n*Plegamiento* - doblado de rocas por presión",
+                "textField": "*Tectónica de placas* - movimiento de placas terrestres\n*Subducción* - proceso por el que una placa se hunde bajo otra\n*Corteza terrestre* - capa sólida superficial de la Tierra\n*Plegamiento* - doblado de rocas por presión",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Magma* - roca fundida en el interior terrestre\n*Erosión* - desgaste de rocas por agentes naturales\n*Cordillera* - cadena extensa de montañas\n*Volcán* - apertura por donde sale magma",
+                "textField": "*Magma* - roca fundida en el interior terrestre\n*Erosión* - desgaste de rocas por agentes naturales\n*Cordillera* - cadena extensa de montañas\n*Volcán* - abertura en la superficie por la que pueden salir lava, gases y otros materiales",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La Tierra se formó hace miles de millones ...* - ... de años.\n*Las placas tectónicas se mueven sobre el manto ...* - ... blando terrestre.\n*El Himalaya creció por la colisión de placas ...* - ... continentales grandes.",
+                "textField": "La capa rígida externa dividida en placas es la *litosfera*.\nEl proceso de formación de cadenas montañosas se llama *orogénesis*.\nLa colisión de continentes puede engrosar la *corteza* y elevar el relieve.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Las montañas volcánicas nacen cuando magma asciende ...* - ... hacia la superficie.\n*La erosión reduce la altura de montañas ...* - ... con viento y agua.\n*Los Andes se originan por subducción de placa ...* - ... oceánica y continental.",
+                "textField": "Cuando una placa oceánica se hunde bajo otra, ocurre la *subducción*.\nLos Andes incluyen volcanes porque en gran parte de su margen ocurre subducción; la cordillera no es un solo *volcán*.\nA lo largo del tiempo, ríos y glaciares pueden excavar *valles* entre las montañas.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La Tierra se formó hace 4.500 millones de años.",
-                      "La corteza terrestre es completamente rígida."
+                      "La capa rígida externa dividida en placas es la litosfera.",
+                      "La capa rígida externa dividida en placas es la estratosfera."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Las placas tectónicas chocan o se separan.",
-                      "Las montañas siempre se forman por subducción."
+                      "La colisión de continentes puede engrosar la corteza y elevar el relieve.",
+                      "La colisión de continentes puede engrosar la atmósfera y elevar el relieve."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El Himalaya se formó por colisión de placas.",
-                      "Los volcanes no influyen en la formación montañosa."
+                      "Los Andes incluyen volcanes porque en gran parte de su margen ocurre subducción; la cordillera no es un solo volcán.",
+                      "Los Andes incluyen volcanes porque en gran parte de su margen ocurre subducción; la cordillera no es un solo sistema montañoso."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué es la tectónica de placas?",
+                    "question": "La capa rígida externa dividida en placas es la ___.",
                     "answers": [
-                      "movimiento de las placas terrestres",
-                      "fusión del magma en la corteza",
-                      "desgaste de las rocas por viento"
+                      "litosfera",
+                      "estratosfera",
+                      "hidrosfera"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Cómo se forman las montañas por colisión?",
+                    "question": "El proceso de formación de cadenas montañosas se llama ___.",
                     "answers": [
-                      "choque y plegamiento de placas continentales",
-                      "deslizamiento de placas oceánicas bajo continentales",
-                      "estiramiento y ruptura de la corteza terrestre"
+                      "orogénesis",
+                      "sedimentación únicamente",
+                      "meteorización química únicamente"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué ocurre en la subducción?",
+                    "question": "La colisión de continentes puede engrosar la ___ y elevar el relieve.",
                     "answers": [
-                      "una placa oceánica se desliza debajo continental",
-                      "las placas continentales se separan lentamente",
-                      "el magma solidifica formando cordilleras"
+                      "corteza",
+                      "atmósfera",
+                      "capa de hielo marino"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Cuál es un ejemplo de montaña volcánica?",
+                    "question": "Cuando una placa oceánica se hunde bajo otra, ocurre la ___.",
                     "answers": [
-                      "los Andes en América del Sur",
-                      "el Himalaya en Asia",
-                      "los Apalaches en América del Norte"
+                      "subducción",
+                      "expansión del fondo oceánico en una dorsal",
+                      "evaporación"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué provoca la erosión en las montañas?",
+                    "question": "Los Andes incluyen volcanes porque en gran parte de su margen ocurre subducción; la cordillera no es un solo ___.",
                     "answers": [
-                      "viento, agua e hielo desgastan rocas",
-                      "el magma endurecido eleva montañas",
-                      "choques entre placas continentales forman montañas"
+                      "volcán",
+                      "sistema montañoso",
+                      "relieve elevado"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Cuál sistema montañoso es relativamente joven?",
+                    "question": "A lo largo del tiempo, ríos y glaciares pueden excavar ___ entre las montañas.",
                     "answers": [
-                      "los Alpes en Europa",
-                      "los Apalaches en América del Norte",
-                      "los Andes en América del Sur"
+                      "valles",
+                      "dorsales oceánicas",
+                      "capas de ozono"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

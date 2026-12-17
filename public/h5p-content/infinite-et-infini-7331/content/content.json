@@ -305,7 +305,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*abstrait* - concept qui n&#039;est pas matériel\n*série infinie* - suite de nombres sans fin\n*paradoxe* - situation contradictoire ou absurde\n*limite* - borne ou restriction",
+                "textField": "*abstrait* - concept qui n&#039;est pas matériel\n*série infinie* - somme étudiée au moyen des sommes de ses premiers termes, sans dernier terme\n*paradoxe* - résultat ou situation qui semble contredire l’intuition et demande un examen\n*limite* - en mathématiques, valeur vers laquelle tend une suite lorsqu’elle converge",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*L&#039;infinité est un concept fascinant ...* - ... souvent difficile à imaginer.\n*L&#039;univers est souvent considéré comme infini ...* - ... selon les théories astrophysiques.\n*Les séries infinies sont des suites continues ...* - ... qui ne finissent jamais.",
+                "textField": "L’ensemble des entiers naturels est infini parce que *tout entier naturel a un successeur*.\nUne série infinie est une *somme étudiée à partir de ses sommes partielles*.\nConnaître une limite à ce que nous pouvons observer ne suffit *pas à établir la taille totale de l’Univers*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*Les philosophes s&#039;interrogent sur l&#039;infinité ...* - ... en relation avec la nature de l&#039;être.\n*Le temps infini est une idée complexe ...* - ... explorée par différentes philosophies.\n*Les nombres infinis ne font pas partie ...* - ... du système numérique habituel.",
+                "textField": "Une infinité de termes peut donner une série dont la somme *converge*.\nL’hôtel de *Hilbert* illustre un résultat contre-intuitif sur les ensembles infinis.\nL’Univers *observable* n’est que la partie de l’Univers que nous pouvons observer.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "L'infinité désigne quelque chose sans fin.",
-                      "L'infinité peut être un nombre ordinaire."
+                      "L’ensemble des entiers naturels est infini parce que tout entier naturel a un successeur.",
+                      "L’ensemble des entiers naturels est infini parce que l’un de ses entiers est infiniment grand."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Il existe un nombre infini de nombres.",
-                      "L'infinité a une taille finie."
+                      "Une série infinie est une somme étudiée à partir de ses sommes partielles.",
+                      "Une série infinie est un unique nombre comportant toujours une infinité de chiffres."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "L'infinité est utilisée pour décrire des ensembles.",
-                      "Il est impossible d'étudier l'infinité en mathématiques."
+                      "Connaître une limite à ce que nous pouvons observer ne suffit pas à établir la taille totale de l’Univers.",
+                      "Connaître une limite à ce que nous pouvons observer prouve que l’Univers entier est infini."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Qu'est-ce que l'infinité désigne ?",
+                    "question": "Dire qu’une suite a une infinité de termes signifie qu’elle ___.",
                     "answers": [
-                      "quelque chose sans fin",
-                      "un nombre ordinaire",
-                      "une valeur finie"
+                      "n’a pas de dernier terme",
+                      "contient un terme qui est le plus grand de tous les nombres",
+                      "se termine dès qu’on cesse de l’écrire"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Que sont les nombres infinis ?",
+                    "question": "L’ensemble des entiers naturels est infini parce que ___.",
                     "answers": [
-                      "des nombres sans fin",
-                      "des nombres limités",
-                      "des nombres utilisés dans la vie quotidienne"
+                      "tout entier naturel a un successeur",
+                      "l’un de ses entiers est infiniment grand",
+                      "ses entiers ne peuvent être ordonnés"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Que signifie l'infinité en philosophie ?",
+                    "question": "L’idée d’infini potentiel s’applique à ___.",
                     "answers": [
-                      "la nature de l'être et de l'univers",
-                      "la taille des ensembles mathématiques",
-                      "la fin de l'univers"
+                      "un processus qu’on peut toujours prolonger",
+                      "une activité qui s’arrête à une étape fixée",
+                      "un nombre très grand mais définitivement fixé"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Qu'est-ce qu'une série infinie ?",
+                    "question": "Une série infinie est ___.",
                     "answers": [
-                      "une suite de nombres sans fin",
-                      "une suite de nombres finis",
-                      "une addition de fractions limitées"
+                      "une somme étudiée à partir de ses sommes partielles",
+                      "un unique nombre comportant toujours une infinité de chiffres",
+                      "une suite qui s’arrête après un grand nombre de termes"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Quel est un exemple de paradoxe de l'infinité ?",
+                    "question": "L’hôtel de Hilbert illustre ___.",
                     "answers": [
-                      "impossibilité d'imaginer l'infinité",
-                      "l'extension infinie de l'univers",
-                      "l'infinité des nombres naturels"
+                      "un comportement contre-intuitif d’un ensemble infini",
+                      "la taille mesurée de l’Univers entier",
+                      "une impossibilité de raisonner sur des ensembles"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Comment est considérée l'infinité en astronomie ?",
+                    "question": "Connaître une limite à ce que nous pouvons observer ___.",
                     "answers": [
-                      "l'univers comme infiniment grand",
-                      "les étoiles comme infinies",
-                      "l'univers limité par la fin du temps"
+                      "ne suffit pas à établir la taille totale de l’Univers",
+                      "prouve que l’Univers entier est infini",
+                      "prouve que cette limite est le bord de l’Univers"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

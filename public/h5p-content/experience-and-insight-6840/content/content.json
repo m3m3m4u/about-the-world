@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Experience* - learning from personal actions or events\n*Insight* - deeper understanding through thinking and learning\n*Consequences* - results of actions or decisions\n*Connections* - relationships between pieces of information",
+                "textField": "*Experience* - what a person directly lives through, encounters or does\n*Insight* - a clearer understanding of a relationship, situation or problem\n*Consequences* - results of actions or decisions\n*Connections* - relationships between pieces of information",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Experiences shape our attitudes ...* - ... and guide our decisions.\n*Insight helps us recognize connections ...* - ... and adjust our behavior.\n*Our experiences influence how we behave ...* - ... and interact with others.",
+                "textField": "Experience refers to what a person lives through; insight refers to a clearer *understanding* they might gain from it.\nRepeating the same activity does not guarantee insight. Looking back and asking why something happened is a form of *reflection*.\nWhen someone compares what they expected with what actually happened, they can examine their prior *assumptions*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Reflection leads to deeper understanding ...* - ... and better decision-making.\n*Insight helps us see the world ...* - ... from a different perspective.\n*Experiences help us act confidently  ...* - ...  in challenging situations.",
+                "textField": "An explanation drawn from one case is stronger if it also fits other *cases* or explains why they differ.\nAn example that contradicts an earlier belief can prompt someone to *revise* that belief.\nFeedback can help a person understand how their actions affected *others*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Experiences help us react better in similar situations.",
-                      "Insight arises only through personal actions and events."
+                      "Experience refers to what a person lives through; insight refers to a clearer understanding they might gain from it.",
+                      "Experience refers to what a person lives through; insight refers to a clearer date they might gain from it."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Insight changes our thinking and perspective on life.",
-                      "Experiences never affect how we see the world."
+                      "When someone compares what they expected with what actually happened, they can examine their prior assumptions.",
+                      "When someone compares what they expected with what actually happened, they can examine their prior postal code."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Experiences shape our personality and attitudes.",
-                      "Experiences are unrelated to personality development."
+                      "An example that contradicts an earlier belief can prompt someone to revise that belief.",
+                      "An example that contradicts an earlier belief can prompt someone to safeguard from examination that belief."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What is the difference between experience and insight?",
+                    "question": "Experience refers to what a person lives through; insight refers to a clearer ___ they might gain from it.",
                     "answers": [
-                      "Experience is learned through living; insight through reflection.",
-                      "Experience comes only from failures.",
-                      "Insight is always gained through others' experiences."
+                      "understanding",
+                      "date",
+                      "address"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "How do experiences arise?",
+                    "question": "Repeating the same activity does not guarantee insight. Looking back and asking why something happened is a form of ___.",
                     "answers": [
-                      "Through actions and their consequences.",
-                      "Only through observing others.",
-                      "By reflecting on past knowledge."
+                      "reflection",
+                      "repetition without analysis",
+                      "measurement of elapsed time"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What does insight help us do?",
+                    "question": "When someone compares what they expected with what actually happened, they can examine their prior ___.",
                     "answers": [
-                      "See connections and change behavior.",
-                      "Perform physical tasks better.",
-                      "React without thinking."
+                      "assumptions",
+                      "postal code",
+                      "birth date"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "Why are both experience and insight important for learning?",
+                    "question": "An explanation drawn from one case is stronger if it also fits other ___ or explains why they differ.",
                     "answers": [
-                      "They complement each other for deeper understanding.",
-                      "Only experience is needed for learning.",
-                      "Insight makes knowledge superficial."
+                      "cases",
+                      "fonts",
+                      "times on a clock"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "How do experiences influence personality?",
+                    "question": "An example that contradicts an earlier belief can prompt someone to ___ that belief.",
                     "answers": [
-                      "They shape values and norms through repeated events.",
-                      "They make us forget important lessons.",
-                      "They cause us to become more isolated."
+                      "revise",
+                      "safeguard from examination",
+                      "prove with certainty"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "How does insight influence actions?",
+                    "question": "Feedback can help a person understand how their actions affected ___.",
                     "answers": [
-                      "It changes our behavior and decision-making.",
-                      "It leads to more confusion.",
-                      "It makes us more indecisive."
+                      "others",
+                      "the laws of nature",
+                      "a different calendar"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

@@ -305,7 +305,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*social* - relatif aux relations interpersonnelles et à la société\n*sérénité* - état de calme et de tranquillité intérieure\n*rétrospective* - réflexion sur le passé et ses événements\n*autonomie* - capacité à agir seul sans aide extérieure",
+                "textField": "*social* - relatif aux relations interpersonnelles et à la société\n*sérénité* - état de calme et de tranquillité intérieure\n*rétrospective* - réflexion sur le passé et ses événements\n*autonomie* - possibilité de décider et de diriger sa vie, y compris avec de l’aide",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*Les capacités cognitives peuvent diminuer ...* - ... au fur et à mesure des années.\n*La santé physique influence le bien-être ...* - ... des personnes âgées à un âge avancé.\n*Les changements émotionnels varient ...* - ... d&#039;une personne âgée à l&#039;autre.",
+                "textField": "Avec l’âge, certaines personnes constatent *un ralentissement dans certaines tâches*.\nDes liens sociaux qui correspondent aux souhaits d’une personne peuvent *contribuer à son bien-être*.\nUne personne peut conserver son autonomie même si elle reçoit *de l’aide tout en participant aux décisions*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*Beaucoup de personnes âgées cherchent ...* - ... à maintenir leur autonomie le plus longtemps possible.\n*Les relations sociales deviennent plus complexes ...* - ... avec l&#039;âge et la retraite.\n*Une alimentation équilibrée contribue ...* - ... à une meilleure santé mentale à long terme.",
+                "textField": "Le vieillissement psychologique n’a pas le même *rythme* chez tout le monde.\nFaire une *rétrospective* de vie consiste à revenir sur son parcours.\nLe *deuil* peut affecter le bien-être sans être une conséquence inévitable de l’âge.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Le vieillissement modifie les aspects cognitifs, émotionnels et sociaux.",
-                      "Le vieillissement affecte uniquement les capacités physiques."
+                      "Avec l’âge, certaines personnes constatent un ralentissement dans certaines tâches.",
+                      "Avec l’âge, certaines personnes constatent une perte identique de toutes leurs capacités."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Les personnes âgées peuvent voir leurs capacités cognitives se réduire.",
-                      "Les personnes âgées n'éprouvent jamais de tristesse."
+                      "Des liens sociaux qui correspondent aux souhaits d’une personne peuvent contribuer à son bien-être.",
+                      "Des liens sociaux qui correspondent aux souhaits d’une personne peuvent garantir l’absence de toute détresse."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Une vie sociale active améliore le bien-être des personnes âgées.",
-                      "La mémoire des informations reste toujours bien préservée."
+                      "Une personne peut conserver son autonomie même si elle reçoit de l’aide tout en participant aux décisions.",
+                      "Une personne peut conserver son autonomie même si elle doit laisser tous les choix à son entourage."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,29 +712,29 @@
                 },
                 "choices": [
                   {
-                    "question": "Quel aspect du vieillissement est étudié par la psychologie ?",
+                    "question": "La psychologie du vieillissement étudie ___.",
                     "answers": [
-                      "les changements psychiques",
-                      "les changements physiques",
-                      "les changements sociaux"
+                      "les changements cognitifs, émotionnels et sociaux avec l’âge",
+                      "seulement les changements de taille du corps",
+                      "uniquement les causes des maladies infectieuses"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Comment l'âge affecte-t-il les capacités cognitives ?",
+                    "question": "Avec l’âge, certaines personnes constatent ___.",
                     "answers": [
-                      "certaines facultés peuvent devenir plus lentes",
-                      "toutes les facultés deviennent plus rapides",
-                      "aucune faculté n'est affectée"
+                      "un ralentissement dans certaines tâches",
+                      "une perte identique de toutes leurs capacités",
+                      "une disparition soudaine de tous les souvenirs"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Quel facteur améliore le bien-être chez les personnes âgées ?",
+                    "question": "Des liens sociaux qui correspondent aux souhaits d’une personne peuvent ___.",
                     "answers": [
-                      "une vie sociale active",
-                      "le retrait de la vie professionnelle",
-                      "l'isolement social"
+                      "contribuer à son bien-être",
+                      "garantir l’absence de toute détresse",
+                      "se substituer à tous les soins"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
@@ -748,20 +748,20 @@
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Pourquoi certaines personnes âgées éprouvent-elles de la tristesse ?",
+                    "question": "Après la perte d’un proche, une personne âgée peut éprouver ___.",
                     "answers": [
-                      "à cause de la perte de proches",
-                      "à cause de leur travail",
-                      "en raison de leur santé physique parfaite"
+                      "une tristesse liée au deuil",
+                      "la preuve d’un trouble en raison de son seul âge",
+                      "une perte inévitable d’autonomie"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Que veut dire autonomie pour une personne âgée ?",
+                    "question": "Une personne peut conserver son autonomie même si elle ___.",
                     "answers": [
-                      "rester indépendante le plus longtemps possible",
-                      "rester seule sans aide extérieure",
-                      "être en bonne santé physique uniquement"
+                      "reçoit de l’aide tout en participant aux décisions",
+                      "doit laisser tous les choix à son entourage",
+                      "n’a plus son mot à dire dans ses soins"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

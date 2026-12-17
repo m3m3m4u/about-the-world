@@ -399,7 +399,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*Les objectifs motivent à accomplir des tâches ...* - ... en se fixant des buts clairs.\n*La reconnaissance des autres valorise ton travail ...* - ... et augmente la motivation personnelle.\n*Les pauses régulières permettent de récupérer ...* - ... et de maintenir la concentration.",
+                "textField": "Face à un objectif irréaliste, une réponse utile n’est pas seulement de penser positivement, mais aussi de *revoir les moyens, la charge et les priorités*.\nPour soutenir la motivation, les conditions de travail peuvent offrir des *ressources et une marge de décision adaptées*.\nLe travail en groupe peut soutenir l’engagement si *les rôles et les objectifs sont partagés*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*Un environnement calme t&#039;aide à mieux travailler ...* - ... et à être plus productif.\n*La confiance en soi est essentielle pour réussir ...* - ... et aborder les défis avec assurance.\n*Le travail en groupe peut renforcer la motivation ...* - ... grâce à l&#039;échange d&#039;idées entre camarades.",
+                "textField": "Des *pauses* peuvent aider à récupérer pendant une journée de travail.\nUn *retour* précis sur le travail peut orienter les efforts.\nPour *planifier*, il faut préciser les tâches et le temps disponible.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Les objectifs aident à garder son attention.",
-                      "La pensée positive n'influence pas la motivation."
+                      "Face à un objectif irréaliste, une réponse utile n’est pas seulement de penser positivement, mais aussi de revoir les moyens, la charge et les priorités.",
+                      "Face à un objectif irréaliste, une réponse utile n’est pas seulement de penser positivement, mais aussi de tenir les contraintes pour inexistantes."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La reconnaissance des autres augmente la motivation.",
-                      "Travailler trop longtemps ne diminue pas la concentration."
+                      "Pour soutenir la motivation, les conditions de travail peuvent offrir des ressources et une marge de décision adaptées.",
+                      "Pour soutenir la motivation, les conditions de travail peuvent offrir une surveillance permanente sans possibilité d’agir."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Les pauses aident à retrouver de l'énergie.",
-                      "Les objectifs ne doivent pas être atteints."
+                      "Le travail en groupe peut soutenir l’engagement si les rôles et les objectifs sont partagés.",
+                      "Le travail en groupe peut soutenir l’engagement si la répartition du travail reste opaque."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -721,11 +721,11 @@
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Comment la pensée positive influence-t-elle la motivation ?",
+                    "question": "Face à un objectif irréaliste, une réponse utile n’est pas seulement de penser positivement, mais aussi de ___.",
                     "answers": [
-                      "Elle aide à persévérer face aux difficultés",
-                      "Elle diminue l'énergie",
-                      "Elle empêche d'accomplir des tâches"
+                      "revoir les moyens, la charge et les priorités",
+                      "tenir les contraintes pour inexistantes",
+                      "attribuer la difficulté uniquement au caractère"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
@@ -739,20 +739,20 @@
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Quel est l'impact d'un environnement de travail agréable ?",
+                    "question": "Pour soutenir la motivation, les conditions de travail peuvent offrir ___.",
                     "answers": [
-                      "Il favorise la concentration et la productivité",
-                      "Il n'a aucune influence sur la motivation",
-                      "Il augmente le stress au travail"
+                      "des ressources et une marge de décision adaptées",
+                      "une surveillance permanente sans possibilité d’agir",
+                      "les mêmes tâches sans tenir compte de la charge"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Pourquoi est-il utile de travailler en groupe ?",
+                    "question": "Le travail en groupe peut soutenir l’engagement si ___.",
                     "answers": [
-                      "Cela renforce la motivation et l'échange d'idées",
-                      "Cela ralentit le travail individuel",
-                      "Cela diminue la qualité du travail"
+                      "les rôles et les objectifs sont partagés",
+                      "la répartition du travail reste opaque",
+                      "une seule personne peut s’exprimer"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },

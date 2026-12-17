@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Terremoto* - movimiento brusco de placas tectónicas\n*Placas tectónicas* - grandes fragmentos de la corteza terrestre\n*Temblores* - vibraciones producidas por un terremoto\n*Infraestructura* - estructuras como calles y puentes",
+                "textField": "*Terremoto* - sacudida del terreno causada por una liberación súbita de energía\n*Placas tectónicas* - bloques rígidos de la litosfera que se mueven unos respecto de otros\n*Temblores* - vibraciones producidas por un terremoto\n*Infraestructura* - estructuras como calles y puentes",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Simulacros* - ejercicios para practicar emergencias\n*Sismógrafos* - instrumentos que miden movimientos sísmicos\n*Alerta temprana* - aviso previo sobre peligro sísmico\n*Réplicas* - temblores posteriores a un terremoto",
+                "textField": "*Simulacros* - ejercicios para practicar emergencias\n*Sismógrafos* - instrumentos que miden movimientos sísmicos\n*Alerta temprana* - aviso emitido tras detectar un sismo y antes de que llegue la sacudida fuerte a ciertos lugares\n*Réplicas* - sismos que ocurren cerca de la zona de ruptura tras el sismo principal",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Las placas tectónicas ...* - ... causan movimientos en la Tierra.\n*Los temblores fuertes ...* - ... pueden destruir edificios antiguos.\n*La infraestructura urbana ...* - ... a menudo es vulnerable y antigua.",
+                "textField": "Dos barrios a distancia similar del epicentro pueden temblar de manera distinta por las características del *suelo*.\nLa licuefacción puede hacer que ciertos suelos saturados pierdan *resistencia* durante una sacudida.\nPara reducir la vulnerabilidad de un edificio antiguo puede ser necesario *reforzar* su estructura.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La preparación adecuada ...* - ... salva vidas durante un terremoto.\n*Los simulacros ...* - ... mejoran la reacción de las personas.\n*Los sistemas de alerta ...* - ... avisan sobre temblores inminentes.",
+                "textField": "Los códigos sismorresistentes establecen requisitos de *construcción*, no fechas de futuros terremotos.\nUn simulacro permite practicar cómo actuar. No informa de la *fecha* ni la hora de un futuro sismo.\nAdemás de proteger el edificio de un hospital, conviene prever fuentes alternativas de agua y *electricidad* para que siga operativo.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Los terremotos causan movimientos repentinos en la Tierra.",
-                      "Los terremotos ocurren solo en zonas rurales."
+                      "Dos barrios a distancia similar del epicentro pueden temblar de manera distinta por las características del suelo.",
+                      "Dos barrios a distancia similar del epicentro pueden temblar de manera distinta por las características del calendario."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Las placas tectónicas se desplazan en la corteza terrestre.",
-                      "Las infraestructuras urbanas son siempre modernas."
+                      "Para reducir la vulnerabilidad de un edificio antiguo puede ser necesario reforzar su estructura.",
+                      "Para reducir la vulnerabilidad de un edificio antiguo puede ser necesario pintar su estructura."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Las áreas urbanas tienen alta densidad de población.",
-                      "No hay tecnologías para predecir terremotos."
+                      "Un simulacro permite practicar cómo actuar. No informa de la fecha ni la hora de un futuro sismo.",
+                      "Un simulacro permite practicar cómo actuar. No informa de la ruta de evacuación ni la hora de un futuro sismo."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué causa un terremoto?",
+                    "question": "Dos barrios a distancia similar del epicentro pueden temblar de manera distinta por las características del ___.",
                     "answers": [
-                      "Movimiento brusco de placas tectónicas",
-                      "Cambios climáticos repentinos",
-                      "Inundaciones costeras"
+                      "suelo",
+                      "calendario",
+                      "código postal"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Por qué son vulnerables las ciudades?",
+                    "question": "La licuefacción puede hacer que ciertos suelos saturados pierdan ___ durante una sacudida.",
                     "answers": [
-                      "Alta densidad de población",
-                      "Ubicación en zonas desérticas",
-                      "Grandes espacios abiertos"
+                      "resistencia",
+                      "latitud",
+                      "color de forma inevitable"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Cómo se producen los temblores?",
+                    "question": "Para reducir la vulnerabilidad de un edificio antiguo puede ser necesario ___ su estructura.",
                     "answers": [
-                      "Liberación de energía tectónica",
-                      "Movimiento de masas de agua",
-                      "Explosiones subterráneas"
+                      "reforzar",
+                      "pintar",
+                      "renombrar"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué se recomienda para prepararse?",
+                    "question": "Los códigos sismorresistentes establecen requisitos de ___, no fechas de futuros terremotos.",
                     "answers": [
-                      "Practicar simulacros frecuentes",
-                      "Ignorar advertencias sísmicas",
-                      "Construir sin normas"
+                      "construcción",
+                      "predicción",
+                      "publicidad"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué hacen los sismógrafos?",
+                    "question": "Un simulacro permite practicar cómo actuar. No informa de la ___ ni la hora de un futuro sismo.",
                     "answers": [
-                      "Miden movimientos sísmicos",
-                      "Controlan niveles de agua",
-                      "Detectan incendios"
+                      "fecha",
+                      "ruta de evacuación",
+                      "capacidad de respuesta"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Cómo se protege la ciudad?",
+                    "question": "Además de proteger el edificio de un hospital, conviene prever fuentes alternativas de agua y ___ para que siga operativo.",
                     "answers": [
-                      "Normativas de construcción",
-                      "Reduciendo la población",
-                      "Construyendo más carreteras"
+                      "electricidad",
+                      "hora local",
+                      "nombres de calles"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

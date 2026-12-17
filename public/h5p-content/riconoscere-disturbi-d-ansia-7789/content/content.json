@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Disturbo d’ansia* - malattia psicologica con paura eccessiva\n*Sintomi* - segnali che indicano un disturbo d’ansia\n*Attacchi di panico* - paura intensa con sintomi fisici\n*Paura normale* - emozione comune in situazioni specifiche",
+                "textField": "*Disturbo d’ansia* - condizione con paura o ansia eccessive e persistenti che possono interferire con la vita quotidiana\n*Sintomi* - manifestazioni riferite o avvertite da una persona, da valutare nel loro contesto\n*Attacchi di panico* - episodi improvvisi di paura o disagio intensi, spesso con sintomi fisici\n*Paura normale* - emozione comune in situazioni specifiche",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Nervosità* - stato di agitazione e tensione mentale\n*Paure sociali* - paura di essere giudicati in pubblico\n*Disturbo d’ansia generalizzato* - preoccupazioni eccessive quotidiane\n*Tremori* - movimenti involontari e rapidi del corpo",
+                "textField": "*Nervosità* - stato di agitazione e tensione mentale\n*Paure sociali* - timori legati alle situazioni di interazione o alla valutazione degli altri\n*Disturbo d’ansia generalizzato* - condizione con preoccupazione eccessiva e difficile da controllare su più aspetti della vita\n*Tremori* - movimenti involontari e rapidi del corpo",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Il disturbo d’ansia è una malattia psicologica ...* - ... che provoca paura eccessiva senza motivo apparente.\n*Le persone con disturbi d’ansia spesso hanno attacchi di panico ...* - ... che possono essere molto spaventosi e imprevedibili.\n*Un disturbo d’ansia generalizzato comporta preoccupazioni quotidiane ...* - ... che riguardano molte aree della vita, come il lavoro.",
+                "textField": "Oltre all’intensità e alla durata dell’ansia, una valutazione clinica considera *l’interferenza con la vita quotidiana*.\nUn attacco di panico può comprendere un aumento improvviso di paura intensa con *sintomi come palpitazioni o tremori*.\nNel disturbo d’ansia generalizzato, le preoccupazioni sono spesso difficili da controllare e riguardano *più aspetti della vita quotidiana*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Le paure sociali sono sintomi di un disturbo d’ansia ...* - ... e si manifestano con paura di essere giudicati dagli altri.\n*Un attacco di panico può causare tremori e difficoltà respiratorie ...* - ... ed è un sintomo comune nei disturbi d’ansia.\n*Le cause dei disturbi d’ansia possono includere eventi traumatici ...* - ... ma non c&#039;è una sola causa specifica identificabile.",
+                "textField": "Un attacco di panico *isolato* non equivale a una diagnosi di disturbo di panico.\nNell’ansia sociale può avere un ruolo la paura di essere *giudicati*.\nUna valutazione professionale considera anche altre possibili *spiegazioni* dei sintomi.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Un disturbo d’ansia può limitare la quotidianità.",
-                      "Le paure sociali non influenzano la vita quotidiana."
+                      "Oltre all’intensità e alla durata dell’ansia, una valutazione clinica considera l’interferenza con la vita quotidiana.",
+                      "Oltre all’intensità e alla durata dell’ansia, una valutazione clinica considera il solo mese di nascita."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Le paure sociali possono impedire alle persone di uscire.",
-                      "Un disturbo d’ansia è sempre causato da stress."
+                      "Un attacco di panico può comprendere un aumento improvviso di paura intensa con sintomi come palpitazioni o tremori.",
+                      "Un attacco di panico può comprendere un aumento improvviso di paura intensa con gli stessi sintomi per tutte le persone."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Gli attacchi di panico non hanno sintomi fisici.",
-                      "Gli attacchi di panico sono facilmente prevedibili."
+                      "Nel disturbo d’ansia generalizzato, le preoccupazioni sono spesso difficili da controllare e riguardano più aspetti della vita quotidiana.",
+                      "Nel disturbo d’ansia generalizzato, le preoccupazioni sono spesso difficili da controllare e riguardano una sola situazione sociale ben definita."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Cos’è un disturbo d’ansia?",
+                    "question": "Oltre all’intensità e alla durata dell’ansia, una valutazione clinica considera ___.",
                     "answers": [
-                      "Una malattia psicologica che causa paura eccessiva (r)",
-                      "Un disturbo che causa stress senza sintomi fisici",
-                      "Un disturbo che non limita la vita quotidiana"
+                      "l’interferenza con la vita quotidiana",
+                      "il solo mese di nascita",
+                      "un questionario online come prova conclusiva"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Come si manifesta un attacco di panico?",
+                    "question": "Un attacco di panico può comprendere un aumento improvviso di paura intensa con ___.",
                     "answers": [
-                      "Con sintomi fisici come tremori e sudorazione (r)",
-                      "Con preoccupazioni quotidiane",
-                      "Con una sensazione di felicità improvvisa"
+                      "sintomi come palpitazioni o tremori",
+                      "gli stessi sintomi per tutte le persone",
+                      "necessariamente una perdita di coscienza"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Cosa caratterizza un disturbo d’ansia generalizzato?",
+                    "question": "Nel disturbo d’ansia generalizzato, le preoccupazioni sono spesso difficili da controllare e riguardano ___.",
                     "answers": [
-                      "Preoccupazioni eccessive riguardanti la vita quotidiana (r)",
-                      "Preoccupazioni solo per il lavoro e la scuola",
-                      "Paura di essere giudicati da altri"
+                      "più aspetti della vita quotidiana",
+                      "una sola situazione sociale ben definita",
+                      "soltanto un pericolo immediato"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Quali fattori influenzano i disturbi d’ansia?",
+                    "question": "I disturbi d’ansia possono essere collegati a più fattori, per esempio predisposizioni individuali e ___.",
                     "answers": [
-                      "Fattori genetici, eventi traumatici e stress (r)",
-                      "Solo eventi traumatici vissuti nell'infanzia",
-                      "Unicamente uno stile di vita sano"
+                      "condizioni di vita",
+                      "il solo mese di nascita",
+                      "un’unica causa valida per tutti"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Cosa causa la paura sociale?",
+                    "question": "Nel disturbo d’ansia sociale la paura riguarda soprattutto situazioni in cui la persona teme di ___.",
                     "answers": [
-                      "La paura di essere giudicati negativamente (r)",
-                      "La paura di non essere in grado di respirare",
-                      "La paura di essere troppo in ansia"
+                      "essere osservata o giudicata negativamente",
+                      "trovarsi sempre e soltanto da sola",
+                      "non provare alcuna emozione"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Come viene diagnosticato un disturbo d’ansia?",
+                    "question": "Nella valutazione di sintomi d’ansia, il professionista considera anche quanto durano e ___.",
                     "answers": [
-                      "Attraverso un colloquio con un medico o psicologo (r)",
-                      "Solo con un test fisico",
-                      "Dopo aver identificato un attacco di panico"
+                      "in quali situazioni compaiono",
+                      "il solo risultato di un quiz online",
+                      "solo quanto sembrano insoliti agli amici"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

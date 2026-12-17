@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Bartering* - trading goods without money\n*Electrum* - mix of gold and silver\n*Trapezites* - ancient Greek money changers\n*Promissory notes* - written promises to pay money",
+                "textField": "*Bartering* - trading goods without money\n*Electrum* - mix of gold and silver\n*Trapezites* - ancient Greek money changers and bankers\n*Promissory notes* - written promises to pay money",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Bill of exchange* - promise to pay elsewhere\n*Stock exchange* - market for trading shares\n*Gold standard* - money value tied to gold\n*Cryptocurrency* - digital currency using blockchain",
+                "textField": "*Bill of exchange* - a written order directing one party to pay a specified amount to another\n*Stock exchange* - market for trading shares\n*Gold standard* - money value tied to gold\n*Cryptocurrency* - a digital asset that uses cryptography to record or verify transactions",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Merchants in Mesopotamia ...* - ... began exchanging goods and money.\n*The Bank of England ...* - ... was founded in sixteen ninety-four.\n*Italian cities ...* - ... created banks in the thirteenth century.",
+                "textField": "Some of the earliest known stamped coins were produced in *Lydia* in western Anatolia.\nA historical bill of exchange instructed someone to make a *payment*, reducing the need to transport coin.\nShares of the Dutch East India Company were traded in *Amsterdam* after the company was established in 1602.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Bitcoin ...* - ... uses blockchain technology to operate securely.\n*Stock markets ...* - ... crashed globally on Black Monday in nineteen eighty-seven.\n*Fintech companies ...* - ... offer fast banking through mobile apps.",
+                "textField": "The South Sea Bubble collapsed in Britain in *1720*.\nA US law passed in 1913 created the *Federal Reserve* System.\nComputers helped exchanges move from trading floors towards *electronic* trading.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Merchants traded grain or metal in Mesopotamia.",
-                      "Banks appeared first in Rome during the 5th century BCE."
+                      "Some of the earliest known stamped coins were produced in Lydia in western Anatolia.",
+                      "Some of the earliest known stamped coins were produced in Rome in western Anatolia."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "The first coins were made in Lydia.",
-                      "Bitcoin was introduced in the 1980s."
+                      "Shares of the Dutch East India Company were traded in Amsterdam after the company was established in 1602.",
+                      "Shares of the Dutch East India Company were traded in Venice after the company was established in 1602."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "The Medici family lent money to princes.",
-                      "Stock exchanges were founded in the 20th century."
+                      "A US law passed in 1913 created the Federal Reserve System.",
+                      "A US law passed in 1913 created the Bank of England System."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,29 +712,29 @@
                 },
                 "choices": [
                   {
-                    "question": "When were the first coins introduced?",
+                    "question": "Some of the earliest known stamped coins were produced in ___ in western Anatolia.",
                     "answers": [
-                      "Around six hundred BCE in Lydia",
-                      "In the five hundred BCE in Greece",
-                      "In one thousand BCE in Rome"
+                      "Lydia",
+                      "Rome",
+                      "Amsterdam"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What did the bill of exchange do?",
+                    "question": "A historical bill of exchange instructed someone to make a ___, reducing the need to transport coin.",
                     "answers": [
-                      "Made trade safer by written payment promises",
-                      "Allowed carrying gold more easily",
-                      "Invented bookkeeping for merchants"
+                      "payment",
+                      "loan application",
+                      "stock exchange listing"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "Where was the first modern stock exchange?",
+                    "question": "Shares of the Dutch East India Company were traded in ___ after the company was established in 1602.",
                     "answers": [
-                      "Amsterdam in sixteen hundred two",
-                      "Venice in thirteen hundred",
-                      "New York in seventeen ninety-two"
+                      "Amsterdam",
+                      "Venice",
+                      "London"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
@@ -748,20 +748,20 @@
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "Which bank was founded in nineteen thirteen?",
+                    "question": "A US law passed in 1913 created the ___ System.",
                     "answers": [
-                      "The Federal Reserve in the U.S.",
-                      "The Bank of England",
-                      "The Medici family bank"
+                      "Federal Reserve",
+                      "Bank of England",
+                      "European Central Bank"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What technology changed trading in the 1970s?",
+                    "question": "Computers helped exchanges move from trading floors towards ___ trading.",
                     "answers": [
-                      "Computers and electronic exchanges",
-                      "Telegraph communication",
-                      "Paper stock certificates"
+                      "electronic",
+                      "barter-only",
+                      "paper-only"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Nutrition* - intake of food for health\n*Exercise* - physical activity for health improvement\n*Cardiovascular* - related to the heart and blood vessels\n*Meditation* - practice of focused relaxation",
+                "textField": "*Nutrition* - intake of food for health\n*Exercise* - planned or structured physical activity to maintain or improve fitness\n*Cardiovascular* - related to the heart and blood vessels\n*Meditation* - a family of practices that can involve focusing attention or observing experience",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Hygiene* - practices for cleanliness and health\n*Cavities* - holes in teeth due to decay\n*Preventive* - aimed at stopping illness before it starts\n*Immune* - body&#039;s defense system against diseases",
+                "textField": "*Hygiene* - practices for cleanliness and health\n*Cavities* - holes in teeth due to decay\n*Preventive* - aimed at stopping illness before it starts\n*Immune* - related to the body's defence against infection or disease",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Good sleep is necessary for ...* - ... physical and mental recovery.\n*Exercise strengthens muscles and ...* - ... improves cardiovascular health.\n*Handwashing protects us from ...* - ... many diseases and infections.",
+                "textField": "The Ottawa Charter treats health promotion as helping people gain greater *control* over factors that affect their health.\nProviding safe, accessible spaces to walk or play supports regular physical *activity*.\nMaking services accessible to people who face greater barriers promotes health *equity*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Water helps in good digestion and ...* - ... supports body functions.\n*Physical activities should be done ...* - ... regularly for good health.\n*Meditation can reduce stress and  ...* - ...  promote relaxation.",
+                "textField": "Handwashing reduces the spread of some infections; it is an example of *prevention*.\nSocial relationships can support mental well-being by providing practical help and a sense of *belonging*.\nKeeping a fairly consistent bedtime and wake time supports a regular sleep *schedule*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Exercise improves cardiovascular health.",
-                      "Smoking is beneficial for heart health."
+                      "The Ottawa Charter treats health promotion as helping people gain greater control over factors that affect their health.",
+                      "The Ottawa Charter treats health promotion as helping people gain greater medical dependence over factors that affect their health."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Good sleep increases energy for the next day.",
-                      "Children need less sleep than adults."
+                      "Making services accessible to people who face greater barriers promotes health equity.",
+                      "Making services accessible to people who face greater barriers promotes health advertising."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Water helps flush waste products from the body.",
-                      "Hygiene practices are unnecessary for good health."
+                      "Social relationships can support mental well-being by providing practical help and a sense of belonging.",
+                      "Social relationships can support mental well-being by providing practical help and a sense of exclusion."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What is important for good health?",
+                    "question": "The Ottawa Charter treats health promotion as helping people gain greater ___ over factors that affect their health.",
                     "answers": [
-                      "Regular exercise",
-                      "Watching TV",
-                      "Eating fast food"
+                      "control",
+                      "medical dependence",
+                      "uncertainty"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What helps to reduce stress?",
+                    "question": "Providing safe, accessible spaces to walk or play supports regular physical ___.",
                     "answers": [
-                      "Meditation",
-                      "Eating junk food",
-                      "Playing video games"
+                      "activity",
+                      "inactivity",
+                      "isolation"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "How long should adults sleep?",
+                    "question": "Making services accessible to people who face greater barriers promotes health ___.",
                     "answers": [
-                      "Between seven and nine hours",
-                      "Less than five hours",
-                      "Over ten hours"
+                      "equity",
+                      "advertising",
+                      "competition"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What protects against diseases and infections?",
+                    "question": "Handwashing reduces the spread of some infections; it is an example of ___.",
                     "answers": [
-                      "Handwashing",
-                      "Drinking soda",
-                      "Taking vitamins"
+                      "prevention",
+                      "diagnosis",
+                      "rehabilitation"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What helps improve cardiovascular health?",
+                    "question": "Social relationships can support mental well-being by providing practical help and a sense of ___.",
                     "answers": [
-                      "Regular exercise",
-                      "Drinking coffee",
-                      "Sleeping too much"
+                      "belonging",
+                      "exclusion",
+                      "isolation"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What strengthens mental health?",
+                    "question": "Keeping a fairly consistent bedtime and wake time supports a regular sleep ___.",
                     "answers": [
-                      "Social relationships",
-                      "Staying alone",
-                      "Being inactive"
+                      "schedule",
+                      "emergency response",
+                      "diagnosis"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

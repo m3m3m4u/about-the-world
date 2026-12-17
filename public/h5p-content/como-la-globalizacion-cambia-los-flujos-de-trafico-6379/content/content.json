@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Digitalización* - uso de tecnologías digitales\n*Electromovilidad* - transporte eléctrico sostenible\n*Alta velocidad* - transporte ferroviario rápido\n*Urbanización* - aumento de población en ciudades",
+                "textField": "*Digitalización* - uso de tecnologías digitales\n*Electromovilidad* - desplazamientos realizados mediante vehículos de propulsión eléctrica\n*Alta velocidad* - transporte ferroviario rápido\n*Urbanización* - aumento de la proporción de población que vive en áreas urbanas",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La globalización conecta ...* - ... diferentes continentes y culturas.\n*Los trenes rápidos ...* - ... facilitan viajes entre países.\n*Las ciudades crecen ...* - ... debido al tráfico global.",
+                "textField": "Cuando diferentes etapas de producción se reparten entre países, *los componentes* pueden cruzar fronteras antes de que el producto esté terminado.\nLos contenedores normalizados permiten transferir carga entre buques, trenes y camiones sin *desembalar* cada artículo.\nLos puertos y aeropuertos pueden funcionar como *nodos* donde se conectan varias rutas.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Los buques grandes ...* - ... transportan mercancías por mar.\n*La digitalización ayuda ...* - ... a evitar atascos frecuentes.\n*El transporte aéreo ...* - ... une destinos muy lejanos.",
+                "textField": "La carga aérea suele utilizarse para envíos urgentes o de alto valor porque ofrece mayor *rapidez* que el transporte marítimo en muchas rutas largas.\nSi cambia una ruta comercial, el tráfico puede crecer en algunos corredores y *disminuir* en otros.\nMás viajes pueden aumentar las emisiones si no mejoran la eficiencia y las fuentes de *energía*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La globalización aumenta el tráfico aéreo internacional.",
-                      "Los trenes de alta velocidad no existen aún."
+                      "Cuando diferentes etapas de producción se reparten entre países, los componentes pueden cruzar fronteras antes de que el producto esté terminado.",
+                      "Cuando diferentes etapas de producción se reparten entre países, las fronteras nacionales pueden cruzar fronteras antes de que el producto esté terminado."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los buques portacontenedores recorren distancias más largas.",
-                      "El transporte terrestre no se ve afectado."
+                      "Los puertos y aeropuertos pueden funcionar como nodos donde se conectan varias rutas.",
+                      "Los puertos y aeropuertos pueden funcionar como fronteras climáticas donde se conectan varias rutas."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El transporte ferroviario es económico y ecológico.",
-                      "No hay presión sobre la infraestructura vial."
+                      "Si cambia una ruta comercial, el tráfico puede crecer en algunos corredores y disminuir en otros.",
+                      "Si cambia una ruta comercial, el tráfico puede crecer en algunos corredores y crecer exactamente al mismo ritmo en otros."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué describe la globalización?",
+                    "question": "Cuando diferentes etapas de producción se reparten entre países, ___ pueden cruzar fronteras antes de que el producto esté terminado.",
                     "answers": [
-                      "la interconexión mundial de economía, política y cultura",
-                      "el aislamiento de países y culturas",
-                      "la reducción del tráfico terrestre"
+                      "los componentes",
+                      "las fronteras nacionales",
+                      "los nombres de las fábricas"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Por qué aumenta el tráfico aéreo?",
+                    "question": "Los contenedores normalizados permiten transferir carga entre buques, trenes y camiones sin ___ cada artículo.",
                     "answers": [
-                      "por el aumento de relaciones comerciales",
-                      "por la reducción de vuelos internacionales",
-                      "por el cierre de aeropuertos grandes"
+                      "desembalar",
+                      "transportar",
+                      "entregar al destinatario en ese mismo momento"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué transportan los buques portacontenedores?",
+                    "question": "Los puertos y aeropuertos pueden funcionar como ___ donde se conectan varias rutas.",
                     "answers": [
-                      "mercancías en contenedores",
-                      "pasajeros en cruceros",
-                      "combustible para aviones"
+                      "nodos",
+                      "fronteras climáticas",
+                      "puntos sin conexiones"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Cómo afecta la globalización al transporte terrestre?",
+                    "question": "La carga aérea suele utilizarse para envíos urgentes o de alto valor porque ofrece mayor ___ que el transporte marítimo en muchas rutas largas.",
                     "answers": [
-                      "más camiones y presión en carreteras",
-                      "menos camiones y menos tráfico",
-                      "más bicicletas y peatones"
+                      "rapidez",
+                      "capacidad para grandes volúmenes de mineral",
+                      "facilidad para mover la misma carga sin aeropuertos"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Por qué es importante la digitalización en el tráfico?",
+                    "question": "Si cambia una ruta comercial, el tráfico puede crecer en algunos corredores y ___ en otros.",
                     "answers": [
-                      "mejora gestión y reduce atascos",
-                      "aumenta errores en la planificación",
-                      "reduce la cantidad de datos"
+                      "disminuir",
+                      "crecer exactamente al mismo ritmo",
+                      "permanecer idéntico por definición"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué reto ambiental genera el transporte global?",
+                    "question": "Más viajes pueden aumentar las emisiones si no mejoran la eficiencia y las fuentes de ___.",
                     "answers": [
-                      "aumento de emisiones de CO2",
-                      "reducción de contaminación sonora",
-                      "menos consumo de energía"
+                      "energía",
+                      "etiquetado",
+                      "cartografía"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

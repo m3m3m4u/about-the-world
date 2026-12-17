@@ -211,7 +211,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*TDAH* - Trouble neurobiologique affectant l&#039;attention et le comportement\n*Neurobiologique* - Relatif au fonctionnement du système nerveux\n*Impulsivité* - Comportement rapide sans réflexion préalable\n*Hyperactivité* - Activité physique excessive et incontrôlable",
+                "textField": "*TDAH* - Trouble du neurodéveloppement avec des symptômes d’inattention ou d’hyperactivité-impulsivité.\n*Neurobiologique* - Relatif au fonctionnement du système nerveux\n*Impulsivité* - Comportement rapide sans réflexion préalable\n*Hyperactivité* - Activité motrice ou agitation excessive par rapport à ce qui est attendu dans la situation.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*Anamnèse* - Recueil détaillé des antécédents médicaux\n*Stimulants* - Médicaments qui augmentent l&#039;activité cérébrale\n*Neurotransmetteurs* - Substances chimiques transmettant les signaux nerveux\n*Thérapie comportementale* - Traitement visant à modifier les comportements",
+                "textField": "*Anamnèse* - Recueil d’informations sur l’histoire de la personne, ses difficultés et son contexte.\n*Stimulants* - Classe de médicaments dont certains sont utilisés dans la prise en charge du TDAH.\n*Neurotransmetteurs* - Substances chimiques transmettant les signaux nerveux\n*Thérapie comportementale* - Traitement visant à modifier les comportements",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*Le TDAH affecte souvent les enfants ...* - ... et les adolescents en particulier.\n*Les médicaments aident à réduire l&#039;hyperactivité ...* - ... et améliorent la concentration des patients.\n*La thérapie comportementale est utilisée ...* - ... pour enseigner le contrôle des impulsions.",
+                "textField": "Le TDAH peut associer à des degrés variables *inattention, hyperactivité ou impulsivité*.\nPour évaluer un possible TDAH chez l’enfant, on examine la durée des symptômes et leur *retentissement dans plusieurs milieux de vie*.\nLe diagnostic de TDAH repose sur *une évaluation clinique au-delà d’un seul test*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*Le TDAH peut causer des problèmes ...* - ... dans la vie sociale et scolaire.\n*Un traitement individualisé est essentiel ...* - ... pour aider les personnes atteintes du TDAH.\n*Le diagnostic du TDAH repose ...* - ... sur une observation sur une longue période.",
+                "textField": "Des *aménagements* peuvent répondre à des difficultés observées en classe.\nDes facteurs *génétiques* peuvent contribuer au risque sans déterminer chaque cas.\nLa prise en charge se choisit selon les *besoins* et la situation de la personne.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Le TDAH touche principalement les enfants et les adolescents.",
-                      "Le TDAH ne cause pas de problèmes relationnels."
+                      "Le TDAH peut associer à des degrés variables inattention, hyperactivité ou impulsivité.",
+                      "Le TDAH peut associer à des degrés variables une perte progressive de la vision."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Le diagnostic du TDAH repose sur l'observation des symptômes.",
-                      "Les causes du TDAH sont totalement comprises."
+                      "Pour évaluer un possible TDAH chez l’enfant, on examine la durée des symptômes et leur retentissement dans plusieurs milieux de vie.",
+                      "Pour évaluer un possible TDAH chez l’enfant, on examine la durée des symptômes et le comportement pendant une seule consultation."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Les médicaments stimulants sont utilisés pour traiter le TDAH.",
-                      "La thérapie comportementale n'aide pas les adultes."
+                      "Le diagnostic de TDAH repose sur une évaluation clinique au-delà d’un seul test.",
+                      "Le diagnostic de TDAH repose sur une analyse sanguine qui confirme le trouble."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Qu'est-ce qui est souvent utilisé pour traiter le TDAH ?",
+                    "question": "La prise en charge du TDAH chez l’enfant peut combiner ___.",
                     "answers": [
-                      "Les médicaments stimulants",
-                      "La thérapie physique",
-                      "Les exercices de relaxation"
+                      "des adaptations, un accompagnement et parfois un médicament",
+                      "le même médicament dès le premier signe chez tous",
+                      "des sanctions comme seule réponse"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Quel est le principal symptôme du TDAH ?",
+                    "question": "Le TDAH peut associer à des degrés variables ___.",
                     "answers": [
-                      "L'inattention",
-                      "La dépression",
-                      "L'irritabilité"
+                      "inattention, hyperactivité ou impulsivité",
+                      "une perte progressive de la vision",
+                      "une hyperactivité identique chez tout le monde"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Qu'est-ce qui influence le développement du TDAH ?",
+                    "question": "Des facteurs génétiques peuvent contribuer à la probabilité d’un TDAH sans ___.",
                     "answers": [
-                      "Les facteurs génétiques",
-                      "Les infections virales",
-                      "Les troubles alimentaires"
+                      "permettre de déduire le diagnostic à eux seuls",
+                      "pouvoir interagir avec d’autres facteurs",
+                      "faire partie des facteurs étudiés"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Comment est posé le diagnostic du TDAH ?",
+                    "question": "Pour évaluer un possible TDAH chez l’enfant, on examine la durée des symptômes et ___.",
                     "answers": [
-                      "Par observation des symptômes",
-                      "Par un test sanguin",
-                      "Par une radiographie"
+                      "leur retentissement dans plusieurs milieux de vie",
+                      "le comportement pendant une seule consultation",
+                      "le score d’un questionnaire pris isolément"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Quels médicaments sont souvent utilisés pour traiter le TDAH ?",
+                    "question": "Le diagnostic de TDAH repose sur ___.",
                     "answers": [
-                      "Les stimulants",
-                      "Les antibiotiques",
-                      "Les analgésiques"
+                      "une évaluation clinique au-delà d’un seul test",
+                      "une analyse sanguine qui confirme le trouble",
+                      "le résultat d’une imagerie à lui seul"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Que vise la thérapie comportementale dans le traitement du TDAH ?",
+                    "question": "Une intervention comportementale peut soutenir ___.",
                     "answers": [
-                      "A améliorer la maîtrise de soi",
-                      "A réduire la fatigue",
-                      "A augmenter l'hyperactivité"
+                      "des habiletés utiles dans le quotidien",
+                      "la disparition garantie de toute difficulté",
+                      "le diagnostic par la seule observation de la réussite"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

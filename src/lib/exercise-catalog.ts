@@ -12,6 +12,33 @@ export interface CatalogExercise {
   url: string;
 }
 
+const packagesById: Record<string, string> = mappingData.id_to_package;
+const standalonePages: Record<string, { h5p_slugs?: string[] }> = mappingData.slug_to_page;
+const packageSlugs = new Set([
+  ...Object.values(packagesById),
+  ...Object.values(standalonePages).flatMap((page) => page.h5p_slugs ?? []),
+]);
+// Keep imported package IDs stable for assets, assignments and saved progress.
+const renamedExerciseSlugs = new Map([
+  ['filosofia-e-arte-di-vivere-7736', 'conoscenza-e-saggezza-7736'],
+  ['filosofia-e-coscienza-7737', 'filosofia-della-guerra-7737'],
+]);
+const packagesByPublicSlug = new Map(
+  Array.from(renamedExerciseSlugs, ([packageSlug, slug]) => [slug, packageSlug]),
+);
+
+export function getRenamedExerciseUrl(packageSlug: string): string | undefined {
+  const slug = renamedExerciseSlugs.get(packageSlug);
+  return slug ? `/${slug}` : undefined;
+}
+
+export function resolveExercisePackageSlug(slug: string): string | undefined {
+  if (/^\d+$/.test(slug) && packagesById[slug]) return packagesById[slug];
+  return standalonePages[slug]?.h5p_slugs?.[0]
+    ?? packagesByPublicSlug.get(slug)
+    ?? (packageSlugs.has(slug) ? slug : undefined);
+}
+
 function getSubject(slug: string): [name: string, slug: string] {
   if (/geographie|erde|kontinent/.test(slug)) return ['Geographie', 'geographie'];
   if (/nahost|israel|palaestina/.test(slug)) return ['Der Nahostkonflikt', 'der-nahostkonflikt'];
@@ -22,7 +49,7 @@ function getSubject(slug: string): [name: string, slug: string] {
   return ['Allgemein', 'allgemein'];
 }
 
-async function loadPackage(slug: string): Promise<CatalogExercise | null> {
+export async function getExerciseByPackageSlug(slug: string): Promise<CatalogExercise | null> {
   try {
     const manifestPath = join(process.cwd(), 'public', 'h5p-content', slug, 'h5p.json');
     const manifest = JSON.parse(await readFile(manifestPath, 'utf8')) as { title?: string };
@@ -34,7 +61,7 @@ async function loadPackage(slug: string): Promise<CatalogExercise | null> {
       subjectSlug,
       topicTitle: subject,
       topicSlug: subjectSlug,
-      url: `/${slug}`,
+      url: getRenamedExerciseUrl(slug) ?? `/${slug}`,
     };
   } catch (error) {
     if ((error as NodeJS.ErrnoException).code === 'ENOENT') return null;
@@ -43,11 +70,11 @@ async function loadPackage(slug: string): Promise<CatalogExercise | null> {
 }
 
 async function loadExercises(): Promise<CatalogExercise[]> {
-  // Use the same package IDs as the public exercise routes, independent of the legacy import.
-  const slugs = [...new Set(Object.values(mappingData.id_to_package))];
+  // Use the same package slugs as the public exercise routes, including unnumbered packages.
+  const slugs = [...packageSlugs];
   const list: CatalogExercise[] = [];
   for (let offset = 0; offset < slugs.length; offset += 64) {
-    const packages = await Promise.all(slugs.slice(offset, offset + 64).map(loadPackage));
+    const packages = await Promise.all(slugs.slice(offset, offset + 64).map(getExerciseByPackageSlug));
     for (const exercise of packages) {
       if (exercise) list.push(exercise);
     }

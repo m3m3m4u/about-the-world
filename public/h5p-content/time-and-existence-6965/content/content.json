@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Concept* - an idea or abstract notion\n*Arrange* - to put in a particular order\n*Perception* - the way we interpret something\n*Influenced* - affected or changed by something",
+                "textField": "*Concept* - an idea or abstract notion\n*Arrange* - to put in a particular order\n*Perception* - organisation and interpretation of what is sensed, such as how long an event seems to last\n*Influenced* - affected or changed by something",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Time ...* - ... helps us understand the past.\n*Time ...* - ... shows how quickly things can change.\n*We ...* - ... measure time with different instruments.",
+                "textField": "Ordering events as earlier or later concerns temporal *sequence*.\nA clock measures elapsed time; asking how long a wait seemed measures perceived *duration*.\nIf a tree is now taller than it was, comparing it across times raises a question about change and *persistence*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Memory ...* - ... is linked to moments in time.\n*The ...* - ... passage of time is related to death.\n*Our  ...* - ...  perception of time can vary greatly.",
+                "textField": "Two people can judge the same waiting time differently, illustrating the distinction between duration and its subjective *experience*.\nThe view that only the present exists is called *presentism*.\nThe view that past, present and future events all exist is called *eternalism*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Time helps us arrange events in order.",
-                      "Time cannot be measured with any tools."
+                      "Ordering events as earlier or later concerns temporal sequence.",
+                      "Ordering events as earlier or later concerns temporal location."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "We measure time with clocks and calendars.",
-                      "Time does not affect our development."
+                      "If a tree is now taller than it was, comparing it across times raises a question about change and persistence.",
+                      "If a tree is now taller than it was, comparing it across times raises a question about change and spatial location alone."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Our perception of time can be very different.",
-                      "Experiences are not connected to time."
+                      "The view that only the present exists is called presentism.",
+                      "The view that only the present exists is called eternalism."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What helps us arrange events in order?",
+                    "question": "Ordering events as earlier or later concerns temporal ___.",
                     "answers": [
-                      "Time",
-                      "Memory",
-                      "Experiences"
+                      "sequence",
+                      "location",
+                      "identity"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What influences our actions and decisions?",
+                    "question": "A clock measures elapsed time; asking how long a wait seemed measures perceived ___.",
                     "answers": [
-                      "Time",
-                      "Perception",
-                      "Memory"
+                      "duration",
+                      "distance",
+                      "speed"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What tool is used to measure time?",
+                    "question": "If a tree is now taller than it was, comparing it across times raises a question about change and ___.",
                     "answers": [
-                      "Clocks",
-                      "Rulers",
-                      "Compasses"
+                      "persistence",
+                      "spatial location alone",
+                      "simultaneity alone"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What can make time feel longer?",
+                    "question": "Two people can judge the same waiting time differently, illustrating the distinction between duration and its subjective ___.",
                     "answers": [
-                      "Stress",
-                      "Happiness",
-                      "Rest"
+                      "experience",
+                      "clock reading",
+                      "unit"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What connects time to change?",
+                    "question": "The view that only the present exists is called ___.",
                     "answers": [
-                      "Everything around us changes",
-                      "We always stay the same",
-                      "Change is not related to time"
+                      "presentism",
+                      "eternalism",
+                      "determinism"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What do philosophers debate about time?",
+                    "question": "The view that past, present and future events all exist is called ___.",
                     "answers": [
-                      "What time really is",
-                      "How to measure time",
-                      "When time started"
+                      "eternalism",
+                      "growing block theory",
+                      "determinism"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

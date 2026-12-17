@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Yosemite-Nationalpark erstreckt sich ...* - ... über 3081 Quadratkilometer.\n*Gletscher formten Täler ...* - ... wie das Yosemite Valley.\n*Der Bridalveil Fall ist ...* - ... ein bekanntes Wahrzeichen.",
+                "textField": "Der Yosemite-Nationalpark liegt in Kalifornien im Gebirge *Sierra Nevada*.\nDie steilen Felswände im Yosemite Valley bestehen überwiegend aus *Granitgestein*.\nDie oft genannte Höhe der Yosemite Falls von rund 739 Metern bezieht sich auf die gesamte *Fallhöhe der aufeinanderfolgenden Abschnitte*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Riesenmammutbäume wachsen ...* - ... im Mariposa Grove.\n*Bären und Hirsche leben ...* - ... in den Wäldern.\n*Das Klima im Park ...* - ... ist überwiegend winterlich mild.",
+                "textField": "Yosemite wurde *1890* zum Nationalpark erklärt.\nDer *Merced River* fließt durch das Yosemite Valley.\nRiesenmammutbäume wachsen im Park unter anderem im *Mariposa Grove*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Der Park liegt östlich von San Francisco.",
-                      "Der Park liegt westlich von Los Angeles."
+                      "Der Yosemite-Nationalpark liegt in Kalifornien im Gebirge Sierra Nevada.",
+                      "Der Yosemite-Nationalpark liegt in Kalifornien im Gebirge Kaskadenkette."
                     ],
                     "subContentId": "193a6be8-b3b3-4ed8-8c4d-9c7bfbba1f3b",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Merced fließt durch den Park.",
-                      "Es gibt keine Flüsse im Park."
+                      "Die steilen Felswände im Yosemite Valley bestehen überwiegend aus Granitgestein.",
+                      "Die steilen Felswände im Yosemite Valley bestehen überwiegend aus Sandschichten."
                     ],
                     "subContentId": "5006cc5e-0df7-4b21-ba55-ff1ecd79ecd5",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Half Dome ist eine Granitkuppel.",
-                      "Die Sierra Nevada besteht aus Sandstein."
+                      "Die oft genannte Höhe der Yosemite Falls von rund 739 Metern bezieht sich auf die gesamte Fallhöhe der aufeinanderfolgenden Abschnitte.",
+                      "Die oft genannte Höhe der Yosemite Falls von rund 739 Metern bezieht sich auf ausschließlich den unteren Wasserfall."
                     ],
                     "subContentId": "756ef781-9ebc-40af-bb9a-32ff436a6cd9",
                     "tip": ""
@@ -697,11 +697,11 @@
                 },
                 "choices": [
                   {
-                    "question": "Wie groß ist der Yosemite-Nationalpark?",
+                    "question": "Der Yosemite-Nationalpark liegt in Kalifornien im Gebirge ___.",
                     "answers": [
-                      "3081 Quadratkilometer",
-                      "5000 Quadratkilometer",
-                      "1500 Quadratkilometer"
+                      "Sierra Nevada",
+                      "Kaskadenkette",
+                      "Appalachen"
                     ],
                     "subContentId": "cc5bd85b-d8a2-4037-8ccd-0dcfb10528de"
                   },
@@ -715,11 +715,11 @@
                     "subContentId": "79970a9d-e631-457b-94f5-acc88c6f518d"
                   },
                   {
-                    "question": "Welches Gestein prägt die Landschaft?",
+                    "question": "Die steilen Felswände im Yosemite Valley bestehen überwiegend aus ___.",
                     "answers": [
-                      "Granit",
-                      "Sandstein",
-                      "Kalkstein"
+                      "Granitgestein",
+                      "Sandschichten",
+                      "Salzablagerungen"
                     ],
                     "subContentId": "f8e27ee8-59af-422b-b4c8-657246140e69"
                   },
@@ -742,11 +742,11 @@
                     "subContentId": "386d8919-eb6f-4b5f-ad25-dd38864cad4a"
                   },
                   {
-                    "question": "Wie hoch sind die Yosemite Falls?",
+                    "question": "Die oft genannte Höhe der Yosemite Falls von rund 739 Metern bezieht sich auf ___.",
                     "answers": [
-                      "739 Meter",
-                      "500 Meter",
-                      "600 Meter"
+                      "die gesamte Fallhöhe der aufeinanderfolgenden Abschnitte",
+                      "ausschließlich den unteren Wasserfall",
+                      "die Höhe des Talbodens über dem Meer"
                     ],
                     "subContentId": "7f3c8bb1-34b3-4a90-9ebf-704176c86911"
                   }

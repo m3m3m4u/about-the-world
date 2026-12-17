@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*U-Bahn* - unterirdisches Schienensystem für Personen\n*Station* - Haltepunkt für Züge oder U-Bahnen\n*Streckennetz* - Gesamte Verbindung aller Linien\n*Tunnelstation* - Station unter der Erde",
+                "textField": "*U-Bahn* - städtisches Schienenverkehrssystem mit unter- und oberirdischen Strecken\n*Station* - Haltepunkt für Züge oder U-Bahnen\n*Streckennetz* - Gesamte Verbindung aller Linien\n*Tunnelstation* - Station unter der Erde",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Hochbahnstation* - Station aufgeständert über Straße\n*Interborough Rapid Transit* - Betreiber mit schmalen Wagen\n*Brooklyn-Manhattan Transit* - Betreiber mit breiteren Wagen\n*Metropolitan Transportation Authority* - städtische Verkehrsorganisation",
+                "textField": "*Hochbahnstation* - Station aufgeständert über Straße\n*Interborough Rapid Transit* - Betreiber mit schmalen Wagen\n*Brooklyn-Manhattan Transit* - Betreiber mit breiteren Wagen\n*Metropolitan Transportation Authority* - öffentliche Verkehrsbehörde für New York City und Teile der umliegenden Region",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die U-Bahn fährt täglich ...* - ... mit Millionen von Fahrgästen.\n*Manhattan hat viele ...* - ... Hauptstammstrecken in Nord-Süd-Richtung.\n*Die IND Crosstown Line ...* - ... verbindet direkt Brooklyn mit Queens.",
+                "textField": "Die erste reguläre unterirdische U-Bahn-Strecke New Yorks wurde *1904* eröffnet.\nZum New Yorker U-Bahn-Netz gehören Tunnelstrecken und *oberirdische Strecken*.\nDie U-Bahn von New York fährt mit *elektrischem Strom*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Smith-9 Streets ist ...* - ... die höchste Station in Brooklyn.\n*191st Street liegt ...* - ... tief unter der Erde in Manhattan.\n*Die Stadt übernahm ...* - ... 1940 alle privaten Betreiberlinien.",
+                "textField": "Die *Interborough Rapid Transit Company* betrieb die erste reguläre Tunnelstrecke.\nDie U-Bahn verbindet *vier* der fünf New Yorker Stadtbezirke.\nIn *Queens* gibt es sowohl Tunnelstrecken als auch Hochbahnstrecken.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Die New Yorker U-Bahn startete 1904.",
-                      "Die U-Bahn hat nur 100 Stationen."
+                      "Die erste reguläre unterirdische U-Bahn-Strecke New Yorks wurde 1904 eröffnet.",
+                      "Die erste reguläre unterirdische U-Bahn-Strecke New Yorks wurde 1762 eröffnet."
                     ],
                     "subContentId": "0473a991-d864-413e-a627-a6da65f852de",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Manhattan hat die meisten Stammstrecken.",
-                      "Queens ist vollständig mit allen Strecken verbunden."
+                      "Zum New Yorker U-Bahn-Netz gehören Tunnelstrecken und oberirdische Strecken.",
+                      "Zum New Yorker U-Bahn-Netz gehören Tunnelstrecken und reguläre Fährverbindungen."
                     ],
                     "subContentId": "738d4f08-dc90-4fb1-a092-41d67d85762f",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Staten Island hat eigene Eisenbahn.",
-                      "Die tiefste Station liegt über der Erde."
+                      "Die U-Bahn von New York fährt mit elektrischem Strom.",
+                      "Die U-Bahn von New York fährt mit Dampflokomotiven."
                     ],
                     "subContentId": "c5e4c2d9-c416-4d51-bc46-32e52a93b7f3",
                     "tip": ""
@@ -697,38 +697,38 @@
                 },
                 "choices": [
                   {
-                    "question": "Wann wurde die New Yorker U-Bahn eröffnet?",
+                    "question": "Die erste reguläre unterirdische U-Bahn-Strecke New Yorks wurde ___ eröffnet.",
                     "answers": [
+                      "1904",
                       "1762",
-                      "1. Januar 1900",
-                      "2. März 1910"
+                      "1954"
                     ],
                     "subContentId": "99bc6855-83d5-439c-9888-6e6604415740"
                   },
                   {
-                    "question": "Wie viele Hauptstammstrecken verlaufen durch Manhattan?",
+                    "question": "Zum New Yorker U-Bahn-Netz gehören Tunnelstrecken und ___.",
                     "answers": [
-                      "Acht",
-                      "Sechs",
-                      "Zehn"
+                      "oberirdische Strecken",
+                      "reguläre Fährverbindungen",
+                      "Interkontinentalflüge"
                     ],
                     "subContentId": "e7035b9c-098d-46be-ba51-3bceab743810"
                   },
                   {
-                    "question": "Welche Station ist die tiefste?",
+                    "question": "Die Station 191st Street liegt tief unter den Straßen von ___.",
                     "answers": [
-                      "191st Street",
-                      "Smith-9 Streets",
-                      "Times Square"
+                      "Washington Heights",
+                      "Coney Island",
+                      "Staten Island"
                     ],
                     "subContentId": "be4fb1fb-9366-481c-a250-7a8e775c0d39"
                   },
                   {
-                    "question": "Welcher Betreiber nutzte schmale Wagen?",
+                    "question": "Die erste reguläre Tunnelstrecke betrieb die ___.",
                     "answers": [
-                      "Interborough Rapid Transit",
-                      "Brooklyn-Manhattan Transit",
-                      "Independent Subway"
+                      "Interborough Rapid Transit Company",
+                      "Long Island Rail Road",
+                      "PATH"
                     ],
                     "subContentId": "f0122ab0-0831-4385-8d22-82e88dbc2fc4"
                   },
@@ -742,11 +742,11 @@
                     "subContentId": "1330ec13-1d47-430c-b776-8b8989012c3e"
                   },
                   {
-                    "question": "Wie viel Strom verbraucht die U-Bahn in Rushhour?",
+                    "question": "Die U-Bahn von New York fährt mit ___.",
                     "answers": [
-                      "500 Megawatt",
-                      "100 Megawatt",
-                      "250 Megawatt"
+                      "elektrischem Strom",
+                      "Dampflokomotiven",
+                      "Dieselmotoren im Regelbetrieb"
                     ],
                     "subContentId": "84e2cd10-1806-40b8-acfc-059fe2f2926d"
                   }

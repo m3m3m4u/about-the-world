@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Conformity* - adapting to group behavior\n*Obedience* - following orders or commands\n*Prejudice* - premature negative judgment\n*Discrimination* - unfair treatment of groups",
+                "textField": "*Conformity* - adapting to group behavior\n*Obedience* - following orders or commands\n*Prejudice* - a preconceived judgement or attitude about people based on group membership\n*Discrimination* - unfair treatment based on actual or perceived group membership or characteristics",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Group pressure affects behavior ...* - ... even without clear awareness.\n*People often follow group rules ...* - ... to feel accepted socially.\n*Social norms guide our behavior ...* - ... in various daily situations.",
+                "textField": "Someone changes their stated opinion after seeing how their peers respond. This is an example of social *influence*.\nMatching a group's stated opinion to avoid rejection illustrates *normative* influence.\nLooking to others because they may have better evidence illustrates *informational* influence.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Facial expressions affect decisions ...* - ... even without conscious thought.\n*Advertising shapes our thinking ...* - ... through targeted psychological tricks.\n*In-groups are seen positively ...* - ... while others face prejudice.",
+                "textField": "A stereotype is a generalised belief, whereas discrimination refers to unequal *treatment*.\nExplaining a person's lateness by their personality alone overlooks the cancelled train as a *situational* factor.\nA person can publicly agree with a group without changing their *private* belief.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Social norms influence our daily actions.",
-                      "Conformity means giving strict commands."
+                      "Someone changes their stated opinion after seeing how their peers respond. This is an example of social influence.",
+                      "Someone changes their stated opinion after seeing how their peers respond. This is an example of social isolation."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "People tend to follow group behavior.",
-                      "Aggression is always a positive reaction."
+                      "Looking to others because they may have better evidence illustrates informational influence.",
+                      "Looking to others because they may have better evidence illustrates normative influence."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Prejudices can lead to discrimination.",
-                      "Out-groups are always treated better."
+                      "Explaining a person's lateness by their personality alone overlooks the cancelled train as a situational factor.",
+                      "Explaining a person's lateness by their personality alone overlooks the cancelled train as a dispositional factor."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What does social psychology study?",
+                    "question": "Someone changes their stated opinion after seeing how their peers respond. This is an example of social ___.",
                     "answers": [
-                      "how social factors affect behavior",
-                      "how to diagnose mental illness",
-                      "why people live in groups"
+                      "influence",
+                      "isolation",
+                      "indifference"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What is conformity?",
+                    "question": "Matching a group's stated opinion to avoid rejection illustrates ___ influence.",
                     "answers": [
-                      "adapting to group behavior",
-                      "judging others unfairly",
-                      "leading a team"
+                      "normative",
+                      "informational",
+                      "incidental"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What causes discrimination?",
+                    "question": "Looking to others because they may have better evidence illustrates ___ influence.",
                     "answers": [
-                      "prejudice against certain groups",
-                      "shared social identity",
-                      "lack of obedience"
+                      "informational",
+                      "normative",
+                      "coercive"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What is social perception?",
+                    "question": "A stereotype is a generalised belief, whereas discrimination refers to unequal ___.",
                     "answers": [
-                      "how we view others socially",
-                      "a group’s shared values",
-                      "obedience to authority"
+                      "treatment",
+                      "group size",
+                      "representation in a numerical sample only"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What increases aggression?",
+                    "question": "Explaining a person's lateness by their personality alone overlooks the cancelled train as a ___ factor.",
                     "answers": [
-                      "stress and peer pressure",
-                      "group belonging",
-                      "in-group preference"
+                      "situational",
+                      "dispositional",
+                      "hereditary"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "Why do people follow group norms?",
+                    "question": "A person can publicly agree with a group without changing their ___ belief.",
                     "answers": [
-                      "to feel part of the group",
-                      "to avoid thinking",
-                      "to gain power"
+                      "private",
+                      "geographic",
+                      "legal"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

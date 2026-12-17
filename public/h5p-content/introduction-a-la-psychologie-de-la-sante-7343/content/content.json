@@ -399,7 +399,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*La psychologie de la santé s&#039;intéresse ...* - ... aux liens entre psychologie et santé physique.\n*Les pensées influencent le développement ...* - ... des maladies physiques et mentales.\n*La gestion du stress est importante ...* - ... pour éviter des problèmes de santé.",
+                "textField": "Le stress prolongé peut contribuer à certains risques pour la santé, mais *n’explique pas seul une maladie cardiaque*.\nUne action de prévention peut aider à modifier un comportement en agissant aussi sur *les obstacles concrets dans le milieu de vie*.\nUn soutien social peut faciliter *le suivi des soins et l’adaptation au quotidien*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*Un réseau social soutenant favorise ...* - ... la guérison des malades.\n*L&#039;alimentation a un grand impact ...* - ... sur notre bien-être physique et mental.\n*La prévention des maladies passe par ...* - ... l&#039;adoption de comportements favorables à la santé.",
+                "textField": "La psychologie de la santé étudie les liens entre comportements, *contexte* et santé.\nLa perception d’un *risque* peut influencer les décisions de prévention.\nLa *qualité de vie* est un résultat pertinent à côté des mesures médicales.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La psychologie de la santé étudie les liens entre psychologie et santé.",
-                      "Le stress améliore la santé à long terme."
+                      "Le stress prolongé peut contribuer à certains risques pour la santé, mais n’explique pas seul une maladie cardiaque.",
+                      "Le stress prolongé peut contribuer à certains risques pour la santé, mais entraîne toujours la même maladie."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Le stress à long terme peut nuire à la santé.",
-                      "Les facteurs sociaux n'affectent pas la santé."
+                      "Une action de prévention peut aider à modifier un comportement en agissant aussi sur les obstacles concrets dans le milieu de vie.",
+                      "Une action de prévention peut aider à modifier un comportement en agissant aussi sur le seul manque de volonté supposé."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Les attitudes face aux maladies influencent le processus de guérison.",
-                      "Les psychologues de la santé ignorent les émotions des patients."
+                      "Un soutien social peut faciliter le suivi des soins et l’adaptation au quotidien.",
+                      "Un soutien social peut faciliter la guérison systématique sans traitement."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -721,11 +721,11 @@
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Comment le stress affecte-t-il la santé ?",
+                    "question": "Le stress prolongé peut contribuer à certains risques pour la santé, mais ___.",
                     "answers": [
-                      "Il peut causer des maladies cardiaques",
-                      "Il améliore toujours la performance",
-                      "Il n'a aucune influence sur la santé"
+                      "n’explique pas seul une maladie cardiaque",
+                      "entraîne toujours la même maladie",
+                      "prouve que les facteurs biologiques sont absents"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
@@ -739,20 +739,20 @@
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Comment peut-on prévenir les maladies selon la psychologie de la santé ?",
+                    "question": "Une action de prévention peut aider à modifier un comportement en agissant aussi sur ___.",
                     "answers": [
-                      "En modifiant les comportements comme l'alimentation",
-                      "En évitant tout contact social",
-                      "En prenant uniquement des médicaments"
+                      "les obstacles concrets dans le milieu de vie",
+                      "le seul manque de volonté supposé",
+                      "l’idée que chacun dispose des mêmes ressources"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Quel est l'impact des facteurs sociaux sur la santé ?",
+                    "question": "Un soutien social peut faciliter ___.",
                     "answers": [
-                      "Ils peuvent améliorer la guérison des maladies",
-                      "Ils n'ont aucun impact sur la santé",
-                      "Ils causent des maladies physiques"
+                      "le suivi des soins et l’adaptation au quotidien",
+                      "la guérison systématique sans traitement",
+                      "la disparition de toutes les difficultés de santé"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },

@@ -11,7 +11,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:3em;\"><strong>Georgien</strong></span></p>\n\n<p><strong><span style=\"font-size:1.5em;\">Informationen und Übungen</span></strong></p>\n"
+                "text": "<p><span style=\"font-size:2em;\"><strong>Georgien</strong></span></p>\n<p><strong>Quellen:</strong> <a href=\"https://www.enterprisegeorgia.gov.ge/en/about-georgia\" target=\"_blank\" rel=\"noopener noreferrer\">Enterprise Georgia: About Georgia</a> · <a href=\"https://whc.unesco.org/en/list/708/\" target=\"_blank\" rel=\"noopener noreferrer\">UNESCO: Mtskheta</a> · <a href=\"https://ich.unesco.org/en/RL/georgian-polyphonic-singing-00008\" target=\"_blank\" rel=\"noopener noreferrer\">UNESCO: Georgian polyphonic singing</a> · <a href=\"https://ich.unesco.org/en/RL/ancient-georgian-traditional-qvevri-wine-making-method-00870\" target=\"_blank\" rel=\"noopener noreferrer\">UNESCO: Qvevri wine-making</a></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -136,7 +136,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Südkaukasus* - Region zwischen Europa und Asien, Grenzen mit Russland und Türkei\n*alpines Klima* - Wetter in hohen Bergen, kalte Winter\n*Osmanen* - Türkisches Reich, 14. bis 20. Jahrhundert\n*ethnisch homogen* - Bevölkerung mit gleicher Herkunft oder Kultur",
+                "textField": "*Tiflis* – Wie heißt die Hauptstadt?\n*am Schwarzen Meer* – An welchem Meer liegt die Küste des Landes?\n*Georgisch* – Welche Sprache hat amtlichen Status?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -228,7 +228,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Weinbau* - Anbau von Trauben für Wein\n*UNESCO-Weltkulturerbe* - Kultur und Natur, von UNESCO geschützt\n*Borjomi-Kharagauli-Nationalpark* - großer Nationalpark in Georgien\n*neunjährige Schulpflicht* - Pflicht, 9 Jahre zur Schule zu gehen",
+                "textField": "*die historischen Denkmäler von Mzcheta* – Welche Stätte gehört zum UNESCO-Welterbe?\n*mehrstimmiger Gesang* – Welche Gesangstradition Georgiens steht auf der UNESCO-Liste des immateriellen Kulturerbes?\n*Qvevri* – Wie heißt das traditionelle georgische Tongefäß für die Weinbereitung?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -320,7 +320,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Georgien hat Grenzen mit ...* - ... Russland, Aserbaidschan, Armenien und der Türkei.\n*An der Schwarzmeerküste ist das Klima ...* - ... subtropisch.\n*Im 4. Jahrhundert wurde Georgien ...* - ... christianisiert.",
+                "textField": "Die Hauptstadt heißt *Tiflis*.\nDas Land hat eine Küste *am Schwarzen Meer*.\nAmtssprache ist *Georgisch*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -412,7 +412,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Hauptstadt von Georgien ist ...* - ... Tiflis.\n*Die Wirtschaft Georgiens stützt sich auf ...* - ... Landwirtschaft, Tourismus und Bergbau.\n*Der mehrstimmige Chorgesang gehört zum ...* - ... UNESCO-Weltkulturerbe.\n*Die Universität Tiflis ist die ...* - ... älteste und größte Hochschule des Landes.",
+                "textField": "Ein Beispiel aus der UNESCO-Welterbeliste: *die historischen Denkmäler von Mzcheta*.\nZum immateriellen Kulturerbe der UNESCO zählt Georgiens *mehrstimmiger Gesang*.\nBei der traditionellen Weinbereitung wird ein Tongefäß namens *Qvevri* verwendet.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -470,7 +470,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:1.5em;\"><strong>Wahr oder falsch?</strong></span></p>\n"
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Richtig oder falsch?</strong></span></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -515,32 +515,32 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Georgien grenzt an die Türkei.",
-                      "Die Amtssprache Georgiens ist Russisch."
+                      "Die Hauptstadt heißt Tiflis.",
+                      "Die Hauptstadt heißt Kutaissi."
                     ],
                     "subContentId": "5bbba0a5-ad99-40a8-8f58-6b93c09791dd",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die Sommer in Georgien sind warm.",
-                      "Georgien hat keine Küste am Schwarzen Meer."
+                      "Das Land hat eine Küste am Schwarzen Meer.",
+                      "Das Land hat eine Küste am Kaspischen Meer."
                     ],
                     "subContentId": "f508d508-b705-4350-9464-b5225c95d1b5",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die Mehrheit der Bevölkerung in Georgien sind Georgier.",
-                      "Das Land hatte nie Eroberer."
+                      "Amtssprache ist Georgisch.",
+                      "Amtssprache ist Armenisch."
                     ],
                     "subContentId": "b26fb780-397e-4da4-b260-3b6835eb8ecc",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die Wirtschaft Georgiens wächst.",
-                      "Weinbau ist in Georgien unwichtig."
+                      "Ein Beispiel aus der UNESCO-Welterbeliste: die historischen Denkmäler von Mzcheta.",
+                      "Ein Beispiel aus der UNESCO-Welterbeliste: die ummauerte Altstadt von Baku."
                     ],
                     "subContentId": "8e791342-d3a8-4d61-a588-588cfda2dac8",
                     "tip": ""
@@ -634,62 +634,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Wo liegt Georgien?",
+                    "question": "Wie heißt die Hauptstadt?",
                     "answers": [
-                      "im Südkaukasus",
-                      "in Südamerika",
-                      "in der EU",
-                      "in Afrika"
+                      "Tiflis",
+                      "Kutaissi",
+                      "Batumi"
                     ],
                     "subContentId": "32de0333-173f-4693-884d-a08489dea9f9"
                   },
                   {
-                    "question": "Was ist das Klima in den Bergen Georgiens?",
+                    "question": "An welchem Meer liegt die Küste des Landes?",
                     "answers": [
-                      "alpin",
-                      "tropisch",
-                      "mediterran",
-                      "wüstenartig"
+                      "am Schwarzen Meer",
+                      "am Kaspischen Meer",
+                      "an der Ostsee"
                     ],
                     "subContentId": "00f0897e-f394-4e13-a5eb-a6a4d92421e3"
                   },
                   {
-                    "question": "Was ist die Hauptstadt von Georgien?",
+                    "question": "Welche Sprache hat amtlichen Status?",
                     "answers": [
-                      "Tiflis",
-                      "Baku",
-                      "Yerevan",
-                      "Ankara"
+                      "Georgisch",
+                      "Armenisch",
+                      "Aserbaidschanisch"
                     ],
                     "subContentId": "7c21f3d6-37d2-4058-99ae-49afacad7f32"
                   },
                   {
-                    "question": "Welche Religion ist in Georgien am meisten verbreitet?",
+                    "question": "Welche Stätte gehört zum UNESCO-Welterbe?",
                     "answers": [
-                      "christlich-orthodox",
-                      "Islam",
-                      "Buddhismus",
-                      "Hinduismus"
+                      "die historischen Denkmäler von Mzcheta",
+                      "die ummauerte Altstadt von Baku",
+                      "das Kloster Geghard"
                     ],
                     "subContentId": "f536efbb-564f-4caa-a6e9-967518585177"
                   },
                   {
-                    "question": "Was gehört zur georgischen Kultur und ist UNESCO-Weltkulturerbe?",
+                    "question": "Welche Gesangstradition Georgiens steht auf der UNESCO-Liste des immateriellen Kulturerbes?",
                     "answers": [
-                      "mehrstimmiger Chorgesang",
-                      "Teppichweberei",
-                      "Origami",
-                      "Flamenco-Tanz"
+                      "mehrstimmiger Gesang",
+                      "Flamencogesang",
+                      "Fadogesang"
                     ],
                     "subContentId": "e37e8f58-1ee7-4ca2-a03d-508fc74107ea"
                   },
                   {
-                    "question": "Wie lange dauert die Schulpflicht in Georgien?",
+                    "question": "Wie heißt das traditionelle georgische Tongefäß für die Weinbereitung?",
                     "answers": [
-                      "neun Jahre",
-                      "zwölf Jahre",
-                      "fünf Jahre",
-                      "keine Schulpflicht"
+                      "Qvevri",
+                      "Tajine",
+                      "Samowar"
                     ],
                     "subContentId": "377200c8-f4bd-4fe2-a727-2e53f92dd6de"
                   }

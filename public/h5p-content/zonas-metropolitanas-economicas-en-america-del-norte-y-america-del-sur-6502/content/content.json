@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Metropolitana* - relacionada con una gran ciudad\n*Infraestructura* - instalaciones básicas necesarias para operar\n*Bolsa* - mercado donde se compran acciones\n*Industria* - conjunto de actividades productivas",
+                "textField": "*Metropolitana* - relativa a una ciudad principal y a las localidades vinculadas con ella\n*Infraestructura* - instalaciones básicas necesarias para operar\n*Bolsa* - mercado regulado donde se compran y venden valores como las acciones\n*Industria* - conjunto de actividades productivas",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Servicios* - actividades económicas no productivas\n*Financiero* - relacionado con el dinero\n*Innovación* - introducción de algo nuevo\n*Sede* - oficina central de una empresa",
+                "textField": "*Servicios* - actividades económicas como el transporte, la educación y la atención sanitaria\n*Financiero* - relacionado con el dinero\n*Innovación* - introducción de algo nuevo\n*Sede* - oficina central de una empresa",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Nueva York atrae inversores internacionales ...* - ... gracias a su bolsa de valores.\n*Los Ángeles lidera en medios de comunicación ...* - ... con muchas empresas tecnológicas.\n*Toronto influye en el sector financiero ...* - ... por su economía diversificada.",
+                "textField": "Una zona metropolitana suele incluir una ciudad central y municipios vecinos ligados por desplazamientos de *trabajo*, entre otros vínculos.\nPara comparar dos áreas metropolitanas hay que usar la misma definición de su *delimitación* geográfica.\nLos mercados bursátiles y los servicios bancarios ilustran la función *financiera* de Nueva York.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*São Paulo tiene industrias poderosas ...* - ... en automóviles y maquinaria pesada.\n*Ciudad de México impulsa el comercio ...* - ... con fuertes sectores productivos.\n*Buenos Aires conecta con el agro mundial ...* - ... gracias a sus exportaciones.",
+                "textField": "La actividad del cine y la televisión da a Los Ángeles un ejemplo de concentración de industrias *creativas*.\nSão Paulo es una gran metrópoli de *Brasil* con actividades industriales y de servicios.\nMejorar las conexiones por tren y autobús entre municipios puede ampliar las oportunidades de *empleo* para sus residentes.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Nueva York tiene mercados financieros importantes.",
-                      "Buenos Aires exporta autos y maquinaria."
+                      "Una zona metropolitana suele incluir una ciudad central y municipios vecinos ligados por desplazamientos de trabajo, entre otros vínculos.",
+                      "Una zona metropolitana suele incluir una ciudad central y municipios vecinos ligados por desplazamientos de animales migratorios, entre otros vínculos."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "São Paulo produce automóviles y maquinaria.",
-                      "Los Ángeles es el centro agrícola de EE.UU."
+                      "Los mercados bursátiles y los servicios bancarios ilustran la función financiera de Nueva York.",
+                      "Los mercados bursátiles y los servicios bancarios ilustran la función ganadera de Nueva York."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Ciudad de México es centro comercial clave.",
-                      "Toronto es famosa por el cine de Hollywood."
+                      "São Paulo es una gran metrópoli de Brasil con actividades industriales y de servicios.",
+                      "São Paulo es una gran metrópoli de Chile con actividades industriales y de servicios."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué caracteriza a las zonas metropolitanas económicas?",
+                    "question": "Una zona metropolitana suele incluir una ciudad central y municipios vecinos ligados por desplazamientos de ___, entre otros vínculos.",
                     "answers": [
-                      "Alta actividad económica",
-                      "Baja densidad poblacional",
-                      "Falta de transporte"
+                      "trabajo",
+                      "animales migratorios",
+                      "navegación en alta mar"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué ciudad es centro del entretenimiento?",
+                    "question": "Para comparar dos áreas metropolitanas hay que usar la misma definición de su ___ geográfica.",
                     "answers": [
-                      "Los Ángeles",
-                      "Toronto",
-                      "Buenos Aires"
+                      "delimitación",
+                      "latitud exacta",
+                      "altura media"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Por qué es importante Nueva York?",
+                    "question": "Los mercados bursátiles y los servicios bancarios ilustran la función ___ de Nueva York.",
                     "answers": [
-                      "Por sus mercados financieros",
-                      "Por su agricultura",
-                      "Por su clima"
+                      "financiera",
+                      "ganadera",
+                      "pesquera"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué produce São Paulo?",
+                    "question": "La actividad del cine y la televisión da a Los Ángeles un ejemplo de concentración de industrias ___.",
                     "answers": [
-                      "Automóviles y maquinaria",
-                      "Soja y trigo",
-                      "Ropa y calzado"
+                      "creativas",
+                      "extractivas",
+                      "silvícolas"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Dónde está la sede de muchas empresas?",
+                    "question": "São Paulo es una gran metrópoli de ___ con actividades industriales y de servicios.",
                     "answers": [
-                      "Ciudad de México",
-                      "La Habana",
-                      "Quito"
+                      "Brasil",
+                      "Chile",
+                      "Argentina"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué apoya el crecimiento económico?",
+                    "question": "Mejorar las conexiones por tren y autobús entre municipios puede ampliar las oportunidades de ___ para sus residentes.",
                     "answers": [
-                      "Buena infraestructura",
-                      "Alta contaminación",
-                      "Reducción del comercio"
+                      "empleo",
+                      "cambio de latitud",
+                      "exportación obligatoria"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

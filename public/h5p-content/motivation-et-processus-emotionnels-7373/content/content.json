@@ -399,7 +399,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*La motivation extrinsèque vient de facteurs extérieurs ...* - ... comme des récompenses ou des sanctions.\n*Les émotions positives peuvent renforcer la motivation ...* - ... et nous encourager à poursuivre nos objectifs.\n*Un objectif clair aide à augmenter la motivation ...* - ... en nous donnant une direction précise à suivre.",
+                "textField": "Une émotion agréable peut soutenir l’effort, mais son effet dépend *de la tâche, du but et de la situation*.\nLa peur peut freiner une action, mais elle peut aussi *motiver une préparation face à un risque*.\nChoisir une activité parce qu’elle intéresse la personne relève surtout *de la motivation intrinsèque*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*Le soutien émotionnel des autres améliore la motivation ...* - ... en nous donnant confiance en nos capacités.\n*La motivation intrinsèque provient de l&#039;intérieur ...* - ... et est souvent plus durable que l&#039;extrinsèque.\n*Les émotions négatives comme la frustration diminuent la motivation ...* - ... en nous empêchant de nous concentrer sur nos tâches.",
+                "textField": "Une *récompense* peut constituer une source de motivation extérieure.\nUne émotion peut modifier nos *priorités* à un moment donné.\nLa motivation oriente l’*effort* sans garantir le résultat.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La motivation peut être liée à des émotions positives.",
-                      "La motivation intrinsèque vient de facteurs externes."
+                      "Une émotion agréable peut soutenir l’effort, mais son effet dépend de la tâche, du but et de la situation.",
+                      "Une émotion agréable peut soutenir l’effort, mais son effet dépend uniquement de son intensité."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Les émotions négatives peuvent freiner la motivation.",
-                      "La motivation extrinsèque est liée à des sentiments positifs."
+                      "La peur peut freiner une action, mais elle peut aussi motiver une préparation face à un risque.",
+                      "La peur peut freiner une action, mais elle peut aussi augmenter toute forme de motivation dans tous les cas."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Les objectifs clairs augmentent la motivation.",
-                      "Les émotions positives n'affectent pas la motivation."
+                      "Choisir une activité parce qu’elle intéresse la personne relève surtout de la motivation intrinsèque.",
+                      "Choisir une activité parce qu’elle intéresse la personne relève surtout de la recherche d’une récompense extérieure."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,11 +712,11 @@
                 },
                 "choices": [
                   {
-                    "question": "Quel type de motivation vient de l'intérieur ?",
+                    "question": "Une motivation intrinsèque est liée ___.",
                     "answers": [
-                      "motivation intrinsèque",
-                      "motivation extrinsèque",
-                      "émotions négatives"
+                      "à l’intérêt que présente l’activité elle-même",
+                      "à la seule possibilité d’un prix",
+                      "à la menace d’une sanction"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
@@ -730,29 +730,29 @@
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Qu'est-ce qui augmente la motivation selon le texte ?",
+                    "question": "Une émotion agréable peut soutenir l’effort, mais son effet dépend ___.",
                     "answers": [
-                      "les émotions positives",
-                      "les sanctions",
-                      "les récompenses externes"
+                      "de la tâche, du but et de la situation",
+                      "uniquement de son intensité",
+                      "d’une règle valable pour toutes les personnes"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Qu'est-ce qui peut freiner la motivation ?",
+                    "question": "La peur peut freiner une action, mais elle peut aussi ___.",
                     "answers": [
-                      "les émotions négatives",
-                      "les objectifs clairs",
-                      "les succès"
+                      "motiver une préparation face à un risque",
+                      "augmenter toute forme de motivation dans tous les cas",
+                      "être sans lien avec les décisions"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Qu'est-ce qui influence nos décisions selon le texte ?",
+                    "question": "Choisir une activité parce qu’elle intéresse la personne relève surtout ___.",
                     "answers": [
-                      "la motivation",
-                      "la taille des objectifs",
-                      "le soutien externe"
+                      "de la motivation intrinsèque",
+                      "de la recherche d’une récompense extérieure",
+                      "de l’évitement d’une sanction"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },

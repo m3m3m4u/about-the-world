@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Neurofeedback* - method to train brain activity\n*Brainwaves* - electrical signals produced by the brain\n*Electrodes* - devices placed on the scalp to measure brain activity\n*EEG* - technique used to monitor brainwaves",
+                "textField": "*Neurofeedback* - training that uses feedback derived from measured brain activity\n*Brainwaves* - patterns of rhythmic electrical activity that can be observed in an EEG\n*Electrodes* - devices placed on the scalp to measure brain activity\n*EEG* - technique used to monitor brainwaves",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Self-regulation* - the ability to control one&#039;s behavior\n*ADHD* - attention deficit hyperactivity disorder\n*Therapist* - professional providing treatment or guidance\n*Fatigue* - extreme tiredness or lack of energy",
+                "textField": "*Self-regulation* - ability to adjust attention, emotion or behaviour as circumstances and goals change\n*ADHD* - attention deficit hyperactivity disorder\n*Therapist* - professional providing treatment or guidance\n*Fatigue* - extreme tiredness or lack of energy",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*The electrodes are placed ...* - ... on the scalp to measure activity.\n*Neurofeedback is used ...* - ... for improving concentration and emotional control.\n*The brain receives a mirror ...* - ... image of its own activity during Neurofeedback.",
+                "textField": "EEG neurofeedback gives a person feedback about measured *brain* activity.\nA common form of neurofeedback records electrical signals using *EEG*.\nIn a blinded trial, evaluators may not know which *condition* a participant received.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*EEG-Neurofeedback monitors brainwaves ...* - ... and provides feedback in real time.\n*Neurofeedback promotes self-regulation ...* - ... and improves emotional stability.\n*It is important to relax  ...* - ...  well during Neurofeedback sessions.",
+                "textField": "If symptoms improve after training, improvement alone does not establish that the trained signal *caused* it.\nTrials do not establish EEG neurofeedback as a reliable stand-alone treatment for *ADHD*.\nTo evaluate a method, researchers compare *outcomes* meaningful to participants, not only changes in the signal.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Neurofeedback helps to regulate brain activity.",
-                      "Neurofeedback sessions always last more than an hour."
+                      "EEG neurofeedback gives a person feedback about measured brain activity.",
+                      "EEG neurofeedback gives a person feedback about measured digestive activity."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "It is used to improve brain function in various disorders.",
-                      "The method is not used for sleep disorders."
+                      "In a blinded trial, evaluators may not know which condition a participant received.",
+                      "In a blinded trial, evaluators may not know which age a participant received."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "The procedure includes the use of electrodes on the scalp.",
-                      "EEG-Neurofeedback only targets one type of brainwave."
+                      "Trials do not establish EEG neurofeedback as a reliable stand-alone treatment for ADHD.",
+                      "Trials do not establish EEG neurofeedback as a reliable stand-alone treatment for a raised hand."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What is the main goal of Neurofeedback?",
+                    "question": "EEG neurofeedback gives a person feedback about measured ___ activity.",
                     "answers": [
-                      "To regulate brain activity",
-                      "To increase brain size",
-                      "To measure brain signals"
+                      "brain",
+                      "digestive",
+                      "joint"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "How long does a Neurofeedback session usually last?",
+                    "question": "A common form of neurofeedback records electrical signals using ___.",
                     "answers": [
-                      "Between 20 and 40 minutes",
-                      "1 to 2 hours",
-                      "10 minutes"
+                      "EEG",
+                      "a thermometer",
+                      "a hearing test"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "Who is most likely to benefit from Neurofeedback?",
+                    "question": "In a blinded trial, evaluators may not know which ___ a participant received.",
                     "answers": [
-                      "People with ADHD",
-                      "People with flu symptoms",
-                      "People with muscle pain"
+                      "condition",
+                      "age",
+                      "measurement unit"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What type of Neurofeedback uses real-time monitoring?",
+                    "question": "If symptoms improve after training, improvement alone does not establish that the trained signal ___ it.",
                     "answers": [
-                      "EEG-Neurofeedback",
-                      "Biofeedback",
-                      "Cognitive therapy"
+                      "caused",
+                      "was recorded before",
+                      "can be plotted alongside"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What is a potential risk of Neurofeedback?",
+                    "question": "Trials do not establish EEG neurofeedback as a reliable stand-alone treatment for ___.",
                     "answers": [
-                      "Mild headaches",
-                      "Heart attacks",
-                      "Brain damage"
+                      "ADHD",
+                      "a raised hand",
+                      "a particular electrode placement"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "Why is relaxation important during Neurofeedback?",
+                    "question": "To evaluate a method, researchers compare ___ meaningful to participants, not only changes in the signal.",
                     "answers": [
-                      "To achieve the best results",
-                      "To avoid side effects",
-                      "To increase brainwaves"
+                      "outcomes",
+                      "electrode labels",
+                      "appointment times"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

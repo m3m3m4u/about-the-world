@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Abolish slavery* - end the practice of owning slaves\n*States&#039; rights* - power held by individual states\n*Confederate States of America* - Southern states&#039; union in war\n*Blockade* - stopping goods from entering or leaving",
+                "textField": "*Abolish slavery* - end the legal institution of slavery\n*States&#039; rights* - power held by individual states\n*Confederate States of America* - the government formed by Southern states that seceded from the United States\n*Blockade* - stopping goods from entering or leaving",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Emancipation Proclamation* - document freeing slaves in the South\n*Siege* - surrounding a place to force surrender\n*Anaconda Plan* - Union strategy to suffocate the South\n*Reconstruction* - rebuilding the South after the war",
+                "textField": "*Emancipation Proclamation* - declared enslaved people in specified areas in rebellion free\n*Siege* - surrounding a place to force surrender\n*Anaconda Plan* - Union strategy to suffocate the South\n*Reconstruction* - the period after the Civil War when former Confederate states were reintegrated and citizenship and political rights were contested",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*The North ...* - ... wanted to end slavery quickly.\n*Lincoln ...* - ... issued the Emancipation Proclamation in eighteen sixty-three.\n*Southern soldiers ...* - ... fired first at Fort Sumter.",
+                "textField": "The first state to adopt an ordinance of secession was South *Carolina*.\nThe central issue driving the secession of the Confederate states was *slavery*.\nThe Confederacy won the First Battle of Bull Run in *1861*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*General Lee ...* - ... led the Southern troops bravely.\n*The war ...* - ... caused many deaths and destruction.\n*Women ...* - ... supported the war by sewing uniforms.",
+                "textField": "The final Emancipation Proclamation applied to designated areas still in *rebellion*.\nThe surrender at Appomattox in April 1865 involved Lee's army, not the immediate surrender of every *Confederate* force.\nIn 1865 the Thirteenth Amendment abolished slavery and involuntary servitude except as punishment for a *crime*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Lincoln was against slavery.",
-                      "The South supported ending slavery."
+                      "The first state to adopt an ordinance of secession was South Carolina.",
+                      "The first state to adopt an ordinance of secession was South Dakota."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "South Carolina left the USA first.",
-                      "Lincoln was elected in seventeen sixty."
+                      "The Confederacy won the First Battle of Bull Run in 1861.",
+                      "The Confederacy won the First Battle of Bull Run in 1865."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "The North won at Antietam.",
-                      "The North lost at Bull Run."
+                      "The surrender at Appomattox in April 1865 involved Lee's army, not the immediate surrender of every Confederate force.",
+                      "The surrender at Appomattox in April 1865 involved Lee's army, not the immediate surrender of every Union force."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,52 +712,52 @@
                 },
                 "choices": [
                   {
-                    "question": "When did South Carolina leave the USA?",
+                    "question": "When did South Carolina adopt its ordinance of secession?",
                     "answers": [
-                      "December eighteen sixty",
-                      "July eighteen sixty-one",
-                      "April eighteen sixty-five"
+                      "December 1860",
+                      "July 1861",
+                      "April 1865"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What was the “Anaconda Plan”?",
+                    "question": "The central issue driving the secession of the Confederate states was ___.",
                     "answers": [
-                      "A Union blockade strategy",
-                      "A Confederate attack plan",
-                      "A peace treaty"
+                      "slavery",
+                      "a dispute over joining the United Nations",
+                      "the terms of the Treaty of Versailles"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "Who won the battle at Bull Run?",
+                    "question": "Which side won the First Battle of Bull Run in July 1861?",
                     "answers": [
-                      "The South",
-                      "The North",
-                      "Both sides equally"
+                      "The Confederacy",
+                      "The Union",
+                      "Neither side won"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What did the Emancipation Proclamation do?",
+                    "question": "Whom did the final Emancipation Proclamation declare free in 1863?",
                     "answers": [
-                      "Freed slaves in the South",
-                      "Ended the war immediately",
-                      "Freed slaves in the North"
+                      "Enslaved people in designated areas still in rebellion",
+                      "Everyone enslaved in the United States without exception",
+                      "Only enslaved people in the Union’s border states"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "Who surrendered at Appomattox?",
+                    "question": "The surrender at Appomattox in April 1865 involved Lee's army, not the immediate surrender of every ___ force.",
                     "answers": [
-                      "General Lee",
-                      "Abraham Lincoln",
-                      "General Sherman"
+                      "Confederate",
+                      "Union",
+                      "British"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What was passed in December eighteen sixty-five?",
+                    "question": "Which amendment was ratified in December 1865?",
                     "answers": [
                       "The 13th Amendment",
                       "The Gettysburg Address",

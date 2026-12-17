@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Aktien* - Wertpapiere von Unternehmen\n*Anleihen* - Schuldtitel von Staaten oder Firmen\n*Dow Jones* - Index von 30 großen US-Firmen\n*Börsenkrach* - plötzlicher starker Kursverfall",
+                "textField": "*Aktien* - Wertpapiere, die Anteile an Unternehmen verbriefen\n*Anleihen* - Schuldtitel von Staaten oder Firmen\n*Dow Jones* - gebräuchlicher Kurzname für einen Index mit 30 großen US-Unternehmen\n*Börsenkrach* - plötzlicher starker Kursverfall",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die NYSE zieht Händler ...* - ... aus aller Welt an.\n*Das Gebäude wurde ...* - ... im klassizistischen Stil gebaut.\n*Viele Banken haben Büros ...* - ... an der Wall Street.",
+                "textField": "Das historische Hauptgebäude der Börse wurde von *George B. Post* entworfen.\nDie reguläre Handelssitzung der NYSE beginnt gewöhnlich um 9.30 Uhr *New Yorker Zeit*.\nDer Dow Jones Industrial Average ist ein *US-Aktienindex*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die monumentale Halle misst ...* - ... 33 mal 42 Meter.\n*Der Börsenkrach von 1929 ...* - ... hatte starke Auswirkungen.\n*Internationale Unternehmen sind ...* - ... an der NYSE gelistet.",
+                "textField": "Das *Buttonwood Agreement* wurde 1792 unterzeichnet.\nDas historische Börsengebäude liegt in *Manhattan*.\n*Aktien* stellen Anteile an einem Unternehmen dar.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Die NYSE befindet sich in Manhattan.",
-                      "Die NYSE liegt in Washington D.C."
+                      "Das historische Hauptgebäude der Börse wurde von George B. Post entworfen.",
+                      "Das historische Hauptgebäude der Börse wurde von Renzo Piano entworfen."
                     ],
                     "subContentId": "640fea82-c404-48e7-b714-4713f273d905",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Das Buttonwood Agreement wurde 1792 unterzeichnet.",
-                      "Der Dow Jones enthält 50 Unternehmen."
+                      "Die reguläre Handelssitzung der NYSE beginnt gewöhnlich um 9.30 Uhr New Yorker Zeit.",
+                      "Die reguläre Handelssitzung der NYSE beginnt gewöhnlich um 9.30 Uhr kalifornischer Zeit."
                     ],
                     "subContentId": "b97eb484-8af7-438f-ab60-0509f3a02c6c",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Handel findet werktags von 9:30 bis 16:00 Uhr statt.",
-                      "Die Börse wurde 1803 eröffnet."
+                      "Der Dow Jones Industrial Average ist ein US-Aktienindex.",
+                      "Der Dow Jones Industrial Average ist ein historischer Börsenhändler."
                     ],
                     "subContentId": "6aba394a-10b9-4f1b-8d02-2a4b0b5b1f6e",
                     "tip": ""
@@ -706,47 +706,47 @@
                     "subContentId": "edacc70f-5f9a-400e-bd68-e9c959da75be"
                   },
                   {
-                    "question": "Wann wurde die NYSE gegründet?",
+                    "question": "Als Ursprung der NYSE gilt ein Abkommen von Börsenhändlern aus dem Jahr ___.",
                     "answers": [
                       "1792",
-                      "1800",
-                      "1903"
+                      "1892",
+                      "1992"
                     ],
                     "subContentId": "e10a746c-2ae2-48b2-96d6-9361f36ab86d"
                   },
                   {
-                    "question": "Wer baute das Börsengebäude?",
+                    "question": "Das historische Hauptgebäude der Börse wurde von ___ entworfen.",
                     "answers": [
-                      "George Browne Post",
-                      "Frank Lloyd Wright",
-                      "I. M. Pei"
+                      "George B. Post",
+                      "Renzo Piano",
+                      "Richard Upjohn"
                     ],
                     "subContentId": "e7d2c9d6-d76f-44d8-8e8b-c8d96992de7f"
                   },
                   {
-                    "question": "Welche Handelszeiten gelten an der NYSE?",
+                    "question": "Die reguläre Handelssitzung der NYSE beginnt gewöhnlich um 9.30 Uhr ___.",
                     "answers": [
-                      "9:30 bis 16:00 Uhr",
-                      "8:00 bis 15:00 Uhr",
-                      "10:00 bis 17:00 Uhr"
+                      "New Yorker Zeit",
+                      "kalifornischer Zeit",
+                      "mitteleuropäischer Zeit"
                     ],
                     "subContentId": "340d60ba-15e0-4d9f-bd02-2632ff06ce58"
                   },
                   {
-                    "question": "Welcher Index ist bekannt an der NYSE?",
+                    "question": "Der Dow Jones Industrial Average ist ein ___.",
                     "answers": [
-                      "Dow Jones Industrial Average",
-                      "NASDAQ Composite",
-                      "S&amp;P 500"
+                      "US-Aktienindex",
+                      "historischer Börsenhändler",
+                      "Handelssaal der NYSE"
                     ],
                     "subContentId": "66e7e709-92f6-4c9f-b95c-0c176bdc5609"
                   },
                   {
-                    "question": "Was zeigt die Skulptur am Dreiecksgiebel?",
+                    "question": "Der Skulpturenschmuck der NYSE befindet sich unter anderem am ___.",
                     "answers": [
-                      "Integrity Protecting the Works of Man",
-                      "Victory over Wall Street",
-                      "Liberty and Justice"
+                      "Dreiecksgiebel",
+                      "Ufer des Hudson River",
+                      "Dach des Empire State Building"
                     ],
                     "subContentId": "cafdf3a1-6cd3-4bec-8545-bcab68d6db42"
                   }

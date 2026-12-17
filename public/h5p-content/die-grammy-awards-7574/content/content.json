@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Hauptshow* - Fernsehveranstaltung mit Stars\n*Nominierten* - vorgeschlagene Künstler für Preise\n*Lifetime Achievement Award* - Ehrung für Lebenswerk\n*Latin Grammy* - Auszeichnung für lateinamerikanische Musik",
+                "textField": "*Hauptshow* - Fernsehveranstaltung mit Stars\n*Nominierte* - für die Endrunde einer Auszeichnung ausgewählte Personen oder Werke\n*Lifetime Achievement Award* - Ehrung für Lebenswerk\n*Latin Grammy* - Musikpreis der Latin Recording Academy mit Schwerpunkt auf lateinamerikanischer und iberischer Musik",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Recording Academy ...* - ... vergibt die Grammy Awards jährlich.\n*Künstler reichen Musik ...* - ... online bei der Academy ein.\n*Die Vorab-Zeremonie ...* - ... zeigt Preise im Internet live.",
+                "textField": "Die Zahl der Grammy-Kategorien ist keine feste Eigenschaft, weil die Recording Academy *Kategorien zwischen Preisjahren ändern kann*.\nÜber die Grammy-Gewinner stimmen stimmberechtigte *Mitglieder der Recording Academy* ab.\nDie Latin Grammy Awards werden separat vergeben von *der Latin Recording Academy*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Beyoncé erhielt viele ...* - ... Auszeichnungen als Einzelkünstlerin.\n*Die Hauptshow ...* - ... wird weltweit im Fernsehen übertragen.\n*Hans Zimmer gewann ...* - ... Preise für Filmmusik international.",
+                "textField": "Grammy-Preise unterscheiden unter anderem zwischen einem ganzen *Album* und einer einzelnen Aufnahme.\nDie *Recording Academy* vergibt die Grammy Awards.\nFür die Höhe eines Gewinnrekords muss man das Preisjahr oder den *Stichtag* mit angeben.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Grammy Awards werden seit 1959 verliehen.",
-                      "Grammy Awards werden in New York vergeben."
+                      "Die Zahl der Grammy-Kategorien ist keine feste Eigenschaft, weil die Recording Academy Kategorien zwischen Preisjahren ändern kann.",
+                      "Die Zahl der Grammy-Kategorien ist keine feste Eigenschaft, weil die Recording Academy in allen Jahren dieselbe Liste verwenden muss."
                     ],
                     "subContentId": "bc784ae2-5026-423d-b01b-17ac88a10d53",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los Angeles ist bekannt für Musik und Film.",
-                      "Die Verleihung findet nur im Radio statt."
+                      "Über die Grammy-Gewinner stimmen stimmberechtigte Mitglieder der Recording Academy ab.",
+                      "Über die Grammy-Gewinner stimmen das gesamte Fernsehpublikum ab."
                     ],
                     "subContentId": "a7147bc2-617c-4161-bd64-a65114df263a",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die Hauptshow dauert etwa drei Stunden.",
-                      "Alle Künstler dürfen in allen Kategorien wählen."
+                      "Die Latin Grammy Awards werden separat vergeben von der Latin Recording Academy.",
+                      "Die Latin Grammy Awards werden separat vergeben von der Motion Picture Academy."
                     ],
                     "subContentId": "f06a1951-dc01-4282-bd80-8c6111a489f9",
                     "tip": ""
@@ -706,47 +706,47 @@
                     "subContentId": "75113ab6-7bd0-4bee-b171-8fe3003b6b54"
                   },
                   {
-                    "question": "Wo findet die Grammy-Verleihung statt?",
+                    "question": "Der Austragungsort der Grammy Awards ist ___.",
                     "answers": [
-                      "Los Angeles",
-                      "New York",
-                      "London"
+                      "nicht grundsätzlich auf eine einzige Stadt festgelegt",
+                      "in jedem Jahr per Gesetz Los Angeles",
+                      "immer derselbe wie bei den Latin Grammy Awards"
                     ],
                     "subContentId": "c2cdd7a4-c422-40fd-a8c0-12802ed476de"
                   },
                   {
-                    "question": "Wie viele Kategorien gibt es bei den Grammys?",
+                    "question": "Die Zahl der Grammy-Kategorien ist keine feste Eigenschaft, weil die Recording Academy ___.",
                     "answers": [
-                      "94",
-                      "50",
-                      "120"
+                      "Kategorien zwischen Preisjahren ändern kann",
+                      "in allen Jahren dieselbe Liste verwenden muss",
+                      "jährlich alle US-Musikpreise zusammenzählt"
                     ],
                     "subContentId": "cdc776a9-ecfd-473d-b4ed-57fc454476ef"
                   },
                   {
-                    "question": "Wer entscheidet über die Gewinner?",
+                    "question": "Über die Grammy-Gewinner stimmen ___ ab.",
                     "answers": [
-                      "Mitglieder der Academy",
-                      "Fernsehpublikum",
-                      "Musikjournalisten"
+                      "stimmberechtigte Mitglieder der Recording Academy",
+                      "das gesamte Fernsehpublikum",
+                      "ausschließlich Sponsoren der Preisverleihung"
                     ],
                     "subContentId": "b43983e2-8b66-4321-ba08-8bc47133e966"
                   },
                   {
-                    "question": "Welcher Künstler hat die meisten Grammys gewonnen?",
+                    "question": "Die Auszeichnung „Song of the Year“ würdigt vor allem ___.",
                     "answers": [
-                      "Beyoncé",
-                      "Michael Jackson",
-                      "Adele"
+                      "das Songwriting",
+                      "den Verkauf des teuersten Konzerttickets",
+                      "die Anzahl aller Konzerte einer Tour"
                     ],
                     "subContentId": "37fb4602-fa73-486f-a869-4d71150b06c9"
                   },
                   {
-                    "question": "Welche Art von Musik wird beim Latin Grammy ausgezeichnet?",
+                    "question": "Die Latin Grammy Awards werden separat vergeben von ___.",
                     "answers": [
-                      "Lateinamerikanische Musik",
-                      "Klassische Musik",
-                      "Elektronische Musik"
+                      "der Latin Recording Academy",
+                      "der Motion Picture Academy",
+                      "dem US-Kulturministerium"
                     ],
                     "subContentId": "da55aa86-9b19-4915-bd41-c959617afd71"
                   }

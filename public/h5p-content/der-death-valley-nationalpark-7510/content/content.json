@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Death Valley* - trockenes Tal in Kalifornien\n*Ochsen* - große Nutztiere zum Ziehen und Essen\n*Badwater Basin* - tiefster Punkt Nordamerikas\n*Borax* - Mineral für Seifenproduktion",
+                "textField": "*Death Valley* - trockenes Tal in Kalifornien\n*Ochsen* - kastrierte männliche Rinder, die als Zugtiere eingesetzt werden können\n*Badwater Basin* - tiefster Punkt Nordamerikas\n*Borax* - Mineral für Seifenproduktion",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Timbisha Shoshone ...* - ... leben nahe Furnace Creek.\n*Starke Regenfälle ...* - ... können Straßen beschädigen und Besucher einsperren.\n*Das Tal ...* - ... hat extreme Temperaturen im Sommer 2021.",
+                "textField": "Der Death-Valley-Nationalpark liegt überwiegend in Kalifornien und reicht auch nach *Nevada*.\nDer stark gefährdete Teufelskärpfling kommt natürlicherweise nur in *Devils Hole* vor.\nDie Namen der historischen Twenty Mule Teams erinnern an *den Abtransport von Borax aus dem Death Valley*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Teufelskärpfling ...* - ... ist vom Aussterben bedroht.\n*Josua-Palmen ...* - ... wachsen in höheren Lagen des Tals.\n*Mesquite Sand Dunes ...* - ... sind ein besonderer Ort im Death Valley.",
+                "textField": "Badwater Basin ist eine *Salzsenke* und der tiefste Punkt Nordamerikas.\nKreosotbüsche sind an *Trockenheit* angepasst.\nIm Mosaic Canyon sind unter anderem glatt geschliffene *Marmorwände* zu sehen.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Death Valley liegt im Osten Kaliforniens.",
-                      "Death Valley liegt in Kanada."
+                      "Der Death-Valley-Nationalpark liegt überwiegend in Kalifornien und reicht auch nach Nevada.",
+                      "Der Death-Valley-Nationalpark liegt überwiegend in Kalifornien und reicht auch nach Oregon."
                     ],
                     "subContentId": "db13de81-b96d-4a50-853d-c8d4b892d1af",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Badwater Basin ist 85,95 Meter unter Meeresspiegel.",
-                      "Der tiefste Punkt ist 150 Meter hoch."
+                      "Der stark gefährdete Teufelskärpfling kommt natürlicherweise nur in Devils Hole vor.",
+                      "Der stark gefährdete Teufelskärpfling kommt natürlicherweise nur in Badwater Basin vor."
                     ],
                     "subContentId": "87ec4cb8-d1dc-4bbc-b86f-645917f8b7c2",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Borax wurde früher im Tal abgebaut.",
-                      "Borax wurde für Nahrungsmittel genutzt."
+                      "Die Namen der historischen Twenty Mule Teams erinnern an den Abtransport von Borax aus dem Death Valley.",
+                      "Die Namen der historischen Twenty Mule Teams erinnern an die Eröffnung der ersten Eisenbahn im Tal."
                     ],
                     "subContentId": "91995fa5-e8b9-444e-b663-922bc351d7a6",
                     "tip": ""
@@ -697,20 +697,20 @@
                 },
                 "choices": [
                   {
-                    "question": "Wo liegt das Death Valley?",
+                    "question": "Der Death-Valley-Nationalpark liegt überwiegend in Kalifornien und reicht auch nach ___.",
                     "answers": [
-                      "im Osten von Kalifornien",
-                      "im Westen von Kalifornien",
-                      "in Nevada"
+                      "Nevada",
+                      "Oregon",
+                      "Idaho"
                     ],
                     "subContentId": "c9ca4298-2afe-4bb8-91a2-903b88e3b16b"
                   },
                   {
-                    "question": "Welche Tierart ist vom Aussterben bedroht?",
+                    "question": "Der stark gefährdete Teufelskärpfling kommt natürlicherweise nur in ___ vor.",
                     "answers": [
-                      "Teufelskärpfling",
-                      "Kojote",
-                      "Maultierhirsch"
+                      "Devils Hole",
+                      "Badwater Basin",
+                      "Lake Mead"
                     ],
                     "subContentId": "64714723-d446-49a6-b0dc-1334d33948c2"
                   },
@@ -724,11 +724,11 @@
                     "subContentId": "09feb4f3-6d1a-4feb-b5b8-14b390285386"
                   },
                   {
-                    "question": "Wie wurde Borax transportiert?",
+                    "question": "Die Namen der historischen Twenty Mule Teams erinnern an ___.",
                     "answers": [
-                      "Mit 20-Mule-Team-Wagen",
-                      "Mit Lastwagen",
-                      "Mit Booten"
+                      "den Abtransport von Borax aus dem Death Valley",
+                      "die Eröffnung der ersten Eisenbahn im Tal",
+                      "den Anbau von Zitrusfrüchten in der Salztonebene"
                     ],
                     "subContentId": "0c44b52e-df43-4d83-b561-c72e75baba44"
                   },
@@ -742,11 +742,11 @@
                     "subContentId": "7a0490c0-8de2-4010-a956-ccb903b327f9"
                   },
                   {
-                    "question": "Was zeigt der Mosaic Canyon?",
+                    "question": "Der Mosaic Canyon zeigt glatt geschliffene Felswände und ___.",
                     "answers": [
-                      "Gemusterte Felswände aus Dolomit",
-                      "Sanddünen",
-                      "Vulkanasche"
+                      "Gestein mit eingelagerten Bruchstücken",
+                      "einen aktiven Lavastrom",
+                      "einen dauerhaft gefrorenen Gletscher"
                     ],
                     "subContentId": "538ae85a-f67d-4076-9ad2-232edfd76bbc"
                   }

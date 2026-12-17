@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Psicología de grupos* - estudio del comportamiento en grupos\n*Grupo* - conjunto de personas con objetivo común\n*Roles* - posiciones y funciones dentro del grupo\n*Normas* - reglas que regulan el comportamiento",
+                "textField": "*Psicología de grupos* - estudio del comportamiento en grupos\n*Grupo* - conjunto de personas que interactúan o comparten una pertenencia, un vínculo o un objetivo\n*Roles* - posiciones y funciones dentro del grupo\n*Normas* - reglas que regulan el comportamiento",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Cohesión* - unión y fuerza de conexión entre miembros\n*Conformidad* - adopción del comportamiento del grupo\n*Liderazgo* - influencia sobre las decisiones del grupo\n*Presión de grupo* - influencia para evitar rechazo",
+                "textField": "*Cohesión* - unión y fuerza de conexión entre miembros\n*Conformidad* - ajuste de las opiniones o la conducta a normas o expectativas del grupo\n*Liderazgo* - influencia sobre las decisiones del grupo\n*Presión de grupo* - influencia de los pares para ajustar decisiones o conductas, que puede favorecer o desalentar comportamientos",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La psicología de grupos ayuda a entender ...* - ... cómo las personas actúan en grupo.\n*Los grupos se caracterizan por roles y normas ...* - ... que guían el comportamiento de los miembros.\n*La cohesión en los grupos fomenta la cooperación ...* - ... pero también puede reducir el pensamiento crítico.",
+                "textField": "La cohesión describe la fuerza de los *vínculos* que unen a quienes integran un grupo.\nAceptar una opinión del grupo para evitar el rechazo es un ejemplo de influencia *normativa*.\nBuscar la opinión del grupo porque se considera que sabe más ejemplifica la influencia *informativa*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La conformidad lleva a las personas a imitar ...* - ... el comportamiento de la mayoría en el grupo.\n*El liderazgo adecuado asegura que los miembros ...* - ... participen y trabajen para los objetivos del grupo.\n*Los conflictos generan nuevas ideas y soluciones ...* - ... que pueden mejorar el funcionamiento del grupo.",
+                "textField": "Aceptar en público una postura no demuestra que se haya cambiado de opinión en *privado*.\nUn equipo que reprime objeciones para mantener un acuerdo aparente puede caer en el pensamiento *grupal*.\nEs posible que alguien se esfuerce menos cuando no se distingue su aporte individual al trabajo colectivo: es un ejemplo de holgazanería *social*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Los grupos tienen al menos dos personas.",
-                      "Los grupos no tienen normas o reglas."
+                      "La cohesión describe la fuerza de los vínculos que unen a quienes integran un grupo.",
+                      "La cohesión describe la fuerza de los calendarios que unen a quienes integran un grupo."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La cohesión fomenta la cooperación entre miembros.",
-                      "El comportamiento de los miembros no cambia en grupo."
+                      "Buscar la opinión del grupo porque se considera que sabe más ejemplifica la influencia informativa.",
+                      "Buscar la opinión del grupo porque se considera que sabe más ejemplifica la influencia normativa para encajar."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los grupos pueden influir positivamente en los individuos.",
-                      "Los conflictos no son parte de la dinámica de grupo."
+                      "Un equipo que reprime objeciones para mantener un acuerdo aparente puede caer en el pensamiento grupal.",
+                      "Un equipo que reprime objeciones para mantener un acuerdo aparente puede caer en el pensamiento crítico."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué estudia la psicología de grupos?",
+                    "question": "La cohesión describe la fuerza de los ___ que unen a quienes integran un grupo.",
                     "answers": [
-                      "El comportamiento de las personas en grupos (r)",
-                      "Los roles en los grupos",
-                      "Las diferencias entre grupos y personas"
+                      "vínculos",
+                      "calendarios",
+                      "lugares de nacimiento"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué caracteriza a un grupo?",
+                    "question": "Aceptar una opinión del grupo para evitar el rechazo es un ejemplo de influencia ___.",
                     "answers": [
-                      "Un objetivo común entre sus miembros (r)",
-                      "La relación de los miembros con el líder",
-                      "La capacidad de resolver conflictos sin normas"
+                      "normativa",
+                      "informativa basada en mejor evidencia",
+                      "aleatoria"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué provoca la cohesión en un grupo?",
+                    "question": "Buscar la opinión del grupo porque se considera que sabe más ejemplifica la influencia ___.",
                     "answers": [
-                      "Una fuerte conexión y colaboración (r)",
-                      "La ausencia de reglas y normas",
-                      "El aislamiento de los miembros"
+                      "informativa",
+                      "normativa para encajar",
+                      "ausente"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué significa la conformidad en un grupo?",
+                    "question": "Aceptar en público una postura no demuestra que se haya cambiado de opinión en ___.",
                     "answers": [
-                      "Adoptar el comportamiento de la mayoría (r)",
-                      "Ser crítico con las decisiones del grupo",
-                      "Evitar colaborar con los demás"
+                      "privado",
+                      "voz alta",
+                      "público"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué sucede cuando surgen conflictos en grupos?",
+                    "question": "Un equipo que reprime objeciones para mantener un acuerdo aparente puede caer en el pensamiento ___.",
                     "answers": [
-                      "Pueden generar nuevas ideas y soluciones (r)",
-                      "Destruyen completamente la dinámica del grupo",
-                      "Impiden que el grupo se comunique eficazmente"
+                      "grupal",
+                      "crítico",
+                      "independiente"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué función tiene la presión de grupo?",
+                    "question": "Es posible que alguien se esfuerce menos cuando no se distingue su aporte individual al trabajo colectivo: es un ejemplo de holgazanería ___.",
                     "answers": [
-                      "Hacer que los miembros eviten el rechazo (r)",
-                      "Promover el pensamiento crítico",
-                      "Fomentar la independencia dentro del grupo"
+                      "social",
+                      "individual en una tarea aislada",
+                      "sin grupo"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import mappingData from '@/data/slug_and_id_map.json';
+import { getExerciseByPackageSlug, getRenamedExerciseUrl, resolveExercisePackageSlug } from '@/lib/exercise-catalog';
 
 interface LayoutProps {
   children: React.ReactNode;
@@ -17,7 +18,7 @@ export async function generateMetadata({
   const siteUrl = 'https://www.about-the-world.org';
 
   // 1. Check topic alias
-  const alias = (mappingData.topic_aliases as Record<string, any>)[slug];
+  const alias = (mappingData.topic_aliases as Record<string, { topic: string }>)[slug];
   if (alias) {
     const topicTitles: Record<string, string> = {
       'middle-east': 'Der Nahostkonflikt | Interaktives Dossier & Geschichte',
@@ -42,20 +43,26 @@ export async function generateMetadata({
     };
   }
 
-  // 2. Check standalone post / page slug
-  const pageInfo = (mappingData.slug_to_page as Record<string, any>)[slug];
-  if (pageInfo && pageInfo.title) {
-    const formattedTitle = pageInfo.title;
+  // 2. Prefer the editorial page title; direct package links use the H5P title.
+  const pageInfo = (mappingData.slug_to_page as Record<string, { title?: string }>)[slug];
+  const packageSlug = resolveExercisePackageSlug(slug);
+  const canonicalPath = (packageSlug && getRenamedExerciseUrl(packageSlug)) || `/${slug}`;
+  let formattedTitle = pageInfo?.title;
+  if (!formattedTitle) {
+    const exercise = packageSlug ? await getExerciseByPackageSlug(packageSlug) : null;
+    if (exercise && exercise.title !== packageSlug) formattedTitle = exercise.title;
+  }
+  if (formattedTitle) {
     return {
       title: `${formattedTitle} | Interaktive Übung & Fakten`,
       description: `Interaktive H5P-Lerneinheit und Erklärungen zu ${formattedTitle} auf About the World. Vertiefe dein Weltwissen mit Videos und Quiz-Übungen.`,
       alternates: {
-        canonical: `/${slug}`,
+        canonical: canonicalPath,
       },
       openGraph: {
         title: `${formattedTitle} | About the World`,
         description: `Interaktive Lerneinheit zu ${formattedTitle} mit H5P-Übungen und multimedialen Inhalten.`,
-        url: `${siteUrl}/${slug}`,
+        url: `${siteUrl}${canonicalPath}`,
       },
     };
   }

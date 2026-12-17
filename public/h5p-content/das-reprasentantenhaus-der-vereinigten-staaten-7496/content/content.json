@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Wahlbezirk* - Gebiet für einen Abgeordneten\n*Delegierte* - Vertreter ohne volle Stimmrechte\n*Mehrheitswahlrecht* - gewinnt Kandidat mit meisten Stimmen\n*Sitzverteilung* - Anzahl der Abgeordneten pro Bundesstaat",
+                "textField": "*Wahlbezirk* - Gebiet für einen Abgeordneten\n*Delegierte* - Vertreter ohne volle Stimmrechte\n*Mehrheitswahlrecht* - gewinnt Kandidat mit meisten Stimmen\n*Sitzverteilung* - Aufteilung der stimmberechtigten Sitze auf die Bundesstaaten nach der Volkszählung",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Das Repräsentantenhaus ...* - ... tagt im großen Kapitol in Washington.\n*Jeder Abgeordnete ...* - ... vertritt einen Wahlbezirk im Bundesstaat.\n*Delegierte können ...* - ... in Ausschüssen abstimmen, aber nicht im Plenum.",
+                "textField": "Die Größe des Repräsentantenhauses beträgt regulär *435 stimmberechtigte Sitze*.\nDie Sitze im US-Repräsentantenhaus werden nach einer Volkszählung vor allem nach *ihrer Bevölkerungszahl* auf die Bundesstaaten verteilt.\nDas Gesetz zur Erweiterung wurde 1911 verabschiedet; erstmals tagte ein Kongress mit 435 Abgeordneten ab *1913*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Kalifornien hat ...* - ... die meisten Sitze im Repräsentantenhaus.\n*Das Mehrheitswahlrecht ...* - ... entscheidet über den Gewinner jeder Wahl.\n*Der Sprecher leitet ...* - ... die Sitzungen und organisiert die Diskussionen.",
+                "textField": "Die Mitglieder des Repräsentantenhauses werden für *zwei Jahre* gewählt.\nDer *Speaker* wird vom Repräsentantenhaus gewählt.\nDas Repräsentantenhaus und der Senat tagen im *Kapitol*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Das Repräsentantenhaus tagt im Kapitol.",
-                      "Jeder Delegierte kann im Plenum abstimmen."
+                      "Die Größe des Repräsentantenhauses beträgt regulär 435 stimmberechtigte Sitze.",
+                      "Die Größe des Repräsentantenhauses beträgt regulär 435 Sitze einschließlich aller nicht stimmberechtigten Delegierten."
                     ],
                     "subContentId": "18a0163a-9bc3-4be2-b3b8-e225f750c65f",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Washington, D.C. liegt an der Ostküste.",
-                      "Wyoming hat mehr als zehn Sitze."
+                      "Die Sitze im US-Repräsentantenhaus werden nach einer Volkszählung vor allem nach ihrer Bevölkerungszahl auf die Bundesstaaten verteilt.",
+                      "Die Sitze im US-Repräsentantenhaus werden nach einer Volkszählung vor allem nach ihrer Fläche auf die Bundesstaaten verteilt."
                     ],
                     "subContentId": "eec9c1ff-81a7-4627-b062-25606765f864",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Das Repräsentantenhaus hat 435 Abgeordnete.",
-                      "Die Wahlen finden alle vier Jahre statt."
+                      "Das Gesetz zur Erweiterung wurde 1911 verabschiedet; erstmals tagte ein Kongress mit 435 Abgeordneten ab 1913.",
+                      "Das Gesetz zur Erweiterung wurde 1911 verabschiedet; erstmals tagte ein Kongress mit 435 Abgeordneten ab 1911."
                     ],
                     "subContentId": "44691947-999a-4c42-9ce4-aaafb849788d",
                     "tip": ""
@@ -706,20 +706,20 @@
                     "subContentId": "0d1f37d6-f09f-4f32-b6b7-e5277b8ec230"
                   },
                   {
-                    "question": "Wie viele Abgeordnete hat das Repräsentantenhaus?",
+                    "question": "Die Größe des Repräsentantenhauses beträgt regulär ___.",
                     "answers": [
-                      "435",
-                      "65",
-                      "100"
+                      "435 stimmberechtigte Sitze",
+                      "435 Sitze einschließlich aller nicht stimmberechtigten Delegierten",
+                      "100 stimmberechtigte Sitze"
                     ],
                     "subContentId": "443698ab-62c4-4985-bf48-255f491008f4"
                   },
                   {
-                    "question": "Welcher Bundesstaat hat die meisten Sitze?",
+                    "question": "Die Sitze im US-Repräsentantenhaus werden nach einer Volkszählung vor allem nach ___ auf die Bundesstaaten verteilt.",
                     "answers": [
-                      "Kalifornien",
-                      "Wyoming",
-                      "New York"
+                      "ihrer Bevölkerungszahl",
+                      "ihrer Fläche",
+                      "der Reihenfolge ihres Beitritts"
                     ],
                     "subContentId": "a243bb7d-61c6-4596-854c-82b71ffcc885"
                   },
@@ -742,11 +742,11 @@
                     "subContentId": "98f861eb-5227-4df7-87a6-445063905714"
                   },
                   {
-                    "question": "Wann begann das Repräsentantenhaus mit 435 Mitgliedern?",
+                    "question": "Das Gesetz zur Erweiterung wurde 1911 verabschiedet; erstmals tagte ein Kongress mit 435 Abgeordneten ab ___.",
                     "answers": [
+                      "1913",
                       "1911",
-                      "1789",
-                      "1787"
+                      "1929"
                     ],
                     "subContentId": "e19a7080-2492-46b4-829c-f2dae4736e70"
                   }

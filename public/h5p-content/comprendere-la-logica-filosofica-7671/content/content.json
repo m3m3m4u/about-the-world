@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Logica filosofica* - studio dei principi del pensiero corretto\n*Affermativa* - proposizione che esprime un giudizio\n*Deduttivo* - ragionamento che porta a una conclusione certa\n*Induttivo* - ragionamento che porta a una conclusione probabile",
+                "textField": "*Logica filosofica* - studio dei principi del pensiero corretto\n*Proposizione affermativa* - proposizione che afferma qualcosa anziché negarlo\n*Deduttivo* - ragionamento in cui, se è valido, premesse vere garantiscono una conclusione vera\n*Induttivo* - ragionamento in cui le premesse sostengono la conclusione senza garantirne la verità",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Validità* - correttezza logica tra premesse e conclusione\n*Verità* - corrispondenza con la realtà\n*Non sequitur* - errore logico in cui la conclusione non segue le premesse\n*Probabilità* - misura della possibilità che accada un evento",
+                "textField": "*Validità* - correttezza logica tra premesse e conclusione\n*Verità* - corrispondenza con la realtà\n*Non sequitur* - errore in cui la conclusione non segue dalle premesse\n*Probabilità* - misura della possibilità che accada un evento",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*La logica filosofica studia il pensiero corretto ...* - ... e aiuta a evitare conclusioni sbagliate.\n*Un argomento deduttivo porta sempre a una conclusione certa ...* - ... se le premesse sono vere.\n*Gli argomenti induttivi portano a conclusioni probabilmente vere ...* - ... ma non necessariamente vere.",
+                "textField": "In una deduzione valida, se le premesse sono vere, la conclusione *non può essere falsa*.\nSi parla di non sequitur quando una conclusione *non segue dalle premesse*.\nLa validità riguarda il legame tra premesse e conclusione, mentre la verità riguarda *le singole proposizioni*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Il legame tra logica e linguaggio è molto stretto ...* - ... perché il linguaggio esprime argomenti.\n*La logica delle probabilità viene utilizzata ...* - ... in situazioni incerte o complesse.\n*Una buona conclusione dipende sempre da ...* - ... un&#039;argomentazione corretta e ben strutturata.",
+                "textField": "Un argomento valido può partire da premesse *false*.\nNell’*induzione* le osservazioni possono rendere plausibile una conclusione senza garantirla.\nUn *controesempio* può mostrare che una generalizzazione è falsa.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La logica filosofica aiuta a riconoscere argomenti validi.",
-                      "Un argomento induttivo porta a una conclusione certa."
+                      "In una deduzione valida, se le premesse sono vere, la conclusione non può essere falsa.",
+                      "In una deduzione valida, se le premesse sono vere, la conclusione è soltanto probabile."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Un argomento deduttivo porta a una conclusione certa.",
-                      "La logica filosofica si occupa solo di probabilità."
+                      "Si parla di non sequitur quando una conclusione non segue dalle premesse.",
+                      "Si parla di non sequitur quando una conclusione ripete una premessa vera."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La logica studia il passaggio da premesse a conclusioni.",
-                      "La verità di un'affermazione dipende dalla validità dell'argomento."
+                      "La validità riguarda il legame tra premesse e conclusione, mentre la verità riguarda le singole proposizioni.",
+                      "La validità riguarda il legame tra premesse e conclusione, mentre la verità riguarda la lunghezza delle frasi."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Qual è lo scopo principale della logica filosofica?",
+                    "question": "La logica valuta se la conclusione di un argomento è sostenuta dalle ___.",
                     "answers": [
-                      "Aiuta a riconoscere argomenti validi (r)",
-                      "Studia solo le probabilità",
-                      "Esamina la struttura linguistica"
+                      "premesse",
+                      "scelte tipografiche",
+                      "preferenze dell’autore"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Che tipo di argomento porta a una conclusione certa?",
+                    "question": "In una deduzione valida, se le premesse sono vere, la conclusione ___.",
                     "answers": [
-                      "Il ragionamento deduttivo (r)",
-                      "Il ragionamento induttivo",
-                      "Il ragionamento probabilistico"
+                      "non può essere falsa",
+                      "è soltanto probabile",
+                      "è sempre falsa"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Cos'è un errore non sequitur?",
+                    "question": "Si parla di non sequitur quando una conclusione ___.",
                     "answers": [
-                      "Una conclusione errata da premesse giuste (r)",
-                      "Un ragionamento induttivo corretto",
-                      "Una conclusione valida da premesse false"
+                      "non segue dalle premesse",
+                      "ripete una premessa vera",
+                      "è necessariamente vera"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Che tipo di logica studia la probabilità?",
+                    "question": "Quando dati limitati sostengono una generalizzazione senza garantirla, il ragionamento è ___.",
                     "answers": [
-                      "La logica delle probabilità (r)",
-                      "La logica deduttiva",
-                      "La logica induttiva"
+                      "induttivo",
+                      "deduttivamente valido",
+                      "privo di qualsiasi premessa"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Cosa distingue la validità dalla verità in logica?",
+                    "question": "La validità riguarda il legame tra premesse e conclusione, mentre la verità riguarda ___.",
                     "answers": [
-                      "La validità riguarda la correttezza logica (r)",
-                      "La verità dipende sempre dalla struttura logica",
-                      "La validità riguarda la realtà degli eventi"
+                      "le singole proposizioni",
+                      "la lunghezza delle frasi",
+                      "il numero delle premesse"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Cosa rende difficile riconoscere un errore logico?",
+                    "question": "Prima di valutare un argomento complesso, è utile rendere esplicite premesse e ___.",
                     "answers": [
-                      "Quando l'argomento è poco chiaro (r)",
-                      "Quando le premesse sono tutte vere",
-                      "Quando la conclusione è ovvia"
+                      "conclusione",
+                      "maiuscole",
+                      "virgole"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

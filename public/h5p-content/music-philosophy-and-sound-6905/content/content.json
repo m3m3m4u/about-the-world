@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Perception* - the way we interpret things\n*Culture* - shared beliefs, customs, and practices\n*Creativity* - using imagination to create new ideas\n*Identity* - personal characteristics that define a person",
+                "textField": "*Perception* - the way we interpret things\n*Culture* - shared beliefs, customs, and practices\n*Creativity* - using imagination to create new ideas\n*Identity* - how a person or group understands who they are",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Music ...* - ... can evoke powerful emotions in us.\n*The rhythm ...* - ... makes music vibrant and dynamic.\n*Our environment ...* - ... affects how we perceive music.",
+                "textField": "Philosophy of music asks what counts as music and how musical works are *interpreted* and valued.\nIf listeners hear sadness in a melody, they are judging its *expressive character* rather than establishing how the composer felt.\nA listener may recognise a rhythm more readily when familiar with the musical *tradition* in which it is used.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Every culture ...* - ... has its own musical traditions.\n*Music ...* - ... helps people express their identity.\n*Creative artists ...* - ... combine sound, rhythm, and harmony.",
+                "textField": "Whether two performances count as the same work is a question about musical *identity*.\nThe ability of a piece to be expressive without words differs from the ability of a sentence to state a *proposition*.\nA pause that delays the expected next beat illustrates how silence can shape musical *rhythm*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Music can evoke deep emotions in us.",
-                      "Sound does not influence our feelings."
+                      "Philosophy of music asks what counts as music and how musical works are interpreted and valued.",
+                      "Philosophy of music asks what counts as music and how musical works are weighed and valued."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Sound is the basis of music.",
-                      "Music has no impact on emotions."
+                      "A listener may recognise a rhythm more readily when familiar with the musical tradition in which it is used.",
+                      "A listener may recognise a rhythm more readily when familiar with the musical temperature in which it is used."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Music can express what words cannot.",
-                      "Music remains unchanged over time."
+                      "The ability of a piece to be expressive without words differs from the ability of a sentence to state a proposition.",
+                      "The ability of a piece to be expressive without words differs from the ability of a sentence to state a pitch."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What does music philosophy examine?",
+                    "question": "Philosophy of music asks what counts as music and how musical works are ___ and valued.",
                     "answers": [
-                      "The meaning and importance of music",
-                      "How music changes over time",
-                      "The types of instruments in music"
+                      "interpreted",
+                      "weighed",
+                      "inventoried only"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What creates the diversity of music?",
+                    "question": "If listeners hear sadness in a melody, they are judging its ___ rather than establishing how the composer felt.",
                     "answers": [
-                      "Cultural influences and traditions",
-                      "Rhythm and melody variations",
-                      "Instruments used in different regions"
+                      "expressive character",
+                      "tempo marking",
+                      "historical date"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "How does music affect emotions?",
+                    "question": "A listener may recognise a rhythm more readily when familiar with the musical ___ in which it is used.",
                     "answers": [
-                      "Music can evoke deep emotions",
-                      "Music makes us think logically",
-                      "Music has no emotional impact"
+                      "tradition",
+                      "temperature",
+                      "price"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What is the role of sound in music?",
+                    "question": "Whether two performances count as the same work is a question about musical ___.",
                     "answers": [
-                      "Sound forms the foundation of music",
-                      "Sound is irrelevant to music",
-                      "Sound is only used for rhythm"
+                      "identity",
+                      "instrument weight",
+                      "ticket prices"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What does music as a language mean?",
+                    "question": "The ability of a piece to be expressive without words differs from the ability of a sentence to state a ___.",
                     "answers": [
-                      "Music conveys emotions and stories",
-                      "Music is a written language",
-                      "Music is not understood worldwide"
+                      "proposition",
+                      "pitch",
+                      "tempo"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "How does culture influence music?",
+                    "question": "A pause that delays the expected next beat illustrates how silence can shape musical ___.",
                     "answers": [
-                      "Music reflects cultural traditions",
-                      "Culture has no impact on music",
-                      "Music is the same worldwide"
+                      "rhythm",
+                      "tuning",
+                      "pitch"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

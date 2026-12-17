@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Filosofia della tecnica* - studio dell&#039;influenza della tecnica sulla vita\n*Tecnologia* - insieme di conoscenze e strumenti pratici\n*Libertà* - capacità di agire senza restrizioni\n*Dipendenza* - stato di necessità verso qualcosa",
+                "textField": "*Filosofia della tecnica* - riflessione sul significato, sugli effetti e sui presupposti della tecnica\n*Tecnologia* - insieme di conoscenze e strumenti pratici\n*Libertà* - capacità di agire senza restrizioni\n*Dipendenza* - qui, condizione in cui un’attività non può essere svolta facilmente senza un dato sistema tecnico",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*La filosofia della tecnica esplora come la tecnica ...* - ... influenzi la vita quotidiana dell&#039;uomo.\n*Molti filosofi ritengono che la tecnica ...* - ... possa portare a una dipendenza crescente.\n*L&#039;etica della tecnologia si occupa dei valori ...* - ... necessari per un uso responsabile.",
+                "textField": "La filosofia della tecnica studia come artefatti e sistemi tecnici modifichino le possibilità di *agire delle persone*.\nSi parla di dipendenza da un sistema tecnico quando perdere quel sistema rende difficile *svolgere attività essenziali*.\nValutare un’innovazione significa considerare non solo che cosa rende possibile, ma anche *chi ne trae beneficio e chi ne sopporta i costi*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Gli sviluppi tecnologici offrono nuove opportunità ...* - ... ma possono comportare rischi importanti.\n*La tecnica moderna trasforma radicalmente il nostro ...* - ... modo di comunicare e interagire.\n*Il rapporto tra tecnica e natura è complesso ...* - ... e implica riflessioni morali e ambientali.",
+                "textField": "Un’*interfaccia* può rendere alcune scelte più facili di altre.\nL’*accessibilità* riguarda la possibilità di usare uno strumento anche con esigenze diverse.\nL’etica della tecnica comprende anche le decisioni prese durante la *progettazione*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La filosofia della tecnica studia l'influenza della tecnica.",
-                      "La tecnica è sempre stata la stessa nel tempo."
+                      "La filosofia della tecnica studia come artefatti e sistemi tecnici modifichino le possibilità di agire delle persone.",
+                      "La filosofia della tecnica studia come artefatti e sistemi tecnici modifichino le possibilità di evitare ogni scelta morale."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Lo sviluppo della tecnica è sempre stato lineare.",
-                      "La libertà umana non è influenzata dalla tecnica."
+                      "Si parla di dipendenza da un sistema tecnico quando perdere quel sistema rende difficile svolgere attività essenziali.",
+                      "Si parla di dipendenza da un sistema tecnico quando perdere quel sistema rende difficile cambiare il suo colore."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La tecnica può offrire nuove opportunità e rischi.",
-                      "La tecnica non comporta responsabilità per nessuno."
+                      "Valutare un’innovazione significa considerare non solo che cosa rende possibile, ma anche chi ne trae beneficio e chi ne sopporta i costi.",
+                      "Valutare un’innovazione significa considerare non solo che cosa rende possibile, ma anche solo chi la pubblicizza."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Cosa studia la filosofia della tecnica?",
+                    "question": "La filosofia della tecnica studia come artefatti e sistemi tecnici modifichino le possibilità di ___.",
                     "answers": [
-                      "L'influenza della tecnica sulla vita (r)",
-                      "La storia della filosofia",
-                      "La biologia e la genetica"
+                      "agire delle persone",
+                      "evitare ogni scelta morale",
+                      "congelare il cambiamento sociale"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Cosa si intende per dipendenza dalla tecnica?",
+                    "question": "Si parla di dipendenza da un sistema tecnico quando perdere quel sistema rende difficile ___.",
                     "answers": [
-                      "La necessità di utilizzare sempre più tecnologia (r)",
-                      "L'indipendenza da qualsiasi tipo di tecnologia",
-                      "Il controllo totale delle invenzioni"
+                      "svolgere attività essenziali",
+                      "cambiare il suo colore",
+                      "descriverne il nome"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Cosa implica la responsabilità nell'uso della tecnica?",
+                    "question": "Valutare la responsabilità per un errore tecnico richiede di distinguere i ruoli di chi progetta, di chi gestisce e di chi ___.",
                     "answers": [
-                      "Rispondere delle conseguenze delle azioni (r)",
-                      "Avere il diritto di ignorare gli effetti",
-                      "Controllare l'evoluzione tecnologica"
+                      "usa il sistema",
+                      "non lo conosce e non ne è coinvolto",
+                      "ne ha solo letto il nome"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Che effetto ha la tecnica sull'umanità?",
+                    "question": "Un oggetto progettato per facilitare un comportamento può contemporaneamente rendere altre azioni più ___.",
                     "answers": [
-                      "Modifica il nostro modo di vivere (r)",
-                      "Ci rende più forti e indipendenti",
-                      "Non cambia nulla nelle relazioni umane"
+                      "difficili",
+                      "automaticamente impossibili per tutti",
+                      "indipendenti da ogni contesto"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Qual è il ruolo della filosofia della tecnica nel futuro?",
+                    "question": "Valutare un’innovazione significa considerare non solo che cosa rende possibile, ma anche ___.",
                     "answers": [
-                      "Analizzare i rischi e benefici delle innovazioni (r)",
-                      "Predire esattamente il progresso tecnologico",
-                      "Rimanere indifferente ai cambiamenti tecnologici"
+                      "chi ne trae beneficio e chi ne sopporta i costi",
+                      "solo chi la pubblicizza",
+                      "quanto è diffusa a prescindere dalle conseguenze"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Cosa si intende per etica della tecnologia?",
+                    "question": "Chiedersi quali dati un dispositivo debba raccogliere riguarda anche la tutela della ___.",
                     "answers": [
-                      "Regole morali per l'uso responsabile (r)",
-                      "Il diritto di creare qualsiasi tecnologia",
-                      "Un'indifferenza morale verso la tecnologia"
+                      "riservatezza",
+                      "temperatura",
+                      "gravità"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

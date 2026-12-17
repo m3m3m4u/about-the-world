@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Adirondack Mountains* - Gebirge im Bundesstaat New York\n*Ursprung* - Beginn eines Flusses oder Baches\n*Unterlauf* - unterer Teil eines Flusses\n*Ästuar* - tidebeeinflusster Flussabschnitt",
+                "textField": "*Adirondack Mountains* - Gebirge im Bundesstaat New York\n*Ursprung* - Beginn eines Flusses oder Baches\n*Unterlauf* - unterer Teil eines Flusses\n*Ästuar* - Mündungsbereich, in dem Gezeiten wirken und sich Fluss- und Meerwasser mischen",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Tidenhub* - Unterschied zwischen Ebbe und Flut\n*Einzugsgebiet* - Gebiet, aus dem Wasser fließt\n*Schifffahrt* - Transport auf Wasserwegen\n*Wasserkraftwerk* - Anlage zur Stromerzeugung aus Wasser",
+                "textField": "*Tidenhub* - Höhenunterschied zwischen Hochwasser und Niedrigwasser der Gezeiten\n*Einzugsgebiet* - Gebiet, aus dem Wasser fließt\n*Schifffahrt* - Transport auf Wasserwegen\n*Wasserkraftwerk* - Anlage zur Stromerzeugung aus Wasser",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Hudson River fließt ...* - ... durch die Adirondack Mountains.\n*Albany liegt am Hudson River ...* - ... und ist Hauptstadt.\n*Der Fluss nimmt Wasser auf ...* - ... vom Mohawk River.",
+                "textField": "Albany liegt am Hudson und ist die Hauptstadt *des Bundesstaats New York*.\nDie Gezeiten wirken auf den Hudson flussaufwärts ungefähr bis *zum Damm bei Troy*.\nDer Unterlauf des Hudson geht bei New York City in *die Upper New York Bay* über.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Unterlauf wird beeinflusst ...* - ... von den Gezeiten.\n*Wasserkraftwerke nutzen ...* - ... die Energie des Hudson Rivers.\n*Der Eriekanal verbindet ...* - ... den Hudson River mit dem Eriesee.",
+                "textField": "Die Quellregion des Hudson liegt in den *Adirondack Mountains*.\nDer *Mohawk River* ist ein bedeutender Nebenfluss des Hudson.\nIm gezeitenbeeinflussten Abschnitt kann sich die Richtung der *Strömung* zeitweise umkehren.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Der Hudson River entspringt am Lake Tear of the Clouds.",
-                      "Der Hudson River entspringt im Bundesstaat New Jersey."
+                      "Albany liegt am Hudson und ist die Hauptstadt des Bundesstaats New York.",
+                      "Albany liegt am Hudson und ist die Hauptstadt des Bundesstaats New Jersey."
                     ],
                     "subContentId": "16ac4990-d39d-4753-88d4-32dd68f76ff0",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Er fließt durch den Staat New York nach Süden.",
-                      "Er fließt nach Norden durch New York."
+                      "Die Gezeiten wirken auf den Hudson flussaufwärts ungefähr bis zum Damm bei Troy.",
+                      "Die Gezeiten wirken auf den Hudson flussaufwärts ungefähr bis zur Quelle am Lake Tear of the Clouds."
                     ],
                     "subContentId": "f8b2d01e-6a2c-4c70-934c-2bdd22799d35",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Albany liegt am Hudson River, 225 Kilometer von New York City.",
-                      "Albany liegt südlich von New York City."
+                      "Der Unterlauf des Hudson geht bei New York City in die Upper New York Bay über.",
+                      "Der Unterlauf des Hudson geht bei New York City in den Long Island Sound unmittelbar bei Albany über."
                     ],
                     "subContentId": "b4d6083f-ffde-4326-b1e9-71629d2c72d5",
                     "tip": ""
@@ -706,11 +706,11 @@
                     "subContentId": "51d19081-f3fa-419c-9b28-4ee6b4766ee6"
                   },
                   {
-                    "question": "Welche Stadt liegt 225 Kilometer nördlich von New York City?",
+                    "question": "Albany liegt am Hudson und ist die Hauptstadt ___.",
                     "answers": [
-                      "Albany",
-                      "Troy",
-                      "Buffalo"
+                      "des Bundesstaats New York",
+                      "des Bundesstaats New Jersey",
+                      "der Vereinigten Staaten"
                     ],
                     "subContentId": "cbfb34c8-a62b-4981-a696-4780aecca39c"
                   },
@@ -724,20 +724,20 @@
                     "subContentId": "9fdbc908-498a-4215-9fa3-0bdb950aae30"
                   },
                   {
-                    "question": "Welcher Teil des Flusses ist tidebeeinflusst?",
+                    "question": "Die Gezeiten wirken auf den Hudson flussaufwärts ungefähr bis ___.",
                     "answers": [
-                      "Unterlauf",
-                      "Oberlauf",
-                      "Mittellauf"
+                      "zum Damm bei Troy",
+                      "zur Quelle am Lake Tear of the Clouds",
+                      "zum Niagarafall"
                     ],
                     "subContentId": "246c550c-7b56-4b5c-b86d-2e60ca263bd7"
                   },
                   {
-                    "question": "Wohin mündet der Hudson River?",
+                    "question": "Der Unterlauf des Hudson geht bei New York City in ___ über.",
                     "answers": [
-                      "Upper New York Bay",
-                      "Eriesee",
-                      "Hudson Lake"
+                      "die Upper New York Bay",
+                      "den Long Island Sound unmittelbar bei Albany",
+                      "den Eriesee"
                     ],
                     "subContentId": "e41820cc-d449-414e-95eb-3dcf555f7651"
                   },

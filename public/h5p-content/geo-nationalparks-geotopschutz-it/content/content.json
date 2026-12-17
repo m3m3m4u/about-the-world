@@ -1,0 +1,296 @@
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 7,
+            "y": 16,
+            "width": 86,
+            "height": 68,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:2.5em;\">Parchi nazionali e tutela dei geositi</span></strong></p>\n<p>Lettura ed esercizi</p>\n"
+              },
+              "subContentId": "4a2149d1-7540-4c80-a1f3-ba0dd12ef3df",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Parchi nazionali e tutela dei geositi",
+                "defaultLanguage": "it"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 5,
+            "y": 3,
+            "width": 90,
+            "height": 12,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.6em;\">Lettura</span></strong></p>\n"
+              },
+              "subContentId": "5cbc623d-eba7-403a-a473-f66b86a586a3",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Lettura",
+                "defaultLanguage": "it"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 5,
+            "y": 19,
+            "width": 90,
+            "height": 76,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p>I parchi nazionali possono proteggere sia gli habitat sia le forme del rilievo. Nel Grand Canyon il fiume Colorado ha inciso la roccia nel corso del tempo. I geyser e le sorgenti termali di Yellowstone mostrano l’influenza del calore interno della Terra sul paesaggio.</p>\n<p>Un geosito permette di osservare una parte della storia della Terra oppure un processo geologico. Un esempio è un affioramento con strati rocciosi visibili. Proteggerlo aiuta a prevenire danni e rende possibile studiarlo e farlo conoscere. Un geosito non si trova necessariamente in un parco nazionale.</p><p><strong>Fonte:</strong> <a href=\"https://www.nps.gov/grca/learn/nature/grca-geology.htm\" target=\"_blank\" rel=\"noopener noreferrer\">NPS: Grand Canyon geology</a> · <a href=\"https://www.nps.gov/subjects/geology/plate-tectonics-continental-hotspots.htm\" target=\"_blank\" rel=\"noopener noreferrer\">NPS: Yellowstone</a> · <a href=\"https://www.unesco.org/en/iggp/geoparks/about\" target=\"_blank\" rel=\"noopener noreferrer\">UNESCO: Global Geoparks</a></p>\n"
+              },
+              "subContentId": "e24a279c-cb64-42b3-ac3b-45e10fe9a167",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Lettura",
+                "defaultLanguage": "it"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      },
+      {
+        "elements": [
+          {
+            "x": 5,
+            "y": 3,
+            "width": 90,
+            "height": 12,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.6em;\">Domande</span></strong></p>\n"
+              },
+              "subContentId": "bf00dfb1-631d-47e0-a20e-4172196e7b6d",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Domande",
+                "defaultLanguage": "it"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 5,
+            "y": 17,
+            "width": 90,
+            "height": 80,
+            "action": {
+              "library": "H5P.SingleChoiceSet 1.11",
+              "params": {
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100
+                  }
+                ],
+                "behaviour": {
+                  "autoContinue": true,
+                  "timeoutCorrect": 2000,
+                  "timeoutWrong": 3000,
+                  "soundEffectsEnabled": false,
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "passPercentage": 100
+                },
+                "l10n": {
+                  "nextButtonLabel": "Prossima domanda",
+                  "showSolutionButtonLabel": "Mostra soluzione",
+                  "retryButtonLabel": "Riprova",
+                  "solutionViewTitle": "Elenco delle soluzioni",
+                  "correctText": "Giusto!",
+                  "incorrectText": "Sbagliato!",
+                  "muteButtonLabel": "Silenzia il suono di feedback",
+                  "closeButtonLabel": "Chiudi",
+                  "slideOfTotal": ":num slide di :total",
+                  "scoreBarLabel": "Il tuo punteggio è :num su :total",
+                  "solutionListQuestionNumber": "Domanda :num",
+                  "a11yShowSolution": "Mostra soluzione",
+                  "a11yRetry": "Riprova",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
+                },
+                "choices": [
+                  {
+                    "question": "Quale fiume ha inciso il Grand Canyon?",
+                    "answers": [
+                      "Il Colorado",
+                      "Il Mississippi",
+                      "Il Columbia"
+                    ],
+                    "subContentId": "b98119af-6fcc-48a3-8f37-41c60638e938"
+                  },
+                  {
+                    "question": "Che cosa testimonia il calore interno della Terra a Yellowstone?",
+                    "answers": [
+                      "I geyser e le sorgenti termali",
+                      "Le maree e le dune",
+                      "Le barriere coralline e le lagune"
+                    ],
+                    "subContentId": "5601de67-a865-419d-8dc1-820011b3cd7b"
+                  },
+                  {
+                    "question": "Quale luogo può essere un geosito?",
+                    "answers": [
+                      "Un affioramento con strati rocciosi visibili",
+                      "Qualsiasi strada asfaltata",
+                      "Qualsiasi luogo privo di rocce visibili"
+                    ],
+                    "subContentId": "22273dd9-44ac-45dc-8dca-2ce57ae4c8c4"
+                  },
+                  {
+                    "question": "Un geosito deve trovarsi in un parco nazionale?",
+                    "answers": [
+                      "No",
+                      "Sì, sempre",
+                      "Sì, se gli strati rocciosi sono visibili"
+                    ],
+                    "subContentId": "4b7a4ec9-ef9a-4fb4-822f-7e7c388afb1d"
+                  }
+                ]
+              },
+              "subContentId": "ded8912a-a597-410a-8242-fb8873c7e3b1",
+              "metadata": {
+                "contentType": "Single Choice Set",
+                "license": "U",
+                "title": "Domande",
+                "defaultLanguage": "it"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          }
+        ],
+        "slideBackgroundSelector": {}
+      }
+    ],
+    "keywordListEnabled": false,
+    "globalBackgroundSelector": {},
+    "keywordListAlwaysShow": false,
+    "keywordListAutoHide": false,
+    "keywordListOpacity": 90
+  },
+  "override": {
+    "activeSurface": false,
+    "hideSummarySlide": false,
+    "summarySlideSolutionButton": true,
+    "summarySlideRetryButton": true,
+    "enablePrintButton": false,
+    "social": {
+      "showFacebookShare": false,
+      "facebookShare": {
+        "url": "@currentpageurl",
+        "quote": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht."
+      },
+      "showTwitterShare": false,
+      "twitterShare": {
+        "statement": "Ich habe @score von @maxScore Punkten bei der Aufgabe @currentpageurl erreicht.",
+        "url": "@currentpageurl",
+        "hashtags": "h5p, Kurs"
+      },
+      "showGoogleShare": false,
+      "googleShareUrl": "@currentpageurl"
+    }
+  },
+  "l10n": {
+    "slide": "Slide",
+    "score": "Punteggio",
+    "yourScore": "Il tuo punteggio",
+    "maxScore": "Punteggio massimo",
+    "total": "Totale",
+    "totalScore": "Punteggio totale",
+    "showSolutions": "Mostra soluzioni",
+    "retry": "Riprova",
+    "exportAnswers": "Esporta testo",
+    "hideKeywords": "Nascondi l&#039;elenco delle parole chiave",
+    "showKeywords": "Mostra l&#039;elenco delle parole chiave",
+    "fullscreen": "Schermo intero",
+    "exitFullscreen": "Esci da schermo intero",
+    "prevSlide": "Slide precedente",
+    "nextSlide": "Prossima slide",
+    "currentSlide": "Slide corrente",
+    "lastSlide": "Ultima slide",
+    "solutionModeTitle": "Esci dalla modalità di soluzione",
+    "solutionModeText": "Modalità di soluzione",
+    "summaryMultipleTaskText": "Attività multiple",
+    "scoreMessage": "Hai ottenuto:",
+    "shareFacebook": "Condividi su Facebook",
+    "shareTwitter": "Condividi su Twitter",
+    "shareGoogle": "Condividi su Google+",
+    "summary": "Riepilogo",
+    "solutionsButtonTitle": "Mostra commenti",
+    "printTitle": "Stampa",
+    "printIngress": "Come vorresti stampare questa presentazione?",
+    "printAllSlides": "Stampa tutte le slide",
+    "printCurrentSlide": "Stampa la slide corrente",
+    "noTitle": "Nessun titolo",
+    "accessibilitySlideNavigationExplanation": "Usa le frecce destra e sinistra per cambiare slide ogni volta che il canvas è selezionato",
+    "accessibilityCanvasLabel": "Canvas di presentazione. Usa le frecce destra e sinistra per muoverti tra le slide",
+    "containsNotCompleted": "@slideName contiene interazioni non portate a termine",
+    "containsCompleted": "@slideName contiene interazioni portate a termine",
+    "slideCount": "Slide @index di @total",
+    "containsOnlyCorrect": "@slideName ha soltanto risposte giuste",
+    "containsIncorrectAnswers": "@slideName contiene risposte sbagliate",
+    "shareResult": "Condividi risultato",
+    "accessibilityTotalScore": "Il tuo punteggio complessivo è @score su @maxScore",
+    "accessibilityEnteredFullscreen": "Entrata a schermo intero",
+    "accessibilityExitedFullscreen": "Uscita da schermo intero",
+    "confirmDialogHeader": "Submit your answers",
+    "confirmDialogText": "This will submit your results, do you want to continue?",
+    "confirmDialogConfirmText": "Submit and see results",
+    "accessibilityProgressBarLabel": "Choose slide to display",
+    "slideshowNavigationLabel": "Slideshow navigation"
+  }
+}

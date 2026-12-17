@@ -11,7 +11,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:3em;\"><strong>Antonio Salieri</strong></span></p>\n\n<p><strong><span style=\"font-size:1.5em;\">Informationen und Übungen</span></strong></p>\n"
+                "text": "<p><span style=\"font-size:2em;\"><strong>Antonio Salieri</strong></span></p>\n<p><strong>Quellen:</strong> <a href=\"https://magazin-dev.klassik-stiftung.de/de/blog-archiv/franz-liszt-genie-und-bescheidener-lehrmeister/\" target=\"_blank\" rel=\"noopener noreferrer\">Klassik Stiftung Weimar: Franz Liszt</a> · <a href=\"https://www.beethoven.de/de/media/view/5104711933886464\" target=\"_blank\" rel=\"noopener noreferrer\">Beethoven-Haus: Les Danaïdes</a></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Hofkomponist* - Komponist am königlichen oder fürstlichen Hof\n*Kapellmeister* - Leiter eines Orchesters oder Chors, oft am Hof\n*Tarare* - Eine der bekanntesten Opern von Salieri\n*Axur, re d&#039;Ormus* - Eine weitere bekannte Oper von Salieri",
+                "textField": "*Legnago* – Wo wurde Antonio Salieri geboren?\n*Wien* – In welcher Stadt wirkte Salieri als Hofkapellmeister?\n*Komposition* – Was lernte Franz Liszt bei Salieri?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Lehrtätigkeit* - Unterrichtstätigkeit, oft in künstlerischen Fächern\n*Klassikperiode* - Musikalische Epoche, etwa von 1750 bis 1820\n*Kammermusik* - Musik für eine kleine Anzahl von Instrumenten\n*Dirigent* - Leiter eines Orchesters während Aufführungen",
+                "textField": "*Ludwig van Beethoven* – Welcher Komponist lernte bei Salieri, wie man italienische Texte vertont?\n*Les Danaïdes* – Welche französische Oper Salieris wurde 1784 in Paris uraufgeführt?\n*Joseph II.* – Unter welchem Kaiser wurde Salieri 1788 Hofkapellmeister?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Salieri wurde im Jahr 1750 ...* - ... in Legnago geboren.\n*Er zog im Alter von 16 ...* - ... Jahren nach Wien.\n*Er wurde Schüler des berühmten ...* - ... Komponisten Christoph Willibald Gluck.",
+                "textField": "*Salieris Geburtsort ist ...* – ... Legnago.\n*Als Hofkapellmeister arbeitete er in ...* – ... Wien.\n*Franz Liszt lernte bei Salieri ...* – ... Komposition, während Carl Czerny ihn im Klavierspiel unterrichtete.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Salieri komponierte neben Opern auch ...* - ... Kirchenmusik und Symphonien.\n*Er unterrichtete später berühmte ...* - ... Komponisten wie Beethoven und Schubert.\n*Mozart und Salieri waren ...* - ... Zeitgenossen, aber keine Feinde.\n*In seinen späteren Jahren ...* - ... komponierte er weniger Opern.",
+                "textField": "*Bei Salieri übte ...* – ... Ludwig van Beethoven das Vertonen italienischer Texte.\n*1784 kam Salieris Oper ...* – ... Les Danaïdes in Paris zur Uraufführung.\n*Zum Hofkapellmeister wurde er unter Kaiser ...* – ... Joseph II. ernannt.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,32 +586,32 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Salieri wurde 1750 in Legnago geboren.",
-                      "Salieri und Mozart waren persönlich verfeindet."
+                      "Salieris Geburtsort ist Legnago.",
+                      "Salieris Geburtsort ist Mantua."
                     ],
                     "subContentId": "fd3cdbd5-d705-4fc0-864d-a9eb8df24766",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Er war Schüler von Christoph Willibald Gluck.",
-                      "Salieri wurde in Wien geboren."
+                      "Als Hofkapellmeister arbeitete er in Wien.",
+                      "Als Hofkapellmeister arbeitete er in Prag."
                     ],
                     "subContentId": "d0f8540a-0937-49ea-ab46-298fdb6af0a3",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Salieri komponierte die Oper \"Tarare\".",
-                      "Seine bekannteste Oper ist \"Die Zauberflöte\"."
+                      "Franz Liszt lernte bei Salieri Komposition, während Carl Czerny ihn im Klavierspiel unterrichtete.",
+                      "Franz Liszt lernte bei Salieri Violinspiel, während Carl Czerny ihn im Klavierspiel unterrichtete."
                     ],
                     "subContentId": "421c1da4-ecc6-483f-a44a-51b5c66066d9",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Er unterrichtete Franz Schubert und Ludwig van Beethoven.",
-                      "Er starb im Jahr 1900."
+                      "Bei Salieri übte Ludwig van Beethoven das Vertonen italienischer Texte.",
+                      "Bei Salieri übte Hector Berlioz das Vertonen italienischer Texte."
                     ],
                     "subContentId": "2b1b7910-8d93-4a9f-9208-0b8524c44246",
                     "tip": ""
@@ -705,62 +705,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Was ist Legnago?",
+                    "question": "Wo wurde Antonio Salieri geboren?",
                     "answers": [
-                      "Geburtsort von Salieri",
-                      "Eine Oper von Salieri",
-                      "Ein Schüler von Salieri",
-                      "Ein Konkurrent von Mozart"
+                      "Legnago",
+                      "Mantua",
+                      "Lucca"
                     ],
                     "subContentId": "f844e138-7580-42aa-85b6-b1f64c278d1c"
                   },
                   {
-                    "question": "Wer war Christoph Willibald Gluck?",
+                    "question": "In welcher Stadt wirkte Salieri als Hofkapellmeister?",
                     "answers": [
-                      "Salieris Lehrer",
-                      "Salieris Bruder",
-                      "Ein Schüler von Salieri",
-                      "Ein Operncharakter"
+                      "Wien",
+                      "Prag",
+                      "Dresden"
                     ],
                     "subContentId": "f15b6770-a070-4a2c-9bf4-0fba1624816c"
                   },
                   {
-                    "question": "Welche der folgenden Komponisten wurde nicht von Salieri unterrichtet?",
+                    "question": "Was lernte Franz Liszt bei Salieri?",
                     "answers": [
-                      "Franz Liszt",
-                      "Ludwig van Beethoven",
-                      "Franz Schubert",
-                      "Wolfgang Amadeus Mozart"
+                      "Komposition",
+                      "Violinspiel",
+                      "Tanz"
                     ],
                     "subContentId": "7cf8709c-e8ee-4ed4-9ce9-9f5524b212e3"
                   },
                   {
-                    "question": "Was machte Salieri in seinen späteren Jahren?",
+                    "question": "Welcher Komponist lernte bei Salieri, wie man italienische Texte vertont?",
                     "answers": [
-                      "Er komponierte mehr Kirchenmusik",
-                      "Er zog nach Italien zurück",
-                      "Er wurde Kapellmeister in Berlin",
-                      "Er unterrichtete Mozart"
+                      "Ludwig van Beethoven",
+                      "Hector Berlioz",
+                      "Giuseppe Verdi"
                     ],
                     "subContentId": "3c23242d-a0df-4ec1-be15-e68b3384b846"
                   },
                   {
-                    "question": "Wie viele Kinder hatte Salieri in seiner Familie?",
+                    "question": "Welche französische Oper Salieris wurde 1784 in Paris uraufgeführt?",
                     "answers": [
-                      "Er war das achte Kind",
-                      "Er war das erste Kind",
-                      "Er hatte keine Geschwister",
-                      "Er war das dritte Kind"
+                      "Les Danaïdes",
+                      "Les Troyens",
+                      "Les Pêcheurs de perles"
                     ],
                     "subContentId": "707fcf7d-48c3-47a3-9d89-d39877400e65"
                   },
                   {
-                    "question": "Was ist \"Axur, re d'Ormus\"?",
+                    "question": "Unter welchem Kaiser wurde Salieri 1788 Hofkapellmeister?",
                     "answers": [
-                      "Eine Oper von Salieri",
-                      "Ein Schüler von Salieri",
-                      "Ein Ort in Italien",
-                      "Ein Musikinstrument"
+                      "Joseph II.",
+                      "Karl VI.",
+                      "Franz Joseph I."
                     ],
                     "subContentId": "00902304-12d8-483c-b348-083d6a00515c"
                   }

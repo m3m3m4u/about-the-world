@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Pitcher wirft den Ball ...* - ... mit großer Kraft.\n*Der Batter versucht den Ball ...* - ... weit ins Feld zu schlagen.\n*Läufer laufen um die Bases ...* - ... um Runs zu erzielen.",
+                "textField": "Im klassischen Baseball stehen für die Mannschaft in der Defensive regulär *neun Spieler* auf dem Feld.\nIn der Major League Baseball liegen zwischen Pitcher’s Plate und der hinteren Spitze der Home Plate *60 Fuß und 6 Zoll*.\nDer Batter erhält ein Base on Balls, wenn ihm im selben Schlagauftritt *vier Balls angerechnet werden*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Outfielder fangen Bälle ...* - ... die weit ins Outfield fliegen.\n*Catcher trägt eine Maske ...* - ... und Schutzausrüstung beim Spiel.\n*Base Stealing ist wichtig ...* - ... in knappen Spielsituationen oft.",
+                "textField": "Ein Run zählt, wenn ein Läufer die Bases regelgerecht umrundet und die *Home Plate* erreicht.\nIn einem regulären MLB-Spiel sind neun *Innings* vorgesehen.\nDer *Catcher* steht in der Defensive hinter der Home Plate und trägt Schutzausrüstung.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Baseball hat zwei Mannschaften mit neun Spielern.",
-                      "Baseball wird mit fünf Spielern gespielt."
+                      "Im klassischen Baseball stehen für die Mannschaft in der Defensive regulär neun Spieler auf dem Feld.",
+                      "Im klassischen Baseball stehen für die Mannschaft in der Defensive regulär sieben Spieler auf dem Feld."
                     ],
                     "subContentId": "c553eed8-8af0-45e3-a37b-c9af0b5eb641",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Ein Run entsteht, wenn alle Bases ablaufen.",
-                      "Die Bases liegen 50 Meter auseinander."
+                      "In der Major League Baseball liegen zwischen Pitcher’s Plate und der hinteren Spitze der Home Plate 60 Fuß und 6 Zoll.",
+                      "In der Major League Baseball liegen zwischen Pitcher’s Plate und der hinteren Spitze der Home Plate 45 Fuß."
                     ],
                     "subContentId": "2ed59a72-6003-4866-ad24-dc5bde4959fb",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Das Spielfeld hat die Form eines Viertelkreises.",
-                      "Ein Home Run zählt nur zwei Punkte."
+                      "Der Batter erhält ein Base on Balls, wenn ihm im selben Schlagauftritt vier Balls angerechnet werden.",
+                      "Der Batter erhält ein Base on Balls, wenn ihm im selben Schlagauftritt drei Strikes angerechnet werden."
                     ],
                     "subContentId": "7ff49048-49f4-4d1e-b2e7-42fb632327fd",
                     "tip": ""
@@ -697,11 +697,11 @@
                 },
                 "choices": [
                   {
-                    "question": "Wie viele Spieler hat eine Baseballmannschaft?",
+                    "question": "Im klassischen Baseball stehen für die Mannschaft in der Defensive regulär ___ auf dem Feld.",
                     "answers": [
-                      "neun",
-                      "acht",
-                      "zehn"
+                      "neun Spieler",
+                      "sieben Spieler",
+                      "elf Spieler"
                     ],
                     "subContentId": "7ddc2e46-67e7-4178-bd2c-a86803232523"
                   },
@@ -715,29 +715,29 @@
                     "subContentId": "288abe51-8477-403a-9e66-c91d51d6b5c6"
                   },
                   {
-                    "question": "Wie viele Innings hat ein Baseballspiel?",
+                    "question": "Ein reguläres MLB-Spiel ist in der Regel auf ___ angesetzt.",
                     "answers": [
-                      "neun",
-                      "acht",
-                      "zehn"
+                      "neun Innings",
+                      "acht Innings",
+                      "zehn Innings"
                     ],
                     "subContentId": "f57c1fc6-1900-4fe7-9cd7-a63181c7d62a"
                   },
                   {
-                    "question": "Wo steht der Pitcher?",
+                    "question": "In der Major League Baseball liegen zwischen Pitcher’s Plate und der hinteren Spitze der Home Plate ___.",
                     "answers": [
-                      "18 Meter von Home Plate",
-                      "direkt auf der Base",
-                      "im Outfield"
+                      "60 Fuß und 6 Zoll",
+                      "45 Fuß",
+                      "90 Fuß"
                     ],
                     "subContentId": "38c114b2-126f-480b-a08d-487e1c2979b4"
                   },
                   {
-                    "question": "Was passiert bei vier Würfen außerhalb der Strike Zone?",
+                    "question": "Der Batter erhält ein Base on Balls, wenn ihm im selben Schlagauftritt ___.",
                     "answers": [
-                      "Batter geht zur ersten Base",
-                      "Batter ist sofort aus",
-                      "Pitcher bekommt Punkt"
+                      "vier Balls angerechnet werden",
+                      "drei Strikes angerechnet werden",
+                      "zwei reguläre Hits gelingen"
                     ],
                     "subContentId": "db434d0f-beaa-415b-92c7-b9a9b9bb92b6"
                   },

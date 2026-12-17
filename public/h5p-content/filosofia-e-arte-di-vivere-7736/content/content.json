@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Conoscenza* - possedere informazioni e comprenderle\n*Saggezza* - applicare correttamente la conoscenza\n*Esperienza* - conoscenza acquisita attraverso la vita\n*Intuizione* - comprensione istintiva senza ragionamento",
+                "textField": "*Conoscenza* - possedere informazioni e comprenderle\n*Saggezza* - capacità di valutare ciò che conta e usare la conoscenza con buon giudizio\n*Esperienza* - conoscenza acquisita attraverso la vita\n*Intuizione* - comprensione o impressione immediata, non frutto di un ragionamento esplicito",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*La conoscenza è importante per risolvere problemi ...* - ... ma la saggezza guida le decisioni a lungo termine.\n*Una persona saggia sa quando fare scelte difficili ...* - ... basandosi sull’esperienza e sull’intuizione.\n*Lo studio aiuta ad acquisire conoscenza ...* - ... ma l’esperienza porta alla saggezza.",
+                "textField": "La saggezza pratica richiede di valutare quali conoscenze siano rilevanti *nella situazione concreta*.\nChi possiede molte informazioni non agisce necessariamente con saggezza, perché serve anche *buon giudizio*.\nL’esperienza può contribuire alla saggezza quando si ha modo di *riflettere su* ciò che è accaduto.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*La saggezza cresce con il tempo ...* - ... e riflessione sulle esperienze personali.\n*La conoscenza è necessaria per avere una buona base ...* - ... per il futuro e la carriera.\n*L’esperienza gioca un ruolo importante nella saggezza ...* - ... perché ci permette di affrontare situazioni difficili.",
+                "textField": "Valutare *conseguenze* a lungo termine è utile nelle decisioni complesse.\nLa *prudenza* non consiste nel rifiutare ogni rischio, ma nel valutarlo.\nRiconoscere i limiti delle proprie conoscenze è un segno di *umiltà* intellettuale.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La saggezza si basa sull’esperienza e sull’intuizione.",
-                      "La saggezza non deriva dalle esperienze di vita."
+                      "La saggezza pratica richiede di valutare quali conoscenze siano rilevanti nella situazione concreta.",
+                      "La saggezza pratica richiede di valutare quali conoscenze siano rilevanti soltanto in astratto."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La conoscenza si acquisisce principalmente tramite lo studio.",
-                      "La conoscenza è solo una questione di memoria."
+                      "Chi possiede molte informazioni non agisce necessariamente con saggezza, perché serve anche buon giudizio.",
+                      "Chi possiede molte informazioni non agisce necessariamente con saggezza, perché serve anche una memoria più estesa in ogni caso."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La saggezza aiuta a prendere decisioni a lungo termine.",
-                      "La saggezza si acquisisce solo tramite libri."
+                      "L’esperienza può contribuire alla saggezza quando si ha modo di riflettere su ciò che è accaduto.",
+                      "L’esperienza può contribuire alla saggezza quando si ha modo di ripetere senza valutare ciò che è accaduto."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Che cosa significa saggezza?",
+                    "question": "La saggezza pratica richiede di valutare quali conoscenze siano rilevanti ___.",
                     "answers": [
-                      "Applicare correttamente la conoscenza (r)",
-                      "Avere molte informazioni",
-                      "Ricordare fatti e dati"
+                      "nella situazione concreta",
+                      "soltanto in astratto",
+                      "senza considerare il contesto"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Come si acquisisce la conoscenza?",
+                    "question": "Studiare una spiegazione può contribuire alla conoscenza se si esaminano anche ___.",
                     "answers": [
-                      "Tramite lo studio e l’apprendimento (r)",
-                      "Solo con esperienze di vita",
-                      "Con un’innata capacità"
+                      "le prove o le ragioni su cui si fonda",
+                      "solo il suo titolo",
+                      "solo la fama di chi l’ha scritta"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Qual è la differenza tra conoscenza e saggezza?",
+                    "question": "Chi possiede molte informazioni non agisce necessariamente con saggezza, perché serve anche ___.",
                     "answers": [
-                      "La saggezza è l’uso della conoscenza (r)",
-                      "La conoscenza è l’uso delle esperienze",
-                      "La saggezza è solo memoria"
+                      "buon giudizio",
+                      "una memoria più estesa in ogni caso",
+                      "una preferenza per le decisioni affrettate"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Cosa implica prendere decisioni sagge?",
+                    "question": "Una decisione prudente tiene conto delle conseguenze anche per persone che ___.",
                     "answers": [
-                      "Considerare le conseguenze a lungo termine (r)",
-                      "Fare una scelta rapida",
-                      "Seguirne l’istinto senza riflettere"
+                      "potrebbero esserne coinvolte",
+                      "non possono esserne coinvolte in alcun modo",
+                      "sono immaginarie per definizione"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Dove si acquisisce maggiormente la saggezza?",
+                    "question": "L’esperienza può contribuire alla saggezza quando si ha modo di ___ ciò che è accaduto.",
                     "answers": [
-                      "Dalle esperienze di vita (r)",
-                      "Dallo studio scolastico",
-                      "Da Internet"
+                      "riflettere su",
+                      "ripetere senza valutare",
+                      "dimenticare del tutto"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Che ruolo ha l’esperienza nella saggezza?",
+                    "question": "La saggezza pratica si esercita anche quando si riconosce di non avere ___ per decidere subito.",
                     "answers": [
-                      "Aiuta a comprendere meglio le situazioni (r)",
-                      "Non ha alcun ruolo",
-                      "Rende meno sicuri nelle decisioni"
+                      "informazioni sufficienti",
+                      "più alcuna possibilità di informarsi",
+                      "alcuna responsabilità verso gli altri"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

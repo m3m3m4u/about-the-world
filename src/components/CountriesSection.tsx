@@ -19,6 +19,14 @@ interface CountriesSectionProps {
   initialContinentId?: string;
 }
 
+const capitalLabels = {
+  de: 'Hauptstadt',
+  en: 'Capital',
+  fr: 'Capitale',
+  es: 'Capital',
+  it: 'Capitale',
+};
+
 export function CountriesSection({ initialContinentId }: CountriesSectionProps = {}) {
   const { language, t } = useLanguage();
 
@@ -28,6 +36,9 @@ export function CountriesSection({ initialContinentId }: CountriesSectionProps =
 
   const [activeCountrySlug, setActiveCountrySlug] = useState<string>('');
   const activeCountry = activeContinent ? (activeContinent.countries.find(c => c.slug === activeCountrySlug) || activeContinent.countries[0]) : null;
+  const capitalLabel = (activeCountry && 'capitalLabel' in activeCountry
+    ? activeCountry.capitalLabel?.[language]
+    : undefined) ?? capitalLabels[language];
 
   const getCountryName = (country: any, lang: string): string => {
     if (!country) return '';
@@ -315,7 +326,7 @@ export function CountriesSection({ initialContinentId }: CountriesSectionProps =
                   </h2>
                   {activeCountry.cap && (
                     <div style={{ fontSize: '13px', color: 'var(--text-muted)' }}>
-                      <strong>{language === 'de' ? 'Hauptstadt' : 'Capital'}:</strong> {activeCountry.cap}
+                      <strong>{capitalLabel}:</strong> {activeCountry.cap}
                     </div>
                   )}
                 </div>

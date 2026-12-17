@@ -4,81 +4,20 @@
       {
         "elements": [
           {
-            "x": 2.178649237472767,
-            "y": 6.455305615685532,
-            "width": 92.73743016759778,
-            "height": 50.77262693156732,
+            "x": 7,
+            "y": 16,
+            "width": 86,
+            "height": 68,
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:3em;\"><strong>Il stato degli Stati Uniti New Mexico</strong></span></p>\n\n<p><strong><span style=\"font-size:1.5em;\">Informazioni ed esercizi</span></strong></p>\n"
+                "text": "<p><strong><span style=\"font-size:2.5em;\">Connecticut</span></strong></p>\n<p>Video ed esercizi</p>\n<p><strong>Fonte:</strong> <a href=\"https://portal.ct.gov/-/media/opm/budget/2026_2027_biennial_budget/economic-report-of-the-gov-fy-2026-2027-biennium.pdf#page=35\" target=\"_blank\" rel=\"noopener noreferrer\">Stato del Connecticut: profilo geografico</a> · <a href=\"https://www.archives.gov/education/lessons/constitution-day/activities.html\" target=\"_blank\" rel=\"noopener noreferrer\">Archivio nazionale degli Stati Uniti: ratifica</a></p>\n"
               },
+              "subContentId": "dff56334-2e6b-4f64-ab5f-fd72e6484f52",
               "metadata": {
                 "contentType": "Text",
                 "license": "U",
-                "title": "Unbenannt: Text",
-                "defaultLanguage": "it"
-              },
-              "subContentId": "dff56334-2e6b-4f64-ab5f-fd72e6484f52"
-            },
-            "alwaysDisplayComments": false,
-            "backgroundOpacity": 0,
-            "displayAsButton": false,
-            "buttonSize": "big",
-            "goToSlideType": "specified",
-            "invisible": false,
-            "solution": ""
-          },
-          {
-            "x": 65.359477124183,
-            "y": 79.61543592678824,
-            "width": 28.32244008714597,
-            "height": 10.617643641308792,
-            "action": {
-              "library": "H5P.Shape 1.0",
-              "params": {
-                "shape": {
-                  "fillColor": "rgb(255, 255, 255)",
-                  "borderWidth": "2",
-                  "borderStyle": "solid",
-                  "borderColor": "rgb(0, 0, 0)",
-                  "borderRadius": "0"
-                },
-                "type": "rectangle",
-                "line": {
-                  "borderColor": "#000000",
-                  "borderWidth": "1",
-                  "borderStyle": "solid"
-                }
-              },
-              "subContentId": "3edf7327-b96a-474e-8779-cee27eb3f112",
-              "metadata": {
-                "contentType": "Shapes",
-                "defaultLanguage": "it",
-                "license": "U"
-              }
-            },
-            "backgroundOpacity": 0,
-            "displayAsButton": false,
-            "buttonSize": "big",
-            "goToSlideType": "specified",
-            "invisible": false
-          },
-          {
-            "x": 67.53812636165577,
-            "y": 81.76720446535008,
-            "width": 22.875816993464053,
-            "height": 8.607074154247377,
-            "action": {
-              "library": "H5P.AdvancedText 1.1",
-              "params": {
-                "text": "<p style=\"text-align:center;\"><span style=\"font-size:1.625em;\"><strong>VIDEO</strong></span></p>\n"
-              },
-              "subContentId": "fce1d368-0835-455c-9e36-adf6320b2149",
-              "metadata": {
-                "contentType": "Text",
-                "license": "U",
-                "title": "Unbenannt: Text",
+                "title": "Connecticut",
                 "defaultLanguage": "it"
               }
             },
@@ -89,18 +28,6 @@
             "goToSlideType": "specified",
             "invisible": false,
             "solution": ""
-          },
-          {
-            "x": 65.359477124183,
-            "y": 79.61543592678824,
-            "width": 28.32244008714597,
-            "height": 10.758842692809221,
-            "goToSlide": 2,
-            "backgroundOpacity": 0,
-            "displayAsButton": false,
-            "buttonSize": "big",
-            "goToSlideType": "specified",
-            "invisible": false
           }
         ],
         "slideBackgroundSelector": {}
@@ -108,10 +35,36 @@
       {
         "elements": [
           {
-            "x": 0,
-            "y": 0,
-            "width": 100,
-            "height": 100,
+            "x": 5,
+            "y": 3,
+            "width": 90,
+            "height": 12,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.6em;\">Video facoltativo in tedesco</span></strong></p>\n"
+              },
+              "subContentId": "be59e194-86c9-4928-9194-f6e496790bc1",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Video facoltativo in tedesco",
+                "defaultLanguage": "it"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 10,
+            "y": 15,
+            "width": 80,
+            "height": 80,
             "action": {
               "library": "H5P.Video 1.6",
               "params": {
@@ -124,24 +77,24 @@
                   "loop": false
                 },
                 "l10n": {
-                  "name": "Vídeo",
-                  "loading": "Reproductor de vídeo cargando...",
-                  "noPlayers": "No se encontraron reproductores de vídeo que soporten el formato de vídeo dado.",
-                  "noSources": "Faltan las fuentes del vídeo.",
-                  "aborted": "El reproductor de medios ha sido abortado.",
-                  "networkFailure": "Falla de la red.",
-                  "cannotDecode": "No se pueden decodificar los medios.",
-                  "formatNotSupported": "Formato de vídeo no soportado.",
-                  "mediaEncrypted": "Medio encriptado.",
-                  "unknownError": "Error desconocido.",
-                  "invalidYtId": "ID de YouTube inválida.",
-                  "unknownYtId": "No se puede encontrar vídeo con la ID de YouTube dada.",
-                  "restrictedYt": "El propietario de este vídeo no permite que sea incrustado."
+                  "name": "Video facoltativo in tedesco",
+                  "loading": "Video player in caricamento...",
+                  "noPlayers": "Impossibile trovare dei video player che supportino quel formato video",
+                  "noSources": "Mancano i sorgenti del video",
+                  "aborted": "La riproduzione multimediale è stata interrotta",
+                  "networkFailure": "Errore di rete",
+                  "cannotDecode": "Impossibile decodificare il supporto",
+                  "formatNotSupported": "Formato video non supportato",
+                  "mediaEncrypted": "Media criptato",
+                  "unknownError": "Errore sconosciuto",
+                  "invalidYtId": "ID YouTube non valido",
+                  "unknownYtId": "Impossibile trovare un video con quell&#039;ID YouTube",
+                  "restrictedYt": "Il proprietario di questo video non ne permette l&#039;incorporazione"
                 },
                 "sources": [
                   {
-                    "path": "https://youtu.be/OZiIOzUBOmg",
-                    "mime": "video/unknown",
+                    "path": "https://youtu.be/SRveHKHajQE",
+                    "mime": "video/YouTube",
                     "copyright": {
                       "license": "U"
                     }
@@ -152,7 +105,7 @@
               "metadata": {
                 "contentType": "Video",
                 "license": "U",
-                "title": "Unbenannt: Video",
+                "title": "Video facoltativo in tedesco",
                 "defaultLanguage": "it"
               }
             },
@@ -170,14 +123,40 @@
       {
         "elements": [
           {
-            "x": 2.2346368715083798,
-            "y": 15.45253863134658,
-            "width": 79.3296089385475,
-            "height": 83.88520971302428,
+            "x": 5,
+            "y": 3,
+            "width": 90,
+            "height": 12,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.6em;\">Completa le frasi</span></strong></p>\n"
+              },
+              "subContentId": "ecb45d14-3fe2-4a02-ab8f-6c03ba60ef4c",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Completa le frasi",
+                "defaultLanguage": "it"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 5,
+            "y": 18,
+            "width": 90,
+            "height": 75,
             "action": {
               "library": "H5P.DragText 1.10",
               "params": {
-                "taskDescription": "<p>Trascina le parole nelle caselle corrette!</p>\n",
+                "taskDescription": "<p>Fai scorrere le parole nelle caselle giuste!</p>\n",
                 "overallFeedback": [
                   {
                     "from": 0,
@@ -185,21 +164,21 @@
                   }
                 ],
                 "checkAnswer": "Verifica",
-                "submitAnswer": "Invia",
+                "submitAnswer": "Submit",
                 "tryAgain": "Riprova",
-                "showSolution": "Mostra la soluzione",
-                "dropZoneIndex": "Zona de colocación @index.",
-                "empty": "La zona de Colocación @index está vacía.",
-                "contains": "la zona de Colocación @index contiene elemento @draggable.",
-                "ariaDraggableIndex": "@index de @count elementos que se pueden colocar.",
-                "tipLabel": "Mostra l&#039;indizio",
-                "correctText": "Corretto!",
+                "showSolution": "Mostra soluzione",
+                "dropZoneIndex": "Zona di rilascio @index",
+                "empty": "Zona di rilascio @index è vuota",
+                "contains": "La zona di rilascio @index contiene @draggable trascinabile",
+                "ariaDraggableIndex": "@index di @count trascinabili",
+                "tipLabel": "Mostra suggerimento",
+                "correctText": "Giusto!",
                 "incorrectText": "Sbagliato!",
-                "resetDropTitle": "Restablecer colocación",
-                "resetDropDescription": "¿Seguro que quieres restablecer esta zona de colocación?",
-                "grabbed": "Has cogido el elemento a arrastrar.",
-                "cancelledDragging": "Arrastre cancelado.",
-                "correctAnswer": "Risposta corretta:",
+                "resetDropTitle": "Resetta elemento trascinabile",
+                "resetDropDescription": "Sei sicuro di voler resettare questo elemento trascinabile?",
+                "grabbed": "L&#039;elemento trascinabile è stato afferrato",
+                "cancelledDragging": "Trascinamento cancellato",
+                "correctAnswer": "Risposta giusta:",
                 "feedbackHeader": "Feedback",
                 "behaviour": {
                   "enableRetry": true,
@@ -207,11 +186,11 @@
                   "enableCheckButton": true,
                   "instantFeedback": false
                 },
-                "scoreBarLabel": "Has obtenido :num de un total de :total puntos",
-                "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
-                "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
-                "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Sud-ovest* - regione geografica negli Stati Uniti\n*Superficie* - estensione di terra coperta\n*Capitale* - città principale di uno stato\n*Architettura* - stile di costruzione degli edifici",
+                "scoreBarLabel": "Il tuo punteggio è :num su :total",
+                "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+                "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+                "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
+                "textField": "Hartford è la *capitale* del Connecticut.\nA sud lo Stato si affaccia sul *Long Island Sound*.\nIl Connecticut ratificò la Costituzione nel *1788*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -219,7 +198,7 @@
               "metadata": {
                 "contentType": "Drag the Words",
                 "license": "U",
-                "title": "Términos 1",
+                "title": "Completa le frasi",
                 "defaultLanguage": "it"
               },
               "subContentId": "4a94ce62-c440-4215-bc76-32408bcec41d"
@@ -231,32 +210,6 @@
             "goToSlideType": "specified",
             "invisible": false,
             "solution": ""
-          },
-          {
-            "x": 2.23463687150838,
-            "y": 4.415011037527593,
-            "width": 46.92737430167598,
-            "height": 8.830022075055187,
-            "action": {
-              "library": "H5P.AdvancedText 1.1",
-              "params": {
-                "text": "<p><span style=\"font-size:1.5em;\"><strong>Termini importanti (1)</strong></span></p>\n"
-              },
-              "metadata": {
-                "contentType": "Text",
-                "license": "U",
-                "title": "Unbenannt: Text",
-                "defaultLanguage": "it"
-              },
-              "subContentId": "e773caca-acd3-4ee8-9ed2-b80b588d3a60"
-            },
-            "alwaysDisplayComments": false,
-            "backgroundOpacity": 0,
-            "displayAsButton": false,
-            "buttonSize": "big",
-            "goToSlideType": "specified",
-            "invisible": false,
-            "solution": ""
           }
         ],
         "slideBackgroundSelector": {}
@@ -264,59 +217,22 @@
       {
         "elements": [
           {
-            "x": 2.2346368715083798,
-            "y": 15.45253863134658,
-            "width": 79.3296089385475,
-            "height": 83.88520971302428,
+            "x": 5,
+            "y": 3,
+            "width": 90,
+            "height": 12,
             "action": {
-              "library": "H5P.DragText 1.10",
+              "library": "H5P.AdvancedText 1.1",
               "params": {
-                "taskDescription": "<p>Trascina le parole nelle caselle corrette!</p>\n",
-                "overallFeedback": [
-                  {
-                    "from": 0,
-                    "to": 100
-                  }
-                ],
-                "checkAnswer": "Verifica",
-                "submitAnswer": "Invia",
-                "tryAgain": "Riprova",
-                "showSolution": "Mostra la soluzione",
-                "dropZoneIndex": "Zona de colocación @index.",
-                "empty": "La zona de Colocación @index está vacía.",
-                "contains": "la zona de Colocación @index contiene elemento @draggable.",
-                "ariaDraggableIndex": "@index de @count elementos que se pueden colocar.",
-                "tipLabel": "Mostra l&#039;indizio",
-                "correctText": "Corretto!",
-                "incorrectText": "Sbagliato!",
-                "resetDropTitle": "Restablecer colocación",
-                "resetDropDescription": "¿Seguro que quieres restablecer esta zona de colocación?",
-                "grabbed": "Has cogido el elemento a arrastrar.",
-                "cancelledDragging": "Arrastre cancelado.",
-                "correctAnswer": "Risposta corretta:",
-                "feedbackHeader": "Feedback",
-                "behaviour": {
-                  "enableRetry": true,
-                  "enableSolutionsButton": true,
-                  "enableCheckButton": true,
-                  "instantFeedback": false
-                },
-                "scoreBarLabel": "Has obtenido :num de un total de :total puntos",
-                "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
-                "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
-                "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Parchi nazionali* - aree protette naturali\n*Clima secco* - poca umidità nell’aria\n*Popolazione* - insieme degli abitanti\n*Estrazione mineraria* - attività di prelievo di minerali",
-                "media": {
-                  "disableImageZooming": false
-                }
+                "text": "<p><strong><span style=\"font-size:1.6em;\">Scegli l’affermazione corretta</span></strong></p>\n"
               },
+              "subContentId": "1351cab9-7952-442e-bc32-7d4a3895ab3d",
               "metadata": {
-                "contentType": "Drag the Words",
+                "contentType": "Text",
                 "license": "U",
-                "title": "Términos 2",
+                "title": "Scegli l’affermazione corretta",
                 "defaultLanguage": "it"
-              },
-              "subContentId": "b74a36f9-2aa3-417a-814c-50e58208f7b3"
+              }
             },
             "alwaysDisplayComments": false,
             "backgroundOpacity": 0,
@@ -327,298 +243,37 @@
             "solution": ""
           },
           {
-            "x": 2.23463687150838,
-            "y": 4.415011037527593,
-            "width": 46.92737430167598,
-            "height": 8.830022075055187,
-            "action": {
-              "library": "H5P.AdvancedText 1.1",
-              "params": {
-                "text": "<p><span style=\"font-size:1.5em;\"><strong>Termini importanti (2)</strong></span></p>\n"
-              },
-              "metadata": {
-                "contentType": "Text",
-                "license": "U",
-                "title": "Unbenannt: Text",
-                "defaultLanguage": "it"
-              },
-              "subContentId": "be59e194-86c9-4928-9194-f6e496790bc1"
-            },
-            "alwaysDisplayComments": false,
-            "backgroundOpacity": 0,
-            "displayAsButton": false,
-            "buttonSize": "big",
-            "goToSlideType": "specified",
-            "invisible": false,
-            "solution": ""
-          }
-        ],
-        "slideBackgroundSelector": {}
-      },
-      {
-        "elements": [
-          {
-            "x": 2.2346368715083798,
-            "y": 15.45253863134658,
-            "width": 79.3296089385475,
-            "height": 83.88520971302428,
-            "action": {
-              "library": "H5P.DragText 1.10",
-              "params": {
-                "taskDescription": "<p>Completa le frasi!</p>\n",
-                "overallFeedback": [
-                  {
-                    "from": 0,
-                    "to": 100
-                  }
-                ],
-                "checkAnswer": "Verifica",
-                "submitAnswer": "Invia",
-                "tryAgain": "Riprova",
-                "showSolution": "Mostra la soluzione",
-                "dropZoneIndex": "Zona de colocación @index.",
-                "empty": "La zona de Colocación @index está vacía.",
-                "contains": "la zona de Colocación @index contiene elemento @draggable.",
-                "ariaDraggableIndex": "@index de @count elementos que se pueden colocar.",
-                "tipLabel": "Mostra l&#039;indizio",
-                "correctText": "Corretto!",
-                "incorrectText": "Sbagliato!",
-                "resetDropTitle": "Restablecer colocación",
-                "resetDropDescription": "¿Seguro que quieres restablecer esta zona de colocación?",
-                "grabbed": "Has cogido el elemento a arrastrar.",
-                "cancelledDragging": "Arrastre cancelado.",
-                "correctAnswer": "Risposta corretta:",
-                "feedbackHeader": "Feedback",
-                "behaviour": {
-                  "enableRetry": true,
-                  "enableSolutionsButton": true,
-                  "enableCheckButton": true,
-                  "instantFeedback": false
-                },
-                "scoreBarLabel": "Has obtenido :num de un total de :total puntos",
-                "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
-                "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
-                "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Il New Mexico ha molte montagne ...* - ... e ampi deserti.\n*Santa Fe è una città ...* - ... ricca di storia e cultura.\n*La popolazione parla ...* - ... sia inglese che spagnolo.",
-                "media": {
-                  "disableImageZooming": false
-                }
-              },
-              "metadata": {
-                "contentType": "Drag the Words",
-                "license": "U",
-                "title": "Registros",
-                "defaultLanguage": "it"
-              },
-              "subContentId": "fc5741fc-cbfd-45c8-9433-cf39572a4b81"
-            },
-            "alwaysDisplayComments": false,
-            "backgroundOpacity": 0,
-            "displayAsButton": false,
-            "buttonSize": "big",
-            "goToSlideType": "specified",
-            "invisible": false,
-            "solution": ""
-          },
-          {
-            "x": 2.23463687150838,
-            "y": 4.415011037527593,
-            "width": 46.92737430167598,
-            "height": 8.830022075055187,
-            "action": {
-              "library": "H5P.AdvancedText 1.1",
-              "params": {
-                "text": "<p><span style=\"font-size:1.5em;\"><strong>Frasi complete (1)</strong></span></p>\n"
-              },
-              "metadata": {
-                "contentType": "Text",
-                "license": "U",
-                "title": "Unbenannt: Text",
-                "defaultLanguage": "it"
-              },
-              "subContentId": "ecb45d14-3fe2-4a02-ab8f-6c03ba60ef4c"
-            },
-            "alwaysDisplayComments": false,
-            "backgroundOpacity": 0,
-            "displayAsButton": false,
-            "buttonSize": "big",
-            "goToSlideType": "specified",
-            "invisible": false,
-            "solution": ""
-          }
-        ],
-        "slideBackgroundSelector": {}
-      },
-      {
-        "elements": [
-          {
-            "x": 2.178649237472767,
-            "y": 15.062379769932909,
-            "width": 79.3296089385475,
-            "height": 83.88520971302428,
-            "action": {
-              "library": "H5P.DragText 1.10",
-              "params": {
-                "taskDescription": "<p>Completa le frasi!</p>\n",
-                "overallFeedback": [
-                  {
-                    "from": 0,
-                    "to": 100
-                  }
-                ],
-                "checkAnswer": "Verifica",
-                "submitAnswer": "Invia",
-                "tryAgain": "Riprova",
-                "showSolution": "Mostra la soluzione",
-                "dropZoneIndex": "Zona de colocación @index.",
-                "empty": "La zona de Colocación @index está vacía.",
-                "contains": "la zona de Colocación @index contiene elemento @draggable.",
-                "ariaDraggableIndex": "@index de @count elementos que se pueden colocar.",
-                "tipLabel": "Mostra l&#039;indizio",
-                "correctText": "Corretto!",
-                "incorrectText": "Sbagliato!",
-                "resetDropTitle": "Restablecer colocación",
-                "resetDropDescription": "¿Seguro que quieres restablecer esta zona de colocación?",
-                "grabbed": "Has cogido el elemento a arrastrar.",
-                "cancelledDragging": "Arrastre cancelado.",
-                "correctAnswer": "Risposta corretta:",
-                "feedbackHeader": "Feedback",
-                "behaviour": {
-                  "enableRetry": true,
-                  "enableSolutionsButton": true,
-                  "enableCheckButton": true,
-                  "instantFeedback": false
-                },
-                "scoreBarLabel": "Has obtenido :num de un total de :total puntos",
-                "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
-                "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
-                "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Albuquerque è la città ...* - ... più grande dello stato.\n*Il clima cambia molto ...* - ... tra montagne e pianure.\n*Il turismo porta ...* - ... molte persone nel New Mexico.",
-                "media": {
-                  "disableImageZooming": false
-                }
-              },
-              "metadata": {
-                "contentType": "Drag the Words",
-                "license": "U",
-                "title": "Registros",
-                "defaultLanguage": "it"
-              },
-              "subContentId": "a8bdf3b3-dac7-40e5-bdfd-f199401a2c3e"
-            },
-            "alwaysDisplayComments": false,
-            "backgroundOpacity": 0,
-            "displayAsButton": false,
-            "buttonSize": "big",
-            "goToSlideType": "specified",
-            "invisible": false,
-            "solution": ""
-          },
-          {
-            "x": 2.23463687150838,
-            "y": 4.415011037527593,
-            "width": 46.92737430167598,
-            "height": 8.830022075055187,
-            "action": {
-              "library": "H5P.AdvancedText 1.1",
-              "params": {
-                "text": "<p><span style=\"font-size:1.5em;\"><strong>Frasi complete (2)</strong></span></p>\n"
-              },
-              "metadata": {
-                "contentType": "Text",
-                "license": "U",
-                "title": "Unbenannt: Text",
-                "defaultLanguage": "it"
-              },
-              "subContentId": "1351cab9-7952-442e-bc32-7d4a3895ab3d"
-            },
-            "alwaysDisplayComments": false,
-            "backgroundOpacity": 0,
-            "displayAsButton": false,
-            "buttonSize": "big",
-            "goToSlideType": "specified",
-            "invisible": false,
-            "solution": ""
-          }
-        ],
-        "slideBackgroundSelector": {}
-      },
-      {
-        "elements": [
-          {
-            "x": 2.23463687150838,
-            "y": 4.415011037527593,
-            "width": 46.92737430167598,
-            "height": 8.830022075055187,
-            "action": {
-              "library": "H5P.AdvancedText 1.1",
-              "params": {
-                "text": "<p><span style=\"font-size:1.5em;\"><strong>Vero o falso?</strong></span></p>\n"
-              },
-              "metadata": {
-                "contentType": "Text",
-                "license": "U",
-                "title": "Unbenannt: Text",
-                "defaultLanguage": "it"
-              },
-              "subContentId": "3f4bfb9e-6eb5-4097-abf6-f0c1308dfc3f"
-            },
-            "alwaysDisplayComments": false,
-            "backgroundOpacity": 0,
-            "displayAsButton": false,
-            "buttonSize": "big",
-            "goToSlideType": "specified",
-            "invisible": false,
-            "solution": ""
-          },
-          {
-            "x": 2.2346368715083798,
-            "y": 11.69916114790287,
-            "width": 95.41899441340783,
-            "height": 88.30022075055187,
+            "x": 5,
+            "y": 18,
+            "width": 90,
+            "height": 75,
             "action": {
               "library": "H5P.Summary 1.10",
               "params": {
-                "intro": "<p>Scegli l'affermazione corretta</p>\n",
+                "intro": "<p>Scegliere l'affermazione corretta</p>\n",
                 "overallFeedback": [
                   {
                     "from": 0,
                     "to": 100
                   }
                 ],
-                "solvedLabel": "Progreso:",
-                "scoreLabel": "Respuestas incorrectas:",
-                "resultLabel": "Tu resultado",
-                "labelCorrect": "Correcte.",
-                "labelIncorrect": "Sbagliato! Por favor inténtalo otra vez.",
-                "alternativeIncorrectLabel": "Incorrecto",
-                "labelCorrectAnswers": "Risposte corrette.",
-                "tipButtonLabel": "Mostra l&#039;indizio",
-                "scoreBarLabel": "Has conseguido :num de un total de :total puntos",
-                "progressText": "Progreso :num de :total",
+                "solvedLabel": "Avanzamento:",
+                "scoreLabel": "Risposte sbagliate:",
+                "resultLabel": "Il tuo risultato",
+                "labelCorrect": "Giusto",
+                "labelIncorrect": "Sbagliato! Prova ancora",
+                "alternativeIncorrectLabel": "Sbagliato",
+                "labelCorrectAnswers": "Risposte giuste",
+                "tipButtonLabel": "Mostra suggerimento",
+                "scoreBarLabel": "Il tuo punteggio è :num su :total",
+                "progressText": "Avanzamento: :num su :total",
                 "summaries": [
                   {
                     "summary": [
-                      "Il New Mexico si trova nel sud-ovest.",
-                      "Il New Mexico è il più piccolo stato."
+                      "Il Connecticut fa parte della Nuova Inghilterra.",
+                      "Il Connecticut si trova sulla costa del Pacifico."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
-                    "tip": ""
-                  },
-                  {
-                    "summary": [
-                      "Santa Fe è la capitale dello stato.",
-                      "Santa Fe si trova nel sud."
-                    ],
-                    "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
-                    "tip": ""
-                  },
-                  {
-                    "summary": [
-                      "Il New Mexico confina con l’Arizona.",
-                      "Il clima è umido e freddo."
-                    ],
-                    "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
                   }
                 ]
@@ -627,7 +282,7 @@
               "metadata": {
                 "contentType": "Summary",
                 "license": "U",
-                "title": "Vero o falso?",
+                "title": "Scegli l’affermazione corretta",
                 "defaultLanguage": "it"
               }
             },
@@ -645,22 +300,22 @@
       {
         "elements": [
           {
-            "x": 2.23463687150838,
-            "y": 4.415011037527593,
-            "width": 46.92737430167598,
-            "height": 8.830022075055187,
+            "x": 5,
+            "y": 3,
+            "width": 90,
+            "height": 12,
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:1.5em;\"><strong>Domande</strong></span></p>\n"
+                "text": "<p><strong><span style=\"font-size:1.6em;\">Domande</span></strong></p>\n"
               },
+              "subContentId": "3f4bfb9e-6eb5-4097-abf6-f0c1308dfc3f",
               "metadata": {
                 "contentType": "Text",
                 "license": "U",
-                "title": "Unbenannt: Text",
+                "title": "Domande",
                 "defaultLanguage": "it"
-              },
-              "subContentId": "303d8e49-9df8-4ebb-bb74-21e0f7344e25"
+              }
             },
             "alwaysDisplayComments": false,
             "backgroundOpacity": 0,
@@ -671,10 +326,10 @@
             "solution": ""
           },
           {
-            "x": 2.346368715083799,
-            "y": 15.673289183222957,
-            "width": 92.40223463687151,
-            "height": 58.27814569536424,
+            "x": 5,
+            "y": 17,
+            "width": 90,
+            "height": 80,
             "action": {
               "library": "H5P.SingleChoiceSet 1.11",
               "params": {
@@ -694,76 +349,58 @@
                   "passPercentage": 100
                 },
                 "l10n": {
-                  "nextButtonLabel": "Domanda successiva",
-                  "showSolutionButtonLabel": "Mostra la soluzione",
+                  "nextButtonLabel": "Prossima domanda",
+                  "showSolutionButtonLabel": "Mostra soluzione",
                   "retryButtonLabel": "Riprova",
-                  "solutionViewTitle": "Lista Solución",
-                  "correctText": "Corretto!",
+                  "solutionViewTitle": "Elenco delle soluzioni",
+                  "correctText": "Giusto!",
                   "incorrectText": "Sbagliato!",
-                  "muteButtonLabel": "Silenciar sonido de retroalimentación",
-                  "closeButtonLabel": "Cerrar",
-                  "slideOfTotal": "Diapositiva :num de :total",
-                  "scoreBarLabel": "Has conseguido :num de un total de :total puntos",
-                  "solutionListQuestionNumber": "Pregunta :num",
-                  "a11yShowSolution": "Mostra la soluzione. Il compito sarà valutato con la risposta corretta.",
-                  "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                  "shouldSelect": "Debería haber sido seleccionada",
-                  "shouldNotSelect": "NO debería haber sido seleccionada"
+                  "muteButtonLabel": "Silenzia il suono di feedback",
+                  "closeButtonLabel": "Chiudi",
+                  "slideOfTotal": ":num slide di :total",
+                  "scoreBarLabel": "Il tuo punteggio è :num su :total",
+                  "solutionListQuestionNumber": "Domanda :num",
+                  "a11yShowSolution": "Mostra soluzione",
+                  "a11yRetry": "Riprova",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
                 },
                 "choices": [
                   {
-                    "question": "Dove si trova il New Mexico?",
+                    "question": "Qual è la capitale del Connecticut?",
                     "answers": [
-                      "Nel sud-ovest degli Stati Uniti",
-                      "Nel nord-est degli Stati Uniti",
-                      "Nel centro degli Stati Uniti"
+                      "Hartford",
+                      "New Haven",
+                      "Bridgeport"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Qual è la capitale del New Mexico?",
+                    "question": "Su quale braccio di mare si affaccia il Connecticut a sud?",
                     "answers": [
-                      "Santa Fe",
-                      "Albuquerque",
-                      "Las Cruces"
+                      "Long Island Sound",
+                      "Baia di Chesapeake",
+                      "Baia di San Francisco"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Con quali stati confina il New Mexico?",
+                    "question": "Quale Stato confina con il Connecticut a nord?",
                     "answers": [
-                      "Texas, Arizona, Colorado, Oklahoma",
-                      "California, Nevada, Utah, Arizona",
-                      "Florida, Georgia, Alabama, Mississippi"
+                      "Massachusetts",
+                      "Delaware",
+                      "Vermont"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Quale attività economica è importante?",
+                    "question": "In quale anno il Connecticut ratificò la Costituzione degli Stati Uniti?",
                     "answers": [
-                      "Estrazione mineraria",
-                      "Pesca",
-                      "Industria tessile"
+                      "1788",
+                      "1776",
+                      "1791"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
-                  },
-                  {
-                    "question": "Qual è il clima tipico del New Mexico?",
-                    "answers": [
-                      "Secco e caldo",
-                      "Umido e freddo",
-                      "Tropicale e piovoso"
-                    ],
-                    "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
-                  },
-                  {
-                    "question": "Quale città è la più grande dello stato?",
-                    "answers": [
-                      "Albuquerque",
-                      "Santa Fe",
-                      "Las Cruces"
-                    ],
-                    "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }
                 ]
               },
@@ -787,7 +424,7 @@
         "slideBackgroundSelector": {}
       }
     ],
-    "keywordListEnabled": true,
+    "keywordListEnabled": false,
     "globalBackgroundSelector": {},
     "keywordListAlwaysShow": false,
     "keywordListAutoHide": false,
@@ -816,54 +453,52 @@
     }
   },
   "l10n": {
-    "slide": "Folie",
-    "score": "Punktzahl",
-    "yourScore": "Deine Punktzahl",
-    "maxScore": "Maximale Punktzahl",
-    "total": "Summe",
-    "totalScore": "Gesamtpunktzahl",
-    "showSolutions": "Lösungen anzeigen",
-    "retry": "Wiederholen",
-    "exportAnswers": "Text exportieren",
-    "hideKeywords": "Stichwortliste verbergen",
-    "showKeywords": "Stichwortliste anzeigen",
-    "fullscreen": "Vollbild",
-    "exitFullscreen": "Vollbild beenden",
-    "prevSlide": "Vorherige Folie",
-    "nextSlide": "Nächste Folie",
-    "currentSlide": "Aktuelle Folie",
-    "lastSlide": "Letzte Folie",
-    "solutionModeTitle": "Lösungsmodus beenden",
-    "solutionModeText": "Lösungsmodus",
-    "summaryMultipleTaskText": "Mehrere Aufgaben",
-    "scoreMessage": "Du hast erreicht:",
-    "shareFacebook": "Auf Facebook teilen",
-    "shareTwitter": "Auf Twitter teilen",
-    "shareGoogle": "Auf Google+ teilen",
-    "summary": "Zusammenfassung",
-    "solutionsButtonTitle": "Kommentare anzeigen",
-    "printTitle": "Drucken",
-    "printIngress": "Wie möchtest du diese Präsentation drucken?",
-    "printAllSlides": "Alle Folien drucken",
-    "printCurrentSlide": "Aktuelle Folie drucken",
-    "noTitle": "Kein Titel",
-    "accessibilitySlideNavigationExplanation": "Verwende die linke oder rechte Cursortaste, um zur Folie in der jeweiligen Richtung zu blättern, wenn der Präsentationsbereich ausgewählt ist.",
-    "accessibilityCanvasLabel": "Präsentationsbereich. Verwende die linke oder rechte Cursortaste, um zwischen den Folien zu navigieren.",
-    "accessibilityProgressBarLabel": "Wähle das zu zeigende Schaubild",
-    "containsNotCompleted": "@slideName enthält eine nicht abgeschlossene Interaktion",
-    "containsCompleted": "@slideName wurde abgeschlossen",
-    "slideCount": "Folie @index von @total",
-    "containsOnlyCorrect": "@slideName enthält nur richtige Antworten",
-    "containsIncorrectAnswers": "@slideName enthält falsche Antworten",
-    "shareResult": "Ergebnis teilen",
-    "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten erreicht.",
-    "accessibilityEnteredFullscreen": "Vollbild aktiviert",
-    "accessibilityExitedFullscreen": "Vollbild deaktiviert",
-    "confirmDialogHeader": "Antworten übermitteln",
-    "confirmDialogText": "Damit werden deine Ergebnisse übermittelt. Möchtest du fortfahren?",
-    "confirmDialogConfirmText": "Senden und Ergebnisse ansehen",
-    "slideshowNavigationLabel": "Schaubild-Navigation",
-    "confirmDialogConfirmLabel": "Confirm",
-    "confirmDialogCancelLabel": "Cancel"
+    "slide": "Slide",
+    "score": "Punteggio",
+    "yourScore": "Il tuo punteggio",
+    "maxScore": "Punteggio massimo",
+    "total": "Totale",
+    "totalScore": "Punteggio totale",
+    "showSolutions": "Mostra soluzioni",
+    "retry": "Riprova",
+    "exportAnswers": "Esporta testo",
+    "hideKeywords": "Nascondi l&#039;elenco delle parole chiave",
+    "showKeywords": "Mostra l&#039;elenco delle parole chiave",
+    "fullscreen": "Schermo intero",
+    "exitFullscreen": "Esci da schermo intero",
+    "prevSlide": "Slide precedente",
+    "nextSlide": "Prossima slide",
+    "currentSlide": "Slide corrente",
+    "lastSlide": "Ultima slide",
+    "solutionModeTitle": "Esci dalla modalità di soluzione",
+    "solutionModeText": "Modalità di soluzione",
+    "summaryMultipleTaskText": "Attività multiple",
+    "scoreMessage": "Hai ottenuto:",
+    "shareFacebook": "Condividi su Facebook",
+    "shareTwitter": "Condividi su Twitter",
+    "shareGoogle": "Condividi su Google+",
+    "summary": "Riepilogo",
+    "solutionsButtonTitle": "Mostra commenti",
+    "printTitle": "Stampa",
+    "printIngress": "Come vorresti stampare questa presentazione?",
+    "printAllSlides": "Stampa tutte le slide",
+    "printCurrentSlide": "Stampa la slide corrente",
+    "noTitle": "Nessun titolo",
+    "accessibilitySlideNavigationExplanation": "Usa le frecce destra e sinistra per cambiare slide ogni volta che il canvas è selezionato",
+    "accessibilityCanvasLabel": "Canvas di presentazione. Usa le frecce destra e sinistra per muoverti tra le slide",
+    "containsNotCompleted": "@slideName contiene interazioni non portate a termine",
+    "containsCompleted": "@slideName contiene interazioni portate a termine",
+    "slideCount": "Slide @index di @total",
+    "containsOnlyCorrect": "@slideName ha soltanto risposte giuste",
+    "containsIncorrectAnswers": "@slideName contiene risposte sbagliate",
+    "shareResult": "Condividi risultato",
+    "accessibilityTotalScore": "Il tuo punteggio complessivo è @score su @maxScore",
+    "accessibilityEnteredFullscreen": "Entrata a schermo intero",
+    "accessibilityExitedFullscreen": "Uscita da schermo intero",
+    "confirmDialogHeader": "Submit your answers",
+    "confirmDialogText": "This will submit your results, do you want to continue?",
+    "confirmDialogConfirmText": "Submit and see results",
+    "accessibilityProgressBarLabel": "Choose slide to display",
+    "slideshowNavigationLabel": "Slideshow navigation"
   }
 }

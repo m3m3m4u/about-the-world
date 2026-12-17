@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Fede* - credenza religiosa senza prove razionali\n*Filosofia* - studio razionale e critico della realtà\n*Teologia* - scienza che studia Dio e religioni\n*Tradizioni* - usanze e credenze trasmesse da generazioni",
+                "textField": "*Fede* - fiducia o adesione a credenze religiose, intesa in modi differenti nelle varie tradizioni\n*Filosofia* - studio razionale e critico della realtà\n*Teologia* - riflessione sistematica su Dio, sulla fede e sulle dottrine religiose\n*Tradizioni* - usanze e credenze trasmesse da generazioni",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Confessione* - gruppo di persone con stessa religione\n*Interpretazione* - spiegazione del significato di un testo\n*Razionale* - basato sulla ragione e la logica\n*Sofferenza* - dolore fisico o morale",
+                "textField": "*Confessione* - tradizione o comunità religiosa con dottrine e pratiche riconoscibili\n*Interpretazione* - spiegazione del significato di un testo\n*Razionale* - basato sulla ragione e la logica\n*Sofferenza* - dolore fisico o morale",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*La filosofia della religione affronta questioni teologiche ...* - ... cercando di chiarire la ragione dietro la fede.\n*I teologi studiano i testi religiosi ...* - ... cercando di interpretare il significato della verità.\n*Le esperienze religiose sono difficili da spiegare ...* - ... ma sono importanti per la fede.",
+                "textField": "La filosofia della religione esamina idee e pratiche religiose attraverso *argomenti filosofici*.\nChi studia filosoficamente una religione può analizzarne le credenze senza dover *aderire a quella religione*.\nUna domanda filosofica sulla religione è come si rapportino la fede e *la ragione*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*La filosofia della religione mette in discussione ...* - ... le convinzioni religiose con argomenti razionali.\n*La teologia affronta la fede dal punto di vista del credente ...* - ... senza mettere in discussione le convinzioni.\n*La fede influenza la visione del mondo ...* - ... e le decisioni personali delle persone.",
+                "textField": "La teologia può interpretare testi e *dottrine* di una tradizione religiosa.\nFilosofia della religione e teologia possono condividere domande senza adottare le stesse *premesse*.\nIl rapporto tra libertà umana e *prescienza* divina è un tema discusso in filosofia della religione.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La filosofia della religione indaga le domande fondamentali sulla fede.",
-                      "La filosofia della religione si occupa solo di argomenti teologici."
+                      "La filosofia della religione esamina idee e pratiche religiose attraverso argomenti filosofici.",
+                      "La filosofia della religione esamina idee e pratiche religiose attraverso l’accettazione obbligatoria di un credo."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La teologia si occupa di testi religiosi specifici.",
-                      "La teologia è puramente teorica e critica."
+                      "Chi studia filosoficamente una religione può analizzarne le credenze senza dover aderire a quella religione.",
+                      "Chi studia filosoficamente una religione può analizzarne le credenze senza dover prendere in esame le sue idee."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La filosofia della religione usa mezzi filosofici per studiare la religione.",
-                      "La filosofia della religione non considera la fede."
+                      "Una domanda filosofica sulla religione è come si rapportino la fede e la ragione.",
+                      "Una domanda filosofica sulla religione è come si rapportino la fede e la misura del battito cardiaco."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Che cosa studia la filosofia della religione?",
+                    "question": "La filosofia della religione esamina idee e pratiche religiose attraverso ___.",
                     "answers": [
-                      "le domande fondamentali sulla fede (r)",
-                      "la scienza di Dio",
-                      "i testi religiosi"
+                      "argomenti filosofici",
+                      "l’accettazione obbligatoria di un credo",
+                      "la sola ripetizione di rituali"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Qual è la principale differenza tra filosofia della religione e teologia?",
+                    "question": "Chi studia filosoficamente una religione può analizzarne le credenze senza dover ___.",
                     "answers": [
-                      "la filosofia della religione è teorica e critica (r)",
-                      "la teologia affronta le domande su Dio",
-                      "la filosofia della religione interpreta i testi religiosi"
+                      "aderire a quella religione",
+                      "prendere in esame le sue idee",
+                      "considerare le argomentazioni"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Che cosa affronta la teologia?",
+                    "question": "La teologia studia anche la coerenza interna di ___.",
                     "answers": [
-                      "i testi e le tradizioni di una religione (r)",
-                      "le riflessioni filosofiche sulla religione",
-                      "i problemi della sofferenza nel mondo"
+                      "dottrine religiose",
+                      "regole tipografiche",
+                      "tabelle orarie"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Quali problemi si trova ad affrontare la teologia?",
+                    "question": "Interpretare un testo religioso può richiedere di chiarire il suo genere e il contesto ___.",
                     "answers": [
-                      "l'interpretazione dei testi religiosi (r)",
-                      "la giustificazione razionale della fede",
-                      "le esperienze religiose personali"
+                      "storico",
+                      "meteorologico del lettore",
+                      "grafico del dispositivo"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Cosa studiano filosofia della religione e teologia riguardo alla fede?",
+                    "question": "Chiedere quali ragioni si possano offrire a sostegno di una credenza religiosa apre un confronto tra fede e ___.",
                     "answers": [
-                      "il significato della fede per l'essere umano (r)",
-                      "la razionalità della fede religiosa",
-                      "la fede come esperienza personale"
+                      "argomentazione",
+                      "massa",
+                      "fonetica"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Cosa si studia nel contesto della filosofia della religione?",
+                    "question": "Una domanda filosofica sulla religione è come si rapportino la fede e ___.",
                     "answers": [
-                      "i temi religiosi con argomenti filosofici (r)",
-                      "le tradizioni religiose in modo critico",
-                      "i testi religiosi per scoprirne la verità"
+                      "la ragione",
+                      "la misura del battito cardiaco",
+                      "l’ortografia dei calendari"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

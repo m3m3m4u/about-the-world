@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Brickyard* - Ziegelstreifen auf Rennstrecke\n*Memorial Day* - heutiger Renntag in den USA\n*Qualifikation* - Bestimmung der Startplätze der Fahrer\n*Starterfeld* - alle Fahrer eines Rennens",
+                "textField": "*Brickyard* - Spitzname der Rennstrecke wegen ihres früheren Ziegelbelags\n*Memorial Day* - US-Gedenktag am letzten Montag im Mai, in dessen Umfeld das Rennen stattfindet\n*Qualifikation* - Bestimmung der Startplätze der Fahrer\n*Starterfeld* - alle Fahrer eines Rennens",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Sieger trinkt ...* - ... traditionell ein Glas Milch.\n*Die Rennstrecke besteht ...* - ... fast komplett aus Asphalt.\n*Indianapolis liegt ...* - ... im Zentrum von Indiana.",
+                "textField": "Eine Runde auf dem Oval des Indianapolis Motor Speedway misst *2,5 Meilen*.\nLouis Meyer trank nach seinem Sieg 1936 ein Getränk, aus dem eine bis heute bekannte Siegertradition entstand: *Buttermilch*.\nÜber die reguläre Distanz von 500 Meilen sind auf dem 2,5-Meilen-Oval *200 Runden* vorgesehen.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Ray Harroun gewann ...* - ... das erste Rennen 1911.\n*Viele Fahrer küssen ...* - ... den berühmten Ziegelstreifen danach.\n*Die Qualifikation entscheidet ...* - ... über den Startplatz jedes Fahrers.",
+                "textField": "Das erste Indianapolis 500 fand *1911* statt.\nZum Oval gehören vier *Kurven*.\nDas Indianapolis 500 startet traditionell mit 33 *Startplätzen*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Der Indianapolis Motor Speedway liegt in Speedway.",
-                      "Die Strecke ist in Chicago gelegen."
+                      "Eine Runde auf dem Oval des Indianapolis Motor Speedway misst 2,5 Meilen.",
+                      "Eine Runde auf dem Oval des Indianapolis Motor Speedway misst 2,5 Kilometer."
                     ],
                     "subContentId": "50d3e575-dc28-410c-90e2-4d54dfb812a4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Indianapolis ist die Hauptstadt von Indiana.",
-                      "Das Rennen dauert über zehn Stunden."
+                      "Louis Meyer trank nach seinem Sieg 1936 ein Getränk, aus dem eine bis heute bekannte Siegertradition entstand: Buttermilch.",
+                      "Louis Meyer trank nach seinem Sieg 1936 ein Getränk, aus dem eine bis heute bekannte Siegertradition entstand: Orangensaft."
                     ],
                     "subContentId": "92c805a7-b178-4ca7-9962-669f4262b5f5",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Das Indy 500 findet seit 1911 statt.",
-                      "Die Ziegelstreifen wurden nie verlegt."
+                      "Über die reguläre Distanz von 500 Meilen sind auf dem 2,5-Meilen-Oval 200 Runden vorgesehen.",
+                      "Über die reguläre Distanz von 500 Meilen sind auf dem 2,5-Meilen-Oval 250 Runden vorgesehen."
                     ],
                     "subContentId": "f5168206-3966-4e02-b854-611376966891",
                     "tip": ""
@@ -697,11 +697,11 @@
                 },
                 "choices": [
                   {
-                    "question": "Wie lang ist der Indianapolis Motor Speedway?",
+                    "question": "Eine Runde auf dem Oval des Indianapolis Motor Speedway misst ___.",
                     "answers": [
                       "2,5 Meilen",
-                      "3,2 Meilen",
-                      "1,8 Meilen"
+                      "2,5 Kilometer",
+                      "5 Meilen"
                     ],
                     "subContentId": "fc49ab49-1b61-4653-bd2e-ffaf60f21907"
                   },
@@ -724,29 +724,29 @@
                     "subContentId": "44a98042-3f5a-4ce1-bc83-ad235fb81017"
                   },
                   {
-                    "question": "Wie viele Startplätze gibt es beim Rennen?",
+                    "question": "Die Zahl 33 bezeichnet beim Indianapolis 500 traditionell ___.",
                     "answers": [
-                      "33",
-                      "20",
-                      "40"
+                      "die Anzahl der Startplätze",
+                      "die Länge des Rennens in Meilen",
+                      "die Zahl der Runden auf einem Satz Reifen"
                     ],
                     "subContentId": "60b4be13-28aa-45ef-aa9a-5705849b7e45"
                   },
                   {
-                    "question": "Welche Tradition pflegt der Sieger seit 1936?",
+                    "question": "Louis Meyer trank nach seinem Sieg 1936 ein Getränk, aus dem eine bis heute bekannte Siegertradition entstand: ___.",
                     "answers": [
-                      "Trinkt ein Glas Milch",
-                      "Wirft Blumen in die Luft",
-                      "Fährt rückwärts ins Ziel"
+                      "Buttermilch",
+                      "Orangensaft",
+                      "Tee"
                     ],
                     "subContentId": "16775a4c-52df-4627-ad09-37b8deaed44e"
                   },
                   {
-                    "question": "Wie viele Runden besteht das Rennen?",
+                    "question": "Über die reguläre Distanz von 500 Meilen sind auf dem 2,5-Meilen-Oval ___ vorgesehen.",
                     "answers": [
-                      "200",
-                      "150",
-                      "100"
+                      "200 Runden",
+                      "250 Runden",
+                      "500 Runden"
                     ],
                     "subContentId": "0b083299-9e8e-4b58-8a9e-c71dc798191f"
                   }

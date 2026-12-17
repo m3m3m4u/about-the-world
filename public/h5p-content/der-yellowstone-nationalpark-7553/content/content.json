@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Nationalpark* - geschütztes Gebiet für Natur und Tiere\n*Caldera* - große Vulkankraterform nach Ausbruch\n*Magmakammer* - unterirdischer Bereich flüssiger Magma\n*Geysir* - heiße Quelle mit periodischem Ausbruch",
+                "textField": "*Nationalpark* - geschütztes Gebiet für Natur und Tiere\n*Caldera* - großer Einsturzkessel, der entstehen kann, wenn sich bei einem Vulkanausbruch der Untergrund absenkt\n*Magmakammer* - unterirdischer Bereich flüssiger Magma\n*Geysir* - heiße Quelle, die zeitweise Wasser und Dampf ausstößt",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Yellowstone-Nationalpark ...* - ... hat eine große Fläche von 8983 km².\n*Geysire im Park ...* - ... brechen regelmäßig und spektakulär aus.\n*Der Eagle Peak ...* - ... ist der höchste Punkt im Park.",
+                "textField": "Old Faithful ist für häufige Ausbrüche bekannt; der Zeitpunkt lässt sich aber *nur ungefähr vorhersagen*.\nGeysire entstehen, wenn erhitztes Wasser in einem geeigneten unterirdischen System *unter Druck gerät und zeitweise ausbricht*.\nEine angegebene Besucherzahl für Yellowstone ist nur eindeutig mit *dem Bezugsjahr und der Zählweise*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Viele Touristen besuchen ...* - ... den Park jährlich aus aller Welt.\n*Die Magmakammer ...* - ... erzeugt heiße Quellen und beeindruckende Geysire.\n*Dickhornschafe leben ...* - ... in höheren Regionen der Rocky Mountains.",
+                "textField": "Der Yellowstone-Nationalpark wurde *1872* gegründet.\nGroße Teile des Parks liegen in *Wyoming*.\nHeiße Quellen und Geysire sind Ausdruck der *geothermischen* Aktivität.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Yellowstone ist der älteste Nationalpark weltweit.",
-                      "Yellowstone liegt in Kanada."
+                      "Old Faithful ist für häufige Ausbrüche bekannt; der Zeitpunkt lässt sich aber nur ungefähr vorhersagen.",
+                      "Old Faithful ist für häufige Ausbrüche bekannt; der Zeitpunkt lässt sich aber sekundengenau für alle Jahre angeben."
                     ],
                     "subContentId": "27887d17-cb96-48d6-911b-cc2560ea0075",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Park liegt überwiegend in Wyoming, USA.",
-                      "Der höchste Punkt ist 5000 Meter hoch."
+                      "Geysire entstehen, wenn erhitztes Wasser in einem geeigneten unterirdischen System unter Druck gerät und zeitweise ausbricht.",
+                      "Geysire entstehen, wenn erhitztes Wasser in einem geeigneten unterirdischen System dauerhaft einfriert."
                     ],
                     "subContentId": "862f5cad-823d-4d61-be94-1840dc37538e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Old Faithful bricht alle 60 bis 90 Minuten aus.",
-                      "Es gibt keine Geysire im Park."
+                      "Eine angegebene Besucherzahl für Yellowstone ist nur eindeutig mit dem Bezugsjahr und der Zählweise.",
+                      "Eine angegebene Besucherzahl für Yellowstone ist nur eindeutig mit der Höhe des Eagle Peak."
                     ],
                     "subContentId": "ab3d757f-79d7-4d3b-8c69-63d14b1ad8dc",
                     "tip": ""
@@ -715,38 +715,38 @@
                     "subContentId": "ad8cc7b8-cf37-4ba2-8f04-03e8e478a2af"
                   },
                   {
-                    "question": "Wie hoch ist der Eagle Peak?",
+                    "question": "Der Eagle Peak ist mit rund 3.462 Metern ___.",
                     "answers": [
-                      "3462 Meter",
-                      "1620 Meter",
-                      "4000 Meter"
+                      "der höchste Gipfel des Yellowstone-Nationalparks",
+                      "die tiefste Stelle des Parks",
+                      "ein Geysirbecken"
                     ],
                     "subContentId": "676880bd-a7f2-4b30-88a3-2f9fd2a876bb"
                   },
                   {
-                    "question": "Welcher Geysir bricht alle 60 bis 90 Minuten aus?",
+                    "question": "Old Faithful ist für häufige Ausbrüche bekannt; der Zeitpunkt lässt sich aber ___.",
                     "answers": [
-                      "Old Faithful",
-                      "Steamboat",
-                      "Grand Prismatic Spring"
+                      "nur ungefähr vorhersagen",
+                      "sekundengenau für alle Jahre angeben",
+                      "auf einen festen Abstand von exakt 60 Minuten festlegen"
                     ],
                     "subContentId": "d0750f8b-8f1b-4d4e-bd5f-deace81e3304"
                   },
                   {
-                    "question": "Wie viele Pflanzenarten gibt es im Park?",
+                    "question": "Geysire entstehen, wenn erhitztes Wasser in einem geeigneten unterirdischen System ___.",
                     "answers": [
-                      "2000",
-                      "500",
-                      "1200"
+                      "unter Druck gerät und zeitweise ausbricht",
+                      "dauerhaft einfriert",
+                      "ohne Druck und ohne Wärme abfließt"
                     ],
                     "subContentId": "be85c881-ccd7-403d-8e77-e8ea766bc3db"
                   },
                   {
-                    "question": "Wie viele Menschen besuchen jährlich den Park?",
+                    "question": "Eine angegebene Besucherzahl für Yellowstone ist nur eindeutig mit ___.",
                     "answers": [
-                      "Über vier Millionen",
-                      "Eine Million",
-                      "Zehn Millionen"
+                      "dem Bezugsjahr und der Zählweise",
+                      "der Höhe des Eagle Peak",
+                      "der Zeit des letzten Geysirausbruchs"
                     ],
                     "subContentId": "78452e77-a0b1-4ca1-ba66-f089204daef3"
                   }

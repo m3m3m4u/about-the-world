@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Trastorno bipolar* - enfermedad mental con cambios extremos de ánimo\n*Manía* - fase de alta energía y buen ánimo\n*Depresión* - fase de tristeza y decaimiento extremo\n*Síntomas* - manifestaciones físicas o psicológicas de una enfermedad",
+                "textField": "*Trastorno bipolar* - Trastorno del estado de ánimo que implica episodios de manía o hipomanía y, con frecuencia, episodios depresivos.\n*Manía* - Episodio de ánimo muy elevado o irritable, con mucha energía y efectos graves en la vida cotidiana.\n*Depresión* - Episodio que puede incluir ánimo deprimido o pérdida de interés, además de otros síntomas.\n*Síntomas* - manifestaciones físicas o psicológicas de una enfermedad",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Autoestima* - valoración que una persona tiene de sí misma\n*Estabilizadores del estado de ánimo* - medicamentos que controlan las fases de ánimo\n*Psicoterapia* - tratamiento psicológico para manejar la enfermedad\n*Antecedentes familiares* - historial de enfermedades en la familia",
+                "textField": "*Autoestima* - valoración que una persona tiene de sí misma\n*Estabilizadores del estado de ánimo* - Medicamentos que pueden ayudar a tratar o prevenir episodios del estado de ánimo.\n*Psicoterapia* - Tratamiento psicológico que puede complementar el plan de atención.\n*Antecedentes familiares* - Información sobre condiciones de salud de familiares que puede ayudar a valorar factores de riesgo.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El trastorno bipolar puede afectar a cualquier persona ...* - ... sin importar su edad o género.\n*Las personas con trastorno bipolar ...* - ... pueden llevar una vida plena.\n*La manía se caracteriza por una alta energía ...* - ... y una sobreestimación de las capacidades.",
+                "textField": "Durante la manía, un cambio típico en el sueño es *una menor necesidad de dormir*.\nLa hipomanía se parece a la manía, pero no causa *el deterioro marcado propio de la manía*.\nUn síntoma típico de un episodio depresivo es *pérdida de interés en actividades habituales*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Los cambios químicos en el cerebro ...* - ... pueden influir en el desarrollo del trastorno bipolar.\n*Los síntomas de la depresión incluyen tristeza ...* - ... y dificultades para disfrutar de actividades cotidianas.\n*Los estabilizadores del estado de ánimo ...* - ... ayudan a controlar las fases de manía.",
+                "textField": "La evaluación considera el patrón de síntomas, su duración y *su efecto en la vida cotidiana*.\nLos antecedentes familiares pueden asociarse a mayor riesgo, pero *no determinan por sí solos quién tendrá el trastorno*.\nEl seguimiento permite *ajustar el plan de atención según la evolución*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "El trastorno bipolar afecta el estado de ánimo.",
-                      "El trastorno bipolar solo afecta a las personas mayores."
+                      "Durante la manía, un cambio típico en el sueño es una menor necesidad de dormir.",
+                      "Durante la manía, un cambio típico en el sueño es la necesidad de dormir más horas que antes."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El trastorno bipolar puede manifestarse en la juventud.",
-                      "Las fases del trastorno bipolar duran siempre lo mismo."
+                      "Un síntoma típico de un episodio depresivo es pérdida de interés en actividades habituales.",
+                      "Un síntoma típico de un episodio depresivo es aumento intenso de energía con menor necesidad de dormir."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Las fases de manía pueden ser peligrosas para las personas.",
-                      "El trastorno bipolar solo ocurre en mujeres."
+                      "Los antecedentes familiares pueden asociarse a mayor riesgo, pero no determinan por sí solos quién tendrá el trastorno.",
+                      "Los antecedentes familiares pueden asociarse a mayor riesgo, pero confirman todos los diagnósticos."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Cuál es uno de los síntomas de la manía?",
+                    "question": "Durante la manía, un cambio típico en el sueño es ___.",
                     "answers": [
-                      "Hablar mucho (r)",
-                      "Sentirse triste",
-                      "Tener problemas para dormir"
+                      "una menor necesidad de dormir",
+                      "la necesidad de dormir más horas que antes",
+                      "un aumento del sueño sin cambios de energía"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué factor influye en el desarrollo del trastorno bipolar?",
+                    "question": "¿En qué se diferencia la hipomanía de la manía?",
                     "answers": [
-                      "Cambios químicos en el cerebro (r)",
-                      "Falta de ejercicio físico",
-                      "Estilo de vida saludable"
+                      "el deterioro marcado propio de la manía",
+                      "cambios perceptibles de energía",
+                      "cambios en los hábitos de sueño"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Quién puede verse afectado por el trastorno bipolar?",
+                    "question": "Un síntoma típico de un episodio depresivo es ___.",
                     "answers": [
-                      "Cualquier persona (r)",
-                      "Solo personas con antecedentes familiares",
-                      "Solo hombres"
+                      "pérdida de interés en actividades habituales",
+                      "aumento intenso de energía con menor necesidad de dormir",
+                      "ausencia sistemática de cambios en el ánimo"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Cuál es la fase opuesta a la manía en el trastorno bipolar?",
+                    "question": "¿Por qué no basta un cambio de humor de unas horas para identificar este trastorno?",
                     "answers": [
-                      "Depresión (r)",
-                      "Fase de calma",
-                      "Fase de sueño profundo"
+                      "su efecto en la vida cotidiana",
+                      "solo la opinión de una persona cercana",
+                      "la idea de que cada cambio confirma el trastorno"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué ayuda a estabilizar las fases del trastorno bipolar?",
+                    "question": "Los antecedentes familiares pueden asociarse a mayor riesgo, pero ___.",
                     "answers": [
-                      "Estabilizadores del estado de ánimo (r)",
-                      "Ejercicio físico constante",
-                      "Reírse frecuentemente"
+                      "no determinan por sí solos quién tendrá el trastorno",
+                      "confirman todos los diagnósticos",
+                      "son imprescindibles para que aparezca el trastorno"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué es importante para vivir con un trastorno bipolar?",
+                    "question": "¿Qué papel puede tener el seguimiento profesional?",
                     "answers": [
-                      "Recibir atención médica regular (r)",
-                      "Evitar la medicación",
-                      "No hablar con nadie sobre el trastorno"
+                      "ajustar el plan de atención según la evolución",
+                      "descartar la necesidad de valorar la evolución",
+                      "garantizar que nunca haya otro episodio"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

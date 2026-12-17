@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Ontología* - estudio del ser\n*Ser* - lo que significa existir\n*Material* - algo que tiene forma física\n*Inmaterial* - algo sin forma física",
+                "textField": "*Ontología* - estudio filosófico de qué existe y de las categorías de lo que existe\n*Ser* - lo que significa existir\n*Material* - algo que tiene forma física\n*Inmaterial* - algo sin forma física",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Identidad* - qué hace a algo lo que es\n*Sustancia* - lo que da existencia a algo\n*Abstracto* - algo que no tiene forma física\n*Causalidad* - relación entre causa y efecto",
+                "textField": "*Identidad* - relación por la que algo es lo mismo, incluso al considerar posibles cambios en el tiempo\n*Sustancia* - en algunas teorías, entidad de la que se predican propiedades o que existe por sí misma\n*Abstracto* - dicho de un objeto, que no se considera situado en un lugar del espacio físico\n*Causalidad* - relación entre causa y efecto",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La ontología se ocupa del estudio del ser.|Los filósofos analizan la naturaleza de la existencia. ...* - ... 0\n*La causalidad se refiere a la relación causa y efecto.|Este concepto es central en la ontología. ...* - ... 0\n*Las cosas materiales pueden ser tocadas y medidas.|Son objetos con existencia física y tangible. ...* - ... 0",
+                "textField": "Preguntar qué clases de cosas existen es una cuestión de *ontología*.\nDistinguir si un hecho produjo otro o si solo ocurrió antes plantea una cuestión de *causalidad*.\nPreguntarse si el objeto sigue siendo el mismo después de cambiar sus partes plantea un problema de identidad a lo largo del *tiempo*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La distinción entre realidad e imaginación|es un tema importante de la ontología. ...* - ... 0\n*Los objetos abstractos no tienen forma física.|Son cosas que existen en nuestras mentes. ...* - ... 0\n*La identidad de algo se conserva con el tiempo.|Este concepto es estudiado en la ontología. ...* - ... 0",
+                "textField": "Los números suelen discutirse como posibles objetos *abstractos*.\nLa cuestión de si varios objetos rojos comparten una misma propiedad plantea el problema de los *universales*.\nDos objetos que tienen el mismo color pueden ser parecidos y, aun así, ser numéricamente *distintos*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La ontología investiga la naturaleza de la realidad.",
-                      "Los filósofos creen que todo es material."
+                      "Preguntar qué clases de cosas existen es una cuestión de ontología.",
+                      "Preguntar qué clases de cosas existen es una cuestión de fonética."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los filósofos se interesan en la relación entre causa y efecto.",
-                      "La ontología solo trata sobre cosas visibles."
+                      "Preguntarse si el objeto sigue siendo el mismo después de cambiar sus partes plantea un problema de identidad a lo largo del tiempo.",
+                      "Preguntarse si el objeto sigue siendo el mismo después de cambiar sus partes plantea un problema de identidad a lo largo del alfabeto."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Las cosas inmateriales no tienen forma física.",
-                      "La causalidad no tiene relación con los efectos."
+                      "La cuestión de si varios objetos rojos comparten una misma propiedad plantea el problema de los universales.",
+                      "La cuestión de si varios objetos rojos comparten una misma propiedad plantea el problema de los nombres propios."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué estudia la ontología?",
+                    "question": "Preguntar qué clases de cosas existen es una cuestión de ___.",
                     "answers": [
-                      "el ser (r)",
-                      "la causalidad",
-                      "las matemáticas"
+                      "ontología",
+                      "fonética",
+                      "estilística"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué es la causalidad?",
+                    "question": "Distinguir si un hecho produjo otro o si solo ocurrió antes plantea una cuestión de ___.",
                     "answers": [
-                      "relación entre causa y efecto (r)",
-                      "el estudio de los números",
-                      "el análisis de la percepción"
+                      "causalidad",
+                      "ortografía",
+                      "antigüedad del término"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué significa la distinción entre realidad e imaginación?",
+                    "question": "Preguntarse si el objeto sigue siendo el mismo después de cambiar sus partes plantea un problema de identidad a lo largo del ___.",
                     "answers": [
-                      "separar lo real de lo imaginado (r)",
-                      "definir las emociones humanas",
-                      "entender los objetos materiales"
+                      "tiempo",
+                      "alfabeto",
+                      "mapa"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué son los objetos abstractos?",
+                    "question": "Los números suelen discutirse como posibles objetos ___.",
                     "answers": [
-                      "cosas sin forma física (r)",
-                      "cosas materiales y tangibles",
-                      "cosas visibles y mensurables"
+                      "abstractos",
+                      "biológicos",
+                      "ubicados en un lugar concreto"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué pregunta central se hace la ontología?",
+                    "question": "La cuestión de si varios objetos rojos comparten una misma propiedad plantea el problema de los ___.",
                     "answers": [
-                      "qué significa existir (r)",
-                      "cómo se define el amor",
-                      "por qué percibimos colores"
+                      "universales",
+                      "nombres propios",
+                      "lugares únicos"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué define la identidad de una cosa?",
+                    "question": "Dos objetos que tienen el mismo color pueden ser parecidos y, aun así, ser numéricamente ___.",
                     "answers": [
-                      "lo que la hace igual a lo largo del tiempo (r)",
-                      "su forma y tamaño",
-                      "su relación con el mundo físico"
+                      "distintos",
+                      "idénticos",
+                      "el mismo objeto"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

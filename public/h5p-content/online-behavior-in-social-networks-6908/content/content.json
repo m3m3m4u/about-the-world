@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Social Networks* - platforms for online communication\n*Privacy Settings* - controls who sees your posts\n*Cyberbullying* - online harassment or bullying\n*Fraud* - deceitful activities for financial gain",
+                "textField": "*Social Networks* - platforms for online communication\n*Privacy Settings* - controls that limit who can see information or interact with you\n*Cyberbullying* - bullying carried out through digital devices or online services\n*Fraud* - intentional deception for gain or to cause another person a loss",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Social networks allow people to connect ...* - ... with friends and family.\n*You must check your privacy settings ...* - ... to protect your personal information.\n*Cyberbullying and fraud are serious ...* - ... risks that you need to avoid.",
+                "textField": "For online accounts, choose a long password or passphrase that is *unique* to each account.\nAn authenticator app can provide a second verification step, part of *multifactor* authentication.\nBefore reposting a striking claim, trace it to its original *source* and check for independent corroboration.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Treat others with respect online ...* - ... just as you would in real life.\n*Sharing photos online ...* - ... could affect your privacy.\n*Strong passwords help protect your accounts  ...* - ...  from unauthorized access.",
+                "textField": "If a message asking for credentials seems suspicious, verify it through a known, official *channel* rather than using its link.\nPrivacy settings can limit who initially sees a post, but do not prevent someone from *copying* it.\nWhen a platform offers tools for harassment, blocking and *reporting* are alternatives to retaliation.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Social networks allow communication with family and friends.",
-                      "Everyone can see your posts without restrictions."
+                      "For online accounts, choose a long password or passphrase that is unique to each account.",
+                      "For online accounts, choose a long password or passphrase that is published to each account."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "It’s important to regularly check privacy settings.",
-                      "Cyberbullying is only limited to real-life bullying."
+                      "Before reposting a striking claim, trace it to its original source and check for independent corroboration.",
+                      "Before reposting a striking claim, trace it to its original comment thread and check for independent corroboration."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Photos and videos shared online can be redistributed.",
-                      "Respectful interaction means insulting others online."
+                      "Privacy settings can limit who initially sees a post, but do not prevent someone from copying it.",
+                      "Privacy settings can limit who initially sees a post, but do not prevent someone from drawing a different picture it."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What is a social network?",
+                    "question": "For online accounts, choose a long password or passphrase that is ___ to each account.",
                     "answers": [
-                      "An online platform for communication",
-                      "A type of software for gaming",
-                      "A store for products"
+                      "unique",
+                      "published",
+                      "reused"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What should you be careful with on the internet?",
+                    "question": "An authenticator app can provide a second verification step, part of ___ authentication.",
                     "answers": [
-                      "Sharing personal data",
-                      "Uploading videos",
-                      "Reading news"
+                      "multifactor",
+                      "password-only",
+                      "unverified"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What is important when sharing photos?",
+                    "question": "Before reposting a striking claim, trace it to its original ___ and check for independent corroboration.",
                     "answers": [
-                      "Respecting privacy",
-                      "Making them public",
-                      "Editing them before posting"
+                      "source",
+                      "comment thread",
+                      "repost count"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What is a good password?",
+                    "question": "If a message asking for credentials seems suspicious, verify it through a known, official ___ rather than using its link.",
                     "answers": [
-                      "One with numbers, letters, and symbols",
-                      "One with only numbers",
-                      "One with your name"
+                      "channel",
+                      "pop-up",
+                      "reply address in the message"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What should you do if you see suspicious activity?",
+                    "question": "Privacy settings can limit who initially sees a post, but do not prevent someone from ___ it.",
                     "answers": [
-                      "Report it immediately",
-                      "Ignore it",
-                      "Share it with others"
+                      "copying",
+                      "drawing a different picture",
+                      "having another account"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "How should you handle false information?",
+                    "question": "When a platform offers tools for harassment, blocking and ___ are alternatives to retaliation.",
                     "answers": [
-                      "Verify it with trustworthy sources",
-                      "Spread it to others",
-                      "Post it on social media"
+                      "reporting",
+                      "reposting the abuse widely",
+                      "sharing the other person's private details"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

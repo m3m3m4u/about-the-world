@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Psicología de la comunicación* - estudio de los procesos psicológicos en la comunicación\n*Lenguaje corporal* - comunicación no verbal mediante gestos\n*Percepción* - forma de interpretar el mundo\n*Empatía* - capacidad de entender los sentimientos ajenos",
+                "textField": "*Psicología de la comunicación* - estudio de los procesos psicológicos en la comunicación\n*Lenguaje corporal* - información transmitida por gestos, posturas, miradas o expresiones faciales\n*Percepción* - forma de interpretar el mundo\n*Empatía* - capacidad de comprender la perspectiva o los sentimientos de otra persona",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Retroalimentación* - información para verificar la comprensión\n*Malentendidos* - errores en la interpretación de información\n*Cultura* - conjunto de valores y normas compartidas\n*Conflictos* - desacuerdos o diferencias entre personas",
+                "textField": "*Retroalimentación* - respuesta que permite comprobar cómo se recibió un mensaje o cómo se interpretó\n*Malentendidos* - errores en la interpretación de información\n*Cultura* - conjunto de valores y normas compartidas\n*Conflictos* - desacuerdos o diferencias entre personas",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La comunicación es fundamental para resolver problemas ...* - ... en todas las áreas de nuestra vida.\n*La empatía mejora nuestra capacidad de escuchar ...* - ... y comprender los pensamientos de los demás.\n*La percepción influye en cómo recibimos la información ...* - ... y respondemos a los demás.",
+                "textField": "Reformular lo que alguien dijo permite comprobar qué entendió el *receptor* del mensaje.\nCuando dos personas atribuyen sentidos distintos a una palabra, la *ambigüedad* puede causar un malentendido.\nEl tono o los gestos aportan indicios, pero su significado depende también del *contexto*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La comunicación no verbal es clave ...* - ... para mostrar nuestros sentimientos y emociones.\n*La cultura afecta la forma en que nos comunicamos ...* - ... en diferentes contextos sociales y profesionales.\n*Los malentendidos pueden surgir debido a ...* - ... diferencias en la percepción o las expectativas.",
+                "textField": "Preguntar cómo vivió alguien una situación sin presumir que se conoce su perspectiva facilita la *empatía*.\nLa información sobre cómo fue entendido un mensaje se denomina *retroalimentación*.\nSi una persona teme expresar un desacuerdo, puede existir una barrera *relacional* además de las dificultades del lenguaje.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La psicología de la comunicación analiza pensamientos y emociones.",
-                      "La comunicación verbal es más importante que la no verbal."
+                      "Reformular lo que alguien dijo permite comprobar qué entendió el receptor del mensaje.",
+                      "Reformular lo que alguien dijo permite comprobar qué entendió el canal del mensaje."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La empatía fomenta confianza en las conversaciones.",
-                      "Los conflictos siempre son negativos para las relaciones."
+                      "El tono o los gestos aportan indicios, pero su significado depende también del contexto.",
+                      "El tono o los gestos aportan indicios, pero su significado depende también del número de letras."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La comunicación no verbal revela más que las palabras.",
-                      "La percepción no afecta la comunicación entre personas."
+                      "La información sobre cómo fue entendido un mensaje se denomina retroalimentación.",
+                      "La información sobre cómo fue entendido un mensaje se denomina interferencia por definición."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué estudia la psicología de la comunicación?",
+                    "question": "Reformular lo que alguien dijo permite comprobar qué entendió el ___ del mensaje.",
                     "answers": [
-                      "Los procesos psicológicos durante la comunicación (r)",
-                      "La forma en que hablamos y escribimos",
-                      "El comportamiento verbal y no verbal"
+                      "receptor",
+                      "canal",
+                      "ruido"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué puede causar malentendidos en la comunicación?",
+                    "question": "Cuando dos personas atribuyen sentidos distintos a una palabra, la ___ puede causar un malentendido.",
                     "answers": [
-                      "La percepción personal de cada individuo (r)",
-                      "El uso de gestos y expresiones",
-                      "El idioma y la cultura en común"
+                      "ambigüedad",
+                      "confirmación explícita",
+                      "coincidencia exacta de sentidos"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué tipo de comunicación revela más sobre sentimientos?",
+                    "question": "El tono o los gestos aportan indicios, pero su significado depende también del ___.",
                     "answers": [
-                      "La comunicación no verbal (r)",
-                      "La comunicación escrita",
-                      "La comunicación verbal"
+                      "contexto",
+                      "número de letras",
+                      "tipo de teclado"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Cuál es el papel de la empatía en la comunicación?",
+                    "question": "Preguntar cómo vivió alguien una situación sin presumir que se conoce su perspectiva facilita la ___.",
                     "answers": [
-                      "Comprender los sentimientos de los demás (r)",
-                      "Transmitir nuestras emociones a otros",
-                      "Repetir lo que la otra persona dice"
+                      "empatía",
+                      "proyección sin comprobar",
+                      "indiferencia"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué permite la retroalimentación en la comunicación?",
+                    "question": "La información sobre cómo fue entendido un mensaje se denomina ___.",
                     "answers": [
-                      "Verificar si se ha entendido correctamente (r)",
-                      "Aclarar los conflictos entre personas",
-                      "Exponer nuestras emociones sin filtro"
+                      "retroalimentación",
+                      "interferencia por definición",
+                      "gesto sin destinatario"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué puede provocar barreras en la comunicación?",
+                    "question": "Si una persona teme expresar un desacuerdo, puede existir una barrera ___ además de las dificultades del lenguaje.",
                     "answers": [
-                      "El miedo o la desconfianza (r)",
-                      "El tono de voz bajo",
-                      "La falta de tiempo"
+                      "relacional",
+                      "puramente tipográfica",
+                      "anatómica por definición"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

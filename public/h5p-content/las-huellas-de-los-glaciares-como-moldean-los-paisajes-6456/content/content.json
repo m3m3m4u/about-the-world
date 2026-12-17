@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Glaciares* - grandes masas de hielo densas y móviles\n*Morrena* - colina de escombros dejada por glaciar\n*Fiordos* - bahías marinas estrechas creadas por glaciares\n*Valles en U* - valles anchos con forma característica de U",
+                "textField": "*Glaciares* - grandes masas de hielo densas y móviles\n*Morrena* - acumulación de sedimentos transportados y depositados por un glaciar\n*Fiordos* - valles glaciares profundos que han sido inundados por el mar\n*Valles en U* - valles anchos con forma característica de U",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Deshielo* - proceso de derretimiento del hielo\n*Depresiones* - zonas hundidas en el suelo\n*Acantilados* - paredes rocosas escarpadas y verticales\n*Balance hídrico* - equilibrio entre agua entrante y saliente",
+                "textField": "*Deshielo* - proceso de derretimiento del hielo\n*Depresiones* - zonas hundidas en el suelo\n*Acantilados* - paredes rocosas escarpadas y verticales\n*Balance hídrico* - relación entre entradas, salidas y cambios en el agua almacenada",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Los glaciares ...* - ... transforman lentamente los paisajes montañosos.\n*Las morrenas ...* - ... depositan rocas y tierra al avanzar.\n*Los fiordos ...* - ... llenan los valles con agua marina.",
+                "textField": "Un glaciar es una masa de hielo terrestre que fluye lentamente por efecto de la *gravedad*.\nLos fragmentos acumulados al borde o al frente de un glaciar pueden formar *morrenas*.\nUn valle glaciar inundado por agua de mar es un *fiordo*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Los valles en U ...* - ... muestran una forma muy característica.\n*El deshielo ...* - ... crea lagos claros y de agua fría.\n*El cambio climático ...* - ... acelera el derretimiento de los glaciares.",
+                "textField": "Los valles excavados por glaciares suelen tener un perfil en *U*, más ancho en el fondo que muchos valles fluviales.\nLas partículas rocosas transportadas por el hielo pueden rayar la roca mediante *abrasión*.\nAunque su frente retroceda, el hielo de un glaciar puede seguir desplazándose *cuesta abajo*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Los glaciares se mueven muy lentamente.",
-                      "Los glaciares se mueven rápidamente por el terreno."
+                      "Un glaciar es una masa de hielo terrestre que fluye lentamente por efecto de la gravedad.",
+                      "Un glaciar es una masa de hielo terrestre que fluye lentamente por efecto de la marea por sí sola."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Las morrenas se forman en los bordes del glaciar.",
-                      "Los fiordos son formaciones creadas por ríos."
+                      "Un valle glaciar inundado por agua de mar es un fiordo.",
+                      "Un valle glaciar inundado por agua de mar es un circo sin salida al mar."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los fiordos son valles llenos de agua de mar.",
-                      "Los valles en U son estrechos y profundos."
+                      "Las partículas rocosas transportadas por el hielo pueden rayar la roca mediante abrasión.",
+                      "Las partículas rocosas transportadas por el hielo pueden rayar la roca mediante condensación."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué son los glaciares?",
+                    "question": "Un glaciar es una masa de hielo terrestre que fluye lentamente por efecto de la ___.",
                     "answers": [
-                      "grandes masas de hielo densas y móviles",
-                      "ríos congelados",
-                      "grandes lagos de montaña"
+                      "gravedad",
+                      "marea por sí sola",
+                      "presión de la lluvia"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Cómo se forman las morrenas?",
+                    "question": "Los fragmentos acumulados al borde o al frente de un glaciar pueden formar ___.",
                     "answers": [
-                      "por acumulación de escombros del glaciar",
-                      "por erosión del viento",
-                      "por actividad volcánica"
+                      "morrenas",
+                      "dunas eólicas",
+                      "terrazas agrícolas"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Dónde se encuentran los fiordos?",
+                    "question": "Un valle glaciar inundado por agua de mar es un ___.",
                     "answers": [
-                      "en valles profundos llenos de agua marina",
-                      "en desiertos secos",
-                      "en planicies aluviales"
+                      "fiordo",
+                      "circo sin salida al mar",
+                      "delta"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué forma tienen los valles en U?",
+                    "question": "Los valles excavados por glaciares suelen tener un perfil en ___, más ancho en el fondo que muchos valles fluviales.",
                     "answers": [
-                      "forma característica de U, fondo plano",
-                      "forma triangular, fondo estrecho",
-                      "forma circular, fondo profundo"
+                      "U",
+                      "V estrecha",
+                      "espiral"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Cómo afectan los glaciares al suelo?",
+                    "question": "Las partículas rocosas transportadas por el hielo pueden rayar la roca mediante ___.",
                     "answers": [
-                      "depositan rocas y tierra fértil",
-                      "evitan la formación de suelo",
-                      "se llevan todo el suelo"
+                      "abrasión",
+                      "condensación",
+                      "sedimentación sin movimiento"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Por qué el cambio climático afecta a los glaciares?",
+                    "question": "Aunque su frente retroceda, el hielo de un glaciar puede seguir desplazándose ___.",
                     "answers": [
-                      "incrementa el derretimiento del hielo",
-                      "aumenta la formación de hielo",
-                      "reduce la temperatura local"
+                      "cuesta abajo",
+                      "solo hacia la cumbre",
+                      "sin moverse respecto al terreno"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

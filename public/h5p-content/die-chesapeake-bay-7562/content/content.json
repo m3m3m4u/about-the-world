@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Chesapeake Bay ist breit ...* - ... und erstreckt sich weit.\n*Baltimore liegt an der Westküste ...* - ... und ist sehr groß.\n*Die Brücke überspannt die Bucht ...* - ... und verbindet beide Seiten.",
+                "textField": "Der Susquehanna River liefert der Chesapeake Bay den größten Anteil ihres *Süßwasserzuflusses*.\nBaltimore liegt am Patapsco River, der *in das System der Chesapeake Bay mündet*.\nDer Chesapeake Bay Bridge-Tunnel quert die Bucht *in der Nähe ihrer Mündung in den Atlantik*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Im Sommer ist das Klima ...* - ... der Region feucht und warm.\n*Die Ostküste zeigt Sümpfe ...* - ... und zerklüftete Marschlandschaften.\n*Ein Meteorit schlug vor Millionen Jahren ...* - ... in die Bucht ein.",
+                "textField": "Die Chesapeake Bay ist ein *Ästuar*, in dem sich Süßwasser mit Meerwasser mischt.\nDie Bucht erstreckt sich in den Bundesstaaten *Maryland* und Virginia.\nDer *Potomac* ist einer der Flüsse, die in die Chesapeake Bay münden.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Die Chesapeake Bay liegt zwischen Halbinsel und Festland.",
-                      "Die Chesapeake Bay liegt in Kalifornien."
+                      "Der Susquehanna River liefert der Chesapeake Bay den größten Anteil ihres Süßwasserzuflusses.",
+                      "Der Susquehanna River liefert der Chesapeake Bay den größten Anteil ihres Salzwassers aus dem Atlantik."
                     ],
                     "subContentId": "5eae33d1-05ea-44c3-9a31-f3628746a59d",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Über 150 Flüsse fließen in die Bucht.",
-                      "Der Mississippi River mündet in die Bucht."
+                      "Baltimore liegt am Patapsco River, der in das System der Chesapeake Bay mündet.",
+                      "Baltimore liegt am Patapsco River, der direkt in den offenen Atlantik fließt."
                     ],
                     "subContentId": "ea376038-97c6-402e-8424-37a9dbbbbbfe",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Baltimore liegt an der Westküste der Bucht.",
-                      "Die Chesapeake Bay ist kleiner als 1.000 Quadratkilometer."
+                      "Der Chesapeake Bay Bridge-Tunnel quert die Bucht in der Nähe ihrer Mündung in den Atlantik.",
+                      "Der Chesapeake Bay Bridge-Tunnel quert die Bucht an ihrem Nordende bei der Mündung des Susquehanna."
                     ],
                     "subContentId": "61a5025c-6b71-4e60-9142-b5ebd4a51cf9",
                     "tip": ""
@@ -697,56 +697,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Wie groß ist die Fläche der Chesapeake Bay?",
+                    "question": "Die Wasserfläche der Chesapeake Bay ist nicht gleich der Fläche ___.",
                     "answers": [
-                      "12.000 Quadratkilometer",
-                      "165.800 Quadratkilometer",
-                      "6.400 Quadratkilometer"
+                      "ihres viel größeren Einzugsgebiets",
+                      "des von ihr bedeckten Wassers",
+                      "der statistisch einheitlich abgegrenzten Wasseroberfläche"
                     ],
                     "subContentId": "e7642a13-9fd1-4362-b007-e16215740d59"
                   },
                   {
-                    "question": "Welcher Fluss ist der größte der Bucht?",
+                    "question": "Der Susquehanna River liefert der Chesapeake Bay den größten Anteil ihres ___.",
                     "answers": [
-                      "Susquehanna River",
-                      "Potomac River",
-                      "James River"
+                      "Süßwasserzuflusses",
+                      "Salzwassers aus dem Atlantik",
+                      "Nachschubs an Meerestieren"
                     ],
                     "subContentId": "3eae9b7b-643c-4a47-937f-02b41dfa4338"
                   },
                   {
-                    "question": "Welche Stadt liegt an der Westküste der Bucht?",
+                    "question": "Baltimore liegt am Patapsco River, der ___.",
                     "answers": [
-                      "Baltimore",
-                      "Fischerdorf",
-                      "Jamestown"
+                      "in das System der Chesapeake Bay mündet",
+                      "direkt in den offenen Atlantik fließt",
+                      "den Ontariosee entwässert"
                     ],
                     "subContentId": "941dc09c-b216-4ff8-80c1-678bdf9d9f47"
                   },
                   {
-                    "question": "Wie breit ist die Bucht an der schmalsten Stelle?",
+                    "question": "Die Chesapeake Bay ist stellenweise breit und stellenweise schmal, denn ___.",
                     "answers": [
-                      "6,4 Kilometer",
-                      "12 Kilometer",
-                      "1,3 Kilometer"
+                      "ihre Ufer bilden mit Seitenarmen eine unregelmäßige Form",
+                      "es handelt sich um einen künstlichen, überall gleich breiten Kanal",
+                      "ihr Hauptzufluss endet an der Atlantikküste außerhalb der Bucht"
                     ],
                     "subContentId": "cc023c4d-9ce1-45ff-a3f5-34ed35ef1cd7"
                   },
                   {
-                    "question": "Wann erkundete John Smith die Bucht?",
+                    "question": "John Smith erkundete die Chesapeake Bay 1608 für englische Kolonisten; an der Bucht lebten damals schon ___.",
                     "answers": [
-                      "1608",
-                      "1607",
-                      "1781"
+                      "verschiedene indigene Gemeinschaften",
+                      "ausschließlich Einwohner von Washington, D.C.",
+                      "keine Menschen"
                     ],
                     "subContentId": "9b6bed70-5c0c-4ba6-bf83-9751ded3fe45"
                   },
                   {
-                    "question": "Welches Bauwerk verbindet beide Seiten der Bucht nahe der Mündung?",
+                    "question": "Der Chesapeake Bay Bridge-Tunnel quert die Bucht ___.",
                     "answers": [
-                      "Chesapeake Bay Bridge-Tunnel",
-                      "Hampton Roads-Brücke",
-                      "James River Tunnel"
+                      "in der Nähe ihrer Mündung in den Atlantik",
+                      "an ihrem Nordende bei der Mündung des Susquehanna",
+                      "auf gleicher Höhe wie das Zentrum von Baltimore"
                     ],
                     "subContentId": "14b1d922-df74-4042-92ea-5579bd503d08"
                   }

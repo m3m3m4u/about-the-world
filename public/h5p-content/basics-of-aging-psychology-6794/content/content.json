@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Cognitive abilities* - mental skills like memory and reasoning\n*Life review* - reflection on life’s events and experiences\n*Social connections* - relationships with others, friends, or family\n*Autonomy* - independence and self-sufficiency",
+                "textField": "*Cognitive abilities* - mental skills like memory and reasoning\n*Life review* - reflection on life’s events and experiences\n*Social connections* - relationships with others, friends, or family\n*Autonomy* - ability to make decisions about one's life, with support when needed",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Well-being* - a state of comfort, health, and happiness\n*Quality of life* - overall comfort and satisfaction in life\n*Emotional responses* - feelings or reactions to situations\n*Physical complaints* - health issues or body problems",
+                "textField": "*Well-being* - a state of comfort, health, and happiness\n*Quality of life* - overall comfort and satisfaction in life\n*Emotional responses* - feelings or reactions to situations\n*Physical symptoms* - changes in bodily experience a person reports, such as pain or dizziness",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Older people ...* - ... may feel loneliness after losing loved ones.\n*Many people ...* - ... reflect on their lives in old age.\n*A positive attitude ...* - ... can help cope with aging challenges.",
+                "textField": "Two adults of the same age can have very different physical and mental *abilities*.\nRetrieving a familiar word can take longer with age without implying that all *knowledge* has declined.\nA sudden major change in memory should not automatically be attributed to normal *ageing*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*The need for autonomy ...* - ... plays an important role in aging.\n*Healthy lifestyle choices ...* - ... can improve mental health in old age.\n*Emotional changes  ...* - ...  are a normal part of aging.",
+                "textField": "A familiar routine and clear signage can support a person's *independence* without asking someone else to take over every task.\nComparing 25-year-olds and 75-year-olds today can mix effects of age with differences between *generations*.\nFollowing the same people over time is a *longitudinal* approach to studying ageing.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Many older people experience more calmness in old age.",
-                      "All people experience aging in the same way."
+                      "Two adults of the same age can have very different physical and mental abilities.",
+                      "Two adults of the same age can have very different physical and mental birth years."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Physical health greatly influences mental well-being in old age.",
-                      "Older people always lose mental skills as they age."
+                      "A sudden major change in memory should not automatically be attributed to normal ageing.",
+                      "A sudden major change in memory should not automatically be attributed to normal calendar dates."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Older people often have more time for family and friends.",
-                      "The need for autonomy decreases as people age."
+                      "Comparing 25-year-olds and 75-year-olds today can mix effects of age with differences between generations.",
+                      "Comparing 25-year-olds and 75-year-olds today can mix effects of age with differences between seconds."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What does aging psychology study?",
+                    "question": "Two adults of the same age can have very different physical and mental ___.",
                     "answers": [
-                      "The mental changes throughout life",
-                      "The effects of aging on physical health",
-                      "The history of psychology"
+                      "abilities",
+                      "birth years",
+                      "calendar ages"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What happens to cognitive abilities in old age?",
+                    "question": "Retrieving a familiar word can take longer with age without implying that all ___ has declined.",
                     "answers": [
-                      "Some skills slow down, others remain well preserved",
-                      "All mental skills deteriorate",
-                      "People become better at remembering things"
+                      "knowledge",
+                      "time",
+                      "lighting"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What emotional changes do many older people experience?",
+                    "question": "A sudden major change in memory should not automatically be attributed to normal ___.",
                     "answers": [
-                      "Calmness and satisfaction",
-                      "Intense anger and frustration",
-                      "Feelings of happiness and joy"
+                      "ageing",
+                      "calendar dates",
+                      "exercise"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What can impact mental well-being in old age?",
+                    "question": "A familiar routine and clear signage can support a person's ___ without asking someone else to take over every task.",
                     "answers": [
-                      "Physical health",
-                      "Having a big family",
-                      "Strong social networks"
+                      "independence",
+                      "height",
+                      "birthday"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What is life review in old age?",
+                    "question": "Comparing 25-year-olds and 75-year-olds today can mix effects of age with differences between ___.",
                     "answers": [
-                      "Reflection on life’s events and experiences",
-                      "A process of making new friends",
-                      "Learning new skills for the future"
+                      "generations",
+                      "seconds",
+                      "versions of one questionnaire"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What is an important aspect of aging for many people?",
+                    "question": "Following the same people over time is a ___ approach to studying ageing.",
                     "answers": [
-                      "Maintaining independence",
-                      "Living without emotional connections",
-                      "Retiring early to relax"
+                      "longitudinal",
+                      "single-time-point",
+                      "cross-sectional at one visit"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

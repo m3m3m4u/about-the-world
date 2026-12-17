@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Prevención de desastres* - medidas para reducir impactos negativos\n*Desastres naturales* - fenómenos dañinos de origen natural\n*Infraestructura* - estructuras básicas para funcionamiento social\n*Sistemas de alerta temprana* - avisos previos sobre desastres",
+                "textField": "*Prevención de desastres* - medidas para evitar que una amenaza llegue a causar un desastre\n*Desastres naturales* - alteraciones graves de una comunidad causadas por la interacción entre amenazas naturales y condiciones de exposición y vulnerabilidad\n*Infraestructura* - estructuras básicas para funcionamiento social\n*Sistemas de alerta temprana* - medios de vigilancia, aviso y preparación que permiten reaccionar a tiempo",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La educación salva vidas ...* - ... y reduce daños futuros.\n*Los gobiernos promulgan leyes ...* - ... para proteger personas.\n*Los refugios seguros ...* - ... brindan protección ante desastres.",
+                "textField": "Un fenómeno natural se convierte en desastre cuando causa una alteración grave en una comunidad *expuesta*.\nEn un simulacro de evacuación se comprueba si las personas conocen las *rutas* de salida y pueden utilizarlas.\nPara que un aviso llegue también a quienes no tienen acceso a internet, deben usarse *varios canales* de comunicación.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Los sistemas alertan ...* - ... con tiempo sobre peligros.\n*La cooperación internacional ...* - ... ayuda en tiempos difíciles.\n*La gestión de riesgos ...* - ... previene daños graves.",
+                "textField": "Al planificar un refugio se deben tener en cuenta las necesidades de las personas con *movilidad* reducida.\nCuando un servicio local no cuenta con personal capacitado para mantener sus equipos de alerta, la cooperación internacional puede ofrecer asistencia *técnica*.\nDespués de un simulacro, revisar qué falló permite *mejorar* el plan de respuesta.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La prevención busca reducir impactos de desastres.",
-                      "Los países desarrollados sufren más desastres que otros."
+                      "Un fenómeno natural se convierte en desastre cuando causa una alteración grave en una comunidad expuesta.",
+                      "Un fenómeno natural se convierte en desastre cuando causa una alteración grave en una comunidad situada siempre fuera de la zona de impacto."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Países en desarrollo sufren más desastres naturales.",
-                      "La prevención no incluye mejorar la infraestructura."
+                      "Para que un aviso llegue también a quienes no tienen acceso a internet, deben usarse varios canales de comunicación.",
+                      "Para que un aviso llegue también a quienes no tienen acceso a internet, deben usarse solo redes sociales de comunicación."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La educación es clave en prevención de desastres.",
-                      "Los recursos financieros son ilimitados en países pobres."
+                      "Cuando un servicio local no cuenta con personal capacitado para mantener sus equipos de alerta, la cooperación internacional puede ofrecer asistencia técnica.",
+                      "Cuando un servicio local no cuenta con personal capacitado para mantener sus equipos de alerta, la cooperación internacional puede ofrecer asistencia arancelaria."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué es la prevención de desastres?",
+                    "question": "Un fenómeno natural se convierte en desastre cuando causa una alteración grave en una comunidad ___.",
                     "answers": [
-                      "medidas para reducir impactos negativos",
-                      "causar daños naturales",
-                      "ignorar eventos naturales"
+                      "expuesta",
+                      "situada siempre fuera de la zona de impacto",
+                      "sin bienes ni personas afectados"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Por qué son importantes los sistemas de alerta temprana?",
+                    "question": "En un simulacro de evacuación se comprueba si las personas conocen las ___ de salida y pueden utilizarlas.",
                     "answers": [
-                      "permiten avisar con tiempo",
-                      "son caros sin beneficio",
-                      "no sirven en países pobres"
+                      "rutas",
+                      "previsiones meteorológicas estacionales",
+                      "categorías de daño estructural"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué problema enfrentan muchos países en desarrollo?",
+                    "question": "Para que un aviso llegue también a quienes no tienen acceso a internet, deben usarse ___ de comunicación.",
                     "answers": [
-                      "recursos financieros limitados",
-                      "exceso de dinero",
-                      "infraestructura perfecta"
+                      "varios canales",
+                      "solo redes sociales",
+                      "solo aplicaciones móviles"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Quién debe desarrollar planes de desastre?",
+                    "question": "Al planificar un refugio se deben tener en cuenta las necesidades de las personas con ___ reducida.",
                     "answers": [
-                      "el gobierno",
-                      "las empresas privadas",
-                      "los ciudadanos"
+                      "movilidad",
+                      "velocidad del viento",
+                      "longitud de onda"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Cómo ayuda la cooperación internacional?",
+                    "question": "Cuando un servicio local no cuenta con personal capacitado para mantener sus equipos de alerta, la cooperación internacional puede ofrecer asistencia ___.",
                     "answers": [
-                      "proporciona apoyo técnico",
-                      "oculta información",
-                      "reduce la educación"
+                      "técnica",
+                      "arancelaria",
+                      "electoral"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué incluye la gestión de riesgos?",
+                    "question": "Después de un simulacro, revisar qué falló permite ___ el plan de respuesta.",
                     "answers": [
-                      "selección de lugares seguros",
-                      "ignorar lugares peligrosos",
-                      "crear más riesgos"
+                      "mejorar",
+                      "dejar de ensayar",
+                      "pronosticar la siguiente emergencia con fecha exacta"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

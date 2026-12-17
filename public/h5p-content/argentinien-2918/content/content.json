@@ -11,7 +11,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:3em;\"><strong>Argentinien</strong></span></p>\n\n<p><strong><span style=\"font-size:1.5em;\">Informationen und Übungen</span></strong></p>\n"
+                "text": "<p><span style=\"font-size:2em;\"><strong>Argentinien</strong></span></p>\n<p><strong>Quellen:</strong> <a href=\"https://data.un.org/legacy/en/iso/ar.html\" target=\"_blank\" rel=\"noopener noreferrer\">United Nations: Argentina</a> · <a href=\"https://www.argentina.travel/en/activities/aconcagua-provincial-park\" target=\"_blank\" rel=\"noopener noreferrer\">Visit Argentina: Aconcagua</a> · <a href=\"https://www.argentina.gob.ar/noticias/9-de-julio-de-1816-declaracion-de-la-independencia-de-la-argentina\" target=\"_blank\" rel=\"noopener noreferrer\">Argentina: Declaration of independence</a> · <a href=\"https://ich.unesco.org/es/RL/el-tango-00258\" target=\"_blank\" rel=\"noopener noreferrer\">UNESCO: Tango</a> · <a href=\"https://whc.unesco.org/en/list/303/\" target=\"_blank\" rel=\"noopener noreferrer\">UNESCO: Iguazu National Park</a></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -136,7 +136,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Atlantischer Ozean* - großes Gewässer, Ostgrenze Argentiniens\n*Anden* - längste Gebirgskette, Westgrenze zu Chile\n*Pampa-Region* - Mittelteil Argentiniens, gemäßigtes Klima\n*Militärdiktatur* - Regierung 1976-1983, dunkle Zeit",
+                "textField": "*Buenos Aires* – Wie heißt die Hauptstadt?\n*Chile* – Welches Nachbarland liegt im Westen?\n*Aconcagua* – Wie heißt der höchste Berg Amerikas?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -228,7 +228,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Obelisken* - Sehenswürdigkeit, Buenos Aires\n*Soja* - wichtiger Export, Landwirtschaft\n*Patagonien* - Region im Süden, Gletscher und Berge\n*Aconcagua* - höchster Berg, außerhalb Asiens",
+                "textField": "*1816* – In welchem Jahr erklärte das Land seine Unabhängigkeit von Spanien?\n*Tango* – Welche Musik- und Tanztradition entstand im Raum des Río de la Plata, insbesondere in Buenos Aires und Montevideo?\n*der Nationalpark Iguazú* – Welche UNESCO-Welterbestätte liegt in diesem Land?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -320,7 +320,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Argentinien liegt in ...* - ... Süden Südamerikas.\n*Buenos Aires ist die ...* - ... Hauptstadt von Argentinien.\n*Argentinien wurde 1816 ...* - ... von Spanien unabhängig.",
+                "textField": "Die Hauptstadt heißt *Buenos Aires*.\nIm Westen grenzt das Land an *Chile*.\nDer höchste Berg Amerikas ist der *Aconcagua* in den argentinischen Anden.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -412,7 +412,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Atlantische Ozean grenzt ...* - ... im Osten an Argentinien.\n*Die Pampa-Region hat ein ...* - ... gemäßigtes Klima.\n*Argentinien hat etwa ...* - ... 45 Millionen Einwohner.\n*Fußball ist in Argentinien ...* - ... mehr als nur ein Sport.",
+                "textField": "Es erklärte seine Unabhängigkeit von Spanien im Jahr *1816*.\nDer *Tango* entstand im Raum des Río de la Plata und gehört zum Kulturerbe Argentiniens und Uruguays.\nEin Beispiel aus der UNESCO-Welterbeliste: *der Nationalpark Iguazú*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -470,7 +470,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:1.5em;\"><strong>Wahr oder falsch?</strong></span></p>\n"
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Richtig oder falsch?</strong></span></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -515,32 +515,32 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Argentinien grenzt an Chile, Bolivien, Paraguay, Brasilien und Uruguay.",
-                      "Die Amtssprache in Argentinien ist Deutsch."
+                      "Die Hauptstadt heißt Buenos Aires.",
+                      "Die Hauptstadt heißt Córdoba."
                     ],
                     "subContentId": "d9c1d776-736c-46ba-9e56-4ffe4349706f",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Tango hat seinen Ursprung in Argentinien.",
-                      "Argentinien hat keine indigene Bevölkerung."
+                      "Im Westen grenzt das Land an Chile.",
+                      "Im Westen grenzt das Land an Brasilien."
                     ],
                     "subContentId": "7f92ee77-3e99-476f-84e2-f3815c886b9a",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Argentinien ist reich an natürlichen Ressourcen wie Erdöl und Erdgas.",
-                      "Die Militärdiktatur war von 1960 bis 1970."
+                      "Der höchste Berg Amerikas ist der Aconcagua in den argentinischen Anden.",
+                      "Der höchste Berg Amerikas ist der Chimborazo in den argentinischen Anden."
                     ],
                     "subContentId": "15080a79-c83c-4a5f-942b-585ed6de66e8",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Aconcagua ist der höchste Berg außerhalb Asiens.",
-                      "Patagonien liegt im Norden von Argentinien."
+                      "Es erklärte seine Unabhängigkeit von Spanien im Jahr 1816.",
+                      "Es erklärte seine Unabhängigkeit von Spanien im Jahr 1810."
                     ],
                     "subContentId": "041fa4bf-9f66-40bf-ad05-734dc5bc1cc3",
                     "tip": ""
@@ -634,62 +634,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Welche ist die Hauptstadt von Argentinien?",
+                    "question": "Wie heißt die Hauptstadt?",
                     "answers": [
                       "Buenos Aires",
-                      "Santiago",
-                      "Rio de Janeiro",
-                      "Asunción"
+                      "Córdoba",
+                      "Rosario"
                     ],
                     "subContentId": "2ed32100-fa3d-477f-b936-70eeec29b9ae"
                   },
                   {
-                    "question": "Welche Gebirgskette verläuft entlang der Westgrenze zu Chile?",
+                    "question": "Welches Nachbarland liegt im Westen?",
                     "answers": [
-                      "Anden",
-                      "Alpen",
-                      "Himalaya",
-                      "Rocky Mountains"
+                      "Chile",
+                      "Brasilien",
+                      "Uruguay"
                     ],
                     "subContentId": "7849ad32-0c65-4416-83bb-8b15a3ce917c"
                   },
                   {
-                    "question": "Welches Klima prägt den Süden Argentiniens?",
+                    "question": "Wie heißt der höchste Berg Amerikas?",
                     "answers": [
-                      "kalte Winde und Gletscher",
-                      "tropische Regenwälder",
-                      "Wüstenklima",
-                      "gemäßigtes Klima"
+                      "Aconcagua",
+                      "Chimborazo",
+                      "Cotopaxi"
                     ],
                     "subContentId": "63f7258c-f952-48ea-a5ca-80d90688ab4c"
                   },
                   {
-                    "question": "Was exportiert Argentinien vor allem?",
+                    "question": "In welchem Jahr erklärte das Land seine Unabhängigkeit von Spanien?",
                     "answers": [
-                      "Soja, Weizen, Rindfleisch",
-                      "Elektronik",
-                      "Textilien",
-                      "Gold und Silber"
+                      "1816",
+                      "1810",
+                      "1825"
                     ],
                     "subContentId": "b45b69d7-f078-4ec5-8652-e0a96ab76114"
                   },
                   {
-                    "question": "Welcher Tanz hat seinen Ursprung in Argentinien?",
+                    "question": "Welche Musik- und Tanztradition entstand im Raum des Río de la Plata, insbesondere in Buenos Aires und Montevideo?",
                     "answers": [
                       "Tango",
-                      "Salsa",
-                      "Hip-Hop",
-                      "Walzer"
+                      "Reggae",
+                      "Flamenco"
                     ],
                     "subContentId": "d747ec7c-2fe3-4ee3-967d-6e59d6f3247f"
                   },
                   {
-                    "question": "Wo liegt die Pampa-Region?",
+                    "question": "Welche UNESCO-Welterbestätte liegt in diesem Land?",
                     "answers": [
-                      "in der Mitte des Landes",
-                      "im Norden",
-                      "im Osten",
-                      "im Süden"
+                      "der Nationalpark Iguazú",
+                      "die Galápagos-Inseln",
+                      "der Nationalpark Canaima"
                     ],
                     "subContentId": "66bc6b7e-1c48-46e0-a943-82cf572841ed"
                   }

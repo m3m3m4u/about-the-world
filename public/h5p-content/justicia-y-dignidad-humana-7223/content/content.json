@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Justicia* - trato equitativo de todas las personas\n*Dignidad humana* - valor inherente de cada individuo\n*Equidad* - trato igualitario en situaciones similares\n*Discriminación* - trato desigual por origen, apariencia o creencias",
+                "textField": "*Justicia* - equidad en el trato, los procedimientos o la distribución de beneficios y cargas\n*Dignidad humana* - valor inherente de cada individuo\n*Equidad* - trato justo que puede requerir atender necesidades y barreras diferentes\n*Discriminación* - trato injusto basado en características reales o percibidas o en la pertenencia a un grupo",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La justicia exige que respetemos ...* - ... las diferencias de cada persona.\n*La dignidad humana asegura que cada uno ...* - ... sea tratado con respeto.\n*Una sociedad justa protege la dignidad ...* - ... de todos sus miembros.",
+                "textField": "Reconocer el valor de cada persona con independencia de sus logros expresa el principio de dignidad *humana*.\nRepartir beneficios y cargas de manera justa es una cuestión de justicia *distributiva*.\nAplicar los mismos criterios pertinentes a casos similares ayuda a que el procedimiento sea *imparcial*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*En una comunidad, la justicia ...* - ... resuelve conflictos de manera equitativa.\n*Actuar con justicia significa ...* - ... tomar decisiones justas para todos.\n*Cada persona tiene derecho ...* - ... a una vida autodeterminada y respetuosa.",
+                "textField": "Para dar un trato equitativo, puede ser necesario ofrecer apoyos distintos ante necesidades *diferentes*.\nPoder impugnar una decisión que se considera injusta forma parte del derecho a una *revisión*.\nEscuchar a quienes se verán afectados por una norma permite incorporar su *perspectiva* en el procedimiento.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La justicia asegura que todos tengan las mismas oportunidades.",
-                      "La justicia solo la administran las autoridades."
+                      "Reconocer el valor de cada persona con independencia de sus logros expresa el principio de dignidad humana.",
+                      "Reconocer el valor de cada persona con independencia de sus logros expresa el principio de dignidad adquirida por mérito."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La dignidad humana es un derecho fundamental de cada individuo.",
-                      "La dignidad humana depende del estatus social."
+                      "Aplicar los mismos criterios pertinentes a casos similares ayuda a que el procedimiento sea imparcial.",
+                      "Aplicar los mismos criterios pertinentes a casos similares ayuda a que el procedimiento sea arbitrario."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La justicia se implementa a través de leyes e instituciones.",
-                      "La justicia no tiene relación con la dignidad humana."
+                      "Poder impugnar una decisión que se considera injusta forma parte del derecho a una revisión.",
+                      "Poder impugnar una decisión que se considera injusta forma parte del derecho a una aprobación automática."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué es la justicia?",
+                    "question": "Reconocer el valor de cada persona con independencia de sus logros expresa el principio de dignidad ___.",
                     "answers": [
-                      "cada persona es tratada de manera justa (r)",
-                      "garantiza que solo algunos tengan oportunidades",
-                      "solo los poderosos son tratados justamente"
+                      "humana",
+                      "adquirida por mérito",
+                      "otorgada por rango"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Por qué es importante la justicia?",
+                    "question": "Repartir beneficios y cargas de manera justa es una cuestión de justicia ___.",
                     "answers": [
-                      "garantiza una buena convivencia en la comunidad (r)",
-                      "causa tensiones y malentendidos",
-                      "promueve el aislamiento social"
+                      "distributiva",
+                      "procesal exclusivamente",
+                      "retributiva exclusivamente"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué es la dignidad humana?",
+                    "question": "Aplicar los mismos criterios pertinentes a casos similares ayuda a que el procedimiento sea ___.",
                     "answers": [
-                      "valor que cada persona posee desde su nacimiento (r)",
-                      "lo que se puede lograr con dinero",
-                      "algo que depende del estatus social"
+                      "imparcial",
+                      "arbitrario",
+                      "excluyente por diseño"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué puede generar la violación de la dignidad humana?",
+                    "question": "Para dar un trato equitativo, puede ser necesario ofrecer apoyos distintos ante necesidades ___.",
                     "answers": [
-                      "graves consecuencias para las personas afectadas (r)",
-                      "más respeto por la comunidad",
-                      "eliminar los derechos fundamentales"
+                      "diferentes",
+                      "idénticas en todos los aspectos",
+                      "irrelevantes para la tarea"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Cómo se implementa la justicia en la sociedad?",
+                    "question": "Poder impugnar una decisión que se considera injusta forma parte del derecho a una ___.",
                     "answers": [
-                      "a través de leyes e instituciones (r)",
-                      "ignorando los derechos de los demás",
-                      "limitando la equidad entre las personas"
+                      "revisión",
+                      "aprobación automática",
+                      "sanción contra quien reclama"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué significa actuar con justicia?",
+                    "question": "Escuchar a quienes se verán afectados por una norma permite incorporar su ___ en el procedimiento.",
                     "answers": [
-                      "tratar a todas las personas con equidad (r)",
-                      "dar trato especial solo a unos pocos",
-                      "negar las diferencias entre las personas"
+                      "perspectiva",
+                      "calificación escolar",
+                      "dirección postal"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

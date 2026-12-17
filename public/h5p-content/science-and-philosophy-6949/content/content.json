@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Systematic* - methodical and organized approach to study\n*Philosophy* - discipline focused on life’s fundamental questions\n*Ethics* - moral principles that guide research behavior\n*Epistemology* - branch of philosophy studying knowledge",
+                "textField": "*Systematic* - methodical and organized approach to study\n*Philosophy* - discipline focused on life’s fundamental questions\n*Ethics* - systematic inquiry into how we should act and what we should value\n*Epistemology* - branch of philosophy studying knowledge",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Hypotheses* - educated guesses tested through research\n*Phenomena* - observable events or facts in nature\n*Arguments* - logical reasoning used to support ideas\n*Discipline* - branch of study or field of knowledge",
+                "textField": "*Hypotheses* - proposed explanations or claims that can be examined against evidence\n*Phenomena* - observable events or facts in nature\n*Arguments* - sets of statements in which premises are offered in support of a conclusion\n*Discipline* - branch of study or field of knowledge",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Science ...* - ... seeks to explain the natural world.\n*Philosophy ...* - ... questions the meaning of truth and life.\n*Ethics ...* - ... deals with moral dilemmas in research.",
+                "textField": "Repeated observations can increase the support for a hypothesis; they do not necessarily amount to deductive *proof*.\nAsking what distinguishes knowledge from a lucky true belief is a question in *epistemology*.\nDeciding whether a study's risks are acceptable is a question of research *ethics*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Philosophers ...* - ... often critique scientific methods and assumptions.\n*Observation ...* - ... helps form hypotheses and test them.\n*Scientific theories  ...* - ...  rely on evidence and repeatability.",
+                "textField": "An experiment can help separate the effect of one factor from influences that were held *constant*.\nAstronomers can test claims with systematic *observations* even when they cannot manipulate the objects being studied.\nA philosophical argument may test a principle with an imagined situation, or thought *experiment*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Science aims to gain objective knowledge.",
-                      "Science does not require observation to be useful."
+                      "Repeated observations can increase the support for a hypothesis; they do not necessarily amount to deductive proof.",
+                      "Repeated observations can increase the support for a hypothesis; they do not necessarily amount to deductive evidence."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Philosophy deals with fundamental questions about life.",
-                      "Philosophy always involves experiments to test theories."
+                      "Deciding whether a study's risks are acceptable is a question of research ethics.",
+                      "Deciding whether a study's risks are acceptable is a question of research instrument calibration."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Philosophy can help illuminate ethical aspects of science.",
-                      "Ethics in science is not influenced by philosophy."
+                      "Astronomers can test claims with systematic observations even when they cannot manipulate the objects being studied.",
+                      "Astronomers can test claims with systematic guesses even when they cannot manipulate the objects being studied."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What does science use to explain phenomena?",
+                    "question": "Repeated observations can increase the support for a hypothesis; they do not necessarily amount to deductive ___.",
                     "answers": [
-                      "Observations, experiments, and logical thinking",
-                      "Philosophy and arguments",
-                      "Creative writing and artwork"
+                      "proof",
+                      "evidence",
+                      "trials"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What is epistemology in philosophy?",
+                    "question": "Asking what distinguishes knowledge from a lucky true belief is a question in ___.",
                     "answers": [
-                      "The study of knowledge and its limits",
-                      "The study of life and purpose",
-                      "The study of moral questions"
+                      "epistemology",
+                      "aesthetics",
+                      "political philosophy"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What role does philosophy play in science?",
+                    "question": "Deciding whether a study's risks are acceptable is a question of research ___.",
                     "answers": [
-                      "It illuminates ethical and moral aspects",
-                      "It tests scientific hypotheses",
-                      "It produces verifiable experiments"
+                      "ethics",
+                      "instrument calibration",
+                      "citation style"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What are scientific methods based on?",
+                    "question": "An experiment can help separate the effect of one factor from influences that were held ___.",
                     "answers": [
-                      "Experiments and evidence",
-                      "Logical thinking and argumentation",
-                      "Philosophical reflection and ethics"
+                      "constant",
+                      "unknown by design",
+                      "variable in every case"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What is a central method in science?",
+                    "question": "Astronomers can test claims with systematic ___ even when they cannot manipulate the objects being studied.",
                     "answers": [
-                      "Observation",
-                      "Argumentation",
-                      "Ethics"
+                      "observations",
+                      "guesses",
+                      "laboratory interventions on stars"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What does philosophy often not involve?",
+                    "question": "A philosophical argument may test a principle with an imagined situation, or thought ___.",
                     "answers": [
-                      "Experiments",
-                      "Reflection",
-                      "Morality"
+                      "experiment",
+                      "observation",
+                      "instrument"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

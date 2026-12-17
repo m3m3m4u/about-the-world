@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Freiheitsstatue* - Symbol der USA in New York\n*Infrastruktur* - Verkehrs- und Versorgungssysteme eines Landes\n*Geysir* - Heiße Wasserquelle, die ausbricht\n*Flugverkehr* - Reisen mit Flugzeugen zwischen Städten",
+                "textField": "*Freiheitsstatue* - Symbol der USA in New York\n*Infrastruktur* - Verkehrs- und Versorgungssysteme eines Landes\n*Geysir* - heiße Quelle, die zeitweise Wasser und Dampf ausstößt\n*Flugverkehr* - Reisen mit Flugzeugen zwischen Städten",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*New York zieht Touristen ...* - ... aus aller Welt an.\n*Der Grand Canyon beeindruckt ...* - ... viele Besucher jährlich stark.\n*Yellowstone bietet heiße Quellen ...* - ... und sprudelnde Geysire täglich.",
+                "textField": "Wer innerhalb der USA reist, ohne das eigene Land zu verlassen, betreibt *Inlandstourismus*.\nWer Geysire und viele heiße Quellen sehen will, kann den *Yellowstone-Nationalpark* besuchen.\nIm Hafen von New York steht auf Liberty Island die *Freiheitsstatue*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Freiheitsstatue steht ...* - ... auf Liberty Island in New York.\n*Orlando hat Disney World ...* - ... und zahlreiche weitere Attraktionen.\n*Washington, D.C. zeigt ...* - ... viele historische Gebäude und Museen.",
+                "textField": "Der Grand Canyon liegt im Bundesstaat *Arizona*.\nWalt Disney World in Florida öffnete *1971*.\nEin Geysir stößt zeitweise heißes Wasser und *Dampf* aus.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "New York City hat 13,1 Millionen Touristen 2017.",
-                      "Miami ist die Hauptstadt der USA."
+                      "Wer innerhalb der USA reist, ohne das eigene Land zu verlassen, betreibt Inlandstourismus.",
+                      "Wer innerhalb der USA reist, ohne das eigene Land zu verlassen, betreibt internationalen Tourismus."
                     ],
                     "subContentId": "73c822bc-7166-4191-ac96-1f8cf2aa7345",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Grand Canyon liegt in Arizona, USA.",
-                      "Yellowstone liegt in Kalifornien."
+                      "Wer Geysire und viele heiße Quellen sehen will, kann den Yellowstone-Nationalpark besuchen.",
+                      "Wer Geysire und viele heiße Quellen sehen will, kann den Everglades-Nationalpark besuchen."
                     ],
                     "subContentId": "bf4c432b-a39d-4823-aadd-156722ce3509",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Das Weiße Haus ist Sitz des Präsidenten.",
-                      "Hollywood-Schild steht in San Francisco."
+                      "Im Hafen von New York steht auf Liberty Island die Freiheitsstatue.",
+                      "Im Hafen von New York steht auf Liberty Island die Washington-Säule."
                     ],
                     "subContentId": "349f6645-69be-4afe-b0ab-749616f6faad",
                     "tip": ""
@@ -697,11 +697,11 @@
                 },
                 "choices": [
                   {
-                    "question": "Welche Stadt hat die meisten Touristen 2017?",
+                    "question": "Wer innerhalb der USA reist, ohne das eigene Land zu verlassen, betreibt ___.",
                     "answers": [
-                      "New York City",
-                      "Miami",
-                      "Los Angeles"
+                      "Inlandstourismus",
+                      "internationalen Tourismus",
+                      "Auswanderung"
                     ],
                     "subContentId": "4bce2341-5549-40e7-b08f-71ed181404a3"
                   },
@@ -715,11 +715,11 @@
                     "subContentId": "b187a985-7871-42c1-bb85-7ceff02d9ff0"
                   },
                   {
-                    "question": "Welcher Park hat heiße Quellen und Geysire?",
+                    "question": "Wer die Felslandschaften im Yosemite-Tal besuchen will, reist nach ___.",
                     "answers": [
-                      "Yellowstone-Nationalpark",
-                      "Yosemite-Nationalpark",
-                      "Grand Canyon Nationalpark"
+                      "Kalifornien",
+                      "Florida",
+                      "Maine"
                     ],
                     "subContentId": "b7667b7a-f6a8-4e15-b7b8-038d088a9ffe"
                   },
@@ -733,20 +733,20 @@
                     "subContentId": "6ba411ce-3cee-4410-bed1-a311209798c9"
                   },
                   {
-                    "question": "Wer besucht die USA am meisten?",
+                    "question": "Wer Geysire und viele heiße Quellen sehen will, kann den ___ besuchen.",
                     "answers": [
-                      "Touristen aus Mexiko und Kanada",
-                      "Touristen aus Brasilien",
-                      "Touristen aus Russland"
+                      "Yellowstone-Nationalpark",
+                      "Everglades-Nationalpark",
+                      "Biscayne-Nationalpark"
                     ],
                     "subContentId": "3ff2ef04-0437-408c-a2a0-14039c55970f"
                   },
                   {
-                    "question": "Welches Symbol steht für die USA in New York?",
+                    "question": "Im Hafen von New York steht auf Liberty Island die ___.",
                     "answers": [
                       "Freiheitsstatue",
-                      "Hollywood-Schild",
-                      "Washington Monument"
+                      "Washington-Säule",
+                      "Golden Gate Bridge"
                     ],
                     "subContentId": "55bfea77-dff7-4c00-9c00-8d0ae7fa8da3"
                   }

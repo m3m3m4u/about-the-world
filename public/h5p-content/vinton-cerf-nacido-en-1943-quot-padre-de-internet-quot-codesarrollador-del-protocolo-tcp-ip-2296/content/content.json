@@ -247,7 +247,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "a7:a10\n*Fauvismo - Estilo artístico con énfasis en colores puros y vívidos* - \n*Cubismo - Tendencia artística que rompe con la perspectiva tradicional* - \n*Textura - Característica táctil y visual de una superficie en el arte* - \n*Simbolismo - Uso de símbolos para representar ideas o cualidades* -",
+                "textField": "*New Haven* - ¿En qué ciudad nació Vinton Cerf?\n*ARPANET* - ¿Qué red precursora de Internet aparece en su biografía?\n*Bob Kahn* - ¿Con quién colaboró en el desarrollo de TCP/IP?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -341,7 +341,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Abstracto - Arte que no representa objetos de la realidad de manera directa* - \n*Cerámica - Arte de crear objetos de arcilla endurecida por el calor* - \n*Constelaciones - Serie famosa de obras de Joan Miró* - \n*Folklore - Tradición y cultura popular de una comunidad* -",
+                "textField": "*TCP/IP* - ¿Qué conjunto de protocolos ayudó a desarrollar Cerf?\n*MCI* - ¿En qué empresa fue vicepresidente?\n*accesibilidad universal* - ¿Qué principio defiende Cerf respecto al acceso a Internet?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -435,7 +435,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Joan Miró nació en Barcelona ...* - ... el 20 de abril de 1893.\n*Estudió en la Escuela de Bellas ...* - ... Artes de Barcelona.\n*Miró fue influido por el surrealismo ...* - ... y el cubismo.",
+                "textField": "Cerf nació en *New Haven*.\nCerf trabajó en *ARPANET*, precursora de Internet.\nEl texto menciona su colaboración con *Bob Kahn*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -529,7 +529,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Sus obras incluyen texturas ...* - ... y materiales no convencionales.\n*Miró expandió los límites ...* - ... del surrealismo.\n*Recibió reconocimientos y ...* - ... exposiciones internacionales.\n*Su legado sigue inspirando ...* - ... a artistas contemporáneos.",
+                "textField": "Vinton Cerf contribuyó al desarrollo de *TCP/IP*.\nCerf ocupó la vicepresidencia de *MCI*.\nEl texto destaca su compromiso con la *accesibilidad universal*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -635,32 +635,32 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Miró es conocido por su estilo surrealista y abstracto.",
-                      "Joan Miró nunca experimentó con técnicas no convencionales."
+                      "Cerf nació en New Haven.",
+                      "Cerf nació en Chicago."
                     ],
                     "subContentId": "9ad1063d-30ce-470e-8e80-f76eb4459429",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Contribuyó al arte con pinturas, esculturas y cerámicas.",
-                      "Su estilo se mantuvo constante a lo largo de su carrera."
+                      "Cerf trabajó en ARPANET, precursora de Internet.",
+                      "Cerf trabajó en World Wide Web, precursora de Internet."
                     ],
                     "subContentId": "f9435040-242e-445f-92a8-dda4f15e8c5c",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Su primera exposición individual fue en Barcelona en 1918.",
-                      "Miró no tuvo influencia en la cultura popular."
+                      "El texto menciona su colaboración con Bob Kahn.",
+                      "El texto menciona su colaboración con Richard Stallman."
                     ],
                     "subContentId": "ae1850ea-a719-4c15-bda6-15e8c99e0594",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Incorporó elementos de la cultura catalana en su obra.",
-                      "Rechazó la abstracción y el simbolismo en su arte."
+                      "Vinton Cerf contribuyó al desarrollo de TCP/IP.",
+                      "Vinton Cerf contribuyó al desarrollo de COBOL."
                     ],
                     "subContentId": "cf267289-8121-4dff-bf68-de8fd40e387a",
                     "tip": ""
@@ -756,62 +756,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿En qué ciudad nació Joan Miró?",
+                    "question": "¿En qué ciudad nació Vinton Cerf?",
                     "answers": [
-                      "Barcelona",
-                      "Madrid",
-                      "París",
-                      "Roma"
+                      "New Haven",
+                      "Chicago",
+                      "San Francisco"
                     ],
                     "subContentId": "8c0e8dd0-451c-47b8-847e-cfaeee8e5fc8"
                   },
                   {
-                    "question": "¿Qué movimiento artístico influenció fuertemente a Miró?",
+                    "question": "¿Qué red precursora de Internet aparece en su biografía?",
                     "answers": [
-                      "Surrealismo",
-                      "Impresionismo",
-                      "Realismo",
-                      "Expresionismo"
+                      "ARPANET",
+                      "World Wide Web",
+                      "Ethernet"
                     ],
                     "subContentId": "bcdf7ded-be16-4d51-ae8e-e1424769902d"
                   },
                   {
-                    "question": "¿Cuál es una serie famosa de Miró?",
+                    "question": "¿Con quién colaboró en el desarrollo de TCP/IP?",
                     "answers": [
-                      "Constelaciones",
-                      "Naturalezas muertas",
-                      "Paisajes urbanos",
-                      "Retratos"
+                      "Bob Kahn",
+                      "Richard Stallman",
+                      "Robert Noyce"
                     ],
                     "subContentId": "13fa3cb8-906f-461c-be6c-d87f6c578d2a"
                   },
                   {
-                    "question": "¿Qué técnica es notable en la obra de Miró?",
+                    "question": "¿Qué conjunto de protocolos ayudó a desarrollar Cerf?",
                     "answers": [
-                      "Uso de texturas y materiales inusuales",
-                      "Pinceladas gruesas",
-                      "Dibujo detallado",
-                      "Pintura al óleo tradicional"
+                      "TCP/IP",
+                      "COBOL",
+                      "HTML"
                     ],
                     "subContentId": "6b8b31d2-7484-49de-ae9e-a88bb9987f89"
                   },
                   {
-                    "question": "¿Dónde se encuentra la Fundación Joan Miró?",
+                    "question": "¿En qué empresa fue vicepresidente?",
                     "answers": [
-                      "Barcelona",
-                      "Madrid",
-                      "Londres",
-                      "Nueva York"
+                      "MCI",
+                      "Google",
+                      "Intel"
                     ],
                     "subContentId": "dfc54fe5-1b16-40d6-af3a-982f3d187e5c"
                   },
                   {
-                    "question": "¿En qué se destacó Miró además de la pintura?",
+                    "question": "¿Qué principio defiende Cerf respecto al acceso a Internet?",
                     "answers": [
-                      "Escultura y cerámica",
-                      "Fotografía",
-                      "Arquitectura",
-                      "Música"
+                      "accesibilidad universal",
+                      "exclusividad comercial",
+                      "fragmentación regional"
                     ],
                     "subContentId": "706eceab-7e94-499a-b5b8-c6f0f7297ff4"
                   }

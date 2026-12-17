@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Florida Keys* - Kette aus über 200 Koralleninseln\n*Golf von Mexiko* - Meeresgebiet westlich Floridas\n*Atlantischer Ozean* - Ozean östlich Floridas\n*tropisches Klima* - warmes, feuchtes Wetter fast ganzjährig",
+                "textField": "*Florida Keys* - Inselkette südwestlich des Festlands von Florida\n*Golf von Mexiko* - Meeresgebiet westlich Floridas\n*Atlantischer Ozean* - Ozean östlich Floridas\n*tropisches Klima* - warmes, feuchtes Wetter fast ganzjährig",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Korallenriff* - Unterwasserstruktur aus Korallen\n*Kalkstein* - Gestein aus Korallen oder Algen\n*Overseas Highway* - Straße über mehrere Inseln\n*Mahagoni* - einheimischer tropischer Baum",
+                "textField": "*Korallenriff* - Unterwasserstruktur aus Korallen\n*Kalkstein* - Sedimentgestein aus Calciumcarbonat, häufig aus Überresten mariner Organismen\n*Overseas Highway* - Straße über mehrere Inseln\n*Mahagoni* - einheimischer tropischer Baum",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Florida Keys ...* - ... liegen vor der Südspitze Floridas.\n*Key West ...* - ... hat einen natürlichen Tiefwasserhafen am Ende.\n*Der Overseas Highway ...* - ... verbindet viele Inseln der Keys.",
+                "textField": "Der markierte „Southernmost Point“ von Key West ist eine Sehenswürdigkeit, aber *nicht der südlichste Landpunkt der gesamten USA*.\nDer kleine Key-Weißwedelhirsch ist eine Unterart, deren natürliches Verbreitungsgebiet *auf einen Teil der Florida Keys beschränkt ist*.\nDie Seven Mile Bridge gehört zum *Overseas Highway*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Mahagoni wächst ...* - ... auf den tropischen Inseln der Keys.\n*Das drittgrößte Korallenriff ...* - ... liegt im Meer der Florida Keys.\n*Elliott Key ...* - ... befindet sich im Biscayne-Nationalpark im Norden.",
+                "textField": "Die Florida Keys bilden eine *Inselkette* südwestlich vom Festland Floridas.\n*Key West* liegt am westlichen Ende der über die Straße erreichbaren Florida Keys.\n*Korallenriffe* gehören zu den wichtigen marinen Lebensräumen vor den Inseln.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Die Florida Keys erstrecken sich über 290 Kilometer.",
-                      "Die Florida Keys liegen im Pazifik."
+                      "Der markierte „Southernmost Point“ von Key West ist eine Sehenswürdigkeit, aber nicht der südlichste Landpunkt der gesamten USA.",
+                      "Der markierte „Southernmost Point“ von Key West ist eine Sehenswürdigkeit, aber die südlichste Insel Hawaiis."
                     ],
                     "subContentId": "9070cea9-9afb-4a2e-85d7-28629c1f56d2",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Key West ist die bekannteste Stadt der Keys.",
-                      "Die Temperaturen erreichen im Winter 40 Grad."
+                      "Der kleine Key-Weißwedelhirsch ist eine Unterart, deren natürliches Verbreitungsgebiet auf einen Teil der Florida Keys beschränkt ist.",
+                      "Der kleine Key-Weißwedelhirsch ist eine Unterart, deren natürliches Verbreitungsgebiet sämtliche Küsten der USA umfasst."
                     ],
                     "subContentId": "7fbcf92b-33e2-4008-b31e-cf3b478e3dda",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Overseas Highway hat 42 Brücken.",
-                      "Die oberen Keys bestehen aus Sanddünen."
+                      "Die Seven Mile Bridge gehört zum Overseas Highway.",
+                      "Die Seven Mile Bridge gehört zum Florida Turnpike bei Orlando."
                     ],
                     "subContentId": "96dfb5c2-a153-4f45-b4f0-33394dcd6989",
                     "tip": ""
@@ -697,56 +697,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Wie viele Brücken hat der Overseas Highway?",
+                    "question": "Der Overseas Highway ist Teil der U.S. Route 1 und verbindet viele Inseln der Florida Keys ___.",
                     "answers": [
-                      "42 Brücken",
-                      "35 Brücken",
-                      "50 Brücken"
+                      "über Brücken",
+                      "ausschließlich durch Tunnel",
+                      "nur mit Fähren"
                     ],
                     "subContentId": "66e150d2-19ca-43cd-b823-f88a27218e6e"
                   },
                   {
-                    "question": "Welche Insel ist die südlichste der USA?",
+                    "question": "Der markierte „Southernmost Point“ von Key West ist eine Sehenswürdigkeit, aber ___.",
                     "answers": [
-                      "Ballast Key",
-                      "Key West",
-                      "Key Largo"
+                      "nicht der südlichste Landpunkt der gesamten USA",
+                      "die südlichste Insel Hawaiis",
+                      "ein Naturpunkt ohne Bezug zu Key West"
                     ],
                     "subContentId": "1a6731eb-813d-4a74-98ff-fe785f4550f4"
                   },
                   {
-                    "question": "Welches Tier lebt nur auf den Florida Keys?",
+                    "question": "Der kleine Key-Weißwedelhirsch ist eine Unterart, deren natürliches Verbreitungsgebiet ___.",
                     "answers": [
-                      "Key-Weißwedelhirsch",
-                      "Leguan",
-                      "Seelöwe"
+                      "auf einen Teil der Florida Keys beschränkt ist",
+                      "sämtliche Küsten der USA umfasst",
+                      "im südlichen Kalifornien liegt"
                     ],
                     "subContentId": "9fe7c103-8a86-4989-9f1b-4beb696a6c3d"
                   },
                   {
-                    "question": "Welche Pflanze ist einheimisch auf den Keys?",
+                    "question": "Mangroven sind auf Teilen der Florida Keys wichtig, weil sie ___.",
                     "answers": [
-                      "Mahagoni",
-                      "Kokosnuss",
-                      "Limette"
+                      "Lebensräume an der Grenze zwischen Land und Meer bilden",
+                      "ausschließlich auf schneebedeckten Bergen wachsen",
+                      "sich nur in tiefen Süßwasserseen ansiedeln"
                     ],
                     "subContentId": "fcb65885-16e5-4f82-8663-8845a5caffd1"
                   },
                   {
-                    "question": "Welche Insel war früher für Schiffswracks bekannt?",
+                    "question": "Key West liegt nahe einer wichtigen Schifffahrtsregion und wurde historisch auch durch ___ geprägt.",
                     "answers": [
-                      "Key West",
-                      "Dry Tortugas",
-                      "Marquesas Keys"
+                      "die Bergung gestrandeter Schiffe",
+                      "den Walfang in der Beringstraße",
+                      "den Kanalbau in den Rocky Mountains"
                     ],
                     "subContentId": "a296e123-d4d3-45f7-8fdf-71fdb521d0c3"
                   },
                   {
-                    "question": "Wie lang ist die Seven Mile Bridge?",
+                    "question": "Die Seven Mile Bridge gehört zum ___.",
                     "answers": [
-                      "Elf Kilometer",
-                      "Sieben Kilometer",
-                      "Fünf Kilometer"
+                      "Overseas Highway",
+                      "Florida Turnpike bei Orlando",
+                      "Interstate 95 bei Jacksonville"
                     ],
                     "subContentId": "c3548ae7-c173-4fa9-b357-d52f3894d1a2"
                   }

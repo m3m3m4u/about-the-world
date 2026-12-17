@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Psicometria* - scienza della misurazione psichica\n*Test psicometrici* - strumenti per misurare caratteristiche psicologiche\n*Affidabilità* - misurazione precisa e coerente\n*Validità* - misura corretta della caratteristica",
+                "textField": "*Psicometria* - scienza della misurazione psichica\n*Test psicometrici* - strumenti per misurare caratteristiche psicologiche\n*Affidabilità* - coerenza e precisione dei punteggi nelle condizioni di misurazione pertinenti\n*Validità* - grado in cui prove e teoria sostengono l’interpretazione dei punteggi per un uso specifico",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Normazione* - processo di creazione di un gruppo di confronto\n*Test di prestazione* - valutano abilità cognitive\n*Test di personalità* - misurano tratti come estroversione\n*Ricerca educativa* - studio delle capacità di apprendimento",
+                "textField": "*Normazione* - raccolta e analisi di punteggi di riferimento per interpretare un risultato individuale\n*Test di prestazione* - valutano abilità cognitive\n*Test di personalità* - misurano tratti come estroversione\n*Ricerca educativa* - studio delle capacità di apprendimento",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*La psicometria è una scienza che studia ...* - ... le caratteristiche psichiche degli individui.\n*I test psicometrici misurano tratti della ...* - ... personalità e abilità cognitive.\n*Un test affidabile fornisce risultati coerenti ...* - ... e precisi nel tempo.",
+                "textField": "L’affidabilità riguarda quanto i punteggi sono coerenti e precisi in *condizioni di misurazione comparabili*.\nLa validità riguarda quanto le prove disponibili sostengono l’interpretazione dei punteggi per *l’uso previsto*.\nLe norme di un test permettono di confrontare un punteggio con quelli di *un gruppo di riferimento pertinente*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*La validità di un test indica quanto ...* - ... misura ciò che è stato progettato.\n*Gli psicologi devono considerare i contesti ...* - ... culturali nello sviluppo dei test.\n*I test di prestazione valutano abilità come ...* - ... il pensiero logico o la memoria.",
+                "textField": "Un test *affidabile* non è necessariamente valido per ogni uso.\nLa *standardizzazione* rende più uniformi le condizioni di somministrazione e correzione.\nUn questionario di personalità può misurare tratti come l’*estroversione*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "I test psicometrici misurano le caratteristiche psicologiche.",
-                      "Un test psicometrico misura solo l’intelligenza."
+                      "L’affidabilità riguarda quanto i punteggi sono coerenti e precisi in condizioni di misurazione comparabili.",
+                      "L’affidabilità riguarda quanto i punteggi sono coerenti e precisi in qualunque situazione possibile."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Gli psicologi sviluppano test per misurare l’intelligenza.",
-                      "Un test affidabile dà risultati casuali."
+                      "La validità riguarda quanto le prove disponibili sostengono l’interpretazione dei punteggi per l’uso previsto.",
+                      "La validità riguarda quanto le prove disponibili sostengono l’interpretazione dei punteggi per ogni uso futuro immaginabile."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La validità misura se un test è corretto.",
-                      "La psicometria non ha applicazioni in psicologia del personale."
+                      "Le norme di un test permettono di confrontare un punteggio con quelli di un gruppo di riferimento pertinente.",
+                      "Le norme di un test permettono di confrontare un punteggio con quelli di chi ha ottenuto il punteggio più alto al mondo."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,54 +712,54 @@
                 },
                 "choices": [
                   {
-                    "question": "Cosa misura la psicometria?",
+                    "question": "La psicometria studia come sviluppare e valutare strumenti di ___.",
                     "answers": [
-                      "le caratteristiche psichiche (r)",
-                      "la personalità",
-                      "l’intelligenza"
+                      "misurazione psicologica",
+                      "misura della temperatura",
+                      "archiviazione in ordine alfabetico"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Qual è il compito principale dei test psicometrici?",
+                    "question": "Prima di usare un test per decidere qualcosa, è importante definire che cosa misura e per quale ___ si vogliono interpretare i punteggi.",
                     "answers": [
-                      "misurare le caratteristiche psicologiche (r)",
-                      "valutare la cultura",
-                      "misurare la forza fisica"
+                      "scopo",
+                      "mese",
+                      "carattere tipografico"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Cosa indica l’affidabilità di un test?",
+                    "question": "L’affidabilità riguarda quanto i punteggi sono coerenti e precisi in ___.",
                     "answers": [
-                      "la precisione e coerenza dei risultati (r)",
-                      "la validità delle risposte",
-                      "la velocità nella somministrazione"
+                      "condizioni di misurazione comparabili",
+                      "qualunque situazione possibile",
+                      "una sola misurazione isolata"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Cosa significa validità in un test?",
+                    "question": "La validità riguarda quanto le prove disponibili sostengono l’interpretazione dei punteggi per ___.",
                     "answers": [
-                      "misura ciò che deve misurare (r)",
-                      "misura la cultura di una persona",
-                      "fornisce risultati rapidi"
+                      "l’uso previsto",
+                      "ogni uso futuro immaginabile",
+                      "il solo calcolo della media"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Perché è importante la normazione di un test?",
+                    "question": "Le norme di un test permettono di confrontare un punteggio con quelli di ___.",
                     "answers": [
-                      "per confrontare i risultati con un gruppo di riferimento (r)",
-                      "per misurare l’intelligenza",
-                      "per garantire la validità"
+                      "un gruppo di riferimento pertinente",
+                      "chi ha ottenuto il punteggio più alto al mondo",
+                      "qualsiasi gruppo scelto a caso"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
                     "question": "A cosa serve il test di personalità?",
                     "answers": [
-                      "misurare tratti come estroversione (r)",
+                      "misurare tratti come estroversione",
                       "valutare abilità logiche",
                       "misurare l’intelligenza"
                     ],

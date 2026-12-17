@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Cambio demográfico* - alteración en estructura de edades\n*Tasa de natalidad* - número de nacimientos en una población\n*Mano de obra* - conjunto de trabajadores disponibles\n*Sistema social* - estructura que ofrece prestaciones a población",
+                "textField": "*Cambio demográfico* - alteración en estructura de edades\n*Tasa de natalidad* - nacimientos vivos por cada mil habitantes en un año\n*Mano de obra* - conjunto de trabajadores disponibles\n*Sistema social* - estructura que ofrece prestaciones a población",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Pensión pública* - pago económico a personas jubiladas\n*Prestaciones* - beneficios recibidos del sistema social\n*Migración* - movimiento de personas entre países\n*Capacitación continua* - formación permanente para trabajadores",
+                "textField": "*Pensión pública* - pago económico a personas jubiladas\n*Prestaciones* - beneficios recibidos del sistema social\n*Migración* - cambio de residencia dentro de un país o entre países\n*Capacitación continua* - formación permanente para trabajadores",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La población envejece ...* - ... y la natalidad disminuye constantemente.\n*Las empresas buscan ...* - ... soluciones para menos trabajadores disponibles.\n*Los sistemas sociales ...* - ... reciben menos contribuciones y más prestaciones.",
+                "textField": "La población cambia con los nacimientos, las defunciones y la *migración*.\nEl envejecimiento demográfico implica un aumento de la proporción de personas *mayores*.\nEn un sistema de pensiones de reparto, las prestaciones se financian principalmente con *ingresos y aportaciones* actuales.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La migración puede ...* - ... ayudar a aliviar la escasez laboral.\n*El sistema de pensiones ...* - ... enfrenta mayores desafíos económicos.\n*La capacitación continua ...* - ... mejora la empleabilidad de los mayores.",
+                "textField": "El número de personas que trabajan depende del tamaño de la población en edad laboral y de su *participación en el mercado laboral*.\nLa formación permite adquirir *competencias* que se necesitan cuando cambian los puestos disponibles.\nLos servicios de apoyo en casa pueden cubrir parte de la demanda creciente de cuidados de *larga duración*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "El cambio demográfico afecta la estructura de edades.",
-                      "La tasa de natalidad está aumentando rápidamente."
+                      "La población cambia con los nacimientos, las defunciones y la migración.",
+                      "La población cambia con los nacimientos, las defunciones y la longitud geográfica."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Hay más personas mayores que jóvenes en muchos países.",
-                      "Las personas mayores dejan el trabajo temprano."
+                      "En un sistema de pensiones de reparto, las prestaciones se financian principalmente con ingresos y aportaciones actuales.",
+                      "En un sistema de pensiones de reparto, las prestaciones se financian principalmente con ahorros privados de cada jubilado exclusivamente actuales."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La escasez de mano de obra joven está creciendo.",
-                      "Los sistemas sociales tienen más contribuyentes jóvenes."
+                      "La formación permite adquirir competencias que se necesitan cuando cambian los puestos disponibles.",
+                      "La formación permite adquirir coordenadas de residencia que se necesitan cuando cambian los puestos disponibles."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué describe el cambio demográfico?",
+                    "question": "La población cambia con los nacimientos, las defunciones y la ___.",
                     "answers": [
-                      "alteración en la estructura de edades",
-                      "aumento en la población joven",
-                      "disminución del número de ancianos"
+                      "migración",
+                      "longitud geográfica",
+                      "duración del año"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Por qué hay escasez de mano de obra joven?",
+                    "question": "El envejecimiento demográfico implica un aumento de la proporción de personas ___.",
                     "answers": [
-                      "porque la tasa de natalidad disminuye",
-                      "porque hay demasiados trabajadores mayores",
-                      "porque hay exceso de inmigración"
+                      "mayores",
+                      "recién nacidas por definición",
+                      "de una misma profesión"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué problema enfrentan los sistemas sociales?",
+                    "question": "En un sistema de pensiones de reparto, las prestaciones se financian principalmente con ___ actuales.",
                     "answers": [
-                      "menos jóvenes aportan contribuciones",
-                      "más jóvenes reciben pensiones",
-                      "disminuye el número de personas mayores"
+                      "ingresos y aportaciones",
+                      "ahorros privados de cada jubilado exclusivamente",
+                      "ventas de viviendas de los beneficiarios"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué medida ayuda a mitigar el cambio demográfico?",
+                    "question": "El número de personas que trabajan depende del tamaño de la población en edad laboral y de su ___.",
                     "answers": [
-                      "promover la tasa de natalidad",
-                      "reducir la inmigración",
-                      "disminuir el empleo de personas mayores"
+                      "participación en el mercado laboral",
+                      "lugar de nacimiento como único factor",
+                      "edad al nacer"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Cómo afecta el cambio demográfico al mercado laboral?",
+                    "question": "La formación permite adquirir ___ que se necesitan cuando cambian los puestos disponibles.",
                     "answers": [
-                      "aumenta la demanda en sectores especializados",
-                      "disminuye la necesidad de formación continua",
-                      "reduce el trabajo en atención a mayores"
+                      "competencias",
+                      "coordenadas de residencia",
+                      "años de edad"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Cuál es un desafío de la migración según el texto?",
+                    "question": "Los servicios de apoyo en casa pueden cubrir parte de la demanda creciente de cuidados de ___.",
                     "answers": [
-                      "integrar a los nuevos trabajadores",
-                      "reducir la población joven",
-                      "aumentar la tasa de natalidad"
+                      "larga duración",
+                      "urgencia únicamente",
+                      "asistencia escolar"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

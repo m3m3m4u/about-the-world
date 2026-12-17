@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Metropolregion* - großes städtisches Gebiet mit Bevölkerung\n*Einwohner* - Menschen, die in Gebiet leben\n*Pazifikküste* - Küstenregion am Pazifischen Ozean\n*Gebirge* - hohe, zusammenhängende Bergketten",
+                "textField": "*Metropolregion* - Großstadt mit wirtschaftlich und verkehrlich eng verbundenem Umland\n*Einwohner* - Menschen, die in Gebiet leben\n*Pazifikküste* - Küstenregion am Pazifischen Ozean\n*Gebirge* - hohe, zusammenhängende Bergketten",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Wirtschaftsleistung* - Wert aller produzierten Güter\n*Filmindustrie* - Branche für Filmproduktion und Kino\n*Autobahn* - Schnellstraße für Fernverkehr\n*Militärbasis* - Gelände für militärische Einrichtungen",
+                "textField": "*Wirtschaftsleistung* - Wert der in einem bestimmten Gebiet und Zeitraum erzeugten Waren und Dienstleistungen\n*Filmindustrie* - Branche für Filmproduktion und Kino\n*Autobahn* - Schnellstraße für Fernverkehr\n*Militärbasis* - Gelände für militärische Einrichtungen",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Los Angeles ist das Zentrum ...* - ... der Metropolregion.\n*Die I-10 verbindet ...* - ... die Pazifik- und Atlantikküste.\n*Die Filmindustrie trägt stark ...* - ... zur Wirtschaft der Region bei.",
+                "textField": "Der Begriff „Greater Los Angeles“ bezeichnet Los Angeles und *sein städtisches Umland*.\nDie Interstate 10 führt von Kalifornien bis nach *Florida*.\nNordöstlich von Los Angeles beginnt die *Mojave-Wüste*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*San Bernardino Mountains prägen ...* - ... das Landschaftsbild der Region.\n*Los Angeles International Airport ist ...* - ... einer der größten der Welt.\n*Fort Irwin Military Reservation befindet sich ...* - ... in der Mojave-Wüste Kaliforniens.",
+                "textField": "Die Filmindustrie von Los Angeles ist besonders mit *Hollywood* verbunden.\nLos Angeles liegt im Süden des Bundesstaates *Kalifornien*.\nDas Kürzel *LAX* steht für den internationalen Flughafen von Los Angeles.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Die Greater Los Angeles Area liegt in Südkalifornien.",
-                      "Los Angeles liegt an der Ostküste der USA."
+                      "Der Begriff „Greater Los Angeles“ bezeichnet Los Angeles und sein städtisches Umland.",
+                      "Der Begriff „Greater Los Angeles“ bezeichnet Los Angeles und nur seinen Stadtkern."
                     ],
                     "subContentId": "43e9f125-6b98-4fdb-ade2-74742ea18b3b",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los Angeles hat etwa 3,8 Millionen Einwohner.",
-                      "Die Metropolregion hat weniger als 10 Millionen Einwohner."
+                      "Die Interstate 10 führt von Kalifornien bis nach Florida.",
+                      "Die Interstate 10 führt von Kalifornien bis nach Maine."
                     ],
                     "subContentId": "6642c2d8-2980-4daf-8556-ce056eb283f0",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die I-5 führt von Mexiko bis Kanada.",
-                      "Die Mojave-Wüste liegt im Westen von Kalifornien."
+                      "Nordöstlich von Los Angeles beginnt die Mojave-Wüste.",
+                      "Nordöstlich von Los Angeles beginnt die Chihuahua-Wüste."
                     ],
                     "subContentId": "57dcd829-1c13-4ee5-8958-ac0311bec84f",
                     "tip": ""
@@ -697,56 +697,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Wie viele Einwohner hat die Greater Los Angeles Area?",
+                    "question": "Der Begriff „Greater Los Angeles“ bezeichnet Los Angeles und ___.",
                     "answers": [
-                      "18,6 Millionen",
-                      "3,8 Millionen",
-                      "10 Millionen"
+                      "sein städtisches Umland",
+                      "nur seinen Stadtkern",
+                      "den gesamten Bundesstaat Kalifornien"
                     ],
                     "subContentId": "0b209d04-76e8-40f6-bf6f-b3e2b8546ce5"
                   },
                   {
-                    "question": "Welcher Berg ist der höchste der Region?",
+                    "question": "Der San Gorgonio Mountain gehört zu den ___ östlich von Los Angeles.",
                     "answers": [
-                      "San Gorgonio Mountain",
-                      "San Bernardino Mountain",
-                      "Santa Ana Mountain"
+                      "San Bernardino Mountains",
+                      "Santa Monica Mountains",
+                      "Hollywood Hills"
                     ],
                     "subContentId": "063fc86f-1f7d-4aaa-85c9-574a0dd6d742"
                   },
                   {
-                    "question": "Welche Stadt ist das Herz der Metropolregion?",
+                    "question": "Die Kernstadt der Greater Los Angeles Area heißt ___.",
                     "answers": [
                       "Los Angeles",
-                      "Anaheim",
-                      "Long Beach"
+                      "San Diego",
+                      "San Francisco"
                     ],
                     "subContentId": "74ed94d7-e5ea-4444-803b-710a04176647"
                   },
                   {
-                    "question": "Welche Autobahn verbindet die Pazifik- und Atlantikküste?",
+                    "question": "Die Interstate 10 führt von Kalifornien bis nach ___.",
                     "answers": [
-                      "I-10",
-                      "I-5",
-                      "I-15"
+                      "Florida",
+                      "Maine",
+                      "Washington"
                     ],
                     "subContentId": "ac76366e-b8bf-45a3-aa06-fb8944ede931"
                   },
                   {
-                    "question": "Wo befindet sich der Los Angeles International Airport?",
+                    "question": "Der Los Angeles International Airport trägt das Kürzel ___.",
                     "answers": [
-                      "Los Angeles",
-                      "Burbank",
-                      "Santa Ana"
+                      "LAX",
+                      "JFK",
+                      "ORD"
                     ],
                     "subContentId": "f7112006-c35b-4937-a7da-2056789296b0"
                   },
                   {
-                    "question": "Welche Wüstenregion liegt in der Metropolregion?",
+                    "question": "Nordöstlich von Los Angeles beginnt die ___.",
                     "answers": [
                       "Mojave-Wüste",
-                      "Sonora-Wüste",
-                      "Death Valley"
+                      "Chihuahua-Wüste",
+                      "Atacama-Wüste"
                     ],
                     "subContentId": "8da5ab9d-b464-417a-bb41-dacd5ef9d28d"
                   }

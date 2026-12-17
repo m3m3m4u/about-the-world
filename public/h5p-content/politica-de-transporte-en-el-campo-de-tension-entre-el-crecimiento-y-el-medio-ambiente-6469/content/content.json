@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Política de transporte* - planificación y organización del transporte\n*Medios de transporte* - vehículos o sistemas para desplazarse\n*Vías de transporte* - caminos o rutas para tránsito\n*Emisiones* - gases contaminantes liberados al ambiente",
+                "textField": "*Política de transporte* - planificación y organización del transporte\n*Medios de transporte* - vehículos o sistemas para desplazarse\n*Vías de transporte* - caminos o rutas para tránsito\n*Emisiones* - liberación al aire de gases o partículas procedentes de una fuente",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Congestión* - exceso de vehículos causando atascos\n*Movilidad* - capacidad de moverse de un lugar a otro\n*Carsharing* - compartir vehículos entre varias personas\n*Planificación urbana* - diseño de ciudades para facilitar movilidad",
+                "textField": "*Congestión* - exceso de vehículos causando atascos\n*Movilidad* - capacidad de moverse de un lugar a otro\n*Carsharing* - servicio que permite a distintas personas usar por turnos una flota de vehículos\n*Planificación urbana* - organización del uso del suelo, las infraestructuras y los servicios urbanos",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La política de transporte ...* - ... organiza medios y vías eficientes.\n*Los coches privados ...* - ... causan contaminación y ruido en ciudades.\n*El crecimiento económico ...* - ... aumenta la demanda de transporte.",
+                "textField": "Para comparar emisiones por persona en trayectos de distinta longitud, se pueden expresar en gramos por *pasajero-kilómetro*.\nSi dos autobuses iguales hacen el mismo recorrido y consumen lo mismo, el que lleva más personas emite menos por *pasajero*.\nUn vehículo eléctrico no emite gases por el tubo de escape, pero generar su *electricidad* sí puede producir emisiones.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Los autobuses y trenes ...* - ... transportan personas de forma rápida.\n*La movilidad futura ...* - ... será más respetuosa con el ambiente.\n*Las ciclovías y caminos ...* - ... fomentan la movilidad sostenible urbana.",
+                "textField": "Para evaluar cuánto espacio necesita la circulación no basta con contar los carriles: también importa cuánto suelo ocupan los *estacionamientos*.\nEl despacho de productos por tren y su reparto final por camión es un ejemplo de transporte *intermodal*.\nConstruir una acera continua hasta el centro de salud mejora el *acceso* a pie, aunque no cambie la distancia en línea recta.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La política de transporte regula cómo se desplazan bienes.",
-                      "La política de transporte solo se ocupa del tráfico aéreo."
+                      "Para comparar emisiones por persona en trayectos de distinta longitud, se pueden expresar en gramos por pasajero-kilómetro.",
+                      "Para comparar emisiones por persona en trayectos de distinta longitud, se pueden expresar en gramos por pasajero sin tener en cuenta el recorrido."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El tráfico eficiente es tarea principal de la política.",
-                      "El aumento del tráfico no afecta al medio ambiente."
+                      "Un vehículo eléctrico no emite gases por el tubo de escape, pero generar su electricidad sí puede producir emisiones.",
+                      "Un vehículo eléctrico no emite gases por el tubo de escape, pero generar su aire interior sí puede producir emisiones."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El transporte público reduce la congestión del tráfico.",
-                      "El transporte público genera más contaminación que coches."
+                      "El despacho de productos por tren y su reparto final por camión es un ejemplo de transporte intermodal.",
+                      "El despacho de productos por tren y su reparto final por camión es un ejemplo de transporte exclusivamente ferroviario."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué regula la política de transporte?",
+                    "question": "Para comparar emisiones por persona en trayectos de distinta longitud, se pueden expresar en gramos por ___.",
                     "answers": [
-                      "cómo se trasladan personas y bienes",
-                      "solo el transporte público",
-                      "solo la construcción de vías"
+                      "pasajero-kilómetro",
+                      "pasajero sin tener en cuenta el recorrido",
+                      "kilómetro de carretera construida"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Cuál es un desafío principal de la política de transporte?",
+                    "question": "Si dos autobuses iguales hacen el mismo recorrido y consumen lo mismo, el que lleva más personas emite menos por ___.",
                     "answers": [
-                      "hacer el tráfico eficiente",
-                      "eliminar el transporte público",
-                      "aumentar el número de coches"
+                      "pasajero",
+                      "autobús",
+                      "litro de combustible"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué medio de transporte es más respetuoso con el ambiente?",
+                    "question": "Un vehículo eléctrico no emite gases por el tubo de escape, pero generar su ___ sí puede producir emisiones.",
                     "answers": [
-                      "transporte público",
-                      "coches privados",
-                      "aviones"
+                      "electricidad",
+                      "aire interior",
+                      "velocidad"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué contribuye al cambio climático según el texto?",
+                    "question": "Para evaluar cuánto espacio necesita la circulación no basta con contar los carriles: también importa cuánto suelo ocupan los ___.",
                     "answers": [
-                      "emisiones de CO2",
-                      "uso de bicicletas",
-                      "conducción autónoma"
+                      "estacionamientos",
+                      "horarios",
+                      "billetes"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué busca la planificación urbana sostenible?",
+                    "question": "El despacho de productos por tren y su reparto final por camión es un ejemplo de transporte ___.",
                     "answers": [
-                      "proteger el medio ambiente",
-                      "aumentar coches privados",
-                      "eliminar transporte público"
+                      "intermodal",
+                      "exclusivamente ferroviario",
+                      "sin carretera"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Cuál es una tecnología futura mencionada?",
+                    "question": "Construir una acera continua hasta el centro de salud mejora el ___ a pie, aunque no cambie la distancia en línea recta.",
                     "answers": [
-                      "vehículos eléctricos",
-                      "motores de combustión",
-                      "carros a gasolina"
+                      "acceso",
+                      "consumo de combustible del autobús",
+                      "ancho de vía"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

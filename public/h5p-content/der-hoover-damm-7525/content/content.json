@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Hoover-Damm steht ...* - ... im Black Canyon von Nevada.\n*Der Colorado River fließt ...* - ... durch zwei Bundesstaaten hindurch.\n*Der Damm wurde gebaut ...* - ... zur Kontrolle von Überschwemmungen.",
+                "textField": "Der Hoover-Damm ragt etwa *221 Meter* hoch auf.\nDie Oberfläche von Lake Mead ändert sich mit *dem Wasserstand*.\nDie jährliche Stromerzeugung hängt unter anderem ab von *der Wassermenge und der nutzbaren Fallhöhe*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Stausee Lake Mead ...* - ... speichert Milliarden Kubikmeter Wasser.\n*Die Turbinen erzeugen ...* - ... Strom für viele Haushalte jährlich.\n*Die Betonblöcke wurden ...* - ... während des Baus gekühlt mit Wasser.",
+                "textField": "Der Damm staut den Colorado River zu *Lake Mead* auf.\nDer Hoover-Damm liegt im *Black Canyon* zwischen Nevada und Arizona.\nDer Name des Damms erinnert an den US-Präsidenten *Herbert Hoover*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Der Hoover-Damm liegt zwischen Nevada und Arizona.",
-                      "Der Hoover-Damm liegt in Kalifornien."
+                      "Der Hoover-Damm ragt etwa 221 Meter hoch auf.",
+                      "Der Hoover-Damm ragt etwa 121 Meter hoch auf."
                     ],
                     "subContentId": "462a75fa-b217-468f-87d9-5deb3e81cd7c",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Damm staut den Colorado River auf.",
-                      "Der Damm erzeugt keinen Strom."
+                      "Die Oberfläche von Lake Mead ändert sich mit dem Wasserstand.",
+                      "Die Oberfläche von Lake Mead ändert sich mit der Zahl der Turbinen allein."
                     ],
                     "subContentId": "aae5be4c-1e1f-414e-86c1-928d73de118b",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Bau dauerte von 1931 bis 1935.",
-                      "Lake Mead ist kleiner als 100 Quadratkilometer."
+                      "Die jährliche Stromerzeugung hängt unter anderem ab von der Wassermenge und der nutzbaren Fallhöhe.",
+                      "Die jährliche Stromerzeugung hängt unter anderem ab von der Zahl der Straßenfahrzeuge auf dem Damm."
                     ],
                     "subContentId": "c7db0693-7b93-47b5-99c8-dc2f7bc594a3",
                     "tip": ""
@@ -706,11 +706,11 @@
                     "subContentId": "ed7998b5-f97a-48a7-a95b-223f928bd3f2"
                   },
                   {
-                    "question": "Wie hoch ist der Hoover-Damm?",
+                    "question": "Der Hoover-Damm ragt etwa ___ hoch auf.",
                     "answers": [
                       "221 Meter",
-                      "150 Meter",
-                      "300 Meter"
+                      "121 Meter",
+                      "321 Meter"
                     ],
                     "subContentId": "bd28cbec-eada-47ba-87b5-1897dab99da2"
                   },
@@ -724,20 +724,20 @@
                     "subContentId": "8d7bc5c7-065b-43bc-8c63-76e2e86549f1"
                   },
                   {
-                    "question": "Wie groß ist die Fläche des Lake Mead?",
+                    "question": "Die Oberfläche von Lake Mead ändert sich mit ___.",
                     "answers": [
-                      "639 Quadratkilometer",
-                      "500 Quadratkilometer",
-                      "1000 Quadratkilometer"
+                      "dem Wasserstand",
+                      "der Zahl der Turbinen allein",
+                      "der Uhrzeit des Sonnenaufgangs"
                     ],
                     "subContentId": "8abaeca4-585a-4fbb-bc6c-29f53a295e35"
                   },
                   {
-                    "question": "Wie viel Strom erzeugt der Damm jährlich?",
+                    "question": "Die jährliche Stromerzeugung hängt unter anderem ab von ___.",
                     "answers": [
-                      "4 Terawattstunden",
-                      "2 Terawattstunden",
-                      "10 Terawattstunden"
+                      "der Wassermenge und der nutzbaren Fallhöhe",
+                      "der Zahl der Straßenfahrzeuge auf dem Damm",
+                      "der Höhe der Staumauer allein unabhängig vom Wasserstand"
                     ],
                     "subContentId": "4ff4f48e-1dfb-4395-a4d9-f54be4096a02"
                   },

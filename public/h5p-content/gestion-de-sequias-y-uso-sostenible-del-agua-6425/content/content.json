@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Sequía* - falta prolongada de lluvias\n*Gestión* - administración organizada de recursos\n*Sostenible* - que se mantiene sin agotar recursos\n*Reciclaje* - reutilización tras tratamiento",
+                "textField": "*Sequía* - período prolongado de precipitación o disponibilidad de agua inferiores a lo habitual\n*Gestión* - administración organizada de recursos\n*Sostenible* - que se mantiene sin agotar recursos\n*Reciclaje* - reutilización tras tratamiento",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Riego por goteo* - sistema que entrega agua directa a raíces\n*Aguas residuales* - agua ya usada o contaminada\n*Hambruna* - escasez extrema de alimentos\n*Subterránea* - situada debajo de la tierra",
+                "textField": "*Riego por goteo* - suministro gradual de agua cerca de la zona radicular de las plantas\n*Aguas residuales* - agua ya usada o contaminada\n*Hambruna* - escasez extrema de alimentos\n*Subterránea* - situada debajo de la tierra",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Los agricultores modernos ahorran agua ...* - ... gracias a nuevas tecnologías.\n*Las sequías largas secan los suelos ...* - ... y bajan el nivel del agua.\n*El reciclaje de agua es esencial ...* - ... en regiones secas del mundo.",
+                "textField": "Una sequía meteorológica es un período prolongado con precipitación *inferior* a la habitual en el lugar.\nLa sequía hidrológica puede manifestarse en caudales y niveles de embalses *más bajos de lo habitual*.\nReparar fugas en tuberías reduce pérdidas en la red de *distribución*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La gestión de sequías ayuda mucho ...* - ... en tiempos de escasez hídrica.\n*Los animales sufren con la sequía ...* - ... por falta de comida y agua.\n*La agricultura sostenible conserva recursos ...* - ... y protege el medio ambiente.",
+                "textField": "El riego por *goteo* suministra agua cerca de las raíces; el ahorro total también depende de la superficie regada.\nExtraer agua de un acuífero más rápido de lo que se repone puede hacer bajar su nivel *freático*.\nUn plan de sequía anticipa cómo gestionar la demanda y proteger las necesidades básicas y de los *ecosistemas*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "El agua es un recurso limitado.",
-                      "La sequía mejora la calidad del suelo."
+                      "Una sequía meteorológica es un período prolongado con precipitación inferior a la habitual en el lugar.",
+                      "Una sequía meteorológica es un período prolongado con precipitación igual a la habitual en el lugar."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El riego por goteo ahorra agua.",
-                      "El reciclaje aumenta el consumo de agua."
+                      "Reparar fugas en tuberías reduce pérdidas en la red de distribución.",
+                      "Reparar fugas en tuberías reduce pérdidas en la red de transmisión eléctrica."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La sequía afecta también a los animales.",
-                      "El uso sostenible agota los recursos hídricos."
+                      "Extraer agua de un acuífero más rápido de lo que se repone puede hacer bajar su nivel freático.",
+                      "Extraer agua de un acuífero más rápido de lo que se repone puede hacer bajar su nivel de mareas."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué es la gestión de sequías?",
+                    "question": "Una sequía meteorológica es un período prolongado con precipitación ___ a la habitual en el lugar.",
                     "answers": [
-                      "medidas para enfrentar escasez de agua",
-                      "técnicas para producir agua",
-                      "uso excesivo de agua"
+                      "inferior",
+                      "igual",
+                      "superior"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Por qué es importante usar agua sosteniblemente?",
+                    "question": "La sequía hidrológica puede manifestarse en caudales y niveles de embalses ___.",
                     "answers": [
-                      "para que haya agua en el futuro",
-                      "para gastar más recursos",
-                      "para llenar los ríos"
+                      "más bajos de lo habitual",
+                      "gravados con mayores tarifas",
+                      "más altos con lluvias abundantes"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Cómo se produce una sequía?",
+                    "question": "Reparar fugas en tuberías reduce pérdidas en la red de ___.",
                     "answers": [
-                      "por falta prolongada de lluvia",
-                      "por exceso de riego",
-                      "por tormentas frecuentes"
+                      "distribución",
+                      "transmisión eléctrica",
+                      "transporte ferroviario"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué efecto tiene la sequía en el suelo?",
+                    "question": "El riego por ___ suministra agua cerca de las raíces; el ahorro total también depende de la superficie regada.",
                     "answers": [
-                      "se deteriora y dificulta la agricultura",
-                      "se vuelve más fértil",
-                      "crecen más plantas"
+                      "goteo",
+                      "inundación sin control",
+                      "canales de desagüe"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué ejemplo es un sistema de riego eficiente?",
+                    "question": "Extraer agua de un acuífero más rápido de lo que se repone puede hacer bajar su nivel ___.",
                     "answers": [
-                      "riego por goteo",
-                      "regar con manguera",
-                      "inundación de campos"
+                      "freático",
+                      "de mareas",
+                      "de lluvias"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Para qué se recicla el agua?",
+                    "question": "Un plan de sequía anticipa cómo gestionar la demanda y proteger las necesidades básicas y de los ___.",
                     "answers": [
-                      "para reducir el consumo total",
-                      "para desperdiciar menos electricidad",
-                      "para limpiar los ríos"
+                      "ecosistemas",
+                      "medidores exclusivamente",
+                      "embalses fuera de la cuenca por definición"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

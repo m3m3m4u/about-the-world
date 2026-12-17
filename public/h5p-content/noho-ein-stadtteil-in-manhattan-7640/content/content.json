@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*NoHo* - North of Houston Street\n*SoHo* - South of Houston Street\n*Immobilienmakler* - verkaufen oder vermieten Häuser\n*Stadtteil* - abgegrenztes Gebiet einer Stadt",
+                "textField": "*NoHo* - North of Houston Street\n*SoHo* - South of Houston Street\n*Immobilienmakler* - Personen, die den Verkauf oder die Vermietung von Immobilien vermitteln\n*Stadtteil* - abgegrenztes Gebiet einer Stadt",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Loft* - große, offene Wohnung\n*Fassade* - äußere Gestaltung eines Gebäudes\n*Bundesstaat* - Teilstaat eines Landes\n*Astor Place* - bekannte Straße in NoHo",
+                "textField": "*Loft* - große, offene Wohnung\n*Fassade* - von außen sichtbare Gebäudefront\n*Bundesstaat* - Teilstaat eines Landes\n*Astor Place* - bekannte Straße in NoHo",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*NoHo ist bekannt ...* - ... für seine künstlerische Atmosphäre.\n*Viele Künstler wohnen ...* - ... und arbeiten in diesem Stadtteil.\n*Die Houston Street bildet ...* - ... die südliche Grenze von NoHo.",
+                "textField": "Der Name NoHo bedeutet *North of Houston Street*.\nIm historischen Distrikt von NoHo gibt es an einigen ehemaligen Geschäftshäusern *Ladenfronten aus Gusseisen*.\nDer Denkmalschutz im NoHo Historic District betrifft unter anderem *historische Geschäftsgebäude*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Bond Street ist ...* - ... eine wichtige Straße in NoHo.\n*NoHo hat viele ...* - ... historische Gebäude mit gusseisernen Fassaden.\n*Immobilienmakler machten ...* - ... das Viertel in den 1980er attraktiv.",
+                "textField": "NoHo liegt in *Manhattan*.\nDie Houston Street trennt NoHo vom südlich gelegenen *SoHo*.\nEin *Loft* ist oft eine offene Wohnung in einem umgebauten Gewerbegebäude.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "NoHo liegt nördlich der Houston Street.",
-                      "NoHo liegt südlich der Houston Street."
+                      "Der Name NoHo bedeutet North of Houston Street.",
+                      "Der Name NoHo bedeutet North of Hudson Street."
                     ],
                     "subContentId": "a26265fa-b428-42ee-bdf5-bc07a56ecd7c",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "NoHo befindet sich in Manhattan, New York City.",
-                      "NoHo ist ein eigenständiger Bundesstaat."
+                      "Im historischen Distrikt von NoHo gibt es an einigen ehemaligen Geschäftshäusern Ladenfronten aus Gusseisen.",
+                      "Im historischen Distrikt von NoHo gibt es an einigen ehemaligen Geschäftshäusern Fassaden aus Wellblech."
                     ],
                     "subContentId": "62e5aa1c-b214-4286-be24-ccf052f3e774",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Viele Künstler leben oder arbeiten in NoHo.",
-                      "NoHo umfasst ganze Stadtbezirke."
+                      "Der Denkmalschutz im NoHo Historic District betrifft unter anderem historische Geschäftsgebäude.",
+                      "Der Denkmalschutz im NoHo Historic District betrifft unter anderem die Uferbefestigung am East River."
                     ],
                     "subContentId": "a2feb5dd-c329-44f7-84e1-f35d6dc5136a",
                     "tip": ""
@@ -706,47 +706,47 @@
                     "subContentId": "7498fabb-f2fa-4185-a746-bb52a0e2b6db"
                   },
                   {
-                    "question": "Wann entstand der Name NoHo?",
+                    "question": "Der Name NoHo bedeutet ___.",
                     "answers": [
-                      "in den 1980er-Jahren",
-                      "im Jahr 1920",
-                      "im 19. Jahrhundert"
+                      "North of Houston Street",
+                      "North of Hudson Street",
+                      "New Harbor"
                     ],
                     "subContentId": "9d29dff4-e111-429b-9d6c-2e071df76f14"
                   },
                   {
-                    "question": "Welche Straße grenzt NoHo im Westen?",
+                    "question": "Das historische NoHo liegt östlich von Teilen des ___ und der Mercer Street.",
                     "answers": [
                       "Broadway",
-                      "Bowery",
-                      "Astor Place"
+                      "FDR Drive",
+                      "West Side Highway"
                     ],
                     "subContentId": "eab63b90-f75f-48f1-9578-39acd7269d20"
                   },
                   {
-                    "question": "Was ist typisch für viele Gebäude in NoHo?",
+                    "question": "Im historischen Distrikt von NoHo gibt es an einigen ehemaligen Geschäftshäusern ___.",
                     "answers": [
-                      "gusseiserne Fassaden",
-                      "Glasschiebetüren",
-                      "Holzfassaden"
+                      "Ladenfronten aus Gusseisen",
+                      "Fassaden aus Wellblech",
+                      "Vorbauten aus Plexiglas"
                     ],
                     "subContentId": "4901872f-3542-4df6-9fb2-42a7c2114129"
                   },
                   {
-                    "question": "Warum ist NoHo umstritten?",
+                    "question": "Der Denkmalschutz im NoHo Historic District betrifft unter anderem ___.",
                     "answers": [
-                      "Es gilt als zu klein für eigenes Viertel",
-                      "Es ist eine eigene Stadt",
-                      "Es hat keine Künstler"
+                      "historische Geschäftsgebäude",
+                      "die Uferbefestigung am East River",
+                      "die Startbahnen eines Flughafens"
                     ],
                     "subContentId": "8612e7bf-3e65-4490-961e-79376ee5bb1b"
                   },
                   {
-                    "question": "Was ist besonders an NoHo?",
+                    "question": "NoHo liegt im Unterschied zu SoHo ___ der Houston Street.",
                     "answers": [
-                      "trendige und künstlerische Atmosphäre",
-                      "riesige Einkaufszentren",
-                      "Industriehafen"
+                      "nördlich",
+                      "südlich",
+                      "auf einer Insel westlich"
                     ],
                     "subContentId": "f6e88589-0246-4706-b019-e8aebb73ed3f"
                   }

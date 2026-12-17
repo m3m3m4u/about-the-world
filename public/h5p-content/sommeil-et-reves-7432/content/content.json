@@ -211,7 +211,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*sommeil* - phase naturelle de repos du corps\n*régénérer* - réparer et renouveler les cellules\n*phases* - différentes étapes durant le sommeil\n*REM* - phase de sommeil avec rêves intenses",
+                "textField": "*sommeil* - phase naturelle de repos du corps\n*régénérer* - réparer et renouveler les cellules\n*phases* - différentes étapes durant le sommeil\n*REM* - phase du sommeil caractérisée par des mouvements oculaires rapides",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*détendre* - relâcher les muscles du corps\n*émotions* - réactions psychologiques aux événements vécus\n*inconscient* - partie de l’esprit non perceptible\n*troubles* - perturbations qui affectent le sommeil",
+                "textField": "*détendre* - relâcher les muscles du corps\n*émotions* - réactions psychologiques aux événements vécus\n*sommeil profond* - partie du sommeil à ondes lentes durant laquelle il est plus difficile de se réveiller\n*troubles* - perturbations qui affectent le sommeil",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*Le sommeil est nécessaire ...* - ... pour régénérer notre corps.\n*Le cerveau traite des informations ...* - ... pendant que nous dormons.\n*Les phases de sommeil alternent ...* - ... durant la nuit.",
+                "textField": "Les rêves sont souvent plus vifs en sommeil paradoxal, mais *ils peuvent survenir dans d’autres phases*.\nLa fonction exacte des rêves reste étudiée *et ne se réduit pas à une explication certaine*.\nLa consolidation des souvenirs semble faire intervenir le *sommeil paradoxal et le sommeil non paradoxal*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*Les rêves sont plus fréquents ...* - ... pendant la phase REM.\n*Le sommeil profond permet de ...* - ... reposer intensément le corps.\n*Le stress perturbe notre sommeil ...* - ... et notre bien-être.",
+                "textField": "Les mouvements *oculaires* rapides donnent son nom à la phase REM.\nLe manque de sommeil peut rendre plus difficile le maintien de l’*attention*.\nUn réveil nocturne *occasionnel* ne suffit pas à définir un trouble du sommeil.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Le sommeil permet de recharger l'énergie du corps.",
-                      "Le sommeil est inutile pour la régénération du corps."
+                      "Les rêves sont souvent plus vifs en sommeil paradoxal, mais ils peuvent survenir dans d’autres phases.",
+                      "Les rêves sont souvent plus vifs en sommeil paradoxal, mais ils n’apparaissent dans aucune autre phase."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Les rêves se produisent pendant le sommeil REM.",
-                      "Le sommeil profond est la phase de rêve intense."
+                      "La fonction exacte des rêves reste étudiée et ne se réduit pas à une explication certaine.",
+                      "La fonction exacte des rêves se limite avec certitude aux souvenirs tristes."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Un bon sommeil améliore la concentration.",
-                      "Les troubles du sommeil ne peuvent pas affecter la journée."
+                      "La consolidation des souvenirs semble faire intervenir le sommeil paradoxal et le sommeil non paradoxal.",
+                      "La consolidation des souvenirs semble faire intervenir l’absence de sommeil tout au long de la nuit."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,29 +712,29 @@
                 },
                 "choices": [
                   {
-                    "question": "Quelle est la phase où nous rêvons le plus ?",
+                    "question": "Les rêves sont souvent plus vifs en sommeil paradoxal, mais ___.",
                     "answers": [
-                      "la phase REM",
-                      "le sommeil léger",
-                      "le sommeil profond"
+                      "ils peuvent survenir dans d’autres phases",
+                      "ils n’apparaissent dans aucune autre phase",
+                      "leur contenu est toujours mémorisé au réveil"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Quelles émotions sont traitées pendant le sommeil REM ?",
+                    "question": "La fonction exacte des rêves ___.",
                     "answers": [
-                      "les émotions",
-                      "les soucis",
-                      "les rêves"
+                      "reste étudiée et ne se réduit pas à une explication certaine",
+                      "se limite avec certitude aux souvenirs tristes",
+                      "est entièrement établie à partir des mouvements oculaires"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Quelle phase de sommeil permet la régénération du corps ?",
+                    "question": "La consolidation des souvenirs semble faire intervenir ___.",
                     "answers": [
-                      "le sommeil profond",
-                      "le sommeil léger",
-                      "la phase REM"
+                      "le sommeil paradoxal et le sommeil non paradoxal",
+                      "l’absence de sommeil tout au long de la nuit",
+                      "une seule phase connue avec certitude"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
@@ -748,11 +748,11 @@
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Que conseille-t-on pour améliorer le sommeil ?",
+                    "question": "Pour favoriser l’endormissement, une mesure courante consiste à ___.",
                     "answers": [
-                      "éviter les appareils électroniques",
-                      "manger avant de dormir",
-                      "regarder des films"
+                      "garder des horaires réguliers et limiter la lumière forte le soir",
+                      "changer l’heure du coucher chaque soir",
+                      "interrompre le sommeil plusieurs fois"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },

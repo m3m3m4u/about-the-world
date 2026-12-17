@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "h5p:audit": "node tools/h5p/audit.mjs"
   },
   "dependencies": {
     "@types/leaflet": "^1.9.22",

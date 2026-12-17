@@ -211,7 +211,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*troubles obsessionnels compulsifs* - maladie mentale avec pensées répétées\n*obsessions* - pensées récurrentes et pesantes\n*compulsions* - comportements répétés pour apaiser obsessions\n*hérédité* - transmission génétique des caractéristiques",
+                "textField": "*troubles obsessionnels compulsifs* - troubles où des obsessions, des compulsions ou les deux perturbent la vie quotidienne\n*obsessions* - pensées, images ou impulsions intrusives et récurrentes\n*compulsions* - actes physiques ou mentaux répétés en réponse à une obsession ou à des règles rigides\n*hérédité* - transmission génétique des caractéristiques",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*dysfonctionnement cérébral* - mauvaise communication entre régions du cerveau\n*psychothérapie* - traitement par des méthodes psychologiques\n*thérapie cognitive et comportementale* - modification des pensées et comportements\n*antidépresseurs* - médicaments pour réduire symptômes dépressifs",
+                "textField": "*exposition avec prévention de la réponse* - thérapie qui aide à faire face à un déclencheur sans accomplir la compulsion habituelle\n*psychothérapie* - traitement par des méthodes psychologiques\n*thérapie cognitive et comportementale* - modification des pensées et comportements\n*antidépresseurs* - classe de médicaments dont certains sont prescrits pour réduire les symptômes des TOC",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*Les TOC affectent souvent le quotidien ...* - ... des personnes malades.\n*Une obsession crée des pensées ...* - ... que la personne ne contrôle pas.\n*Les compulsions sont des actions ...* - ... pour calmer les obsessions.",
+                "textField": "Dans un TOC, une obsession est notamment une pensée, une *image ou une impulsion intrusive qui revient*.\nUn TOC peut apparaître à différents âges et ne se reconnaît pas *sur la seule base de l’âge de la personne*.\nL’exposition avec prévention de la réponse aide notamment à faire face à un *déclencheur sans accomplir le rituel habituel*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*Le traitement combine souvent médicaments ...* - ... et psychothérapie spécialisée.\n*La thérapie cognitive aide ...* - ... à modifier les pensées.\n*Les antidépresseurs agissent sur ...* - ... les neurotransmetteurs du cerveau.",
+                "textField": "Une compulsion peut prendre la forme d’un acte *mental* qui se répète.\nLe soulagement apporté par certains rituels est souvent *temporaire*.\nUn *professionnel* choisit le traitement selon les symptômes et les besoins.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Les TOC perturbent la vie quotidienne.",
-                      "Les TOC ne concernent que les femmes."
+                      "Dans un TOC, une obsession est notamment une pensée, une image ou une impulsion intrusive qui revient.",
+                      "Dans un TOC, une obsession est notamment un intérêt agréable choisi librement."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Les obsessions sont des pensées irréalistes.",
-                      "Les compulsions éliminent définitivement les obsessions."
+                      "Un TOC peut apparaître à différents âges et ne se reconnaît pas sur la seule base de l’âge de la personne.",
+                      "Un TOC peut apparaître à différents âges et ne se reconnaît pas par l’évaluation du retentissement des symptômes."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Les compulsions apportent un soulagement temporaire.",
-                      "Le traitement des TOC ne nécessite pas de médicaments."
+                      "L’exposition avec prévention de la réponse aide notamment à faire face à un déclencheur sans accomplir le rituel habituel.",
+                      "L’exposition avec prévention de la réponse aide notamment à répéter davantage le rituel pour conclure l’exercice."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,11 +712,11 @@
                 },
                 "choices": [
                   {
-                    "question": "Qu’est-ce qu’une obsession ?",
+                    "question": "Dans un TOC, une obsession est notamment ___.",
                     "answers": [
-                      "Pensée récurrente et pesante",
-                      "Comportement répété",
-                      "Médicament antidépresseur"
+                      "une pensée, une image ou une impulsion intrusive qui revient",
+                      "un intérêt agréable choisi librement",
+                      "un acte moteur qui se produit toujours après une récompense"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
@@ -730,11 +730,11 @@
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Quand apparaissent souvent les TOC ?",
+                    "question": "Un TOC peut apparaître à différents âges et ne se reconnaît pas ___.",
                     "answers": [
-                      "Pendant l’adolescence",
-                      "À la vieillesse",
-                      "Dans l’enfance"
+                      "sur la seule base de l’âge de la personne",
+                      "par l’évaluation du retentissement des symptômes",
+                      "par l’examen des obsessions et compulsions"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
@@ -748,20 +748,20 @@
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Qu’est-ce que la thérapie cognitive et comportementale ?",
+                    "question": "L’exposition avec prévention de la réponse aide notamment à ___.",
                     "answers": [
-                      "Modification des pensées et comportements",
-                      "Médicament contre les TOC",
-                      "Traitement chirurgical"
+                      "faire face à un déclencheur sans accomplir le rituel habituel",
+                      "répéter davantage le rituel pour conclure l’exercice",
+                      "éviter toute situation liée aux obsessions"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Quel rôle jouent les antidépresseurs ?",
+                    "question": "Si un médicament est envisagé pour un TOC, sa place se décide ___.",
                     "answers": [
-                      "Réduisent symptômes TOC",
-                      "Augmentent obsessions",
-                      "Suppriment compulsions immédiatement"
+                      "avec un professionnel en fonction des symptômes et de la situation",
+                      "à partir d’une impression recueillie en ligne",
+                      "sans tenir compte d’autres soins"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

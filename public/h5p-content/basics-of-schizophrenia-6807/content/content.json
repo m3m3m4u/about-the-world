@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Schizophrenia* - serious mental disorder affecting perception\n*Delusions* - false beliefs not based on reality\n*Hallucinations* - seeing or hearing things unreal\n*Psychiatrist* - doctor specializing in mental illness",
+                "textField": "*Schizophrenia* - mental disorder that can affect perception, thinking, motivation and everyday functioning\n*Delusions* - firmly held beliefs that persist despite compelling contrary evidence and are not explained by shared cultural beliefs\n*Hallucinations* - experiences such as hearing, seeing or feeling something without a corresponding external stimulus\n*Psychiatrist* - doctor specializing in mental illness",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Psychotherapy* - treatment involving talking and counseling\n*Antipsychotic* - medication reducing psychotic symptoms\n*Genetic factors* - inherited traits influencing disease risk\n*Environmental influences* - external factors affecting health",
+                "textField": "*Psychotherapy* - treatment involving talking and counseling\n*Antipsychotic medication* - medication that can reduce symptoms such as hallucinations or delusions\n*Genetic factors* - inherited traits influencing disease risk\n*Environmental influences* - external factors affecting health",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Schizophrenia causes people ...* - ... to confuse reality and thoughts.\n*Doctors use interviews ...* - ... to diagnose schizophrenia symptoms.\n*Antipsychotic medications ...* - ... help reduce delusions and hallucinations.",
+                "textField": "Schizophrenia is not the same as dissociative identity disorder, sometimes called multiple *personalities*.\nHearing a voice when no external voice is present is an example of a *hallucination*.\nA fixed belief that persists despite strong contrary evidence may be a *delusion*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Support and education ...* - ... improve families’ ability to cope.\n*Schizophrenia appears ...* - ... most often in young adults.\n*Many patients  ...* - ...  manage everyday tasks with help.",
+                "textField": "Reduced motivation is an example of a *negative* symptom, meaning a reduction in a usual function.\nAn assessment considers other causes of *psychosis* because it can occur in conditions other than schizophrenia.\nCare may include appropriate medication as well as psychological and social *support*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Schizophrenia affects thinking, feeling, and acting.",
-                      "Schizophrenia is caused by a single virus."
+                      "Schizophrenia is not the same as dissociative identity disorder, sometimes called multiple personalities.",
+                      "Schizophrenia is not the same as dissociative identity disorder, sometimes called multiple episodes of psychosis."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Delusions and hallucinations are common symptoms.",
-                      "Only men develop schizophrenia in adulthood."
+                      "A fixed belief that persists despite strong contrary evidence may be a delusion.",
+                      "A fixed belief that persists despite strong contrary evidence may be a hallucination."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Treatment includes medication and psychotherapy.",
-                      "There are specific blood tests for schizophrenia."
+                      "An assessment considers other causes of psychosis because it can occur in conditions other than schizophrenia.",
+                      "An assessment considers other causes of literacy because it can occur in conditions other than schizophrenia."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What disorder impacts thinking, feeling, and acting?",
+                    "question": "Schizophrenia is not the same as dissociative identity disorder, sometimes called multiple ___.",
                     "answers": [
-                      "Schizophrenia",
-                      "Depression",
-                      "Anxiety"
+                      "personalities",
+                      "episodes of psychosis",
+                      "periods of low motivation"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "Who diagnoses schizophrenia?",
+                    "question": "Hearing a voice when no external voice is present is an example of a ___.",
                     "answers": [
-                      "Psychiatrist",
-                      "General practitioner",
-                      "Neurologist"
+                      "hallucination",
+                      "delusion",
+                      "negative symptom"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "Which symptoms include false beliefs?",
+                    "question": "A fixed belief that persists despite strong contrary evidence may be a ___.",
                     "answers": [
-                      "Delusions",
-                      "Hallucinations",
-                      "Disorganized speech"
+                      "delusion",
+                      "hallucination",
+                      "sleep schedule"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What reduces schizophrenia symptoms?",
+                    "question": "Reduced motivation is an example of a ___ symptom, meaning a reduction in a usual function.",
                     "answers": [
-                      "Antipsychotic medication",
-                      "Antibiotics",
-                      "Painkillers"
+                      "negative",
+                      "positive",
+                      "neurological reflex"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "At what age does schizophrenia usually begin?",
+                    "question": "An assessment considers other causes of ___ because it can occur in conditions other than schizophrenia.",
                     "answers": [
-                      "Between 16 and 30 years",
-                      "Before 10 years",
-                      "After 50 years"
+                      "psychosis",
+                      "literacy",
+                      "height"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What helps families cope with schizophrenia?",
+                    "question": "Care may include appropriate medication as well as psychological and social ___.",
                     "answers": [
-                      "Support and education",
-                      "Ignoring the illness",
-                      "Medication only"
+                      "support",
+                      "isolation in all cases",
+                      "a guaranteed instant cure"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

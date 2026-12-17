@@ -399,7 +399,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*L&#039;art-thérapie aide à libérer les émotions cachées ...* - ... Le thérapeute accompagne chaque client durant la séance.\n*Les enfants expriment leurs émotions par l&#039;art ...* - ... Le processus créatif ouvre de nouvelles perspectives.\n*Les matériaux utilisés incluent la peinture et l&#039;argile ...* - ... L&#039;art-thérapie convient aux personnes de tout âge.",
+                "textField": "L’art-thérapie se distingue d’un cours de dessin par un cadre *d’accompagnement et des objectifs convenus*.\nLe choix d’une activité d’art-thérapie tient compte des préférences, *des capacités et des besoins de la personne*.\nUne production artistique peut servir à *ouvrir un échange sur une expérience*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*Le travail créatif soutient la recherche de solutions ...* - ... La relation entre client et thérapeute repose sur la confiance.\n*L&#039;art-thérapie favorise la conscience et confiance ...* - ... Les résultats artistiques sont discutés avec le thérapeute.\n*Les adultes peuvent surmonter stress et anxiété ...* - ... L&#039;art aide à comprendre les conflits intérieurs.",
+                "textField": "La maîtrise d’une technique artistique n’est pas un *prérequis*.\nL’*argile* et le papier font partie des matériaux possibles.\nUn cadre sécurisant laisse à la personne la possibilité de *refuser* une activité.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "L'art-thérapie utilise l'art pour exprimer des émotions.",
-                      "L'art-thérapie exige une connaissance artistique avancée."
+                      "L’art-thérapie se distingue d’un cours de dessin par un cadre d’accompagnement et des objectifs convenus.",
+                      "L’art-thérapie se distingue d’un cours de dessin par l’obligation de dessiner avec exactitude."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Le thérapeute crée un environnement sécurisé pour le client.",
-                      "Le but principal est de créer une œuvre parfaite."
+                      "Le choix d’une activité d’art-thérapie tient compte des préférences, des capacités et des besoins de la personne.",
+                      "Le choix d’une activité d’art-thérapie tient compte de la seule qualité du dessin à produire."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Les enfants utilisent l'art pour exprimer leurs pensées.",
-                      "L'art-thérapie est réservée uniquement aux adultes."
+                      "Une production artistique peut servir à ouvrir un échange sur une expérience.",
+                      "Une production artistique peut servir à diagnostiquer un trouble à elle seule."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,11 +712,11 @@
                 },
                 "choices": [
                   {
-                    "question": "Qu'est-ce que l'art-thérapie ?",
+                    "question": "L’art-thérapie se distingue d’un cours de dessin par ___.",
                     "answers": [
-                      "thérapie utilisant l'art pour exprimer les émotions",
-                      "thérapie sportive pour améliorer la santé",
-                      "méthode d'apprentissage artistique avancée"
+                      "un cadre d’accompagnement et des objectifs convenus",
+                      "l’obligation de dessiner avec exactitude",
+                      "l’obtention d’une note à chaque séance"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
@@ -730,29 +730,29 @@
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Quels matériaux sont souvent utilisés ?",
+                    "question": "L’argile peut être proposée en art-thérapie pour ___.",
                     "answers": [
-                      "peinture, argile et papier",
-                      "photographie et musique",
-                      "danse et théâtre uniquement"
+                      "explorer une expérience par le modelage",
+                      "juger l’habileté de la personne",
+                      "corriger les œuvres selon un barème"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "À qui s'adresse l'art-thérapie ?",
+                    "question": "Le choix d’une activité d’art-thérapie tient compte ___.",
                     "answers": [
-                      "personnes de tout âge",
-                      "seulement les enfants",
-                      "uniquement les patients psychiatriques"
+                      "des préférences, des capacités et des besoins de la personne",
+                      "de la seule qualité du dessin à produire",
+                      "d’une consigne identique pour tout le monde"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Quels bénéfices apporte l'art-thérapie ?",
+                    "question": "Une production artistique peut servir à ___.",
                     "answers": [
-                      "mieux comprendre et exprimer ses sentiments",
-                      "améliorer la mémoire visuelle",
-                      "développer des compétences techniques artistiques"
+                      "ouvrir un échange sur une expérience",
+                      "diagnostiquer un trouble à elle seule",
+                      "garantir la disparition d’une souffrance"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },

@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Erosion* - Abtragung von Gestein durch Wasser\n*Virgin River* - Hauptfluss im Zion-Nationalpark\n*Anasazi* - frühe sesshafte Indianer im Südwesten\n*Kolob Canyons* - bekannte Schluchten im Park",
+                "textField": "*Erosion* - Abtragung von Gestein durch Wasser\n*Virgin River* - Hauptfluss im Zion-Nationalpark\n*Vorfahren heutiger Pueblo-Gemeinschaften* - Bezeichnung für frühere Pueblo-Kulturen, deren Nachfahren bis heute im Südwesten leben\n*Kolob Canyons* - bekannte Schluchten im Park",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Virgin River fließt schnell ...* - ... durch tiefe Canyons.\n*Mormonische Siedler nannten Zion ...* - ... einen heiligen Ort.\n*Im Park leben Pumas ...* - ... und seltene Kalifornienkondore.",
+                "textField": "Der heutige Zion-Nationalpark geht auf ein 1909 eingerichtetes National Monument zurück und erhielt den Status eines Nationalparks *1919*.\nArchäologische Funde im Park zeugen vom Leben früherer Gesellschaften wie *den Vorfahren heutiger Pueblo-Gemeinschaften*.\nKolob Arch ist kein künstlicher Bau, sondern *ein natürlicher Felsbogen*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Navajo-Schicht ist porös ...* - ... und sehr alt.\n*Angels Landing bietet Aussichten ...* - ... auf die Schluchten.\n*Checkerboard Mesa zeigt ...* - ... ein schachbrettartiges Sandsteinmuster.",
+                "textField": "Der *Virgin River* hat den Zion Canyon mit geformt.\nDer Zion-Nationalpark liegt im Südwesten von *Utah*.\nDie Felswände vieler Schluchten im Park bestehen aus *Sandstein*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Zion-Nationalpark liegt im Südwesten von Utah.",
-                      "Der Park liegt im Nordosten von Utah."
+                      "Der heutige Zion-Nationalpark geht auf ein 1909 eingerichtetes National Monument zurück und erhielt den Status eines Nationalparks 1919.",
+                      "Der heutige Zion-Nationalpark geht auf ein 1909 eingerichtetes National Monument zurück und erhielt den Status eines Nationalparks 1909."
                     ],
                     "subContentId": "d3166f81-4b41-4ab6-b72f-cdcb16172c94",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Virgin River fließt 320 Kilometer lang.",
-                      "Der Virgin River fließt nur 50 Kilometer."
+                      "Archäologische Funde im Park zeugen vom Leben früherer Gesellschaften wie den Vorfahren heutiger Pueblo-Gemeinschaften.",
+                      "Archäologische Funde im Park zeugen vom Leben früherer Gesellschaften wie den Pilgervätern von Plymouth."
                     ],
                     "subContentId": "316810d5-cb2b-45ff-88d2-719fb54a7b85",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Park hat braunen und orangeroten Sandstein.",
-                      "Die Landschaft besteht aus Granit und Marmor."
+                      "Kolob Arch ist kein künstlicher Bau, sondern ein natürlicher Felsbogen.",
+                      "Kolob Arch ist kein künstlicher Bau, sondern eine Staumauer des Virgin River."
                     ],
                     "subContentId": "cfc1a924-0655-49f1-9c0c-0a41cf054581",
                     "tip": ""
@@ -706,29 +706,29 @@
                     "subContentId": "03d3e8f0-df37-4b0d-a1f1-efceace2a048"
                   },
                   {
-                    "question": "Welche Flüsse prägen die Canyons?",
+                    "question": "Der North Fork des Virgin River hat den Hauptcanyon des Zion-Nationalparks ___.",
                     "answers": [
-                      "Virgin River",
-                      "Colorado River",
-                      "Mississippi"
+                      "durch Erosion mitgeformt",
+                      "durch Ablagerung eines durchgehenden Gletschers gefüllt",
+                      "durch den Bau eines Kanals künstlich angelegt"
                     ],
                     "subContentId": "f6aa4573-2897-4b60-9a62-18d87a510ee2"
                   },
                   {
-                    "question": "Wann wurde der Zion-Nationalpark gegründet?",
+                    "question": "Der heutige Zion-Nationalpark geht auf ein 1909 eingerichtetes National Monument zurück und erhielt den Status eines Nationalparks ___.",
                     "answers": [
-                      "1909 als National Monument",
-                      "1919 als Nationalpark",
-                      "1937 mit Kolob Canyons"
+                      "1919",
+                      "1909",
+                      "1971"
                     ],
                     "subContentId": "5ab63fe3-a203-4f29-8d7b-3d06f59ffdbd"
                   },
                   {
-                    "question": "Welche Indianer wurden um 300 sesshaft?",
+                    "question": "Archäologische Funde im Park zeugen vom Leben früherer Gesellschaften wie ___.",
                     "answers": [
-                      "Anasazi",
-                      "Paiute",
-                      "Navajo"
+                      "den Vorfahren heutiger Pueblo-Gemeinschaften",
+                      "den Pilgervätern von Plymouth",
+                      "den Goldsuchern aus dem kalifornischen Goldrausch als ersten Bewohnern"
                     ],
                     "subContentId": "cd238bf1-37ef-48e5-bbf5-1346121414f8"
                   },
@@ -742,11 +742,11 @@
                     "subContentId": "6ac273a4-c272-4f96-bb7f-cbd388e83190"
                   },
                   {
-                    "question": "Welche Sehenswürdigkeit ist ein natürlicher Steinbogen?",
+                    "question": "Kolob Arch ist kein künstlicher Bau, sondern ___.",
                     "answers": [
-                      "Kolob Arch",
-                      "Angels Landing",
-                      "Emerald Pools"
+                      "ein natürlicher Felsbogen",
+                      "eine Staumauer des Virgin River",
+                      "ein Tunnel für die Eisenbahn"
                     ],
                     "subContentId": "7dffddfb-ad58-45a2-a725-5a8dd7c70664"
                   }

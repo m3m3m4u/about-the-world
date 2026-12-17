@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Sleep* - natural rest period for body and brain\n*Recovery* - body healing and energy replenishment\n*REM sleep* - sleep phase with vivid dreams\n*Immune system* - body defense against illness",
+                "textField": "*Sleep* - a recurring biological state with reduced responsiveness and distinct patterns of brain activity\n*Recovery* - body healing and energy replenishment\n*REM sleep* - sleep characterised by rapid eye movements and often vivid dreaming\n*Immune system* - body defense against illness",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Sleep phases* - stages of sleep during the night\n*Regeneration* - body renewal during sleep\n*Dreams* - mental experiences during REM sleep\n*Subconscious* - hidden mind influencing dreams",
+                "textField": "*Sleep phases* - the recurring REM and non-REM phases, with non-REM sleep divided into stages\n*Regeneration* - body renewal during sleep\n*Dreams* - experiences during sleep that can occur in REM or non-REM phases\n*Non-conscious processes* - processes outside current awareness; this is not a settled explanation of why we dream",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Our body ...* - ... recovers energy during sleep.\n*Dreams ...* - ... often help process emotions deeply.\n*REM sleep ...* - ... causes muscles to relax fully.",
+                "textField": "Sleep is an active biological state that cycles through non-REM and *REM* periods.\nThe distinctive eye movements in REM occur while the eyelids are generally *closed*.\nDreaming occurs during *both REM and non-REM* sleep.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Sleep disorders ...* - ... sometimes disrupt normal sleep patterns.\n*Good sleep ...* - ... improves focus and learning ability.\n*A dark room  ...* - ...  promotes better sleep quality.",
+                "textField": "Slow-wave sleep refers to a stage of deep *non-REM* sleep.\nBright light late in the evening can affect the timing signal of the body's internal *clock*.\nIdentifying the sleep stage in which a dream occurs does not by itself explain what *function* the dream may serve.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Sleep helps the body recover energy.",
-                      "Sleep phases happen only once at night."
+                      "Sleep is an active biological state that cycles through non-REM and REM periods.",
+                      "Sleep is an active biological state that cycles through non-REM and wake-only periods."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "The brain processes experiences during sleep.",
-                      "Dreams occur during deep sleep phases."
+                      "Dreaming occurs during both REM and non-REM sleep.",
+                      "Dreaming occurs during only REM sleep."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "REM sleep involves vivid dreaming.",
-                      "Electronic devices improve sleep quality."
+                      "Bright light late in the evening can affect the timing signal of the body's internal clock.",
+                      "Bright light late in the evening can affect the timing signal of the body's internal temperature measurement."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What is sleep?",
+                    "question": "Sleep is an active biological state that cycles through non-REM and ___ periods.",
                     "answers": [
-                      "A natural rest period",
-                      "A period of intense activity",
-                      "Only dreaming time"
+                      "REM",
+                      "wake-only",
+                      "exercise"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What happens during REM sleep?",
+                    "question": "The distinctive eye movements in REM occur while the eyelids are generally ___.",
                     "answers": [
-                      "Brain is active, body still",
-                      "Body moves frequently",
-                      "Brain rests completely"
+                      "closed",
+                      "open",
+                      "moving in synchrony with the eyes"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "Why is sleep important?",
+                    "question": "Dreaming occurs during ___ sleep.",
                     "answers": [
-                      "It helps body recover",
-                      "It causes tiredness",
-                      "It stops brain activity"
+                      "both REM and non-REM",
+                      "only REM",
+                      "only non-REM"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What does deep sleep do?",
+                    "question": "Slow-wave sleep refers to a stage of deep ___ sleep.",
                     "answers": [
-                      "Body rests intensely",
-                      "Brain processes dreams",
-                      "Body stays awake"
+                      "non-REM",
+                      "REM only",
+                      "waking"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "Why should electronic devices be avoided?",
+                    "question": "Bright light late in the evening can affect the timing signal of the body's internal ___.",
                     "answers": [
-                      "They disrupt sleep rhythm",
-                      "They help sleep better",
-                      "They have no effect"
+                      "clock",
+                      "temperature measurement",
+                      "sleep journal"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What causes sleep disorders?",
+                    "question": "Identifying the sleep stage in which a dream occurs does not by itself explain what ___ the dream may serve.",
                     "answers": [
-                      "Stress and health problems",
-                      "Good sleep habits",
-                      "Regular exercise"
+                      "function",
+                      "stage",
+                      "time"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

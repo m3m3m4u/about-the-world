@@ -211,7 +211,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*trouble anxieux* - maladie mentale avec peur excessive\n*symptômes* - signes cliniques d’une maladie\n*préoccupations* - pensées constantes et envahissantes\n*palpitations* - battements cardiaques rapides et irréguliers",
+                "textField": "*trouble anxieux* - trouble dans lequel la peur ou l’anxiété cause une détresse notable ou perturbe les activités\n*symptômes* - signes cliniques d’une maladie\n*préoccupations* - pensées constantes et envahissantes\n*palpitations* - sensation de battements cardiaques rapides, forts ou irréguliers",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*Les attaques de panique sont soudaines ...* - ... et peuvent être effrayantes.\n*La personne concernée peut se sentir tendue ...* - ... en raison de la peur excessive.\n*Le trouble anxieux peut affecter ...* - ... la vie quotidienne de la personne.",
+                "textField": "Des inquiétudes persistantes et difficiles à contrôler sur plusieurs sujets peuvent évoquer *une anxiété généralisée*.\nL’anxiété justifie notamment une évaluation lorsqu’elle est persistante et *gêne les activités de la vie quotidienne*.\nUne attaque de panique isolée ne *suffit pas à diagnostiquer un trouble panique*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*Les personnes souffrant d&#039;anxiété sociale ...* - ... ont peur d&#039;être jugées par les autres.\n*Les symptômes d’un trouble anxieux ...* - ... incluent des tremblements et des palpitations.\n*Un trouble anxieux généralisé ...* - ... touche de nombreux domaines de la vie.",
+                "textField": "La peur peut préparer à réagir face à un *danger* réel.\nLe traitement se décide à partir d’une évaluation et des *besoins* de la personne.\nUne attaque de panique peut associer un malaise *soudain* et des symptômes physiques.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Les attaques de panique peuvent se produire sans avertissement.",
-                      "La peur normale est un symptôme de trouble anxieux."
+                      "Des inquiétudes persistantes et difficiles à contrôler sur plusieurs sujets peuvent évoquer une anxiété généralisée.",
+                      "Des inquiétudes persistantes et difficiles à contrôler sur plusieurs sujets peuvent évoquer un simple sursaut face à un bruit."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "L'anxiété sociale peut limiter le quotidien.",
-                      "Les troubles anxieux ne concernent que les jeunes adultes."
+                      "L’anxiété justifie notamment une évaluation lorsqu’elle est persistante et gêne les activités de la vie quotidienne.",
+                      "L’anxiété justifie notamment une évaluation lorsqu’elle est persistante et disparaît aussitôt après l’événement qui l’a déclenchée."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Les symptômes d'un trouble anxieux peuvent être physiques.",
-                      "Les attaques de panique sont toujours prévisibles."
+                      "Une attaque de panique isolée ne suffit pas à diagnostiquer un trouble panique.",
+                      "Une attaque de panique isolée confirme un trouble à elle seule."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,11 +712,11 @@
                 },
                 "choices": [
                   {
-                    "question": "Qu’est-ce qu’un trouble anxieux ?",
+                    "question": "Un trouble anxieux se distingue d’une inquiétude occasionnelle par ___.",
                     "answers": [
-                      "Une maladie mentale caractérisée par une peur excessive",
-                      "Une maladie physique sans symptômes émotionnels",
-                      "Un état d’euphorie lié au stress"
+                      "l’intensité, la persistance ou le retentissement de l’anxiété selon le trouble",
+                      "le fait d’avoir ressenti une fois de la peur",
+                      "la présence obligatoire d’un danger immédiat"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
@@ -730,11 +730,11 @@
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Quel est un symptôme courant des troubles anxieux ?",
+                    "question": "Des inquiétudes persistantes et difficiles à contrôler sur plusieurs sujets peuvent évoquer ___.",
                     "answers": [
-                      "Des préoccupations constantes et des palpitations",
-                      "Un désir d’éviter toute interaction sociale",
-                      "Une hyperactivité physique permanente"
+                      "une anxiété généralisée",
+                      "un simple sursaut face à un bruit",
+                      "une peur limitée à un seul animal"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
@@ -748,20 +748,20 @@
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Qu'est-ce qui distingue la peur normale d’un trouble anxieux ?",
+                    "question": "L’anxiété justifie notamment une évaluation lorsqu’elle est persistante et ___.",
                     "answers": [
-                      "La peur excessive et persistante",
-                      "Le manque de sommeil permanent",
-                      "L'anxiété sociale chez tout le monde"
+                      "gêne les activités de la vie quotidienne",
+                      "disparaît aussitôt après l’événement qui l’a déclenchée",
+                      "se manifeste comme une inquiétude passagère sans gêne"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Quel est l'effet des attaques de panique ?",
+                    "question": "Une attaque de panique isolée ___.",
                     "answers": [
-                      "La personne se sent extrêmement anxieuse",
-                      "Elle devient calme et détendue soudainement",
-                      "Elle ne ressent aucun symptôme physique"
+                      "ne suffit pas à diagnostiquer un trouble panique",
+                      "confirme un trouble à elle seule",
+                      "se produit uniquement dans une foule"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

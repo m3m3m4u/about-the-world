@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Walk of Fame* - Gehweg mit Ehrungssternen\n*Hollywood Boulevard* - berühmte Straße in Los Angeles\n*Terrazzo* - rosafarbener Steinboden für Sterne\n*Vine Street* - Straße in Hollywood mit Sternen",
+                "textField": "*Walk of Fame* - Gehweg mit Ehrungssternen\n*Hollywood Boulevard* - berühmte Straße in Los Angeles\n*Terrazzo* - Bodenbelag aus gebundenen und geschliffenen Gesteinskörnern\n*Vine Street* - Straße in Hollywood mit Sternen",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Sacramento* - Hauptstadt von Kalifornien\n*Kategorie* - Bereich der Ehrung auf Sternen\n*Apollo-11-Besatzung* - Astronauten der ersten Mondmission\n*Handelskammer Hollywood* - Organisation gründete Walk of Fame",
+                "textField": "*Sacramento* - Hauptstadt von Kalifornien\n*Kategorie* - Bereich der Ehrung auf Sternen\n*Apollo-11-Besatzung* - Astronauten der ersten bemannten Mondlandung\n*Handelskammer Hollywood* - Organisation gründete Walk of Fame",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Walk of Fame ...* - ... zieht viele Touristen an.\n*Los Angeles hat ...* - ... rund 3,8 Millionen Einwohner.\n*Marilyn Monroe erhielt ...* - ... einen Stern am Gehweg.",
+                "textField": "Die Gesamtzahl der Sterne am Walk of Fame ist keine feste Eigenschaft, weil *weitere Sterne hinzukommen*.\nGene Autry erhielt einen Stern in allen fünf damaligen Kategorien; heute gibt es zusätzlich *Sports Entertainment*.\nDer erste dauerhaft im neuen Gehweg verlegte Stern wurde 1960 *Stanley Kramer* gewidmet.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Trickfiguren wie Mickey Mouse ...* - ... haben eigene Sterne.\n*Sacramento liegt etwa ...* - ... sechshundert Kilometer nördlich von Los Angeles.\n*Die Apollo-11-Besatzung ...* - ... erhielt eine Mondplakette als Stern.",
+                "textField": "Der Walk of Fame liegt im Stadtteil Hollywood in *Los Angeles*.\nDie Sterne bestehen aus rosafarbenem *Terrazzo* in dunkler Umgebung.\nEin *Symbol* auf dem Stern zeigt die Kategorie der Auszeichnung.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Los Angeles liegt an der Westküste.",
-                      "Sacramento ist die größte Stadt der USA."
+                      "Die Gesamtzahl der Sterne am Walk of Fame ist keine feste Eigenschaft, weil weitere Sterne hinzukommen.",
+                      "Die Gesamtzahl der Sterne am Walk of Fame ist keine feste Eigenschaft, weil jedes Jahr genau dieselbe Anzahl neu gegossen wird."
                     ],
                     "subContentId": "99de46b5-6c37-4d5a-ac8e-613fa2c5483b",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Hollywood ist bekannt für die Filmindustrie.",
-                      "Disneyland hat keinen Stern erhalten."
+                      "Gene Autry erhielt einen Stern in allen fünf damaligen Kategorien; heute gibt es zusätzlich Sports Entertainment.",
+                      "Gene Autry erhielt einen Stern in allen fünf damaligen Kategorien; heute gibt es zusätzlich Themenparks."
                     ],
                     "subContentId": "0f2b9619-9481-4a57-9fa2-1b840fdd3ad2",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Walk of Fame hat über 2800 Sterne.",
-                      "Der Walk of Fame wurde 1978 gegründet."
+                      "Der erste dauerhaft im neuen Gehweg verlegte Stern wurde 1960 Stanley Kramer gewidmet.",
+                      "Der erste dauerhaft im neuen Gehweg verlegte Stern wurde 1960 Gene Autry gewidmet."
                     ],
                     "subContentId": "9ed43e5c-a64d-49d4-acda-8c36a5d8722b",
                     "tip": ""
@@ -706,11 +706,11 @@
                     "subContentId": "2129c1bb-611f-4a44-a0fd-5c2b19c4cb26"
                   },
                   {
-                    "question": "Wie viele Sterne befinden sich insgesamt am Walk of Fame?",
+                    "question": "Die Gesamtzahl der Sterne am Walk of Fame ist keine feste Eigenschaft, weil ___.",
                     "answers": [
-                      "2803 Sterne",
-                      "1558 Sterne",
-                      "3000 Sterne"
+                      "weitere Sterne hinzukommen",
+                      "jedes Jahr genau dieselbe Anzahl neu gegossen wird",
+                      "nur die ersten acht Sterne bestehen bleiben"
                     ],
                     "subContentId": "205f6ba3-b11d-4195-a531-668caeb9c225"
                   },
@@ -724,29 +724,29 @@
                     "subContentId": "f0a2d9bb-132b-4af7-8948-1a0d81a1150b"
                   },
                   {
-                    "question": "Wer hat einen Stern in allen fünf Kategorien?",
+                    "question": "Gene Autry erhielt einen Stern in allen fünf damaligen Kategorien; heute gibt es zusätzlich ___.",
                     "answers": [
-                      "Gene Autry",
-                      "Marilyn Monroe",
-                      "Marlene Dietrich"
+                      "Sports Entertainment",
+                      "Themenparks",
+                      "Nachrichtendienste"
                     ],
                     "subContentId": "5b45ee19-e11c-401a-8691-f5625e39e693"
                   },
                   {
-                    "question": "Wann wurde der Walk of Fame gegründet?",
+                    "question": "Der erste dauerhaft im neuen Gehweg verlegte Stern wurde 1960 ___ gewidmet.",
                     "answers": [
-                      "1957",
-                      "1960",
-                      "1978"
+                      "Stanley Kramer",
+                      "Gene Autry",
+                      "Walt Disney"
                     ],
                     "subContentId": "aef60b2e-76a7-4341-8df3-ea50e3053295"
                   },
                   {
-                    "question": "Welche Stadt ist die Hauptstadt von Kalifornien?",
+                    "question": "Ein Stern des Hollywood Walk of Fame ist ___.",
                     "answers": [
-                      "Sacramento",
-                      "Los Angeles",
-                      "San Francisco"
+                      "eine Ehrung der Hollywood Chamber of Commerce",
+                      "eine Auszeichnung des Bundesstaats für jeden Einwohner",
+                      "ein Platz im Rathaus von Los Angeles"
                     ],
                     "subContentId": "53ed719d-b7e1-4948-8c91-08a9a4ad62be"
                   }

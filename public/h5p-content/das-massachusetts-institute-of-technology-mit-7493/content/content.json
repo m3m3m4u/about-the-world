@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Das MIT liegt in Cambridge ...* - ... am Charles River.\n*Der Campus bietet einen schönen ...* - ... Blick auf Boston.\n*William Barton Rogers gründete ...* - ... das MIT 1861.",
+                "textField": "Das MIT wurde 1861 gegründet; der reguläre Unterricht begann *1865*.\nWhirlwind war ein am MIT entwickelter früher *Digitalrechner*.\nIm Namen des MIT steht das Kürzel für *Massachusetts Institute of Technology*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Das Stata Center wurde ...* - ... 2004 fertiggestellt.\n*Studenten erhalten Unterstützung ...* - ... von Professoren und älteren Studenten.\n*Buzz Aldrin war ein ...* - ... bekannter Absolvent des MIT.",
+                "textField": "Der Hauptcampus liegt in *Cambridge* am Charles River.\nDie *Ingenieurwissenschaften* gehören zu den zentralen Fachgebieten des MIT.\nDer Architekt I. M. *Pei* studierte am MIT.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Das MIT liegt in Cambridge am Charles River.",
-                      "Das MIT liegt in New York."
+                      "Das MIT wurde 1861 gegründet; der reguläre Unterricht begann 1865.",
+                      "Das MIT wurde 1861 gegründet; der reguläre Unterricht begann 1776."
                     ],
                     "subContentId": "62edd3ea-3a2e-4cc2-9ef1-3a2cdc3fe6d7",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die Harvard University ist in der Nähe vom MIT.",
-                      "Das MIT wurde 1900 gegründet."
+                      "Whirlwind war ein am MIT entwickelter früher Digitalrechner.",
+                      "Whirlwind war ein am MIT entwickelter früher Teilchenbeschleuniger."
                     ],
                     "subContentId": "98f7c535-72eb-4efd-9055-d50e875a2c4a",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Das MIT wurde 1861 gegründet.",
-                      "Es gibt nur eine Fakultät am MIT."
+                      "Im Namen des MIT steht das Kürzel für Massachusetts Institute of Technology.",
+                      "Im Namen des MIT steht das Kürzel für Manhattan Institute of Technology."
                     ],
                     "subContentId": "27482f19-f04e-476b-a364-c9cf8e538031",
                     "tip": ""
@@ -706,29 +706,29 @@
                     "subContentId": "1c3cbcff-3c6c-4035-8942-ec0fa92d636c"
                   },
                   {
-                    "question": "Wann wurden die ersten Studenten aufgenommen?",
+                    "question": "Das MIT wurde 1861 gegründet; der reguläre Unterricht begann ___.",
                     "answers": [
                       "1865",
-                      "1861",
-                      "1900"
+                      "1776",
+                      "1945"
                     ],
                     "subContentId": "e2c75554-5b85-4305-96b0-378b5989eeb3"
                   },
                   {
-                    "question": "Welche Fakultät gibt es am MIT?",
+                    "question": "Die School of Engineering ist am MIT eine Einrichtung für ___.",
                     "answers": [
                       "Ingenieurwissenschaften",
-                      "Medizin",
-                      "Jura"
+                      "klassischen Gesang",
+                      "Veterinärmedizin"
                     ],
                     "subContentId": "32424270-5969-4c11-91fd-06b210878c04"
                   },
                   {
-                    "question": "Wer half beim Bau des Digitalrechners Whirlwind?",
+                    "question": "Whirlwind war ein am MIT entwickelter früher ___.",
                     "answers": [
-                      "Das MIT",
-                      "Harvard University",
-                      "Stanford University"
+                      "Digitalrechner",
+                      "Teilchenbeschleuniger",
+                      "Telegraphensender aus dem 19. Jahrhundert"
                     ],
                     "subContentId": "27f564d7-8d93-4062-a6be-c2b44bd04656"
                   },
@@ -742,11 +742,11 @@
                     "subContentId": "056c671a-eaba-4fd3-998d-f081bc8a4189"
                   },
                   {
-                    "question": "Wie viele Studenten waren 2020 eingeschrieben?",
+                    "question": "Im Namen des MIT steht das Kürzel für ___.",
                     "answers": [
-                      "11.254",
-                      "9,5",
-                      "12"
+                      "Massachusetts Institute of Technology",
+                      "Manhattan Institute of Technology",
+                      "Museum of Industrial Techniques"
                     ],
                     "subContentId": "90e24c38-6238-4bd4-887f-8f9d00aed79d"
                   }

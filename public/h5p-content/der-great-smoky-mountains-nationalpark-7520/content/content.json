@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Nationalpark* - geschütztes Gebiet für Natur und Tiere\n*Appalachen* - Gebirge im Osten der USA\n*Cherokee* - indianisches Volk der Region\n*Weltnaturerbe* - weltweit geschütztes Naturgebiet",
+                "textField": "*Nationalpark* - geschütztes Gebiet für Natur und Tiere\n*Appalachen* - Gebirge im Osten der USA\n*Cherokee* - indigene Nation, deren historische Heimat Teile der südlichen Appalachen umfasst\n*Weltnaturerbe* - weltweit geschütztes Naturgebiet",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Felsklippe* - steiler Felsen im Gelände\n*Laubwald* - Wald mit Laubbäumen\n*Salamander* - Amphibienart im Park verbreitet\n*Interstate* - US-amerikanische Schnellstraße",
+                "textField": "*Felsklippe* - steiler Felsen im Gelände\n*Laubwald* - Wald mit Laubbäumen\n*Salamander* - Gruppe von Schwanzlurchen, die im Park mit vielen Arten vertreten ist\n*Interstate* - US-amerikanische Schnellstraße",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Kuwohi ist der höchste Berg ...* - ... im Nationalpark.\n*Die Besucher wandern gerne auf den ...* - ... ruhigen Wanderwegen.\n*Über 130 Baumarten wachsen ...* - ... in den verschiedenen Waldtypen.",
+                "textField": "Der Great-Smoky-Mountains-Nationalpark erstreckt sich über Teile von *Tennessee und North Carolina*.\nBei Angaben in Kilometern über Wanderwege ist gemeint die Gesamtlänge *der erfassten Wege, nicht ihre Anzahl*.\nEine wichtige Straßenverbindung quer durch den Park ist die *U.S. Highway 441 über den Newfound Gap*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Cherokee lebten früher ...* - ... im Gebiet des Parks.\n*Der Blue Ridge Parkway verbindet ...* - ... mehrere Nationalparks miteinander.\n*Die Felsklippe Alum Cave ...* - ... ist 30 Meter hoch.",
+                "textField": "Der *Appalachian Trail* verläuft auf einem Abschnitt durch den Nationalpark.\nFür seine Vielfalt an *Salamandern* ist der Park besonders bekannt.\nDer Park schützt einen Teil der südlichen *Appalachen*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Der Park liegt in North Carolina und Tennessee.",
-                      "Der Park liegt in Kalifornien und Texas."
+                      "Der Great-Smoky-Mountains-Nationalpark erstreckt sich über Teile von Tennessee und North Carolina.",
+                      "Der Great-Smoky-Mountains-Nationalpark erstreckt sich über Teile von Kentucky und Ohio."
                     ],
                     "subContentId": "491a5134-8cd4-4b1c-8ae7-d264f7a82569",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die Fläche beträgt über 2100 Quadratkilometer.",
-                      "Die Felsklippe ist 300 Meter hoch."
+                      "Bei Angaben in Kilometern über Wanderwege ist gemeint die Gesamtlänge der erfassten Wege, nicht ihre Anzahl.",
+                      "Bei Angaben in Kilometern über Wanderwege ist gemeint die Anzahl aller Wege."
                     ],
                     "subContentId": "f413fc1a-ac36-47a0-85aa-974562ab5434",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der höchste Berg ist der Kuwohi mit 2025 Metern.",
-                      "Der Park hat nur einen Waldtyp."
+                      "Eine wichtige Straßenverbindung quer durch den Park ist die U.S. Highway 441 über den Newfound Gap.",
+                      "Eine wichtige Straßenverbindung quer durch den Park ist die Interstate 40 als einzige Parkstraße Richtung Süden."
                     ],
                     "subContentId": "c0a617bf-f2c6-450c-88b3-093ad45a7365",
                     "tip": ""
@@ -706,11 +706,11 @@
                     "subContentId": "41bcbc0a-f075-4f55-a6a1-3bdecc0e4ae0"
                   },
                   {
-                    "question": "Welche Stadt liegt nahe beim Park?",
+                    "question": "Der Great-Smoky-Mountains-Nationalpark erstreckt sich über Teile von ___.",
                     "answers": [
-                      "Knoxville",
-                      "Asheville",
-                      "Nashville"
+                      "Tennessee und North Carolina",
+                      "Kentucky und Ohio",
+                      "Georgia und Florida"
                     ],
                     "subContentId": "d583f701-881d-4b41-98fb-500e09482882"
                   },
@@ -724,29 +724,29 @@
                     "subContentId": "2e202ad1-4c41-4ae2-87f5-75848c4409a6"
                   },
                   {
-                    "question": "Wie viele Wanderwege gibt es im Park?",
+                    "question": "Bei Angaben in Kilometern über Wanderwege ist gemeint ___.",
                     "answers": [
-                      "1400 Kilometer",
-                      "450 Kilometer",
-                      "2000 Kilometer"
+                      "die Gesamtlänge der erfassten Wege, nicht ihre Anzahl",
+                      "die Anzahl aller Wege",
+                      "die Größe der Parkfläche"
                     ],
                     "subContentId": "16252bc9-8152-4797-baa0-0bd18b43fa27"
                   },
                   {
-                    "question": "Welche Tierart ist besonders bekannt?",
+                    "question": "Salamander werden den ___ zugeordnet.",
                     "answers": [
-                      "Salamander",
-                      "Löwen",
-                      "Elefanten"
+                      "Amphibien",
+                      "Reptilien",
+                      "Fischen"
                     ],
                     "subContentId": "1b7e6971-49f5-4b5a-8c4f-bdc760f42ea9"
                   },
                   {
-                    "question": "Welche Straße führt von Knoxville in den Park?",
+                    "question": "Eine wichtige Straßenverbindung quer durch den Park ist die ___.",
                     "answers": [
-                      "Interstate 40",
-                      "US 23",
-                      "Blue Ridge Parkway"
+                      "U.S. Highway 441 über den Newfound Gap",
+                      "Interstate 40 als einzige Parkstraße Richtung Süden",
+                      "U.S. Route 66 über den Appalachian Trail"
                     ],
                     "subContentId": "d2be6796-2abd-470a-8615-8733c66fa169"
                   }

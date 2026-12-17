@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Gender roles* - expected behaviors based on sex\n*Upbringing* - the way children are raised\n*Stereotypes* - simplified ideas about groups\n*Household duties* - tasks done at home",
+                "textField": "*Gender roles* - social expectations about behaviour or responsibilities associated with gender\n*Upbringing* - the way children are raised\n*Stereotypes* - generalised assumptions about a group that overlook individual differences\n*Household duties* - tasks done at home",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Gender equality* - equal rights for all genders\n*Media* - communication channels like TV, ads\n*Childcare* - taking care of children\n*Traditional roles* - long-standing societal tasks",
+                "textField": "*Gender equality* - equal rights for all genders\n*Media* - communication channels like TV, ads\n*Childcare* - taking care of children\n*Traditional roles* - expectations passed on over time within a community, not requirements shared by all cultures",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Gender roles ...* - ... shape how people behave socially.\n*Parents ...* - ... assign different toys to children.\n*Traditional roles ...* - ... often separate men and women.",
+                "textField": "Gender roles are social expectations about *behaviour* associated with gender, not biological rules.\nChildren can learn about gender expectations from family, peers, schools and *media*.\nA claim that everyone of one gender is naturally suited to the same job is a *stereotype*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Women ...* - ... now work in many fields.\n*Men ...* - ... increasingly share housework duties.\n*Media  ...* - ...  shows images of men and women.",
+                "textField": "Expectations about paid work and caregiving differ across cultures and can change over *time*.\nThe fact that many people follow a gender expectation does not by itself make it a moral *obligation*.\nShowing a wider range of people in varied roles can challenge a narrow *representation* of who belongs in those roles.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Gender roles start in childhood.",
-                      "Gender roles never change over time."
+                      "Gender roles are social expectations about behaviour associated with gender, not biological rules.",
+                      "Gender roles are social expectations about chromosomes alone associated with gender, not biological rules."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Women have more workforce opportunities now.",
-                      "Only women do household duties."
+                      "A claim that everyone of one gender is naturally suited to the same job is a stereotype.",
+                      "A claim that everyone of one gender is naturally suited to the same job is a qualification."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Men sometimes do childcare today.",
-                      "Stereotypes always reflect true behaviors."
+                      "The fact that many people follow a gender expectation does not by itself make it a moral obligation.",
+                      "The fact that many people follow a gender expectation does not by itself make it a moral custom."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What do gender roles describe?",
+                    "question": "Gender roles are social expectations about ___ associated with gender, not biological rules.",
                     "answers": [
-                      "expected behaviors based on sex",
-                      "legal rights and laws",
-                      "biological differences between sexes"
+                      "behaviour",
+                      "chromosomes alone",
+                      "anatomy"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "How do children learn gender roles?",
+                    "question": "Children can learn about gender expectations from family, peers, schools and ___.",
                     "answers": [
-                      "from parents and adults",
-                      "by watching animals",
-                      "through genetic traits"
+                      "media",
+                      "heredity alone",
+                      "physical measurements"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What are traditional gender roles?",
+                    "question": "A claim that everyone of one gender is naturally suited to the same job is a ___.",
                     "answers": [
-                      "men work, women do housework",
-                      "women lead families, men cook",
-                      "children decide their roles"
+                      "stereotype",
+                      "qualification",
+                      "description of an individual"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What has changed about gender roles?",
+                    "question": "Expectations about paid work and caregiving differ across cultures and can change over ___.",
                     "answers": [
-                      "men do more childcare now",
-                      "women stopped working",
-                      "children no longer learn roles"
+                      "time",
+                      "body mass",
+                      "the spelling of words"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What effect do stereotypes have?",
+                    "question": "The fact that many people follow a gender expectation does not by itself make it a moral ___.",
                     "answers": [
-                      "force unwanted behaviors",
-                      "help everyone feel free",
-                      "break traditional roles"
+                      "obligation",
+                      "custom",
+                      "pattern"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "Why is media important in gender roles?",
+                    "question": "Showing a wider range of people in varied roles can challenge a narrow ___ of who belongs in those roles.",
                     "answers": [
-                      "spreads role images widely",
-                      "ignores gender issues",
-                      "shows true individual traits"
+                      "representation",
+                      "measurement",
+                      "guarantee"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

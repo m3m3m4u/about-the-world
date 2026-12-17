@@ -247,7 +247,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "a7:a10\n*Fauvismo - Estilo artístico con énfasis en colores puros y vívidos* - \n*Cubismo - Tendencia artística que rompe con la perspectiva tradicional* - \n*Textura - Característica táctil y visual de una superficie en el arte* - \n*Simbolismo - Uso de símbolos para representar ideas o cualidades* -",
+                "textField": "*luz blanca* - ¿Qué tipo de luz descompuso para estudiar sus colores?\n*Principia Mathematica* - ¿En qué obra publicó sus leyes del movimiento?\n*movimiento* - ¿Qué fenómeno describen sus tres leyes de la mecánica?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -341,7 +341,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Abstracto - Arte que no representa objetos de la realidad de manera directa* - \n*Cerámica - Arte de crear objetos de arcilla endurecida por el calor* - \n*Constelaciones - Serie famosa de obras de Joan Miró* - \n*Folklore - Tradición y cultura popular de una comunidad* -",
+                "textField": "*gravitación universal* - ¿Qué ley describe la atracción entre cuerpos con masa?\n*cálculo diferencial e integral* - ¿Qué herramienta matemática desarrolló?\n*alquimia* - ¿Qué otra área le interesó, además de la óptica y la mecánica?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -435,7 +435,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Joan Miró nació en Barcelona ...* - ... el 20 de abril de 1893.\n*Estudió en la Escuela de Bellas ...* - ... Artes de Barcelona.\n*Miró fue influido por el surrealismo ...* - ... y el cubismo.",
+                "textField": "En sus estudios de óptica, Newton descompuso la *luz blanca*.\nSus tres leyes del movimiento aparecieron en *Principia Mathematica*.\nLas tres leyes de Newton describen el *movimiento* de los cuerpos.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -529,7 +529,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Sus obras incluyen texturas ...* - ... y materiales no convencionales.\n*Miró expandió los límites ...* - ... del surrealismo.\n*Recibió reconocimientos y ...* - ... exposiciones internacionales.\n*Su legado sigue inspirando ...* - ... a artistas contemporáneos.",
+                "textField": "La atracción entre cuerpos con masa se explica mediante la ley de la *gravitación universal*.\nNewton fue uno de los iniciadores del *cálculo diferencial e integral*.\nNewton también se dedicó al estudio de la *alquimia*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -635,32 +635,32 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Miró es conocido por su estilo surrealista y abstracto.",
-                      "Joan Miró nunca experimentó con técnicas no convencionales."
+                      "En sus estudios de óptica, Newton descompuso la luz blanca.",
+                      "En sus estudios de óptica, Newton descompuso la luz infrarroja."
                     ],
                     "subContentId": "f561f2f9-4e5a-4e98-a9cd-212e47297202",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Contribuyó al arte con pinturas, esculturas y cerámicas.",
-                      "Su estilo se mantuvo constante a lo largo de su carrera."
+                      "Sus tres leyes del movimiento aparecieron en Principia Mathematica.",
+                      "Sus tres leyes del movimiento aparecieron en Opticks."
                     ],
                     "subContentId": "de785c39-bb66-406d-bed2-b45acb165cdc",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Su primera exposición individual fue en Barcelona en 1918.",
-                      "Miró no tuvo influencia en la cultura popular."
+                      "Las tres leyes de Newton describen el movimiento de los cuerpos.",
+                      "Las tres leyes de Newton describen el crecimiento de los cuerpos."
                     ],
                     "subContentId": "45e76a1f-6dab-4876-b714-acf686659090",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Incorporó elementos de la cultura catalana en su obra.",
-                      "Rechazó la abstracción y el simbolismo en su arte."
+                      "La atracción entre cuerpos con masa se explica mediante la ley de la gravitación universal.",
+                      "La atracción entre cuerpos con masa se explica mediante la ley de la refracción."
                     ],
                     "subContentId": "69266322-4a38-4f0a-932a-9eacb6f473ec",
                     "tip": ""
@@ -756,62 +756,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿En qué ciudad nació Joan Miró?",
+                    "question": "¿Qué tipo de luz descompuso para estudiar sus colores?",
                     "answers": [
-                      "Barcelona",
-                      "Madrid",
-                      "París",
-                      "Roma"
+                      "luz blanca",
+                      "luz infrarroja",
+                      "radiación ultravioleta"
                     ],
                     "subContentId": "9676f3fb-f8dc-4bb1-a15e-3823444c81b4"
                   },
                   {
-                    "question": "¿Qué movimiento artístico influenció fuertemente a Miró?",
+                    "question": "¿En qué obra publicó sus leyes del movimiento?",
                     "answers": [
-                      "Surrealismo",
-                      "Impresionismo",
-                      "Realismo",
-                      "Expresionismo"
+                      "Principia Mathematica",
+                      "Opticks",
+                      "The Wealth of Nations"
                     ],
                     "subContentId": "ea36b043-31ad-4e33-ae69-5c475b7facf2"
                   },
                   {
-                    "question": "¿Cuál es una serie famosa de Miró?",
+                    "question": "¿Qué fenómeno describen sus tres leyes de la mecánica?",
                     "answers": [
-                      "Constelaciones",
-                      "Naturalezas muertas",
-                      "Paisajes urbanos",
-                      "Retratos"
+                      "movimiento",
+                      "crecimiento",
+                      "origen químico"
                     ],
                     "subContentId": "454db2d9-a320-4a9d-8c6d-afd85bfc76fb"
                   },
                   {
-                    "question": "¿Qué técnica es notable en la obra de Miró?",
+                    "question": "¿Qué ley describe la atracción entre cuerpos con masa?",
                     "answers": [
-                      "Uso de texturas y materiales inusuales",
-                      "Pinceladas gruesas",
-                      "Dibujo detallado",
-                      "Pintura al óleo tradicional"
+                      "gravitación universal",
+                      "refracción",
+                      "conservación de la carga"
                     ],
                     "subContentId": "9b68a321-2790-470b-b9ca-1d881d675761"
                   },
                   {
-                    "question": "¿Dónde se encuentra la Fundación Joan Miró?",
+                    "question": "¿Qué herramienta matemática desarrolló?",
                     "answers": [
-                      "Barcelona",
-                      "Madrid",
-                      "Londres",
-                      "Nueva York"
+                      "cálculo diferencial e integral",
+                      "álgebra lineal moderna",
+                      "método de mínimos cuadrados"
                     ],
                     "subContentId": "030c9b6a-d2ae-47ee-8eb4-dab832f4a5f0"
                   },
                   {
-                    "question": "¿En qué se destacó Miró además de la pintura?",
+                    "question": "¿Qué otra área le interesó, además de la óptica y la mecánica?",
                     "answers": [
-                      "Escultura y cerámica",
-                      "Fotografía",
-                      "Arquitectura",
-                      "Música"
+                      "alquimia",
+                      "microbiología",
+                      "econometría"
                     ],
                     "subContentId": "b6d41b54-d7be-4216-99cc-c145d6ee6b33"
                   }

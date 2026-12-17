@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Nodo de transporte* - punto de convergencia de rutas\n*Cadena de suministro* - sistema para mover productos\n*Logística* - organización del transporte eficiente\n*Infraestructura* - instalaciones necesarias para funcionamiento",
+                "textField": "*Nodo de transporte* - punto de convergencia de rutas\n*Cadena de suministro* - red de procesos y organizaciones que conecta proveedores, productores y consumidores\n*Logística* - organización del transporte eficiente\n*Infraestructura* - instalaciones necesarias para funcionamiento",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Congestión* - acumulación excesiva que retrasa flujo\n*Automatización* - uso de tecnología para tareas repetitivas\n*Emisiones de CO2* - gases contaminantes liberados al aire\n*Puerto marítimo* - lugar para carga y descarga naval",
+                "textField": "*Congestión* - acumulación excesiva que retrasa flujo\n*Automatización* - uso de tecnología para tareas repetitivas\n*Emisiones de CO2* - liberación de dióxido de carbono a la atmósfera\n*Puerto marítimo* - lugar para carga y descarga naval",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Los nodos de transporte ...* - ... conectan grandes ciudades importantes.\n*La logística en nodos ...* - ... asegura el transporte eficiente.\n*Los puertos marítimos ...* - ... permiten transporte a largas distancias.",
+                "textField": "Un *nodo* de transporte es un lugar donde convergen rutas y se transfieren pasajeros o mercancías.\nEn un puerto que transfiere contenedores de un barco a otro se realiza un *transbordo*.\nLas conexiones por ferrocarril y carretera enlazan el puerto con la región *interior* a la que presta servicio.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Las tecnologías modernas ...* - ... mejoran la eficiencia logística.\n*La congestión en nodos ...* - ... puede causar retrasos graves.\n*Las emisiones de CO2 ...* - ... afectan negativamente el medio ambiente.",
+                "textField": "Los aeropuertos de carga suelen manejar envíos cuyo tiempo de entrega es *crítico*.\nLa congestión de un nodo importante puede causar retrasos que se *propagan* a otras rutas.\nTener rutas alternativas reduce la dependencia de un único *enlace* que podría interrumpirse.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Los nodos facilitan el intercambio de bienes.",
-                      "Los nodos no afectan la economía local."
+                      "Un nodo de transporte es un lugar donde convergen rutas y se transfieren pasajeros o mercancías.",
+                      "Un frente atmosférico de transporte es un lugar donde convergen rutas y se transfieren pasajeros o mercancías."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los puertos son nodos clave para el comercio.",
-                      "La congestión no ocurre en nodos grandes."
+                      "Las conexiones por ferrocarril y carretera enlazan el puerto con la región interior a la que presta servicio.",
+                      "Las conexiones por ferrocarril y carretera enlazan el puerto con la región abisal a la que presta servicio."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La logística requiere planificación detallada.",
-                      "No hay impacto ambiental en los nodos."
+                      "La congestión de un nodo importante puede causar retrasos que se propagan a otras rutas.",
+                      "La congestión de un nodo importante puede causar retrasos que se limitan automáticamente a un solo vehículo a otras rutas."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué es un nodo de transporte?",
+                    "question": "Un ___ de transporte es un lugar donde convergen rutas y se transfieren pasajeros o mercancías.",
                     "answers": [
-                      "punto donde convergen rutas",
-                      "ciudad pequeña sin conexión",
-                      "edificio para almacenar productos"
+                      "nodo",
+                      "frente atmosférico",
+                      "límite sin cruces"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Por qué son importantes los nodos?",
+                    "question": "En un puerto que transfiere contenedores de un barco a otro se realiza un ___.",
                     "answers": [
-                      "permiten transporte rápido",
-                      "aumentan costos logísticos",
-                      "reducen producción industrial"
+                      "transbordo",
+                      "desguace",
+                      "embarque de pasajeros sin carga"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué papel juegan los puertos marítimos?",
+                    "question": "Las conexiones por ferrocarril y carretera enlazan el puerto con la región ___ a la que presta servicio.",
                     "answers": [
-                      "son nodos clave",
-                      "sirven solo a pasajeros",
-                      "no permiten carga pesada"
+                      "interior",
+                      "abisal",
+                      "orbital"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué problema enfrentan los nodos?",
+                    "question": "Los aeropuertos de carga suelen manejar envíos cuyo tiempo de entrega es ___.",
                     "answers": [
-                      "congestión y retrasos",
-                      "ausencia de rutas",
-                      "falta de productos"
+                      "crítico",
+                      "indefinido por obligación",
+                      "irrelevante en todos los casos"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Cómo mejoran la logística las nuevas tecnologías?",
+                    "question": "La congestión de un nodo importante puede causar retrasos que se ___ a otras rutas.",
                     "answers": [
-                      "automatizan tareas",
-                      "desorganizan flujos",
-                      "aumentan errores humanos"
+                      "propagan",
+                      "limitan automáticamente a un solo vehículo",
+                      "eliminan sin recursos adicionales"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué impacto tienen los nodos en el medio ambiente?",
+                    "question": "Tener rutas alternativas reduce la dependencia de un único ___ que podría interrumpirse.",
                     "answers": [
-                      "generan emisiones de CO2",
-                      "no afectan contaminación",
-                      "eliminan gases tóxicos"
+                      "enlace",
+                      "tipo de embalaje solo por su color",
+                      "título de factura"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

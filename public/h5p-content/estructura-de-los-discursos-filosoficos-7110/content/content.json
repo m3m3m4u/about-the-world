@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Discurso filosófico* - conversación que intercambia ideas profundas\n*Argumentación* - exposición lógica de ideas para defender algo\n*Lógica* - estudio de las reglas del razonamiento correcto\n*Dialéctica* - método de confrontación de ideas opuestas",
+                "textField": "*Discurso filosófico* - exposición o intercambio de ideas que examina cuestiones filosóficas mediante razones\n*Argumentación* - exposición lógica de ideas para defender algo\n*Lógica* - estudio de las inferencias y de lo que se sigue de las premisas\n*Dialéctica* - familia de métodos que examinan tensiones y objeciones entre posiciones",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Perspectiva* - punto de vista personal o individual\n*Crítica* - examen y evaluación de un argumento\n*Conclusión* - resumen final del discurso filosófico\n*Pregunta central* - cuestión que guía la discusión",
+                "textField": "*Perspectiva* - punto de vista personal o individual\n*Crítica* - examen y evaluación de un argumento\n*Conclusión* - afirmación que un argumento intenta sostener con sus premisas\n*Pregunta central* - cuestión que guía la discusión",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El discurso filosófico busca ...* - ... explorar diversas ideas y teorías.\n*La lógica asegura ...* - ... que los argumentos sean válidos y coherentes.\n*Una buena argumentación debe ...* - ... estar bien fundamentada con ejemplos claros.",
+                "textField": "En un argumento, las afirmaciones que respaldan una conclusión se llaman *premisas*.\nSi las premisas pueden ser verdaderas y la conclusión falsa a la vez, la inferencia deductiva no es *válida*.\nUn caso en el que falla una afirmación general se denomina *contraejemplo*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La dialéctica favorece ...* - ... el intercambio de ideas opuestas y constructivas.\n*La crítica es vital ...* - ... para mejorar y afinar los argumentos filosóficos.\n*Los filósofos exploran ...* - ... diferentes perspectivas en sus discursos.",
+                "textField": "Aclarar los sentidos de una palabra reduce el riesgo de confundir dos ideas por una *ambigüedad*.\nPresentar la postura contraria de forma más débil para que sea fácil refutarla es construir una *caricatura* de su argumento.\nLa proposición que las premisas intentan sostener es la *conclusión*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "El discurso filosófico plantea preguntas profundas sobre la vida.",
-                      "La conclusión en un discurso filosófico es siempre definitiva."
+                      "En un argumento, las afirmaciones que respaldan una conclusión se llaman premisas.",
+                      "En un argumento, las afirmaciones que respaldan una conclusión se llaman títulos."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La lógica ayuda a verificar la validez de las afirmaciones.",
-                      "La argumentación no necesita ser clara ni precisa."
+                      "Un caso en el que falla una afirmación general se denomina contraejemplo.",
+                      "Un caso en el que falla una afirmación general se denomina confirmación."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La dialéctica permite el desarrollo de nuevas ideas.",
-                      "Los discursos filosóficos nunca tienen espacio para críticas."
+                      "Presentar la postura contraria de forma más débil para que sea fácil refutarla es construir una caricatura de su argumento.",
+                      "Presentar la postura contraria de forma más débil para que sea fácil refutarla es construir una reconstrucción fiel de su argumento."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué se busca en un discurso filosófico?",
+                    "question": "En un argumento, las afirmaciones que respaldan una conclusión se llaman ___.",
                     "answers": [
-                      "Intercambiar ideas profundas y teorías (r)",
-                      "Solo encontrar respuestas definitivas",
-                      "Explicar teorías científicas complejas"
+                      "premisas",
+                      "títulos",
+                      "objeciones necesariamente"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué garantiza la lógica en un discurso filosófico?",
+                    "question": "Si las premisas pueden ser verdaderas y la conclusión falsa a la vez, la inferencia deductiva no es ___.",
                     "answers": [
-                      "Verificar la validez de las afirmaciones (r)",
-                      "Ignorar los errores de los argumentos",
-                      "Formular ideas sin coherencia"
+                      "válida",
+                      "analizable",
+                      "un argumento formulado"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué hace la dialéctica en un discurso filosófico?",
+                    "question": "Un caso en el que falla una afirmación general se denomina ___.",
                     "answers": [
-                      "Fomenta la confrontación de ideas opuestas (r)",
-                      "Rechaza la confrontación de puntos de vista",
-                      "Impide el intercambio de ideas"
+                      "contraejemplo",
+                      "confirmación",
+                      "paráfrasis"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué importancia tiene la crítica en un discurso filosófico?",
+                    "question": "Aclarar los sentidos de una palabra reduce el riesgo de confundir dos ideas por una ___.",
                     "answers": [
-                      "Desarrollar y afinar los argumentos (r)",
-                      "Destruir las ideas de los demás",
-                      "Evitar preguntas o dudas sobre el tema"
+                      "ambigüedad",
+                      "medición",
+                      "referencia bibliográfica"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué define una pregunta central en un discurso filosófico?",
+                    "question": "Presentar la postura contraria de forma más débil para que sea fácil refutarla es construir una ___ de su argumento.",
                     "answers": [
-                      "Guía la reflexión y argumentación (r)",
-                      "Es irrelevante para el análisis",
-                      "Es una simple duda sin importancia"
+                      "caricatura",
+                      "reconstrucción fiel",
+                      "formulación más fuerte"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué es la conclusión en un discurso filosófico?",
+                    "question": "La proposición que las premisas intentan sostener es la ___.",
                     "answers": [
-                      "Resume los resultados y abre nuevas preguntas (r)",
-                      "Es un resumen final sin lugar a nuevas ideas",
-                      "Presenta una solución definitiva"
+                      "conclusión",
+                      "pregunta inicial",
+                      "objeción"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

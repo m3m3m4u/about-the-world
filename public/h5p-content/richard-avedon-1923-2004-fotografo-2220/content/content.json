@@ -247,7 +247,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "a7:a10\n*Fauvismo - Estilo artístico con énfasis en colores puros y vívidos* - \n*Cubismo - Tendencia artística que rompe con la perspectiva tradicional* - \n*Textura - Característica táctil y visual de una superficie en el arte* - \n*Simbolismo - Uso de símbolos para representar ideas o cualidades* -",
+                "textField": "*Nueva York* - ¿En qué ciudad nació Avedon?\n*moda* - ¿En qué sector se destacó inicialmente como fotógrafo?\n*Alexey Brodovitch* - ¿Quién fue su mentor en la New School for Social Research?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -341,7 +341,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Abstracto - Arte que no representa objetos de la realidad de manera directa* - \n*Cerámica - Arte de crear objetos de arcilla endurecida por el calor* - \n*Constelaciones - Serie famosa de obras de Joan Miró* - \n*Folklore - Tradición y cultura popular de una comunidad* -",
+                "textField": "*fondos blancos o neutros* - ¿Qué tipo de fondo empleaba para concentrar la atención en la persona retratada?\n*Marilyn Monroe* - ¿Qué actriz citada aparece entre sus retratos?\n*Hasselblad* - ¿Qué nombre lleva el premio de fotografía mencionado?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -435,7 +435,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Joan Miró nació en Barcelona ...* - ... el 20 de abril de 1893.\n*Estudió en la Escuela de Bellas ...* - ... Artes de Barcelona.\n*Miró fue influido por el surrealismo ...* - ... y el cubismo.",
+                "textField": "Richard Avedon nació en *Nueva York*.\nSu carrera está ligada a la fotografía de *moda*.\nEn la New School estudió con *Alexey Brodovitch*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -529,7 +529,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Sus obras incluyen texturas ...* - ... y materiales no convencionales.\n*Miró expandió los límites ...* - ... del surrealismo.\n*Recibió reconocimientos y ...* - ... exposiciones internacionales.\n*Su legado sigue inspirando ...* - ... a artistas contemporáneos.",
+                "textField": "Para reducir las distracciones, Avedon prefería los *fondos blancos o neutros*.\nEntre las figuras retratadas por Avedon que menciona la lectura figura *Marilyn Monroe*.\nEn 1991 obtuvo el premio de la Fundación *Hasselblad*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -635,32 +635,32 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Miró es conocido por su estilo surrealista y abstracto.",
-                      "Joan Miró nunca experimentó con técnicas no convencionales."
+                      "Richard Avedon nació en Nueva York.",
+                      "Richard Avedon nació en Los Ángeles."
                     ],
                     "subContentId": "ab5d6c75-42bb-4ce9-bf5f-2cab3bb1d13b",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Contribuyó al arte con pinturas, esculturas y cerámicas.",
-                      "Su estilo se mantuvo constante a lo largo de su carrera."
+                      "Su carrera está ligada a la fotografía de moda.",
+                      "Su carrera está ligada a la fotografía de deportes."
                     ],
                     "subContentId": "4b9bd316-71c8-4d27-8451-b54e1b787d80",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Su primera exposición individual fue en Barcelona en 1918.",
-                      "Miró no tuvo influencia en la cultura popular."
+                      "En la New School estudió con Alexey Brodovitch.",
+                      "En la New School estudió con Robert Capa."
                     ],
                     "subContentId": "217f876c-a0a1-4006-80bc-df1fcb3fadb0",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Incorporó elementos de la cultura catalana en su obra.",
-                      "Rechazó la abstracción y el simbolismo en su arte."
+                      "Para reducir las distracciones, Avedon prefería los fondos blancos o neutros.",
+                      "Para reducir las distracciones, Avedon prefería los decorados barrocos."
                     ],
                     "subContentId": "07419f32-ce39-4473-9449-13e7f61c5051",
                     "tip": ""
@@ -756,62 +756,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿En qué ciudad nació Joan Miró?",
+                    "question": "¿En qué ciudad nació Avedon?",
                     "answers": [
-                      "Barcelona",
-                      "Madrid",
-                      "París",
-                      "Roma"
+                      "Nueva York",
+                      "Los Ángeles",
+                      "Miami"
                     ],
                     "subContentId": "82a9ecfb-a831-4aa3-9dd5-c009c191cd33"
                   },
                   {
-                    "question": "¿Qué movimiento artístico influenció fuertemente a Miró?",
+                    "question": "¿En qué sector se destacó inicialmente como fotógrafo?",
                     "answers": [
-                      "Surrealismo",
-                      "Impresionismo",
-                      "Realismo",
-                      "Expresionismo"
+                      "moda",
+                      "deportes",
+                      "arqueología"
                     ],
                     "subContentId": "d9dbd77d-23e9-4ff7-9c02-72c83cacac5e"
                   },
                   {
-                    "question": "¿Cuál es una serie famosa de Miró?",
+                    "question": "¿Quién fue su mentor en la New School for Social Research?",
                     "answers": [
-                      "Constelaciones",
-                      "Naturalezas muertas",
-                      "Paisajes urbanos",
-                      "Retratos"
+                      "Alexey Brodovitch",
+                      "Robert Capa",
+                      "Henri Cartier-Bresson"
                     ],
                     "subContentId": "a67ee077-1c4d-46d5-b06b-ee0256cedc68"
                   },
                   {
-                    "question": "¿Qué técnica es notable en la obra de Miró?",
+                    "question": "¿Qué tipo de fondo empleaba para concentrar la atención en la persona retratada?",
                     "answers": [
-                      "Uso de texturas y materiales inusuales",
-                      "Pinceladas gruesas",
-                      "Dibujo detallado",
-                      "Pintura al óleo tradicional"
+                      "fondos blancos o neutros",
+                      "decorados barrocos",
+                      "paisajes urbanos"
                     ],
                     "subContentId": "a4051dbf-6412-4685-98fa-dc6558195f59"
                   },
                   {
-                    "question": "¿Dónde se encuentra la Fundación Joan Miró?",
+                    "question": "¿Qué actriz citada aparece entre sus retratos?",
                     "answers": [
-                      "Barcelona",
-                      "Madrid",
-                      "Londres",
-                      "Nueva York"
+                      "Marilyn Monroe",
+                      "Audrey Hepburn",
+                      "Ingrid Bergman"
                     ],
                     "subContentId": "8b3135c3-8425-44cf-8485-5f22186255ee"
                   },
                   {
-                    "question": "¿En qué se destacó Miró además de la pintura?",
+                    "question": "¿Qué nombre lleva el premio de fotografía mencionado?",
                     "answers": [
-                      "Escultura y cerámica",
-                      "Fotografía",
-                      "Arquitectura",
-                      "Música"
+                      "Hasselblad",
+                      "Guggenheim",
+                      "Pulitzer"
                     ],
                     "subContentId": "a5ab4aa7-c542-4f1b-a1e8-6d86ee6a1da0"
                   }

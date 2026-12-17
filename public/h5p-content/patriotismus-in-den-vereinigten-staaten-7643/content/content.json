@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Patriotismus* - Liebe zum eigenen Land\n*Bundesstaat* - Gliedstaat eines Landes\n*Einwanderer* - Menschen, die einwandern\n*Fahneneid* - Treueschwur auf die Flagge",
+                "textField": "*Patriotismus* - Verbundenheit mit dem eigenen Land\n*Bundesstaat* - Gliedstaat eines Landes\n*Einwanderer* - Menschen, die einwandern\n*Fahneneid* - Treueschwur auf die Flagge",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Unabhängigkeitstag* - Feiertag zur Staatsgründung\n*Nationalhymne* - offizielles Lied eines Landes\n*Flag Code* - Regeln für Flaggengebrauch\n*Kapitalstadt* - wichtigste Stadt eines Landes",
+                "textField": "*Unabhängigkeitstag* - Feiertag am 4. Juli zur Erinnerung an die US-Unabhängigkeitserklärung von 1776\n*Nationalhymne* - offizielles Lied eines Landes\n*Flag Code* - Regeln für Flaggengebrauch\n*Hauptstadt* - Stadt, in der die zentralen politischen Institutionen eines Landes ihren Sitz haben",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Patriotismus vereint Menschen ...* - ... aus vielen Kulturen.\n*Die Flagge zeigt ...* - ... 50 Sterne und 13 Streifen.\n*Schüler sprechen morgens ...* - ... den Fahneneid in Schulen.",
+                "textField": "Die Sterne auf der Flagge der USA stehen für die *Bundesstaaten*.\nDer als Pledge of Allegiance bekannte Fahneneid geht ursprünglich auf *Francis Bellamy* zurück.\nDie dreizehn Streifen der US-Flagge erinnern an die *dreizehn Gründungskolonien*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der 4. Juli ...* - ... feiert die Unabhängigkeit der USA.\n*Washington, D.C. liegt ...* - ... an der Ostküste des Landes.\n*New York City hat ...* - ... etwa 8,4 Millionen Einwohner.",
+                "textField": "Der Independence Day wird am vierten *Juli* gefeiert.\nDie Nationalhymne heißt *The Star-Spangled Banner*.\nIm *Flag Code* sind Regeln für den Umgang mit der US-Flagge festgehalten.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Die USA haben 50 Bundesstaaten.",
-                      "Die USA haben 52 Bundesstaaten."
+                      "Die Sterne auf der Flagge der USA stehen für die Bundesstaaten.",
+                      "Die Sterne auf der Flagge der USA stehen für die früheren britischen Kolonien."
                     ],
                     "subContentId": "447fd0a6-4756-450b-ad7d-0d067df34888",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die Flagge heißt Sternenbanner.",
-                      "Die Flagge hat 12 Sterne."
+                      "Der als Pledge of Allegiance bekannte Fahneneid geht ursprünglich auf Francis Bellamy zurück.",
+                      "Der als Pledge of Allegiance bekannte Fahneneid geht ursprünglich auf Thomas Jefferson zurück."
                     ],
                     "subContentId": "429b541c-f85f-4199-a332-f0f60b17b8a7",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der 4. Juli ist ein Feiertag.",
-                      "Alaska ist der kleinste Bundesstaat."
+                      "Die dreizehn Streifen der US-Flagge erinnern an die dreizehn Gründungskolonien.",
+                      "Die dreizehn Streifen der US-Flagge erinnern an die ersten dreizehn Präsidenten."
                     ],
                     "subContentId": "50e6dd12-960c-4b01-ac8c-b3b035250c78",
                     "tip": ""
@@ -706,45 +706,45 @@
                     "subContentId": "e6dfd12f-30ea-4c1b-83e5-419e9a6d1719"
                   },
                   {
-                    "question": "Wie viele Sterne hat die Flagge?",
+                    "question": "Die Sterne auf der Flagge der USA stehen für die ___.",
                     "answers": [
-                      "50",
-                      "13",
-                      "45"
+                      "Bundesstaaten",
+                      "früheren britischen Kolonien",
+                      "Amtszeiten des Präsidenten"
                     ],
                     "subContentId": "5416b19b-c7c8-47bf-a3d2-600b0094a1bb"
                   },
                   {
-                    "question": "Wer schrieb den Fahneneid?",
+                    "question": "Der als Pledge of Allegiance bekannte Fahneneid geht ursprünglich auf ___ zurück.",
                     "answers": [
                       "Francis Bellamy",
-                      "George Washington",
-                      "Thomas Jefferson"
+                      "Thomas Jefferson",
+                      "George Gershwin"
                     ],
                     "subContentId": "9530f9fa-6dd6-4698-840f-b8e57d731cde"
                   },
                   {
-                    "question": "Wann wurde der Flag Day eingeführt?",
+                    "question": "An welchem Datum wird der Flag Day in den USA jedes Jahr begangen?",
                     "answers": [
-                      "8566",
-                      "4. Juli 1776",
-                      "1. Januar 1900"
+                      "14. Juni",
+                      "4. Juli",
+                      "1. Januar"
                     ],
                     "subContentId": "c7dd9478-88c2-48c6-8b0d-c94401098f7c"
                   },
                   {
-                    "question": "Welche Stadt liegt im Bundesstaat Kalifornien?",
+                    "question": "Die dreizehn Streifen der US-Flagge erinnern an die ___.",
                     "answers": [
-                      "Los Angeles",
-                      "Chicago",
-                      "New York City"
+                      "dreizehn Gründungskolonien",
+                      "ersten dreizehn Präsidenten",
+                      "dreizehn größten Bundesstaaten"
                     ],
                     "subContentId": "8eec3a4f-9343-4602-9e9e-726a7a487776"
                   },
                   {
-                    "question": "Wie heißt die Nationalhymne der USA?",
+                    "question": "Die Nationalhymne der USA heißt ___.",
                     "answers": [
-                      "Star-Spangled Banner",
+                      "The Star-Spangled Banner",
                       "America the Beautiful",
                       "God Bless America"
                     ],

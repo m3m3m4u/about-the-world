@@ -4,95 +4,22 @@
       {
         "elements": [
           {
-            "x": 67.53812636165577,
-            "y": 81.76720446535008,
-            "width": 22.875816993464053,
-            "height": 8.607074154247377,
+            "x": 7,
+            "y": 16,
+            "width": 86,
+            "height": 68,
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p style=\"text-align:center;\"><span style=\"font-size:1.5em;\"><strong>VIDEO</strong></span></p>\n"
+                "text": "<p><strong><span style=\"font-size:2.5em;\">India</span></strong></p>\n<p>Video ed esercizi</p>\n"
               },
               "subContentId": "221b6b37-dbbf-4ff7-9d3f-b44ffcd92193",
               "metadata": {
                 "contentType": "Text",
                 "license": "U",
-                "title": "Unbenannt: Text",
+                "title": "India",
                 "defaultLanguage": "it"
               }
-            },
-            "alwaysDisplayComments": false,
-            "backgroundOpacity": 0,
-            "displayAsButton": false,
-            "buttonSize": "big",
-            "goToSlideType": "specified",
-            "invisible": false,
-            "solution": ""
-          },
-          {
-            "x": 64.27015250544663,
-            "y": 79.61543592678824,
-            "width": 29.411764705882355,
-            "height": 10.758842692809221,
-            "action": {
-              "library": "H5P.Shape 1.0",
-              "params": {
-                "shape": {
-                  "fillColor": "rgba(60, 53, 53, 0.549)",
-                  "borderWidth": "2",
-                  "borderStyle": "solid",
-                  "borderColor": "#000",
-                  "borderRadius": "0"
-                },
-                "type": "rectangle",
-                "line": {
-                  "borderColor": "#000000",
-                  "borderWidth": "1",
-                  "borderStyle": "solid"
-                }
-              },
-              "subContentId": "bf9be3f8-be1f-41ef-ae7a-e5c8ae634098",
-              "metadata": {
-                "contentType": "Shapes",
-                "license": "U",
-                "defaultLanguage": "it"
-              }
-            },
-            "backgroundOpacity": 0,
-            "displayAsButton": false,
-            "buttonSize": "big",
-            "goToSlideType": "specified",
-            "invisible": false
-          },
-          {
-            "x": 64.27015250544663,
-            "y": 79.61543592678824,
-            "width": 29.411764705882355,
-            "height": 10.758842692809221,
-            "goToSlide": 2,
-            "backgroundOpacity": 0,
-            "displayAsButton": false,
-            "buttonSize": "big",
-            "goToSlideType": "specified",
-            "invisible": false
-          },
-          {
-            "x": 2.178649237472767,
-            "y": 6.455305615685532,
-            "width": 92.73743016759778,
-            "height": 50.77262693156732,
-            "action": {
-              "library": "H5P.AdvancedText 1.1",
-              "params": {
-                "text": "<p><span style=\"font-size:3em;\"><strong>Inde</strong></span></p>\n\n<p><strong><span style=\"font-size:1.5em;\">Informazioni ed esercitazioni</span></strong></p>\n"
-              },
-              "metadata": {
-                "contentType": "Text",
-                "license": "U",
-                "title": "Unbenannt: Text",
-                "defaultLanguage": "it"
-              },
-              "subContentId": "dff56334-2e6b-4f64-ab5f-fd72e6484f52"
             },
             "alwaysDisplayComments": false,
             "backgroundOpacity": 0,
@@ -108,10 +35,36 @@
       {
         "elements": [
           {
-            "x": 0,
-            "y": 0,
-            "width": 100,
-            "height": 100,
+            "x": 5,
+            "y": 3,
+            "width": 90,
+            "height": 12,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong><span style=\"font-size:1.6em;\">Video in francese</span></strong></p>\n"
+              },
+              "subContentId": "d2c257d7-2a39-42ba-a7cf-19e97358039f",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Video in francese",
+                "defaultLanguage": "it"
+              }
+            },
+            "alwaysDisplayComments": false,
+            "backgroundOpacity": 0,
+            "displayAsButton": false,
+            "buttonSize": "big",
+            "goToSlideType": "specified",
+            "invisible": false,
+            "solution": ""
+          },
+          {
+            "x": 10,
+            "y": 15,
+            "width": 80,
+            "height": 80,
             "action": {
               "library": "H5P.Video 1.6",
               "params": {
@@ -124,7 +77,7 @@
                   "loop": false
                 },
                 "l10n": {
-                  "name": "Video",
+                  "name": "Video in francese",
                   "loading": "Video player in caricamento...",
                   "noPlayers": "Impossibile trovare dei video player che supportino quel formato video",
                   "noSources": "Mancano i sorgenti del video",
@@ -152,7 +105,7 @@
               "metadata": {
                 "contentType": "Video",
                 "license": "U",
-                "title": "Unbenannt: Video",
+                "title": "Video in francese",
                 "defaultLanguage": "it"
               }
             },
@@ -170,472 +123,20 @@
       {
         "elements": [
           {
-            "x": 2.178649237472767,
-            "y": 15.062379769932909,
-            "width": 79.3296089385475,
-            "height": 83.88520971302428,
-            "action": {
-              "library": "H5P.DragText 1.10",
-              "params": {
-                "taskDescription": "<p>Fai scorrere le parole nelle caselle giuste!</p>\n",
-                "overallFeedback": [
-                  {
-                    "from": 0,
-                    "to": 100
-                  }
-                ],
-                "checkAnswer": "Verifica",
-                "submitAnswer": "Submit",
-                "tryAgain": "Riprova",
-                "showSolution": "Mostra soluzione",
-                "dropZoneIndex": "Zona di rilascio @index",
-                "empty": "Zona di rilascio @index è vuota",
-                "contains": "La zona di rilascio @index contiene @draggable trascinabile",
-                "ariaDraggableIndex": "@index di @count trascinabili",
-                "tipLabel": "Mostra suggerimento",
-                "correctText": "Giusto!",
-                "incorrectText": "Sbagliato!",
-                "resetDropTitle": "Resetta elemento trascinabile",
-                "resetDropDescription": "Sei sicuro di voler resettare questo elemento trascinabile?",
-                "grabbed": "L&#039;elemento trascinabile è stato afferrato",
-                "cancelledDragging": "Trascinamento cancellato",
-                "correctAnswer": "Risposta giusta:",
-                "feedbackHeader": "Feedback",
-                "behaviour": {
-                  "enableRetry": true,
-                  "enableSolutionsButton": true,
-                  "enableCheckButton": true,
-                  "instantFeedback": false
-                },
-                "scoreBarLabel": "Il tuo punteggio è :num su :total",
-                "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
-                "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
-                "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Mousson* - pluies saisonnières abondantes en Inde\n*Himalaya* - chaîne de montagnes au nord de l&#039;Inde\n*Bollywood* - industrie cinématographique indienne\n*Biryani* - plat traditionnel indien épicé",
-                "media": {
-                  "disableImageZooming": false
-                }
-              },
-              "metadata": {
-                "contentType": "Drag the Words",
-                "license": "U",
-                "title": "Termini importanti",
-                "defaultLanguage": "it"
-              },
-              "subContentId": "4a94ce62-c440-4215-bc76-32408bcec41d"
-            },
-            "alwaysDisplayComments": false,
-            "backgroundOpacity": 0,
-            "displayAsButton": false,
-            "buttonSize": "big",
-            "goToSlideType": "specified",
-            "invisible": false,
-            "solution": ""
-          },
-          {
-            "x": 2.23463687150838,
-            "y": 4.415011037527593,
-            "width": 46.92737430167598,
-            "height": 8.830022075055187,
+            "x": 5,
+            "y": 3,
+            "width": 90,
+            "height": 12,
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:1.5em;\"><strong>Termini importanti (1)</strong></span></p>\n"
+                "text": "<p><strong><span style=\"font-size:1.6em;\">Domande</span></strong></p>\n"
               },
+              "subContentId": "ecb45d14-3fe2-4a02-ab8f-6c03ba60ef4c",
               "metadata": {
                 "contentType": "Text",
                 "license": "U",
-                "title": "Unbenannt: Text",
-                "defaultLanguage": "it"
-              },
-              "subContentId": "e773caca-acd3-4ee8-9ed2-b80b588d3a60"
-            },
-            "alwaysDisplayComments": false,
-            "backgroundOpacity": 0,
-            "displayAsButton": false,
-            "buttonSize": "big",
-            "goToSlideType": "specified",
-            "invisible": false,
-            "solution": ""
-          }
-        ],
-        "slideBackgroundSelector": {}
-      },
-      {
-        "elements": [
-          {
-            "x": 2.2346368715083798,
-            "y": 15.45253863134658,
-            "width": 79.3296089385475,
-            "height": 83.88520971302428,
-            "action": {
-              "library": "H5P.DragText 1.10",
-              "params": {
-                "taskDescription": "<p>Fai scorrere le parole nelle caselle giuste!</p>\n",
-                "overallFeedback": [
-                  {
-                    "from": 0,
-                    "to": 100
-                  }
-                ],
-                "checkAnswer": "Verifica",
-                "submitAnswer": "Submit",
-                "tryAgain": "Riprova",
-                "showSolution": "Mostra soluzione",
-                "dropZoneIndex": "Zona di rilascio @index",
-                "empty": "Zona di rilascio @index è vuota",
-                "contains": "La zona di rilascio @index contiene @draggable trascinabile",
-                "ariaDraggableIndex": "@index di @count trascinabili",
-                "tipLabel": "Mostra suggerimento",
-                "correctText": "Giusto!",
-                "incorrectText": "Sbagliato!",
-                "resetDropTitle": "Resetta elemento trascinabile",
-                "resetDropDescription": "Sei sicuro di voler resettare questo elemento trascinabile?",
-                "grabbed": "L&#039;elemento trascinabile è stato afferrato",
-                "cancelledDragging": "Trascinamento cancellato",
-                "correctAnswer": "Risposta giusta:",
-                "feedbackHeader": "Feedback",
-                "behaviour": {
-                  "enableRetry": true,
-                  "enableSolutionsButton": true,
-                  "enableCheckButton": true,
-                  "instantFeedback": false
-                },
-                "scoreBarLabel": "Il tuo punteggio è :num su :total",
-                "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
-                "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
-                "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Dynastie Maurya* - ancienne dynastie indienne\n*Colonialisme britannique* - période de domination du Royaume-Uni en Inde\n*Alpin* - climat des hautes montagnes\n*Bhoutan* - pays voisin de l&#039;Inde",
-                "media": {
-                  "disableImageZooming": false
-                }
-              },
-              "metadata": {
-                "contentType": "Drag the Words",
-                "license": "U",
-                "title": "Termini importanti",
-                "defaultLanguage": "it"
-              },
-              "subContentId": "b74a36f9-2aa3-417a-814c-50e58208f7b3"
-            },
-            "alwaysDisplayComments": false,
-            "backgroundOpacity": 0,
-            "displayAsButton": false,
-            "buttonSize": "big",
-            "goToSlideType": "specified",
-            "invisible": false,
-            "solution": ""
-          },
-          {
-            "x": 2.23463687150838,
-            "y": 4.415011037527593,
-            "width": 46.92737430167598,
-            "height": 8.830022075055187,
-            "action": {
-              "library": "H5P.AdvancedText 1.1",
-              "params": {
-                "text": "<p><span style=\"font-size:1.5em;\"><strong>Termini importanti (1)</strong></span></p>\n"
-              },
-              "metadata": {
-                "contentType": "Text",
-                "license": "U",
-                "title": "Unbenannt: Text",
-                "defaultLanguage": "it"
-              },
-              "subContentId": "d2c257d7-2a39-42ba-a7cf-19e97358039f"
-            },
-            "alwaysDisplayComments": false,
-            "backgroundOpacity": 0,
-            "displayAsButton": false,
-            "buttonSize": "big",
-            "goToSlideType": "specified",
-            "invisible": false,
-            "solution": ""
-          }
-        ],
-        "slideBackgroundSelector": {}
-      },
-      {
-        "elements": [
-          {
-            "x": 2.23463687150838,
-            "y": 15.452538631346577,
-            "width": 79.3296089385475,
-            "height": 83.88520971302428,
-            "action": {
-              "library": "H5P.DragText 1.10",
-              "params": {
-                "taskDescription": "<p>Completate le frasi!</p>\n",
-                "overallFeedback": [
-                  {
-                    "from": 0,
-                    "to": 100
-                  }
-                ],
-                "checkAnswer": "Verifica",
-                "submitAnswer": "Submit",
-                "tryAgain": "Riprova",
-                "showSolution": "Mostra soluzione",
-                "dropZoneIndex": "Zona di rilascio @index",
-                "empty": "Zona di rilascio @index è vuota",
-                "contains": "La zona di rilascio @index contiene @draggable trascinabile",
-                "ariaDraggableIndex": "@index di @count trascinabili",
-                "tipLabel": "Mostra suggerimento",
-                "correctText": "Giusto!",
-                "incorrectText": "Sbagliato!",
-                "resetDropTitle": "Resetta elemento trascinabile",
-                "resetDropDescription": "Sei sicuro di voler resettare questo elemento trascinabile?",
-                "grabbed": "L&#039;elemento trascinabile è stato afferrato",
-                "cancelledDragging": "Trascinamento cancellato",
-                "correctAnswer": "Risposta giusta:",
-                "feedbackHeader": "Feedback",
-                "behaviour": {
-                  "enableRetry": true,
-                  "enableSolutionsButton": true,
-                  "enableCheckButton": true,
-                  "instantFeedback": false
-                },
-                "scoreBarLabel": "Il tuo punteggio è :num su :total",
-                "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
-                "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
-                "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*L&#039;Inde partage sa frontière ...* - ... avec le Pakistan.\n*New Delhi est la capitale ...* - ... de l&#039;Inde.\n*L&#039;industrie cinématographique en Inde ...* - ... est appelée Bollywood.",
-                "media": {
-                  "disableImageZooming": false
-                }
-              },
-              "metadata": {
-                "contentType": "Drag the Words",
-                "license": "U",
-                "title": "Phrases 1",
-                "defaultLanguage": "it"
-              },
-              "subContentId": "fc5741fc-cbfd-45c8-9433-cf39572a4b81"
-            },
-            "alwaysDisplayComments": false,
-            "backgroundOpacity": 0,
-            "displayAsButton": false,
-            "buttonSize": "big",
-            "goToSlideType": "specified",
-            "invisible": false,
-            "solution": ""
-          },
-          {
-            "x": 2.23463687150838,
-            "y": 4.415011037527593,
-            "width": 46.92737430167598,
-            "height": 8.830022075055187,
-            "action": {
-              "library": "H5P.AdvancedText 1.1",
-              "params": {
-                "text": "<p><span style=\"font-size:1.5em;\"><strong>Frasi complete (1)</strong></span></p>\n"
-              },
-              "metadata": {
-                "contentType": "Text",
-                "license": "U",
-                "title": "Unbenannt: Text",
-                "defaultLanguage": "it"
-              },
-              "subContentId": "ecb45d14-3fe2-4a02-ab8f-6c03ba60ef4c"
-            },
-            "alwaysDisplayComments": false,
-            "backgroundOpacity": 0,
-            "displayAsButton": false,
-            "buttonSize": "big",
-            "goToSlideType": "specified",
-            "invisible": false,
-            "solution": ""
-          }
-        ],
-        "slideBackgroundSelector": {}
-      },
-      {
-        "elements": [
-          {
-            "x": 2.178649237472767,
-            "y": 15.062379769932909,
-            "width": 79.3296089385475,
-            "height": 83.88520971302428,
-            "action": {
-              "library": "H5P.DragText 1.10",
-              "params": {
-                "taskDescription": "<p>Completate le frasi!</p>\n",
-                "overallFeedback": [
-                  {
-                    "from": 0,
-                    "to": 100
-                  }
-                ],
-                "checkAnswer": "Verifica",
-                "submitAnswer": "Submit",
-                "tryAgain": "Riprova",
-                "showSolution": "Mostra soluzione",
-                "dropZoneIndex": "Zona di rilascio @index",
-                "empty": "Zona di rilascio @index è vuota",
-                "contains": "La zona di rilascio @index contiene @draggable trascinabile",
-                "ariaDraggableIndex": "@index di @count trascinabili",
-                "tipLabel": "Mostra suggerimento",
-                "correctText": "Giusto!",
-                "incorrectText": "Sbagliato!",
-                "resetDropTitle": "Resetta elemento trascinabile",
-                "resetDropDescription": "Sei sicuro di voler resettare questo elemento trascinabile?",
-                "grabbed": "L&#039;elemento trascinabile è stato afferrato",
-                "cancelledDragging": "Trascinamento cancellato",
-                "correctAnswer": "Risposta giusta:",
-                "feedbackHeader": "Feedback",
-                "behaviour": {
-                  "enableRetry": true,
-                  "enableSolutionsButton": true,
-                  "enableCheckButton": true,
-                  "instantFeedback": false
-                },
-                "scoreBarLabel": "Il tuo punteggio è :num su :total",
-                "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
-                "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
-                "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Le climat indien varie du tropical ...* - ... au nord alpin.\n*La mousson apporte des pluies ...* - ... abondantes en Inde.\n*Le biryani est un plat ...* - ... populaire indien.\n*L&#039;hindouisme est une religion ...* - ... majeure en Inde.",
-                "media": {
-                  "disableImageZooming": false
-                }
-              },
-              "metadata": {
-                "contentType": "Drag the Words",
-                "license": "U",
-                "title": "Phrases 1",
-                "defaultLanguage": "it"
-              },
-              "subContentId": "a8bdf3b3-dac7-40e5-bdfd-f199401a2c3e"
-            },
-            "alwaysDisplayComments": false,
-            "backgroundOpacity": 0,
-            "displayAsButton": false,
-            "buttonSize": "big",
-            "goToSlideType": "specified",
-            "invisible": false,
-            "solution": ""
-          },
-          {
-            "x": 2.23463687150838,
-            "y": 4.415011037527593,
-            "width": 46.92737430167598,
-            "height": 8.830022075055187,
-            "action": {
-              "library": "H5P.AdvancedText 1.1",
-              "params": {
-                "text": "<p><span style=\"font-size:1.5em;\"><strong>Frasi complete (2)</strong></span></p>\n"
-              },
-              "metadata": {
-                "contentType": "Text",
-                "license": "U",
-                "title": "Unbenannt: Text",
-                "defaultLanguage": "it"
-              },
-              "subContentId": "1351cab9-7952-442e-bc32-7d4a3895ab3d"
-            },
-            "alwaysDisplayComments": false,
-            "backgroundOpacity": 0,
-            "displayAsButton": false,
-            "buttonSize": "big",
-            "goToSlideType": "specified",
-            "invisible": false,
-            "solution": ""
-          }
-        ],
-        "slideBackgroundSelector": {}
-      },
-      {
-        "elements": [
-          {
-            "x": 2.23463687150838,
-            "y": 4.415011037527593,
-            "width": 46.92737430167598,
-            "height": 8.830022075055187,
-            "action": {
-              "library": "H5P.AdvancedText 1.1",
-              "params": {
-                "text": "<p><span style=\"font-size:1.5em;\"><strong>VERO O FALSO?</strong></span></p>\n"
-              },
-              "metadata": {
-                "contentType": "Text",
-                "license": "U",
-                "title": "Unbenannt: Text",
-                "defaultLanguage": "it"
-              },
-              "subContentId": "3f4bfb9e-6eb5-4097-abf6-f0c1308dfc3f"
-            },
-            "alwaysDisplayComments": false,
-            "backgroundOpacity": 0,
-            "displayAsButton": false,
-            "buttonSize": "big",
-            "goToSlideType": "specified",
-            "invisible": false,
-            "solution": ""
-          },
-          {
-            "x": 2.2346368715083798,
-            "y": 11.69916114790287,
-            "width": 95.41899441340783,
-            "height": 88.30022075055187,
-            "action": {
-              "library": "H5P.Summary 1.10",
-              "params": {
-                "intro": "<p>Scegliere l'affermazione corretta</p>\n",
-                "overallFeedback": [
-                  {
-                    "from": 0,
-                    "to": 100
-                  }
-                ],
-                "solvedLabel": "Avanzamento:",
-                "scoreLabel": "Risposte sbagliate:",
-                "resultLabel": "Il tuo risultato",
-                "labelCorrect": "Giusto",
-                "labelIncorrect": "Sbagliato! Prova ancora",
-                "alternativeIncorrectLabel": "Sbagliato",
-                "labelCorrectAnswers": "Risposte giuste",
-                "tipButtonLabel": "Mostra suggerimento",
-                "scoreBarLabel": "Il tuo punteggio è :num su :total",
-                "progressText": "Avanzamento: :num su :total",
-                "summaries": [
-                  {
-                    "summary": [
-                      "L'Inde est située en Asie du Sud.",
-                      "Le Bangladesh n'est pas frontalier avec l'Inde."
-                    ],
-                    "subContentId": "764775a8-5927-4072-a09e-168ba4752ef1",
-                    "tip": ""
-                  },
-                  {
-                    "summary": [
-                      "L'Inde a une ligne côtière le long de l'océan Indien.",
-                      "Le climat en Inde est uniformément tropical."
-                    ],
-                    "subContentId": "260ea5cc-e2e7-4d13-81d1-1263ad26bbc0",
-                    "tip": ""
-                  },
-                  {
-                    "summary": [
-                      "La mousson est importante pour le climat indien.",
-                      "Le Fort Rouge se trouve à Mumbai."
-                    ],
-                    "subContentId": "600853a2-0418-4d6f-a2c1-3187af8419d3",
-                    "tip": ""
-                  },
-                  {
-                    "summary": [
-                      "Bollywood produit un grand nombre de films.",
-                      "L'Inde est le pays le plus peuplé du monde."
-                    ],
-                    "subContentId": "db4f5c1e-a206-41ce-b1d4-fb3717c0ae1b",
-                    "tip": ""
-                  }
-                ]
-              },
-              "subContentId": "6207504c-ae8f-4a09-b236-0a5b6cd442ec",
-              "metadata": {
-                "contentType": "Summary",
-                "license": "U",
-                "title": "Vrai ou faux ?",
+                "title": "Domande",
                 "defaultLanguage": "it"
               }
             },
@@ -646,43 +147,12 @@
             "goToSlideType": "specified",
             "invisible": false,
             "solution": ""
-          }
-        ],
-        "slideBackgroundSelector": {}
-      },
-      {
-        "elements": [
-          {
-            "x": 2.23463687150838,
-            "y": 4.415011037527593,
-            "width": 46.92737430167598,
-            "height": 8.830022075055187,
-            "action": {
-              "library": "H5P.AdvancedText 1.1",
-              "params": {
-                "text": "<p><span style=\"font-size:1.5em;\"><strong>DOMANDE</strong></span></p>\n"
-              },
-              "metadata": {
-                "contentType": "Text",
-                "license": "U",
-                "title": "Unbenannt: Text",
-                "defaultLanguage": "it"
-              },
-              "subContentId": "303d8e49-9df8-4ebb-bb74-21e0f7344e25"
-            },
-            "alwaysDisplayComments": false,
-            "backgroundOpacity": 0,
-            "displayAsButton": false,
-            "buttonSize": "big",
-            "goToSlideType": "specified",
-            "invisible": false,
-            "solution": ""
           },
           {
-            "x": 2.178649237472767,
-            "y": 15.062379769932909,
-            "width": 92.40223463687151,
-            "height": 58.27814569536424,
+            "x": 5,
+            "y": 17,
+            "width": 90,
+            "height": 80,
             "action": {
               "library": "H5P.SingleChoiceSet 1.11",
               "params": {
@@ -720,64 +190,31 @@
                 },
                 "choices": [
                   {
-                    "question": "Quel est le climat au sud de l'Inde?",
+                    "question": "Qual è la capitale dell’India?",
                     "answers": [
-                      "tropical",
-                      "désertique",
-                      "montagneux",
-                      "polaire"
+                      "Nuova Delhi",
+                      "Mumbai",
+                      "Kolkata"
                     ],
                     "subContentId": "8ca1bb5e-8bb8-4dd4-87d7-9bb5f00ad8e2"
                   },
                   {
-                    "question": "Quel pays ne partage pas sa frontière avec l'Inde?",
+                    "question": "Quale catena montuosa si estende a nord?",
                     "answers": [
-                      "Thaïlande",
-                      "Pakistan",
-                      "Chine",
-                      "Népal"
+                      "Himalaya",
+                      "Urali",
+                      "Alpi"
                     ],
                     "subContentId": "4ce7798c-47f1-4738-ad58-c8e9c4c72167"
                   },
                   {
-                    "question": "Quelle est la capitale de l'Inde?",
+                    "question": "Che cosa porta il monsone estivo in gran parte dell’India?",
                     "answers": [
-                      "New Delhi",
-                      "Mumbai",
-                      "Bangalore",
-                      "Kolkata"
+                      "Piogge",
+                      "Una stagione completamente asciutta",
+                      "Nevicate fino alla costa"
                     ],
                     "subContentId": "1a1c196f-5253-45a7-8b80-6cb8da1203b0"
-                  },
-                  {
-                    "question": "Quelle industrie est particulièrement développée en Inde?",
-                    "answers": [
-                      "informatique",
-                      "automobile",
-                      "aéronautique",
-                      "pharmaceutique"
-                    ],
-                    "subContentId": "01003514-4b92-48fb-9ddb-05ba7087a7af"
-                  },
-                  {
-                    "question": "Quel est le plat indien épicé traditionnel?",
-                    "answers": [
-                      "biryani",
-                      "sushi",
-                      "pizza",
-                      "tacos"
-                    ],
-                    "subContentId": "b1118708-ccf7-4ae8-8391-27ab885a0494"
-                  },
-                  {
-                    "question": "Quelle est la religion majoritaire en Inde?",
-                    "answers": [
-                      "hindouisme",
-                      "christianisme",
-                      "islam",
-                      "bouddhisme"
-                    ],
-                    "subContentId": "d3cada3a-ecef-44ce-97ef-83c465652201"
                   }
                 ]
               },
@@ -801,7 +238,7 @@
         "slideBackgroundSelector": {}
       }
     ],
-    "keywordListEnabled": true,
+    "keywordListEnabled": false,
     "globalBackgroundSelector": {},
     "keywordListAlwaysShow": false,
     "keywordListAutoHide": false,

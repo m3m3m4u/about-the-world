@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Barreras culturales* - obstáculos entre diferentes culturas\n*Malentendidos* - falta de comprensión mutua\n*Puntualidad* - respeto por el tiempo exacto\n*Lenguaje corporal* - comunicación mediante gestos",
+                "textField": "*Barreras culturales* - obstáculos entre diferentes culturas\n*Malentendidos* - falta de comprensión mutua\n*Puntualidad* - cumplimiento de un horario acordado\n*Lenguaje corporal* - comunicación mediante gestos",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Jerarquía* - orden o rango social o laboral\n*Tolerancia* - aceptación y respeto a diferencias\n*Prejuicios* - ideas negativas sin fundamento\n*Intercultural* - relación entre distintas culturas",
+                "textField": "*Jerarquía* - orden o rango social o laboral\n*Tolerancia* - aceptación y respeto a diferencias\n*Prejuicios* - valoraciones previas sobre personas o grupos sin conocimiento suficiente\n*Intercultural* - relación entre distintas culturas",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Las barreras culturales dificultan ...* - ... la comunicación entre personas.\n*La educación intercultural fomenta ...* - ... el respeto y la inclusión.\n*Los medios pueden fortalecer ...* - ... el entendimiento entre culturas.",
+                "textField": "Si información importante solo está disponible en una lengua que algunas personas no entienden, existe una barrera *lingüística*.\nAtribuir las mismas características a todas las personas de un grupo es reproducir un *estereotipo*.\nLa interpretación y la traducción ayudan a mejorar la *comunicación* entre personas que no comparten una lengua.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El aprendizaje de idiomas ...* - ... reduce las barreras culturales.\n*La diversidad cultural aporta ...* - ... creatividad e innovación social.\n*Los malentendidos generan ...* - ... conflictos en entornos laborales.",
+                "textField": "Excluir a alguien del trabajo por su origen es un ejemplo de *discriminación*.\nCuando no está claro qué significa un gesto, solicitar una aclaración ayuda a evitar *malentendidos*.\nEl diálogo intercultural requiere *escucha y participación* entre las personas, no que abandonen su cultura.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Las barreras culturales dificultan la cooperación.",
-                      "Las barreras culturales siempre generan amistad."
+                      "Si información importante solo está disponible en una lengua que algunas personas no entienden, existe una barrera lingüística.",
+                      "Si información importante solo está disponible en una lengua que algunas personas no entienden, existe una barrera topográfica."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El lenguaje corporal varía entre culturas.",
-                      "Los medios muestran siempre culturas con respeto."
+                      "La interpretación y la traducción ayudan a mejorar la comunicación entre personas que no comparten una lengua.",
+                      "La interpretación y la traducción ayudan a mejorar la uniformidad cultural obligatoria entre personas que no comparten una lengua."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Las barreras afectan la comunicación laboral.",
-                      "La jerarquía no afecta las barreras culturales."
+                      "Cuando no está claro qué significa un gesto, solicitar una aclaración ayuda a evitar malentendidos.",
+                      "Cuando no está claro qué significa un gesto, solicitar una aclaración ayuda a evitar la comunicación respetuosa."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué generan las barreras culturales?",
+                    "question": "Si información importante solo está disponible en una lengua que algunas personas no entienden, existe una barrera ___.",
                     "answers": [
-                      "malentendidos y conflictos",
-                      "amigos y unión",
-                      "igualdad social"
+                      "lingüística",
+                      "topográfica",
+                      "climática"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Cómo afecta el lenguaje corporal?",
+                    "question": "Atribuir las mismas características a todas las personas de un grupo es reproducir un ___.",
                     "answers": [
-                      "puede causar malentendidos",
-                      "es igual en todas culturas",
-                      "no tiene importancia"
+                      "estereotipo",
+                      "acuerdo",
+                      "registro de opiniones individuales"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué problema hay en el trabajo?",
+                    "question": "La interpretación y la traducción ayudan a mejorar la ___ entre personas que no comparten una lengua.",
                     "answers": [
-                      "diferentes expectativas laborales",
-                      "todos trabajan igual",
-                      "no existen barreras"
+                      "comunicación",
+                      "uniformidad cultural obligatoria",
+                      "velocidad del transporte"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Cómo deben actuar las personas?",
+                    "question": "Excluir a alguien del trabajo por su origen es un ejemplo de ___.",
                     "answers": [
-                      "con apertura y respeto",
-                      "con indiferencia total",
-                      "con rechazo cultural"
+                      "discriminación",
+                      "adaptación lingüística",
+                      "diálogo intercultural"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué rol tienen los medios?",
+                    "question": "Cuando no está claro qué significa un gesto, solicitar una aclaración ayuda a evitar ___.",
                     "answers": [
-                      "pueden generar prejuicios",
-                      "siempre muestran verdad",
-                      "no influyen en la cultura"
+                      "malentendidos",
+                      "la comunicación respetuosa",
+                      "el intercambio de explicaciones"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué aporta la diversidad cultural?",
+                    "question": "El diálogo intercultural requiere ___ entre las personas, no que abandonen su cultura.",
                     "answers": [
-                      "innovación y creatividad",
-                      "conflicto y división",
-                      "monotonía social"
+                      "escucha y participación",
+                      "uniformidad obligatoria",
+                      "aislamiento voluntario de todos los grupos"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

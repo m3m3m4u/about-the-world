@@ -211,7 +211,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*modification du comportement* - changement ciblé des actions humaines\n*renforcement positif* - récompense pour encourager un comportement\n*renforcement négatif* - retrait d&#039;un stimulus désagréable\n*punition* - conséquence désagréable après comportement indésirable",
+                "textField": "*modification du comportement* - changement ciblé des actions humaines\n*renforcement positif* - ajout d’une conséquence qui rend le comportement plus fréquent\n*renforcement négatif* - retrait d’une stimulation qui rend le comportement plus fréquent\n*punition* - conséquence qui réduit la fréquence future du comportement",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*Le renforcement positif encourage les comportements ...* - ... désirés.\n*La punition suit un comportement ...* - ... jugé inacceptable.\n*L&#039;autocontrôle aide à maîtriser ...* - ... ses propres impulsions.",
+                "textField": "En conditionnement opérant, « positif » indique qu’on *ajoute une conséquence après le comportement*.\nRetirer un stimulus désagréable est un renforcement négatif seulement si le comportement *devient plus fréquent par la suite*.\nEn conditionnement opérant, il y a punition lorsqu’une conséquence *réduit la fréquence future du comportement*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*La désensibilisation systématique expose ...* - ... lentement aux peurs.\n*Le shaping renforce ...* - ... le comportement progressivement.\n*L&#039;apprentissage par modèle montre ...* - ... comment agir correctement.",
+                "textField": "Le *façonnement* renforce des étapes qui se rapprochent d’un comportement cible.\nL’apprentissage par *observation* ne nécessite pas toujours d’imiter immédiatement l’action.\nDécrire le comportement avant d’intervenir permet de *mesurer* son évolution.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Le renforcement positif récompense un comportement souhaité.",
-                      "Le renforcement négatif ajoute un stimulus désagréable."
+                      "En conditionnement opérant, « positif » indique qu’on ajoute une conséquence après le comportement.",
+                      "En conditionnement opérant, « positif » indique qu’on juge le comportement moralement bon."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "L'apprentissage par modèle repose sur l'imitation.",
-                      "Le shaping ignore les progrès intermédiaires."
+                      "Retirer un stimulus désagréable est un renforcement négatif seulement si le comportement devient plus fréquent par la suite.",
+                      "Retirer un stimulus désagréable est un renforcement négatif seulement si le comportement disparaît immédiatement."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La punition suit un comportement indésirable.",
-                      "L'autocontrôle est une méthode d'imitation."
+                      "En conditionnement opérant, il y a punition lorsqu’une conséquence réduit la fréquence future du comportement.",
+                      "En conditionnement opérant, il y a punition lorsqu’une conséquence augmente la fréquence future du comportement."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -721,29 +721,29 @@
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Que fait le renforcement positif ?",
+                    "question": "En conditionnement opérant, « positif » indique qu’on ___.",
                     "answers": [
-                      "Récompense un comportement souhaité",
-                      "Retire un stimulus désagréable",
-                      "Donne une punition immédiate"
+                      "ajoute une conséquence après le comportement",
+                      "juge le comportement moralement bon",
+                      "retire une stimulation à la suite du comportement"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Qu'est-ce que le renforcement négatif ?",
+                    "question": "Retirer un stimulus désagréable est un renforcement négatif seulement si le comportement ___.",
                     "answers": [
-                      "Retrait d'un stimulus désagréable",
-                      "Ajout d'une récompense",
-                      "Punition immédiate"
+                      "devient plus fréquent par la suite",
+                      "disparaît immédiatement",
+                      "devient moins fréquent par la suite"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Quelle est la punition ?",
+                    "question": "En conditionnement opérant, il y a punition lorsqu’une conséquence ___.",
                     "answers": [
-                      "Conséquence désagréable après comportement",
-                      "Récompense un comportement positif",
-                      "Exposition progressive à la peur"
+                      "réduit la fréquence future du comportement",
+                      "augmente la fréquence future du comportement",
+                      "est censée être désagréable, sans effet observé"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },

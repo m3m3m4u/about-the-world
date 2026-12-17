@@ -305,7 +305,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*communication* - échange d’informations entre personnes\n*rééducation* - remise en état après maladie\n*démence* - trouble de la mémoire avancé\n*musicothérapeute* - spécialiste de la musicothérapie",
+                "textField": "*communication* - échange d’informations entre personnes\n*rééducation* - interventions visant à améliorer ou compenser une fonction après une atteinte\n*démence* - ensemble de troubles cognitifs qui retentissent sur l’autonomie quotidienne\n*musicothérapeute* - spécialiste de la musicothérapie",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*La musique aide à exprimer les émotions ...* - ... et pensées profondes.\n*Le musicothérapeute choisit la musique ...* - ... selon les besoins des patients.\n*Chez les enfants, la musique sert ...* - ... à stimuler la créativité.",
+                "textField": "Ce qui distingue la musicothérapie d’une simple écoute de musique, ce sont *des objectifs thérapeutiques définis*.\nPour savoir si un objectif a été atteint, on peut *observer les changements liés à cet objectif*.\nChez une personne âgée, une chanson familière peut *faciliter l’évocation d’un souvenir*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*La musicothérapie réduit le stress ...* - ... et améliore l’humeur.\n*Elle aide à renforcer la communication ...* - ... et les compétences sociales.\n*Chez les personnes âgées, la musique ...* - ... stimule la mémoire.",
+                "textField": "La séance peut proposer l’écoute d’un morceau ou une *improvisation*.\nLes *préférences* musicales de la personne peuvent guider le choix des activités.\nDes séances de musicothérapie peuvent avoir lieu dans un centre de *réadaptation*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La musique peut être jouée ou écoutée.",
-                      "La musicothérapie est une forme de sport."
+                      "Ce qui distingue la musicothérapie d’une simple écoute de musique, ce sont des objectifs thérapeutiques définis.",
+                      "Ce qui distingue la musicothérapie d’une simple écoute de musique, ce sont la durée minimale de chaque morceau."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La musicothérapie améliore le bien-être des patients.",
-                      "Elle ne peut pas aider les personnes âgées."
+                      "Pour savoir si un objectif a été atteint, on peut observer les changements liés à cet objectif.",
+                      "Pour savoir si un objectif a été atteint, on peut supposer un effet dès qu’un morceau plaît."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Elle est utilisée chez les enfants et les adultes.",
-                      "La musique sert uniquement à divertir."
+                      "Chez une personne âgée, une chanson familière peut faciliter l’évocation d’un souvenir.",
+                      "Chez une personne âgée, une chanson familière peut rétablir à elle seule une mémoire altérée."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,11 +712,11 @@
                 },
                 "choices": [
                   {
-                    "question": "Quel est l’objectif principal de la musicothérapie ?",
+                    "question": "Ce qui distingue la musicothérapie d’une simple écoute de musique, ce sont ___.",
                     "answers": [
-                      "Améliorer le bien-être des patients",
-                      "Apprendre à jouer d’un instrument",
-                      "Soigner uniquement les maladies physiques"
+                      "des objectifs thérapeutiques définis",
+                      "la durée minimale de chaque morceau",
+                      "le choix d’un seul style musical"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
@@ -730,11 +730,11 @@
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Quel est un effet fréquent de la musicothérapie ?",
+                    "question": "Pour savoir si un objectif a été atteint, on peut ___.",
                     "answers": [
-                      "Réduire le stress intérieur",
-                      "Augmenter la tension nerveuse",
-                      "Provoquer la fatigue"
+                      "observer les changements liés à cet objectif",
+                      "supposer un effet dès qu’un morceau plaît",
+                      "mesurer uniquement le volume sonore"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
@@ -748,20 +748,20 @@
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Comment la musicothérapie aide-t-elle les personnes âgées ?",
+                    "question": "Chez une personne âgée, une chanson familière peut ___.",
                     "answers": [
-                      "Stimule la mémoire et réduit la solitude",
-                      "Accroît la force musculaire uniquement",
-                      "Remplace les médicaments"
+                      "faciliter l’évocation d’un souvenir",
+                      "rétablir à elle seule une mémoire altérée",
+                      "servir de test diagnostique à elle seule"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Que doit posséder un musicothérapeute ?",
+                    "question": "Pour conduire une musicothérapie, une formation professionnelle apporte ___.",
                     "answers": [
-                      "Compétences musicales et psychologiques",
-                      "Compétences en médecine uniquement",
-                      "Formation en danse"
+                      "des compétences musicales et cliniques",
+                      "une qualification obtenue par la seule écoute de musique",
+                      "l’assurance que toute musique aura un effet"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

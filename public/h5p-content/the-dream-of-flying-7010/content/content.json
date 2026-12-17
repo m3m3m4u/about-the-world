@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Montgolfier brothers* - inventors of the first hot air balloon\n*Airship* - large steerable aircraft filled with gas\n*Flyer* - first motorized airplane by Wright brothers\n*Jet propulsion* - engine using jet thrust power",
+                "textField": "*Montgolfier brothers* - French pioneers whose hot air balloon carried two people on a free flight in November 1783\n*Airship* - large steerable aircraft filled with gas\n*Flyer* - the Wright brothers' aircraft used for powered, controlled flights in 1903\n*Jet propulsion* - engine using jet thrust power",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Concorde* - supersonic passenger airplane\n*Sputnik* - first satellite launched into space\n*Fly-by-wire* - computer-controlled airplane system\n*Drones* - unmanned aircraft used for many tasks",
+                "textField": "*Concorde* - supersonic passenger airplane\n*Sputnik* - first satellite launched into space\n*Fly-by-wire* - a flight-control system that transmits commands electrically\n*Drones* - unmanned aircraft used for many tasks",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*People dreamed of flying ...* - ... since ancient times.\n*The Wright brothers ...* - ... built the first airplane.\n*Hot air balloons ...* - ... cannot be steered easily.",
+                "textField": "The balloon used for the free crewed flight in Paris in November 1783 was designed by the *Montgolfier* brothers.\nThe Wright brothers' 1903 Flyer was powered by an internal combustion *engine*.\nThe de Havilland Comet entered scheduled commercial jet service in *1952*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Charles Lindbergh ...* - ... flew alone across the ocean.\n*Jet engines ...* - ... made airplanes much faster.\n*Modern airports ...* - ... use robots for luggage handling.",
+                "textField": "The first human to orbit Earth was Yuri *Gagarin*.\nConcorde could carry passengers at *supersonic* speeds.\nIn fly-by-wire, pilot inputs are transmitted as electrical *signals* rather than solely through mechanical linkages.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "People dreamed of flying like birds long ago.",
-                      "Leonardo da Vinci built many flying machines."
+                      "The balloon used for the free crewed flight in Paris in November 1783 was designed by the Montgolfier brothers.",
+                      "The balloon used for the free crewed flight in Paris in November 1783 was designed by the Wright brothers."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Leonardo da Vinci drew flying machine sketches.",
-                      "Airships used only hot air to float."
+                      "The de Havilland Comet entered scheduled commercial jet service in 1952.",
+                      "The de Havilland Comet entered scheduled commercial jet service in 1939."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Montgolfier brothers flew a hot air balloon.",
-                      "The Wright brothers’ plane flew for one hour."
+                      "Concorde could carry passengers at supersonic speeds.",
+                      "Concorde could carry passengers at subsonic only speeds."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,29 +712,29 @@
                 },
                 "choices": [
                   {
-                    "question": "Who flew the first hot air balloon?",
+                    "question": "The balloon used for the free crewed flight in Paris in November 1783 was designed by the ___ brothers.",
                     "answers": [
-                      "Montgolfier brothers",
-                      "Wright brothers",
-                      "Zeppelin"
+                      "Montgolfier",
+                      "Wright",
+                      "Short"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What powered the Wright brothers’ Flyer?",
+                    "question": "The Wright brothers' 1903 Flyer was powered by an internal combustion ___.",
                     "answers": [
-                      "A motor",
-                      "Hot air",
-                      "Hydrogen gas"
+                      "engine",
+                      "steam turbine",
+                      "electric motor"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "When was the first passenger jet introduced?",
+                    "question": "The de Havilland Comet entered scheduled commercial jet service in ___.",
                     "answers": [
-                      "In nineteen fifty-two",
-                      "In nineteen forty",
-                      "In nineteen sixty-nine"
+                      "1952",
+                      "1939",
+                      "1969"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
@@ -757,11 +757,11 @@
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What is fly-by-wire?",
+                    "question": "In fly-by-wire, pilot inputs are transmitted as electrical ___ rather than solely through mechanical linkages.",
                     "answers": [
-                      "Computer controls airplanes",
-                      "A new type of jet engine",
-                      "A hot air balloon system"
+                      "signals",
+                      "clockwork movements",
+                      "steam pressure"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

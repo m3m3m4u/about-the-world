@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Inmigración* - proceso de traslado entre países para vivir\n*Integración* - incorporación a la sociedad del país receptor\n*Desempleo* - falta de trabajo remunerado\n*Pobreza* - carencia de recursos económicos básicos",
+                "textField": "*Inmigración* - proceso de traslado entre países para vivir\n*Integración* - proceso de participación que también requiere eliminar barreras en la sociedad receptora\n*Desempleo* - falta de trabajo remunerado\n*Pobreza* - carencia de recursos económicos básicos",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La inmigración ...* - ... aporta diversidad cultural y social.\n*Los inmigrantes ...* - ... buscan mejores oportunidades laborales.\n*La integración ...* - ... incluye idioma y valores sociales.",
+                "textField": "La inmigración implica cambiar de país de residencia, no solo realizar una *visita* breve.\nLas personas pueden migrar por motivos de trabajo, estudio, seguridad o *reunificación familiar*.\nEl reconocimiento de títulos obtenidos en otro país permite aspirar a trabajos acordes con las *cualificaciones*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La barrera del idioma ...* - ... dificulta el acceso laboral.\n*La sociedad ...* - ... debe fomentar la tolerancia siempre.\n*Los cursos de idioma ...* - ... mejoran la integración social.",
+                "textField": "La interpretación y el aprendizaje de la lengua local pueden mejorar el acceso a los *servicios*.\nUna política de integración facilita la participación y reduce barreras como la *discriminación*.\nLa inclusión no exige abandonar la propia cultura; requiere oportunidades de *participación* en la sociedad.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La inmigración implica trasladarse para vivir en otro país.",
-                      "La integración solo requiere aprender el idioma."
+                      "La inmigración implica cambiar de país de residencia, no solo realizar una visita breve.",
+                      "La inmigración implica cambiar de país de residencia, no solo realizar una mudanza internacional breve."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los inmigrantes aportan nuevas culturas e ideas.",
-                      "Los inmigrantes siempre pierden su cultura original."
+                      "El reconocimiento de títulos obtenidos en otro país permite aspirar a trabajos acordes con las cualificaciones.",
+                      "El reconocimiento de títulos obtenidos en otro país permite aspirar a trabajos acordes con las fechas de llegada exclusivamente."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La barrera del idioma dificulta el empleo.",
-                      "El desempleo no influye en la emigración."
+                      "Una política de integración facilita la participación y reduce barreras como la discriminación.",
+                      "Una política de integración facilita la participación y reduce barreras como la igualdad de acceso."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué es la inmigración?",
+                    "question": "La inmigración implica cambiar de país de residencia, no solo realizar una ___ breve.",
                     "answers": [
-                      "proceso de traslado para vivir en otro país",
-                      "viajar por turismo temporalmente",
-                      "exportar bienes entre países"
+                      "visita",
+                      "mudanza internacional",
+                      "instalación duradera"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Por qué emigran las personas?",
+                    "question": "Las personas pueden migrar por motivos de trabajo, estudio, seguridad o ___.",
                     "answers": [
-                      "por desempleo o pobreza",
-                      "porque les gusta viajar",
-                      "por hacer amigos nuevos"
+                      "reunificación familiar",
+                      "cambio en la longitud de los días por definición",
+                      "permanencia en el mismo domicilio"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué significa integración?",
+                    "question": "El reconocimiento de títulos obtenidos en otro país permite aspirar a trabajos acordes con las ___.",
                     "answers": [
-                      "incorporarse a la sociedad del país receptor",
-                      "mantener solo la cultura propia",
-                      "vivir aislado sin hablar idioma"
+                      "cualificaciones",
+                      "fechas de llegada exclusivamente",
+                      "colores de los pasaportes"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Cuál es un desafío de la integración?",
+                    "question": "La interpretación y el aprendizaje de la lengua local pueden mejorar el acceso a los ___.",
                     "answers": [
-                      "barrera del idioma",
-                      "tener un pasaporte válido",
-                      "viajar de vacaciones"
+                      "servicios",
+                      "datos climáticos como única necesidad",
+                      "empleos garantizados por un certificado"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Por qué es importante el idioma?",
+                    "question": "Una política de integración facilita la participación y reduce barreras como la ___.",
                     "answers": [
-                      "mejora oportunidades laborales y sociales",
-                      "solo sirve para leer libros",
-                      "es irrelevante para la integración"
+                      "discriminación",
+                      "igualdad de acceso",
+                      "participación comunitaria"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué debe hacer la sociedad?",
+                    "question": "La inclusión no exige abandonar la propia cultura; requiere oportunidades de ___ en la sociedad.",
                     "answers": [
-                      "fomentar tolerancia y aceptación",
-                      "excluir a los inmigrantes",
-                      "ignorar las diferencias culturales"
+                      "participación",
+                      "exclusión",
+                      "aislamiento permanente"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

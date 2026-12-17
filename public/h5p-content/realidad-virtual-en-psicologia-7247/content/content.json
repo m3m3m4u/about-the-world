@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Realidad virtual* - tecnología que simula mundos digitales\n*Mundos digitales* - entornos simulados generados por VR\n*Gafas de realidad virtual* - dispositivo que permite la inmersión\n*Escenarios controlados* - situaciones creadas para investigar comportamientos",
+                "textField": "*Realidad virtual* - tecnología que simula mundos digitales\n*Mundos digitales* - entornos simulados generados por VR\n*Gafas de realidad virtual* - dispositivo que permite la inmersión\n*Escenarios controlados* - situaciones en las que se definen y mantienen constantes ciertas condiciones de estudio",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Trastornos de ansiedad* - afecciones psicológicas relacionadas con el miedo\n*Terapia* - tratamiento para mejorar la salud mental\n*Estrés postraumático* - reacción emocional tras un trauma\n*Percepción* - proceso de interpretación de estímulos sensoriales",
+                "textField": "*Trastornos de ansiedad* - condiciones en las que el miedo o la ansiedad causan malestar significativo o interfieren con la vida diaria\n*Terapia* - intervención dirigida a tratar un problema de salud\n*Trastorno de estrés postraumático* - trastorno que puede aparecer tras un trauma; no equivale a cualquier reacción inmediata\n*Percepción* - proceso de interpretación de estímulos sensoriales",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La realidad virtual se utiliza ...* - ... para simular entornos digitales interactivos.\n*Los investigadores crean escenarios controlados ...* - ... para observar la reacción de las personas.\n*En terapia, los pacientes enfrentan sus miedos ...* - ... mediante situaciones virtuales controladas.",
+                "textField": "La realidad virtual permite presentar al usuario *un entorno digital con el que puede interactuar*.\nCrear un escenario virtual permite *variar un estímulo y mantener otros constantes*.\nSimular un balcón elevado en una intervención de exposición permite abordar *el miedo a las alturas*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La VR es una herramienta eficaz ...* - ... en el tratamiento del dolor crónico.\n*En psicología, se investigan interacciones sociales ...* - ... a través de mundos virtuales.\n*El futuro de la realidad virtual ...* - ... promete más aplicaciones terapéuticas.",
+                "textField": "Para evaluar si cambió el miedo se necesitan datos como *la evitación antes y después de la intervención*.\nUn efecto observado en una fobia concreta *no demuestra eficacia para todos los trastornos*.\nUna simulación aporta observaciones en un entorno controlado, pero *no reproduce necesariamente toda situación real*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La realidad virtual se usa en psicología para investigar el comportamiento humano.",
-                      "La VR se usa solo para entretener a las personas."
+                      "La realidad virtual permite presentar al usuario un entorno digital con el que puede interactuar.",
+                      "La realidad virtual permite presentar al usuario una escena cuyo contenido es siempre real."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los investigadores pueden simular escenarios para estudiar reacciones.",
-                      "La realidad virtual no tiene aplicaciones terapéuticas."
+                      "Simular un balcón elevado en una intervención de exposición permite abordar el miedo a las alturas.",
+                      "Simular un balcón elevado en una intervención de exposición permite abordar el miedo a las agujas."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La VR ayuda a tratar trastornos de ansiedad con exposiciones controladas.",
-                      "La VR no puede simular situaciones traumáticas en pacientes."
+                      "Un efecto observado en una fobia concreta no demuestra eficacia para todos los trastornos.",
+                      "Un efecto observado en una fobia concreta garantiza eficacia frente a cualquier miedo."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué es la realidad virtual?",
+                    "question": "La realidad virtual permite presentar al usuario ___.",
                     "answers": [
-                      "Es una tecnología que simula mundos digitales (r)",
-                      "Es un software de edición de video",
-                      "Es un tipo de terapia tradicional"
+                      "un entorno digital con el que puede interactuar",
+                      "una escena cuyo contenido es siempre real",
+                      "un diagnóstico por el mero uso de unas gafas"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿En qué se utiliza la VR en psicología?",
+                    "question": "¿Por qué interesa la realidad virtual en un experimento de psicología?",
                     "answers": [
-                      "Para estudiar el comportamiento humano (r)",
-                      "Para aprender sobre programación",
-                      "Para realizar juegos interactivos"
+                      "variar un estímulo y mantener otros constantes",
+                      "eliminar por completo cualquier diferencia entre participantes",
+                      "asegurar que cada reacción sea igual a la de la vida diaria"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Cómo ayuda la VR en la terapia contra la ansiedad?",
+                    "question": "Simular un balcón elevado en una intervención de exposición permite abordar ___.",
                     "answers": [
-                      "Expone a los pacientes a situaciones controladas (r)",
-                      "Realiza terapias con música relajante",
-                      "Ofrece intervenciones farmacológicas"
+                      "el miedo a las alturas",
+                      "el miedo a las agujas",
+                      "el miedo a hablar en público"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Cuál es un uso de la VR en el tratamiento del dolor?",
+                    "question": "¿Qué se puede medir para evaluar una intervención virtual contra el miedo?",
                     "answers": [
-                      "Reducir el malestar con mundos virtuales (r)",
-                      "Aumentar la intensidad del dolor en los pacientes",
-                      "Realizar cirugías virtuales"
+                      "la evitación antes y después de la intervención",
+                      "el precio que tienen las gafas",
+                      "la resolución de la imagen"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué se estudia con la VR en la psicología?",
+                    "question": "Un efecto observado en una fobia concreta ___.",
                     "answers": [
-                      "La percepción y el comportamiento humano (r)",
-                      "Los colores y la forma de los objetos",
-                      "La interacción con otros dispositivos"
+                      "no demuestra eficacia para todos los trastornos",
+                      "garantiza eficacia frente a cualquier miedo",
+                      "vuelve innecesarios los estudios de seguimiento"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué hace la VR en el tratamiento del trastorno de estrés postraumático?",
+                    "question": "¿Qué valor tiene una simulación para estudiar la conducta?",
                     "answers": [
-                      "Simula experiencias traumáticas para enfrentarlas (r)",
-                      "Ofrece consejos psicológicos a distancia",
-                      "Realiza análisis de datos personales"
+                      "no reproduce necesariamente toda situación real",
+                      "refleja sin excepción la conducta fuera del estudio",
+                      "evita que haga falta interpretar los resultados"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

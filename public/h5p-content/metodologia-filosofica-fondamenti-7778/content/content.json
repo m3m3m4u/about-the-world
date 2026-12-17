@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Pensiero deduttivo* - conclusioni da principi generali\n*Pensiero induttivo* - principi generali da osservazioni particolari\n*Definizione dei concetti* - chiarimento preciso dei significati\n*Ipotesi* - assunzione provvisoria da verificare",
+                "textField": "*Pensiero deduttivo* - inferenza la cui conclusione, se valida, non è falsa quando le premesse sono vere\n*Pensiero induttivo* - inferenza in cui le osservazioni sostengono una conclusione senza garantirla\n*Definizione dei concetti* - chiarimento preciso dei significati\n*Ipotesi* - assunzione provvisoria da verificare",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*La logica aiuta a sviluppare argomentazioni chiare ...* - ... e verificare le affermazioni.\n*Il dialogo socratico è un metodo di discussione ...* - ... per mettere alla prova le conoscenze.\n*Gli esperimenti mentali aiutano a testare le teorie ...* - ... in situazioni ipotetiche e concrete.",
+                "textField": "La logica aiuta a controllare se le premesse di un ragionamento sostengono *la conclusione*.\nUna deduzione è valida quando non si possono avere premesse vere e una conclusione *falsa*.\nUn esperimento mentale mette alla prova un’idea attraverso *uno scenario ipotetico*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*La filosofia usa il pensiero induttivo ...* - ... per sviluppare principi generali da osservazioni.\n*Le ipotesi filosofiche sono assunzioni provvisorie ...* - ... per testare possibili risposte alle domande.\n*La storia della filosofia influisce sulla metodologia ...* - ... e aiuta a porre nuove domande.",
+                "textField": "Il dialogo socratico mette alla prova le definizioni con *domande* e obiezioni.\nUn *controesempio* può mostrare che una definizione è troppo ampia.\nL’*induzione* può sostenere una conclusione senza renderla certa.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La metodologia filosofica comprende vari modi di pensare.",
-                      "Gli esperimenti mentali non sono usati in filosofia."
+                      "La logica aiuta a controllare se le premesse di un ragionamento sostengono la conclusione.",
+                      "La logica aiuta a controllare se le premesse di un ragionamento sostengono la popolarità dell’autore."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La logica è fondamentale per la chiarezza delle argomentazioni.",
-                      "La critica non aiuta a sviluppare le idee."
+                      "Una deduzione è valida quando non si possono avere premesse vere e una conclusione falsa.",
+                      "Una deduzione è valida quando non si possono avere premesse vere e una conclusione pertinente."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Il dialogo socratico pone domande per testare la conoscenza.",
-                      "Il pensiero induttivo parte da conclusioni generali."
+                      "Un esperimento mentale mette alla prova un’idea attraverso uno scenario ipotetico.",
+                      "Un esperimento mentale mette alla prova un’idea attraverso una misurazione eseguita in ogni caso."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Che cosa riguarda la metodologia filosofica?",
+                    "question": "La metodologia filosofica esamina come si definiscono concetti, si valutano argomenti e si risponde alle ___.",
                     "answers": [
-                      "I percorsi seguiti dai filosofi per risolvere problemi (r)",
-                      "La logica come metodo di argomentazione",
-                      "Il pensiero deduttivo"
+                      "obiezioni",
+                      "misure di temperatura",
+                      "istruzioni tipografiche"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Perché la logica è importante in filosofia?",
+                    "question": "La logica aiuta a controllare se le premesse di un ragionamento sostengono ___.",
                     "answers": [
-                      "Aiuta a sviluppare argomentazioni chiare e corrette (r)",
-                      "Verifica le ipotesi",
-                      "Testa le idee in situazioni ipotetiche"
+                      "la conclusione",
+                      "la popolarità dell’autore",
+                      "la data di pubblicazione"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
                     "question": "Che cos'è il dialogo socratico?",
                     "answers": [
-                      "Un metodo di discussione filosofica (r)",
+                      "Un metodo di discussione filosofica",
                       "Un tipo di esperimento mentale",
                       "Un principio generale di pensiero"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Cosa fa la critica in filosofia?",
+                    "question": "Criticare una teoria significa esaminare i punti deboli delle sue ragioni, non attaccare ___.",
                     "answers": [
-                      "Mette in discussione le idee e teorie (r)",
-                      "Sviluppa nuovi concetti",
-                      "Esamina le ipotesi"
+                      "la persona che la sostiene",
+                      "i suoi presupposti",
+                      "le conclusioni non giustificate"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Che tipo di pensiero parte da principi generali?",
+                    "question": "Una deduzione è valida quando non si possono avere premesse vere e una conclusione ___.",
                     "answers": [
-                      "Il pensiero deduttivo (r)",
-                      "Il pensiero induttivo",
-                      "Il pensiero logico"
+                      "falsa",
+                      "pertinente",
+                      "esplicita"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "A cosa servono gli esperimenti mentali?",
+                    "question": "Un esperimento mentale mette alla prova un’idea attraverso ___.",
                     "answers": [
-                      "Testano le idee in scenari ipotetici (r)",
-                      "Definiscono nuovi concetti filosofici",
-                      "Verificano la verità di argomentazioni"
+                      "uno scenario ipotetico",
+                      "una misurazione eseguita in ogni caso",
+                      "una prova di laboratorio obbligatoria"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

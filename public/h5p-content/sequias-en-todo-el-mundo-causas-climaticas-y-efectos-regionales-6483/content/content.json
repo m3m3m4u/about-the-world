@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Sequía* - período largo con poca precipitación\n*Precipitación* - caída de agua en forma líquida o sólida\n*Calentamiento global* - aumento de temperaturas promedio mundiales\n*Evaporación* - paso del agua de líquido a vapor",
+                "textField": "*Sequía* - período de condiciones anormalmente secas respecto a lo habitual\n*Precipitación* - caída de agua en forma líquida o sólida\n*Calentamiento global* - aumento de temperaturas promedio mundiales\n*Evaporación* - paso del agua de líquido a vapor",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El Niño* - fenómeno climático que aumenta temperaturas pacíficas\n*La Niña* - fenómeno opuesto a El Niño\n*Ecosistema* - conjunto de seres vivos y su ambiente\n*Riego* - acción de aportar agua a las plantas",
+                "textField": "*El Niño* - fase de calentamiento anómalo de la superficie del Pacífico ecuatorial central y oriental\n*La Niña* - fase de enfriamiento anómalo de la superficie del Pacífico ecuatorial central y oriental\n*Ecosistema* - conjunto de seres vivos y su ambiente\n*Riego* - acción de aportar agua a las plantas",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Las sequías afectan ...* - ... la vida de muchas personas.\n*El calentamiento global ...* - ... intensifica los eventos climáticos extremos.\n*Los agricultores pierden ...* - ... sus cosechas durante periodos secos.",
+                "textField": "La sequía meteorológica se reconoce por un déficit de *precipitación* respecto a lo habitual en una zona y un período.\nEn una sequía agrícola puede faltar *humedad* en el suelo para el desarrollo de los cultivos.\nUn descenso prolongado del caudal de los ríos puede indicar una sequía *hidrológica*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Las plantas y árboles ...* - ... sufren daño en sequías prolongadas.\n*El agua escasea ...* - ... y genera conflictos sociales graves.\n*La reforestación ayuda ...* - ... a estabilizar los ecosistemas dañados.",
+                "textField": "El efecto de El Niño sobre las lluvias no es el mismo en todas las *regiones* ni en todas las épocas del año.\nLas temperaturas altas pueden aumentar la demanda atmosférica de agua y favorecer la *evaporación* del suelo.\nDos localidades con un déficit similar pueden sufrir daños distintos si una de ellas dispone de mayores *reservas* de agua.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La sequía dura meses o años en algunas regiones.",
-                      "La Niña siempre provoca sequías en todo el mundo."
+                      "La sequía meteorológica se reconoce por un déficit de precipitación respecto a lo habitual en una zona y un período.",
+                      "La sequía meteorológica se reconoce por un déficit de radiación nocturna respecto a lo habitual en una zona y un período."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El calentamiento global aumenta la evaporación del agua.",
-                      "Las sequías solo ocurren en zonas secas del planeta."
+                      "Un descenso prolongado del caudal de los ríos puede indicar una sequía hidrológica.",
+                      "Un descenso prolongado del caudal de los ríos puede indicar una sequía sísmica."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El Niño puede causar sequías en muchas zonas.",
-                      "Los animales aumentan su población durante las sequías."
+                      "Las temperaturas altas pueden aumentar la demanda atmosférica de agua y favorecer la evaporación del suelo.",
+                      "Las temperaturas altas pueden aumentar la demanda atmosférica de agua y favorecer la infiltración de lluvia inexistente del suelo."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué es una sequía?",
+                    "question": "La sequía meteorológica se reconoce por un déficit de ___ respecto a lo habitual en una zona y un período.",
                     "answers": [
-                      "período largo con muy poca precipitación",
-                      "una tormenta con fuertes lluvias",
-                      "una inundación temporal"
+                      "precipitación",
+                      "radiación nocturna",
+                      "presión atmosférica"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Cuál es una causa importante de las sequías?",
+                    "question": "En una sequía agrícola puede faltar ___ en el suelo para el desarrollo de los cultivos.",
                     "answers": [
-                      "el calentamiento global",
-                      "la deforestación masiva",
-                      "la actividad volcánica"
+                      "humedad",
+                      "roca madre",
+                      "longitud"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué efecto tiene El Niño en el clima?",
+                    "question": "Un descenso prolongado del caudal de los ríos puede indicar una sequía ___.",
                     "answers": [
-                      "provoca temperaturas más altas",
-                      "provoca temperaturas más bajas",
-                      "causa lluvias intensas constantes"
+                      "hidrológica",
+                      "sísmica",
+                      "costera por definición"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué efecto tienen las sequías en la agricultura?",
+                    "question": "El efecto de El Niño sobre las lluvias no es el mismo en todas las ___ ni en todas las épocas del año.",
                     "answers": [
-                      "disminuyen rendimientos de cosechas",
-                      "aumentan la producción de alimentos",
-                      "fomentan la migración animal"
+                      "regiones",
+                      "escalas de temperatura",
+                      "unidades de medida"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué problemas sociales generan las sequías?",
+                    "question": "Las temperaturas altas pueden aumentar la demanda atmosférica de agua y favorecer la ___ del suelo.",
                     "answers": [
-                      "conflictos por recursos hídricos",
-                      "aumento de empleo en zonas rurales",
-                      "menos migraciones humanas"
+                      "evaporación",
+                      "infiltración de lluvia inexistente",
+                      "formación de un acuífero"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué medidas ayudan a combatir las sequías?",
+                    "question": "Dos localidades con un déficit similar pueden sufrir daños distintos si una de ellas dispone de mayores ___ de agua.",
                     "answers": [
-                      "uso eficiente del agua",
-                      "aumentar la deforestación",
-                      "reducir el riego en agricultura"
+                      "reservas",
+                      "fronteras administrativas",
+                      "pérdidas sin reparar"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

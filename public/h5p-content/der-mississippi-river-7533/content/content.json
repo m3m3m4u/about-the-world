@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Mississippi fließt durch viele Staaten ...* - ... in den Süden.\n*Henry Rowe Schoolcraft entdeckte die Quelle ...* - ... im Jahr 1832.\n*Der Missouri führt weniger Wasser ...* - ... als der Ohio River.",
+                "textField": "Die angegebene Länge des Mississippi kann je nach Quelle variieren, weil Messverfahren *und Verlaufsmessung unterschiedlich sein können*.\nBei der Mündung trägt der Ohio im Mittel viel Wasser bei; der Abfluss ist von *der Länge eines Flusses* zu unterscheiden.\nFür die kommerzielle Schifffahrt beginnt die durchgehend ausgebaute Wasserstraße am oberen Mississippi in der Region *Minneapolis–St. Paul*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Das Einzugsgebiet umfasst Millionen Quadratkilometer ...* - ... und zwei Provinzen.\n*Im Unterlauf bilden sich viele Mäander ...* - ... und Auenlandschaften.\n*Das Mississippidelta ist fruchtbar ...* - ... und wichtig für Fischerei.",
+                "textField": "Der Mississippi entspringt im *Lake Itasca* in Minnesota.\nDas Mündungsdelta liegt im Süden von *Louisiana*.\nAm Zusammenfluss mit dem Ohio liegt die Stadt *Cairo* in Illinois.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Der Mississippi beginnt im Lake Itasca.",
-                      "Der Mississippi entspringt in Kanada."
+                      "Die angegebene Länge des Mississippi kann je nach Quelle variieren, weil Messverfahren und Verlaufsmessung unterschiedlich sein können.",
+                      "Die angegebene Länge des Mississippi kann je nach Quelle variieren, weil der Name des Flusses jedes Jahr wechselt."
                     ],
                     "subContentId": "f381724c-21dd-461b-9424-c95f8fd13c8c",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Fluss fließt von Norden nach Süden.",
-                      "Der Missouri mündet in den Golf von Mexiko."
+                      "Bei der Mündung trägt der Ohio im Mittel viel Wasser bei; der Abfluss ist von der Länge eines Flusses zu unterscheiden.",
+                      "Bei der Mündung trägt der Ohio im Mittel viel Wasser bei; der Abfluss ist von der an einer Stelle pro Zeit vorbeifließenden Wassermenge zu unterscheiden."
                     ],
                     "subContentId": "1ddcc871-dd1e-4afa-a0dd-0c0e096e4e1c",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Ohio bringt mehr Wasser als Mississippi.",
-                      "Der Fluss durchquert nur fünf Bundesstaaten."
+                      "Für die kommerzielle Schifffahrt beginnt die durchgehend ausgebaute Wasserstraße am oberen Mississippi in der Region Minneapolis–St. Paul.",
+                      "Für die kommerzielle Schifffahrt beginnt die durchgehend ausgebaute Wasserstraße am oberen Mississippi in der Region Lake Itasca."
                     ],
                     "subContentId": "c68d4a9d-e581-4dec-a9bf-50b46a2d4712",
                     "tip": ""
@@ -706,20 +706,20 @@
                     "subContentId": "f4075a17-767f-40d7-9836-9dd28c81f313"
                   },
                   {
-                    "question": "Wie lang ist der Mississippi?",
+                    "question": "Die angegebene Länge des Mississippi kann je nach Quelle variieren, weil ___.",
                     "answers": [
-                      "3778 Kilometer",
-                      "450 Kilometer",
-                      "10000 Kilometer"
+                      "Messverfahren und Verlaufsmessung unterschiedlich sein können",
+                      "der Name des Flusses jedes Jahr wechselt",
+                      "alle Nebenflüsse immer mitgerechnet werden müssen"
                     ],
                     "subContentId": "94bdd347-a196-4b0d-a708-10d28d309d91"
                   },
                   {
-                    "question": "Welcher Nebenfluss bringt mehr Wasser?",
+                    "question": "Bei der Mündung trägt der Ohio im Mittel viel Wasser bei; der Abfluss ist von ___ zu unterscheiden.",
                     "answers": [
-                      "Ohio",
-                      "Missouri",
-                      "Mississippi selbst"
+                      "der Länge eines Flusses",
+                      "der an einer Stelle pro Zeit vorbeifließenden Wassermenge",
+                      "der Messung der durchströmenden Wassermenge"
                     ],
                     "subContentId": "c90cfd63-532d-4c5a-9771-6e9889728b15"
                   },
@@ -733,20 +733,20 @@
                     "subContentId": "b4830153-7fc3-4dac-9271-70b7a09f3f5a"
                   },
                   {
-                    "question": "Welche Stadt ist Knotenpunkt am Fluss?",
+                    "question": "St. Louis liegt am Mississippi unweit ___.",
                     "answers": [
-                      "St. Louis",
-                      "New Orleans",
-                      "Memphis"
+                      "der Mündung des Missouri",
+                      "der Mündung des Arkansas River",
+                      "der Grenze zu Kanada"
                     ],
                     "subContentId": "a3bcb586-d4a5-4188-bfca-1c673c41ecf5"
                   },
                   {
-                    "question": "Seit wann ist der Mississippi schiffbar?",
+                    "question": "Für die kommerzielle Schifffahrt beginnt die durchgehend ausgebaute Wasserstraße am oberen Mississippi in der Region ___.",
                     "answers": [
-                      "Ab Minneapolis",
-                      "Ab Lake Itasca",
-                      "Ab New Orleans"
+                      "Minneapolis–St. Paul",
+                      "Lake Itasca",
+                      "Duluth am Oberen See"
                     ],
                     "subContentId": "84098359-07e2-4ca3-9727-7d752a06d7a8"
                   }

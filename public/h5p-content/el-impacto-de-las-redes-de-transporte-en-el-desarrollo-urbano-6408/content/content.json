@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Movilidad* - capacidad de desplazamiento de personas o bienes\n*Carsharing* - uso compartido de vehículos entre varias personas\n*Electromovilidad* - transporte basado en vehículos eléctricos\n*Vehículos autónomos* - coches que funcionan sin conductor humano",
+                "textField": "*Movilidad* - capacidad de desplazamiento de personas o bienes\n*Carsharing* - servicio en el que distintos usuarios reservan el mismo coche para utilizarlo en diferentes momentos\n*Electromovilidad* - transporte basado en vehículos eléctricos\n*Vehículos autónomos* - coches que funcionan sin conductor humano",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Las redes de transporte ...* - ... facilitan el desarrollo económico.\n*Los atascos urbanos ...* - ... afectan negativamente la movilidad diaria.\n*El transporte público ...* - ... ayuda a reducir la contaminación.",
+                "textField": "La ubicación de viviendas, empleos y servicios forma parte de la *estructura espacial* de la ciudad.\nUna línea de cercanías puede favorecer el crecimiento de barrios cerca de sus *estaciones*.\nConcentrar viviendas y servicios a poca distancia a pie de paradas frecuentes es desarrollo orientado al *transporte público*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Las nuevas tecnologías ...* - ... cambiarán la movilidad urbana.\n*Las bicicletas y patinetes ...* - ... complementan el sistema público.\n*Los barrios bien conectados ...* - ... atraen más construcción residencial.",
+                "textField": "Una estación que facilita cambiar de tren a autobús funciona como nodo *intermodal*.\nSi faltan rutas seguras o asequibles, se reduce el *acceso* de los habitantes a empleos y servicios.\nUna autopista puede conectar pueblos lejanos y, a la vez, ser una barrera local si faltan cruces *peatonales*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Las redes de transporte conectan barrios en la ciudad.",
-                      "Las redes de transporte siempre frenan el crecimiento."
+                      "La ubicación de viviendas, empleos y servicios forma parte de la estructura espacial de la ciudad.",
+                      "La ubicación de viviendas, empleos y servicios forma parte de la estructura atmosférica de la ciudad."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El transporte público reduce la contaminación ambiental.",
-                      "El transporte público genera más contaminación que autos."
+                      "Concentrar viviendas y servicios a poca distancia a pie de paradas frecuentes es desarrollo orientado al transporte público.",
+                      "Concentrar viviendas y servicios a poca distancia a pie de paradas frecuentes es desarrollo orientado al aparcamiento aislado."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Las bicicletas complementan el transporte público urbano.",
-                      "Las viviendas crecen más en áreas alejadas."
+                      "Si faltan rutas seguras o asequibles, se reduce el acceso de los habitantes a empleos y servicios.",
+                      "Si faltan rutas seguras o asequibles, se reduce el número de distritos por definición de los habitantes a empleos y servicios."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué permite el transporte público en las ciudades?",
+                    "question": "La ubicación de viviendas, empleos y servicios forma parte de la ___ de la ciudad.",
                     "answers": [
-                      "Reducir la contaminación ambiental",
-                      "Aumentar los atascos",
-                      "Fomentar el uso exclusivo del automóvil"
+                      "estructura espacial",
+                      "estructura atmosférica",
+                      "clasificación climática"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Cómo influye la infraestructura en la economía?",
+                    "question": "Una línea de cercanías puede favorecer el crecimiento de barrios cerca de sus ___.",
                     "answers": [
-                      "Facilita el acceso a materias primas",
-                      "Incrementa la contaminación ambiental",
-                      "Impide la construcción de viviendas"
+                      "estaciones",
+                      "fábricas de carriles",
+                      "límites de velocidad"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Dónde suelen crecer las ciudades según el texto?",
+                    "question": "Concentrar viviendas y servicios a poca distancia a pie de paradas frecuentes es desarrollo orientado al ___.",
                     "answers": [
-                      "A lo largo de rutas de transporte",
-                      "En zonas sin carreteras",
-                      "En áreas aisladas sin conexiones"
+                      "transporte público",
+                      "aparcamiento aislado",
+                      "uso exclusivo del automóvil"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué problemas generan los atascos?",
+                    "question": "Una estación que facilita cambiar de tren a autobús funciona como nodo ___.",
                     "answers": [
-                      "Largos tiempos de viaje y altos costos",
-                      "Mayor rapidez en desplazamientos",
-                      "Disminución del consumo energético"
+                      "intermodal",
+                      "de un solo modo sin conexiones",
+                      "exclusivo para almacenamiento"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué nuevas opciones de movilidad menciona el texto?",
+                    "question": "Si faltan rutas seguras o asequibles, se reduce el ___ de los habitantes a empleos y servicios.",
                     "answers": [
-                      "Bicicletas y patinetes eléctricos",
-                      "Sólo vehículos autónomos",
-                      "Trenes de alta velocidad"
+                      "acceso",
+                      "número de distritos por definición",
+                      "total de empleos en todo el país necesariamente"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Cómo puede la red de transporte afectar la desigualdad social?",
+                    "question": "Una autopista puede conectar pueblos lejanos y, a la vez, ser una barrera local si faltan cruces ___.",
                     "answers": [
-                      "Mejorando el acceso a empleos",
-                      "Reduciendo la educación en barrios conectados",
-                      "Limitando el ocio en zonas céntricas"
+                      "peatonales",
+                      "aéreos entre aeropuertos",
+                      "marítimos entre puertos"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

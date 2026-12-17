@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Prejuicios* - opiniones firmes sin fundamento claro\n*Discriminación* - trato injusto por características específicas\n*Estereotipos* - generalizaciones simplificadas sobre grupos\n*Percepción errónea* - entendimiento incorrecto de algo",
+                "textField": "*Prejuicios* - Juicios previos sobre personas o grupos que no se apoyan en evidencia suficiente.\n*Discriminación* - Trato desigual injustificado hacia una persona o un grupo por una característica que se les atribuye.\n*Estereotipos* - generalizaciones simplificadas sobre grupos\n*Percepción errónea* - Interpretación que no se ajusta a la evidencia disponible.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Los prejuicios dañan nuestra percepción de los demás ...* - ... y pueden generar conflictos innecesarios.\n*Las sociedades abiertas promueven el respeto mutuo ...* - ... y rechazan el trato desigual entre personas.\n*Es importante reconocer los prejuicios propios ...* - ... para poder actuar de manera justa y respetuosa.",
+                "textField": "Suponer que una persona tiene cierto carácter solo por su origen es un ejemplo de *prejuicio*.\nUna imagen simplificada que se aplica a todos los miembros de un grupo se llama *estereotipo*.\nExcluir del acceso a un servicio a alguien por su origen es un caso de *discriminación*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La discriminación se manifiesta en la vida cotidiana ...* - ... a menudo de forma sutil pero evidente.\n*Reducir los prejuicios requiere un esfuerzo constante ...* - ... por acercarse a otras culturas y perspectivas.\n*Las leyes pueden ayudar a prevenir la discriminación ...* - ... al establecer normas que promuevan la igualdad.",
+                "textField": "Una regla igual para todos puede contribuir a la discriminación si *crea una barrera injustificada para un grupo*.\nPara no decidir a partir de un prejuicio conviene considerar *evidencia pertinente sobre la persona*.\nEl trato discriminatorio reiterado puede reducir el acceso a *oportunidades educativas y laborales*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Los prejuicios se basan en estereotipos.",
-                      "Los prejuicios siempre son justificados por hechos reales."
+                      "Suponer que una persona tiene cierto carácter solo por su origen es un ejemplo de prejuicio.",
+                      "Suponer que una persona tiene cierto carácter solo por su origen es un ejemplo de evaluación individual."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La discriminación puede aparecer en el trabajo.",
-                      "La discriminación solo ocurre en entornos educativos."
+                      "Excluir del acceso a un servicio a alguien por su origen es un caso de discriminación.",
+                      "Excluir del acceso a un servicio a alguien por su origen es un caso de valoración de méritos."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los prejuicios a menudo no tienen base real.",
-                      "Los prejuicios nunca afectan las relaciones interpersonales."
+                      "Para no decidir a partir de un prejuicio conviene considerar evidencia pertinente sobre la persona.",
+                      "Para no decidir a partir de un prejuicio conviene considerar rumores sobre el grupo."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué causa los prejuicios?",
+                    "question": "Suponer que una persona tiene cierto carácter solo por su origen es un ejemplo de ___.",
                     "answers": [
-                      "Experiencias personales y estereotipos (r)",
-                      "Hechos comprobados",
-                      "Hechos legales"
+                      "prejuicio",
+                      "evaluación individual",
+                      "observación directa"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Cómo se manifiesta la discriminación?",
+                    "question": "¿Qué describe una generalización que atribuye el mismo rasgo a todo un grupo?",
                     "answers": [
-                      "En forma de trato desigual (r)",
-                      "En debates sobre política",
-                      "En la publicidad"
+                      "estereotipo",
+                      "testimonio",
+                      "descripción individual"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué se puede hacer contra la discriminación?",
+                    "question": "Excluir del acceso a un servicio a alguien por su origen es un caso de ___.",
                     "answers": [
-                      "Denunciarla y respetar a los demás (r)",
-                      "Ignorarla y esperar cambios",
-                      "Promover estereotipos"
+                      "discriminación",
+                      "valoración de méritos",
+                      "convivencia intercultural"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué rol tiene la sociedad en los prejuicios?",
+                    "question": "¿Cómo puede una norma aparentemente neutral perjudicar a un grupo?",
                     "answers": [
-                      "Ayuda a prevenirlos mediante normas (r)",
-                      "Los impulsa de manera inconsciente",
-                      "No tiene influencia alguna"
+                      "crea una barrera injustificada para un grupo",
+                      "elimina una barrera de acceso",
+                      "se adapta a necesidades pertinentes"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Por qué es importante reconocer los prejuicios?",
+                    "question": "Para no decidir a partir de un prejuicio conviene considerar ___.",
                     "answers": [
-                      "Para actuar de manera justa y respetuosa (r)",
-                      "Para ignorarlos conscientemente",
-                      "Para permitir su perpetuación"
+                      "evidencia pertinente sobre la persona",
+                      "rumores sobre el grupo",
+                      "impresiones basadas solo en el origen"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué consecuencias trae la discriminación?",
+                    "question": "¿Qué efecto puede tener la discriminación repetida?",
                     "answers": [
-                      "Destruye la confianza entre las personas (r)",
-                      "Mejora la relación social",
-                      "Fomenta la integración"
+                      "oportunidades educativas y laborales",
+                      "derechos que ya se ejercieron en el pasado",
+                      "los rasgos heredados de sus familiares"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

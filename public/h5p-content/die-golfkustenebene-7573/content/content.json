@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Houston ist die größte Stadt ...* - ... in Texas gelegen.\n*Die Sumpfgebiete bieten Lebensraum ...* - ... für viele Tiere.\n*Pinus palustris wächst ...* - ... im nördlichen Teil der Ebene.",
+                "textField": "Die Golfküstenebene umfasst weite flache Gebiete entlang *des Golfs von Mexiko von Texas bis Florida*.\nBiodiversität umfasst neben der Vielfalt der Arten auch genetische *Vielfalt und unterschiedliche Lebensräume*.\nDer Gulf Intracoastal Waterway ist ein Wasserweg, der Schifffahrt entlang der Golfküste *im Schutz von Küstengewässern ermöglicht*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Gulf Coast Aquifer liefert ...* - ... Wasser für die Region.\n*Der Golfküstenkanal verbindet ...* - ... verschiedene Küstenstädte miteinander.\n*Die Landwirtschaft profitiert ...* - ... vom warmen und feuchten Klima.",
+                "textField": "Deltas und *Feuchtgebiete* prägen Teile der Golfküstenebene.\n*New Orleans* liegt nahe dem Mississippi-Delta.\n*Niederschläge* und Feuchtigkeit nehmen nicht in allen Teilen der Golfküstenebene dieselben Werte an.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Die Golfküstenebene liegt in den USA.",
-                      "Die Region liegt in Kanada."
+                      "Die Golfküstenebene umfasst weite flache Gebiete entlang des Golfs von Mexiko von Texas bis Florida.",
+                      "Die Golfküstenebene umfasst weite flache Gebiete entlang der südlichen Pazifikküste bei Los Angeles."
                     ],
                     "subContentId": "11340a50-5421-4909-8614-ed48ade8551a",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die Landschaft ist flach und eben.",
-                      "Die Landschaft ist bergig und steil."
+                      "Biodiversität umfasst neben der Vielfalt der Arten auch genetische Vielfalt und unterschiedliche Lebensräume.",
+                      "Biodiversität umfasst neben der Vielfalt der Arten auch nur die Zahl der gezählten Bäume."
                     ],
                     "subContentId": "c2227aa4-f332-4610-81ef-1baffba01de1",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Viele Kiefernarten wachsen in der Region.",
-                      "Es gibt keine Wälder in der Ebene."
+                      "Der Gulf Intracoastal Waterway ist ein Wasserweg, der Schifffahrt entlang der Golfküste im Schutz von Küstengewässern ermöglicht.",
+                      "Der Gulf Intracoastal Waterway ist ein Wasserweg, der die Pazifikküste der USA mit Kanada verbindet."
                     ],
                     "subContentId": "7bbf0177-81d2-4380-9338-d0e093b8ec31",
                     "tip": ""
@@ -697,29 +697,29 @@
                 },
                 "choices": [
                   {
-                    "question": "Wo erstreckt sich die Golfküstenebene?",
+                    "question": "Die Golfküstenebene umfasst weite flache Gebiete ___.",
                     "answers": [
-                      "von Süd-Texas bis Florida",
-                      "von Kalifornien bis New York",
-                      "von Kanada bis Texas"
+                      "entlang des Golfs von Mexiko von Texas bis Florida",
+                      "entlang der südlichen Pazifikküste bei Los Angeles",
+                      "entlang des Lake Michigan"
                     ],
                     "subContentId": "56d03ce6-8e56-4a73-893b-121f83067593"
                   },
                   {
-                    "question": "Welche Kiefernart wächst häufig im Süden?",
+                    "question": "Die Vegetation der Golfküstenebene umfasst je nach Standort ___.",
                     "answers": [
-                      "Pinus elliottii",
-                      "Pinus palustris",
-                      "Weihrauch-Kiefer"
+                      "Kiefernwälder, Küstenmarschen und Feuchtwälder",
+                      "nur eine einzige Kiefernart",
+                      "vor allem alpine Baumgrenzen"
                     ],
                     "subContentId": "efd7ad18-ec8d-413a-83d1-73c809db6689"
                   },
                   {
-                    "question": "Was bedeutet Biodiversität?",
+                    "question": "Biodiversität umfasst neben der Vielfalt der Arten auch ___.",
                     "answers": [
-                      "Vielfalt von Pflanzen und Tieren",
-                      "Starke Regenfälle",
-                      "Unterirdischer Wasserspeicher"
+                      "genetische Vielfalt und unterschiedliche Lebensräume",
+                      "nur die Zahl der gezählten Bäume",
+                      "ausschließlich Unterschiede von Temperatur und Niederschlag"
                     ],
                     "subContentId": "caca956d-1da9-4479-80a1-c33df0c36cce"
                   },
@@ -733,11 +733,11 @@
                     "subContentId": "fea41fb8-45ab-4382-947c-ec82b7db8f20"
                   },
                   {
-                    "question": "Welcher Wasserweg ist zentral für Handel?",
+                    "question": "Der Gulf Intracoastal Waterway ist ein Wasserweg, der ___.",
                     "answers": [
-                      "Golfküstenkanal",
-                      "Mississippi",
-                      "Colorado River"
+                      "Schifffahrt entlang der Golfküste im Schutz von Küstengewässern ermöglicht",
+                      "die Pazifikküste der USA mit Kanada verbindet",
+                      "ausschließlich für Ozeanschiffe weit vor der Küste verläuft"
                     ],
                     "subContentId": "5551f0d2-5aa6-41ae-84d9-b0f2a820061f"
                   },

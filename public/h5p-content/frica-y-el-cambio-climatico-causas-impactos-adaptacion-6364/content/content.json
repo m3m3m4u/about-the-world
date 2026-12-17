@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Cambio climático* - alteración prolongada del clima global\n*Gases de efecto invernadero* - gases que atrapan calor atmosférico\n*Deforestación* - eliminación de árboles en áreas boscosas\n*Sequía* - período prolongado sin lluvias",
+                "textField": "*Cambio climático* - alteración prolongada del clima global\n*Gases de efecto invernadero* - gases que atrapan calor atmosférico\n*Deforestación* - eliminación de árboles en áreas boscosas\n*Sequía* - período prolongado con menos precipitación de la habitual",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Inundaciones* - exceso de agua en una zona\n*Biodiversidad* - variedad de especies en un ecosistema\n*Adaptación* - ajuste para enfrentar cambios ambientales\n*Riego* - sistema para distribuir agua a cultivos",
+                "textField": "*Inundaciones* - exceso de agua en una zona\n*Biodiversidad* - variedad de organismos, genes y ecosistemas\n*Adaptación* - ajuste para enfrentar cambios ambientales\n*Riego* - sistema para distribuir agua a cultivos",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El cambio climático ...* - ... afecta severamente la agricultura africana.\n*Las lluvias intensas ...* - ... provocan frecuentes pérdidas de cosechas.\n*Los pequeños agricultores ...* - ... carecen de tecnologías modernas útiles.",
+                "textField": "El calentamiento global actual se debe principalmente al aumento de *gases de efecto invernadero* por actividades humanas.\nLa sequía no afecta por igual a todo el continente: sus impactos dependen de la región y de la *época del año*.\nLas sequías y las inundaciones pueden reducir el rendimiento de cultivos que dependen de la *lluvia*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Se construyen represas ...* - ... para evitar inundaciones devastadoras.\n*Las especies amenazadas ...* - ... dependen de hábitats específicos delicados.\n*El riego eficiente ...* - ... ayuda a conservar agua valiosa.",
+                "textField": "Reparar fugas y gestionar el riego son medidas de *adaptación* para afrontar la escasez de agua.\nAlertas comprensibles sobre una crecida ayudan a que la población pueda *prepararse*.\nJunto con la cooperación internacional, las comunidades locales aportan *conocimiento del entorno* para elegir medidas de adaptación adecuadas.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "El cambio climático afecta la disponibilidad de agua.",
-                      "Los gases de efecto invernadero provienen solo de la agricultura."
+                      "El calentamiento global actual se debe principalmente al aumento de gases de efecto invernadero por actividades humanas.",
+                      "El calentamiento global actual se debe principalmente al aumento de radiación solar por cambios en el Sol por actividades humanas."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Las lluvias intensas dificultan la agricultura.",
-                      "La fauna africana no sufre por el cambio climático."
+                      "Las sequías y las inundaciones pueden reducir el rendimiento de cultivos que dependen de la lluvia.",
+                      "Las sequías y las inundaciones pueden reducir el rendimiento de cultivos que dependen de la importación de alimentos."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "África recibe apoyo internacional contra el cambio climático.",
-                      "El nivel del agua subterránea está aumentando."
+                      "Alertas comprensibles sobre una crecida ayudan a que la población pueda prepararse.",
+                      "Alertas comprensibles sobre una crecida ayudan a que la población pueda detener todas las lluvias."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Cuál es la causa principal del cambio climático?",
+                    "question": "El calentamiento global actual se debe principalmente al aumento de ___ por actividades humanas.",
                     "answers": [
-                      "emisión de gases de efecto invernadero",
-                      "deforestación exclusivamente",
-                      "uso de energía solar"
+                      "gases de efecto invernadero",
+                      "radiación solar por cambios en el Sol",
+                      "ozono estratosférico como única causa"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué regiones africanas sufren escasez de agua?",
+                    "question": "La sequía no afecta por igual a todo el continente: sus impactos dependen de la región y de la ___.",
                     "answers": [
-                      "las zonas más afectadas",
-                      "todas las zonas urbanas",
-                      "solo la selva tropical"
+                      "época del año",
+                      "hora oficial de la capital",
+                      "distancia al ecuador como único factor"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué efecto tiene el cambio climático en la agricultura?",
+                    "question": "Las sequías y las inundaciones pueden reducir el rendimiento de cultivos que dependen de la ___.",
                     "answers": [
-                      "pérdida de cosechas frecuente",
-                      "aumento de la producción",
-                      "mejor calidad del suelo"
+                      "lluvia",
+                      "importación de alimentos",
+                      "venta de cosechas"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué medidas toma África para conservar agua?",
+                    "question": "Reparar fugas y gestionar el riego son medidas de ___ para afrontar la escasez de agua.",
                     "answers": [
-                      "nuevas técnicas de riego",
-                      "uso ilimitado de agua",
-                      "abandono del riego"
+                      "adaptación",
+                      "extracción ilimitada de agua",
+                      "medición de emisiones sin actuar"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Cómo se adapta la infraestructura en África?",
+                    "question": "Alertas comprensibles sobre una crecida ayudan a que la población pueda ___.",
                     "answers": [
-                      "construcción de represas",
-                      "demolición de canales",
-                      "no hay cambios en infraestructura"
+                      "prepararse",
+                      "detener todas las lluvias",
+                      "garantizar que no habrá daños"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Quién ayuda a África contra el cambio climático?",
+                    "question": "Junto con la cooperación internacional, las comunidades locales aportan ___ para elegir medidas de adaptación adecuadas.",
                     "answers": [
-                      "países y organizaciones internacionales",
-                      "solo gobiernos locales",
-                      "empresas privadas exclusivamente"
+                      "conocimiento del entorno",
+                      "un clima idéntico en todas las regiones",
+                      "pronósticos infalibles"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

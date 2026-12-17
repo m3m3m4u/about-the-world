@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Migración* - movimiento de personas entre lugares\n*Remesas* - dinero enviado a familiares en origen\n*Fuga de cerebros* - salida de profesionales capacitados\n*Integración* - inclusión social y laboral de migrantes",
+                "textField": "*Migración* - cambio de residencia habitual de un lugar a otro\n*Remesas* - dinero enviado a familiares en origen\n*Fuga de cerebros* - salida de profesionales capacitados\n*Integración* - inclusión social y laboral de migrantes",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Mercado laboral* - oferta y demanda de empleo\n*Demografía* - estudio de la población humana\n*Innovación* - creación de nuevas ideas o productos\n*Infrautilización* - uso insuficiente de habilidades laborales",
+                "textField": "*Mercado laboral* - oferta y demanda de empleo\n*Demografía* - estudio de la población humana\n*Innovación* - introducción de un producto o proceso nuevo o mejorado\n*Infrautilización* - uso insuficiente de habilidades laborales",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La migración transforma ...* - ... los mercados laborales locales.\n*Los migrantes contribuyen ...* - ... al crecimiento económico.\n*La fuga de cerebros ...* - ... reduce profesionales valiosos.",
+                "textField": "La migración puede aliviar una escasez de personal cuando las competencias de quienes llegan encajan con las *vacantes* disponibles.\nPara que una persona formada en otro país acceda a un puesto regulado, puede necesitar que se reconozca su *cualificación*.\nUn hogar de origen puede financiar gastos de educación con las *remesas* enviadas por quienes emigraron.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Las remesas fortalecen ...* - ... la economía local.\n*La migración puede generar ...* - ... tensiones sociales diversas.\n*La demanda de viviendas ...* - ... aumenta con inmigración.",
+                "textField": "Si emigra mucho personal sanitario de un país con pocos profesionales, puede agravarse una *escasez* de personal.\nSi la población de una zona aumenta, la administración local puede necesitar ampliar *servicios* como el transporte y la atención primaria.\nPara estimar cómo cambia la estructura demográfica por la migración, se debe considerar la *edad* de las personas que llegan y se van.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La migración puede fomentar el crecimiento económico.",
-                      "La migración siempre disminuye la población local."
+                      "La migración puede aliviar una escasez de personal cuando las competencias de quienes llegan encajan con las vacantes disponibles.",
+                      "La migración puede aliviar una escasez de personal cuando las competencias de quienes llegan encajan con las fronteras disponibles."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los migrantes pagan impuestos en el país destino.",
-                      "Los migrantes no aportan ninguna habilidad nueva."
+                      "Un hogar de origen puede financiar gastos de educación con las remesas enviadas por quienes emigraron.",
+                      "Un hogar de origen puede financiar gastos de educación con las visas enviadas por quienes emigraron."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La fuga de cerebros afecta al país de origen.",
-                      "La migración elimina completamente la pobreza."
+                      "Si la población de una zona aumenta, la administración local puede necesitar ampliar servicios como el transporte y la atención primaria.",
+                      "Si la población de una zona aumenta, la administración local puede necesitar ampliar fronteras aduaneras como el transporte y la atención primaria."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué significa la migración?",
+                    "question": "La migración puede aliviar una escasez de personal cuando las competencias de quienes llegan encajan con las ___ disponibles.",
                     "answers": [
-                      "Movimiento de personas entre lugares",
-                      "Estancia prolongada en un país",
-                      "Compra de viviendas en otro lugar"
+                      "vacantes",
+                      "fronteras",
+                      "aduanas"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Cómo afecta la migración al mercado laboral?",
+                    "question": "Para que una persona formada en otro país acceda a un puesto regulado, puede necesitar que se reconozca su ___.",
                     "answers": [
-                      "Trae nuevas habilidades al país",
-                      "Disminuye la oferta de empleo",
-                      "Elimina todos los trabajos locales"
+                      "cualificación",
+                      "remesa",
+                      "volumen de equipaje"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué es la fuga de cerebros?",
+                    "question": "Un hogar de origen puede financiar gastos de educación con las ___ enviadas por quienes emigraron.",
                     "answers": [
-                      "Salida de profesionales capacitados",
-                      "Entrada masiva de trabajadores",
-                      "Reducción del mercado inmobiliario"
+                      "remesas",
+                      "visas",
+                      "cuotas de importación"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Cómo benefician las remesas a un país?",
+                    "question": "Si emigra mucho personal sanitario de un país con pocos profesionales, puede agravarse una ___ de personal.",
                     "answers": [
-                      "Mejoran condiciones de vida",
-                      "Reducen la diversidad cultural",
-                      "Provocan conflictos políticos"
+                      "escasez",
+                      "sobreoferta",
+                      "estabilidad de plantilla"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué efecto tiene la migración en la demografía?",
+                    "question": "Si la población de una zona aumenta, la administración local puede necesitar ampliar ___ como el transporte y la atención primaria.",
                     "answers": [
-                      "Hace la población más joven",
-                      "Disminuye el número de nacimientos",
-                      "Elimina la diversidad cultural"
+                      "servicios",
+                      "fronteras aduaneras",
+                      "restricciones de exportación"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Cuál es un desafío de la migración?",
+                    "question": "Para estimar cómo cambia la estructura demográfica por la migración, se debe considerar la ___ de las personas que llegan y se van.",
                     "answers": [
-                      "Integración social y laboral",
-                      "Disminución de la innovación",
-                      "Caída de la economía local"
+                      "edad",
+                      "ruta exacta del viaje",
+                      "moneda del país de origen"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

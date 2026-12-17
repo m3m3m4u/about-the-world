@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Manhattan liegt westlich ...* - ... vom East River in New York.\n*Die Brooklyn Bridge verbindet ...* - ... Manhattan und Brooklyn zuverlässig.\n*Roosevelt Island Tramway transportiert ...* - ... täglich Menschen über den Fluss.",
+                "textField": "Der East River ist kein Fluss mit eigener Quelle, sondern *eine gezeitenbeeinflusste Meerenge*.\nRandall’s Island und Wards Island wurden durch *Aufschüttungen im früheren Wasserlauf* zusammengefügt.\nÜber den East River können Verkehrswege auf Brücken und zudem *in Tunneln unter der Meerenge geführt werden*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der 63rd Street Tunnel hat ...* - ... eine Ebene für Züge.\n*Fähren fahren im Sommer ...* - ... auch nach Governors Island regelmäßig.\n*Der East River trennt ...* - ... Manhattan von der Bronx klar.",
+                "textField": "Die *Brooklyn Bridge* verbindet Manhattan und Brooklyn.\nDie Roosevelt Island Tramway ist eine *Seilbahn*.\nDer East River verbindet den Bereich des New Yorker *Hafens* mit dem Long Island Sound.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Der East River verbindet Long Island Sound und Hudson River.",
-                      "Der East River ist ein reiner Süßwasserfluss."
+                      "Der East River ist kein Fluss mit eigener Quelle, sondern eine gezeitenbeeinflusste Meerenge.",
+                      "Der East River ist kein Fluss mit eigener Quelle, sondern ein Stausee."
                     ],
                     "subContentId": "c079219a-1af4-4ca3-bb35-fb073e514d2b",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Manhattan liegt westlich vom East River.",
-                      "Die Brooklyn Bridge verbindet Queens und Bronx."
+                      "Randall’s Island und Wards Island wurden durch Aufschüttungen im früheren Wasserlauf zusammengefügt.",
+                      "Randall’s Island und Wards Island wurden durch eine schwimmende Brücke zusammengefügt."
                     ],
                     "subContentId": "ad14327b-f2f2-4784-a5cf-b932b63edaca",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Roosevelt Island Tramway überquert den East River.",
-                      "Wards Island ist nicht mit Randall’s Island verbunden."
+                      "Über den East River können Verkehrswege auf Brücken und zudem in Tunneln unter der Meerenge geführt werden.",
+                      "Über den East River können Verkehrswege nur in Tunneln und nie auf Brücken geführt werden."
                     ],
                     "subContentId": "4ca6b63a-d9ea-4f51-8ac4-45d533d3fd15",
                     "tip": ""
@@ -697,56 +697,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Welche Wasserstraße verbindet Long Island Sound und Hudson River?",
+                    "question": "Der East River ist kein Fluss mit eigener Quelle, sondern ___.",
                     "answers": [
-                      "East River",
-                      "Hudson River",
-                      "Upper New York Bay"
+                      "eine gezeitenbeeinflusste Meerenge",
+                      "ein Stausee",
+                      "ein Bewässerungskanal"
                     ],
                     "subContentId": "f39fe56a-26d7-4435-9c87-6a788a3b1266"
                   },
                   {
-                    "question": "Welche Brücke verbindet Manhattan mit Brooklyn?",
+                    "question": "Die 1883 eröffnete Brücke zwischen Manhattan und Brooklyn ist die ___.",
                     "answers": [
                       "Brooklyn Bridge",
-                      "Williamsburg Bridge",
-                      "Manhattan Bridge"
+                      "Manhattan Bridge",
+                      "Williamsburg Bridge"
                     ],
                     "subContentId": "0ff9d688-d36f-48ae-acce-4f108dfd76ea"
                   },
                   {
-                    "question": "Welche Insel ist durch Aufschüttung verbunden?",
+                    "question": "Randall’s Island und Wards Island wurden durch ___ zusammengefügt.",
                     "answers": [
-                      "Wards Island und Randall’s Island",
-                      "Roosevelt Island und Mill Rock",
-                      "Rikers Island und North Brother Island"
+                      "Aufschüttungen im früheren Wasserlauf",
+                      "eine schwimmende Brücke",
+                      "einen Tunnel unter dem Hudson"
                     ],
                     "subContentId": "58af0f05-986b-48ce-a596-af162ab1ec41"
                   },
                   {
-                    "question": "Welche Art Transport überquert Roosevelt Island?",
+                    "question": "Die Seilbahn nach Roosevelt Island überquert ___.",
                     "answers": [
-                      "Seilbahn",
-                      "Fähre",
-                      "Tunnel"
+                      "einen Arm des East River",
+                      "den Hudson River",
+                      "die Upper New York Bay"
                     ],
                     "subContentId": "a1697a85-55a7-44d3-b185-6c75f9bc958a"
                   },
                   {
-                    "question": "Wie viele Tunnel führen unter dem East River?",
+                    "question": "Über den East River können Verkehrswege ___.",
                     "answers": [
-                      "13",
-                      "10",
-                      "7"
+                      "auf Brücken und zudem in Tunneln unter der Meerenge geführt werden",
+                      "nur in Tunneln und nie auf Brücken geführt werden",
+                      "ausschließlich mit Fähren verlaufen"
                     ],
                     "subContentId": "f9ea3b94-a852-4d65-b7ef-26d687dcf3ce"
                   },
                   {
-                    "question": "Welche Stadtteile verbindet die NYC Ferry?",
+                    "question": "Die NYC Ferry nutzt den East River für ___.",
                     "answers": [
-                      "Manhattan, Brooklyn, Bronx, Queens",
-                      "Manhattan, Queens, Staten Island, Bronx",
-                      "Brooklyn, Bronx, Manhattan, Staten Island"
+                      "Verbindungen zwischen verschiedenen Uferanlegestellen",
+                      "einen Transport unter dem Fluss in Röhren",
+                      "ausschließlich Frachtverkehr ohne Passagiere"
                     ],
                     "subContentId": "af98ef8e-fd93-45c2-bbc5-4d41238e69c7"
                   }

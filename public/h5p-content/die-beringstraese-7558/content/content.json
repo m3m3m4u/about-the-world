@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Beringstraße friert im Winter ...* - ... oft vollständig zu.\n*Menschen wanderten vor 10.000 Jahren ...* - ... über Beringia.\n*Vitus Bering erforschte die Meerenge ...* - ... für Russland.",
+                "textField": "Die Beringstraße trennt Alaska im Osten von *der Tschuktschen-Halbinsel* im Westen.\nHeute gibt es über die Beringstraße *keine feste Straßen- oder Eisenbahnverbindung*.\nDie Beringstraße ermöglicht einen Wasseraustausch zwischen Pazifik und *Arktischem Ozean*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Diomedes-Inseln liegen mitten ...* - ... in der Beringstraße.\n*Forscher wie Glotov erkundeten ...* - ... die Küste Alaskas gründlich.\n*Eine Brücke könnte Straßen ...* - ... und Pipelines tragen.",
+                "textField": "Die *Diomedes-Inseln* liegen mitten in der Beringstraße.\nWährend niedrigerer Meeresspiegel verband die Landbrücke *Beringia* Asien und Nordamerika.\nVitus Bering durchfuhr die Meerenge im Auftrag Russlands *1728*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Die Beringstraße verbindet Arktik und Pazifik.",
-                      "Die Beringstraße liegt in Europa."
+                      "Die Beringstraße trennt Alaska im Osten von der Tschuktschen-Halbinsel im Westen.",
+                      "Die Beringstraße trennt Alaska im Osten von der Halbinsel Kamtschatka im Westen."
                     ],
                     "subContentId": "55edd309-8309-4918-8eaf-ab6f0b390b0c",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Das Eis taut im Mai auf.",
-                      "Sie ist 500 Meter tief."
+                      "Heute gibt es über die Beringstraße keine feste Straßen- oder Eisenbahnverbindung.",
+                      "Heute gibt es über die Beringstraße eine bestehende Autobahnbrücke."
                     ],
                     "subContentId": "6a4ffa88-b6e2-4408-8b24-f0a9aef2c0c7",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die Straße ist ungefähr 85 Kilometer breit.",
-                      "Beringia verbindet heute Asien und Afrika."
+                      "Die Beringstraße ermöglicht einen Wasseraustausch zwischen Pazifik und Arktischem Ozean.",
+                      "Die Beringstraße ermöglicht einen Wasseraustausch zwischen Pazifik und Indischem Ozean."
                     ],
                     "subContentId": "b0abfd29-e983-48da-a00e-e795e9747e7e",
                     "tip": ""
@@ -697,11 +697,11 @@
                 },
                 "choices": [
                   {
-                    "question": "Wo liegt die Beringstraße?",
+                    "question": "Die Beringstraße trennt Alaska im Osten von ___ im Westen.",
                     "answers": [
-                      "zwischen Asien und Amerika",
-                      "zwischen Europa und Asien",
-                      "zwischen Afrika und Amerika"
+                      "der Tschuktschen-Halbinsel",
+                      "der Halbinsel Kamtschatka",
+                      "der Koreanischen Halbinsel"
                     ],
                     "subContentId": "8f4caf84-ccb8-4bf2-9cab-f96b7f7a8507"
                   },
@@ -724,29 +724,29 @@
                     "subContentId": "46c933ea-c79a-41e9-9804-510aad8ff7d6"
                   },
                   {
-                    "question": "Wie breit ist die Beringstraße?",
+                    "question": "An seiner schmaleren Stelle ist der Abstand zwischen den Festländern auf beiden Seiten der Beringstraße ungefähr ___.",
                     "answers": [
                       "85 Kilometer",
-                      "50 Kilometer",
-                      "120 Kilometer"
+                      "8 Kilometer",
+                      "850 Kilometer"
                     ],
                     "subContentId": "66aff1d1-5447-4944-88be-879b31ba1ebf"
                   },
                   {
-                    "question": "Was könnte die Brücke überstehen?",
+                    "question": "Heute gibt es über die Beringstraße ___.",
                     "answers": [
-                      "Stürme und minus 70 Grad",
-                      "Nur Sonne und Regen",
-                      "Erdbeben bis 9 Grad"
+                      "keine feste Straßen- oder Eisenbahnverbindung",
+                      "eine bestehende Autobahnbrücke",
+                      "eine durchgehende Bahnverbindung zwischen Alaska und Sibirien"
                     ],
                     "subContentId": "b22c85fc-c1fc-4f1e-98e5-e60188eb79ff"
                   },
                   {
-                    "question": "Wie wirkt die Beringstraße aufs Klima?",
+                    "question": "Die Beringstraße ermöglicht einen Wasseraustausch zwischen Pazifik und ___.",
                     "answers": [
-                      "Beeinflusst Golfstrom und Salzgehalt",
-                      "Erwärmt nur Asien",
-                      "Senkt Temperaturen nur in Amerika"
+                      "Arktischem Ozean",
+                      "Indischem Ozean",
+                      "Mittelmeer"
                     ],
                     "subContentId": "c0febec7-1d05-4b3e-aafd-0c0ccdc0a009"
                   }

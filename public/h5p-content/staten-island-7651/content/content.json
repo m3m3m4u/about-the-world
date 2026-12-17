@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Eisenbahnlinie* - Strecke für Züge\n*Kolonie* - fremdes Gebiet unter Herrschaft\n*Museumskomplex* - mehrere Museen an einem Ort\n*Parlament* - Versammlung zur Gesetzgebung",
+                "textField": "*Eisenbahnlinie* - Strecke für Züge\n*Kolonie* - Gebiet, das von einer auswärtigen Macht beherrscht wird\n*Museumskomplex* - mehrere Museen an einem Ort\n*Parlament* - Versammlung zur Gesetzgebung",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Staten Island ist eine Insel ...* - ... an der Ostküste.\n*Die Insel hat viele Wohngebiete ...* - ... mit viel Grün.\n*Die Staten Island Ferry fährt regelmäßig ...* - ... zwischen Insel und Manhattan.",
+                "textField": "Die Verrazzano-Narrows Bridge verbindet Staten Island mit *Brooklyn*.\nDer Name der Verrazzano-Narrows Bridge erinnert an den Seefahrer *Giovanni da Verrazzano*.\nDie Staten Island Ferry verbindet die Insel mit *Lower Manhattan*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Historic Richmond Town zeigt Gebäude ...* - ... aus dem 17. bis 20. Jahrhundert.\n*Staten Island ist mit Brooklyn verbunden ...* - ... durch eine große Brücke.\n*Die Insel wurde vor 14.000 Jahren ...* - ... von der Clovis-Kultur besiedelt.",
+                "textField": "Staten Island liegt südwestlich von *Manhattan*.\nDer höchste natürliche Punkt von Staten Island heißt *Todt Hill*.\nWolfe’s Pond Park liegt an der *Südküste* der Insel.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Staten Island liegt südwestlich von Manhattan.",
-                      "Staten Island liegt nördlich von Manhattan."
+                      "Die Verrazzano-Narrows Bridge verbindet Staten Island mit Brooklyn.",
+                      "Die Verrazzano-Narrows Bridge verbindet Staten Island mit Queens."
                     ],
                     "subContentId": "89b3e30e-db9b-4869-98ff-a34327380ceb",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die Insel grenzt an Upper New York Bay.",
-                      "Die Insel hat keine Brückenverbindungen."
+                      "Der Name der Verrazzano-Narrows Bridge erinnert an den Seefahrer Giovanni da Verrazzano.",
+                      "Der Name der Verrazzano-Narrows Bridge erinnert an den Seefahrer Henry Hudson."
                     ],
                     "subContentId": "3b7264a4-cd28-4e99-be07-b8153d1811d0",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der höchste Punkt heißt Todt Hill.",
-                      "Staten Island gehört nicht zu New York."
+                      "Die Staten Island Ferry verbindet die Insel mit Lower Manhattan.",
+                      "Die Staten Island Ferry verbindet die Insel mit Long Beach."
                     ],
                     "subContentId": "1eb6e18a-617a-4ff9-b6c3-9d7b62aa79cb",
                     "tip": ""
@@ -697,11 +697,11 @@
                 },
                 "choices": [
                   {
-                    "question": "Welche Insel liegt südwestlich von Manhattan?",
+                    "question": "Der New Yorker Stadtbezirk mit den Orten St. George und Todt Hill heißt ___.",
                     "answers": [
                       "Staten Island",
-                      "Long Island",
-                      "Coney Island"
+                      "Brooklyn",
+                      "Queens"
                     ],
                     "subContentId": "b5db6b1a-a48b-40b9-a152-eef59dffcfa6"
                   },
@@ -715,38 +715,38 @@
                     "subContentId": "d1bc37be-6b94-490e-9239-43795e653e24"
                   },
                   {
-                    "question": "Welche Brücke verbindet Staten Island | mit Brooklyn?",
+                    "question": "Die Verrazzano-Narrows Bridge verbindet Staten Island mit ___.",
                     "answers": [
-                      "Verrazzano-Narrows Brücke",
-                      "Bayonne Bridge",
-                      "Goethals Bridge"
+                      "Brooklyn",
+                      "Queens",
+                      "der Bronx"
                     ],
                     "subContentId": "8efc7dc0-daad-4bdb-8333-f50b6b8e8cab"
                   },
                   {
-                    "question": "Wer entdeckte die Insel im Jahr 1520?",
+                    "question": "Der Name der Verrazzano-Narrows Bridge erinnert an den Seefahrer ___.",
                     "answers": [
                       "Giovanni da Verrazzano",
                       "Henry Hudson",
-                      "Peter Stuyvesant"
+                      "James Cook"
                     ],
                     "subContentId": "3c420db1-0de7-41f4-85bd-8d8e5f8feade"
                   },
                   {
-                    "question": "Wie viele Community Districts gibt es auf Staten Island?",
+                    "question": "Die Staten Island Ferry verbindet die Insel mit ___.",
                     "answers": [
-                      "Drei",
-                      "Vier",
-                      "Fünf"
+                      "Lower Manhattan",
+                      "Long Beach",
+                      "Coney Island"
                     ],
                     "subContentId": "58d2b1d7-6af9-4b61-bb96-7fc0deaf3bbd"
                   },
                   {
-                    "question": "Welcher Park liegt an der südlichen Küste?",
+                    "question": "An der Südküste von Staten Island liegt der ___.",
                     "answers": [
-                      "Wolfe's Pond Park",
-                      "Great Kills Park",
-                      "Staten Island Greenbelt"
+                      "Wolfe’s Pond Park",
+                      "Bryant Park",
+                      "Prospect Park"
                     ],
                     "subContentId": "fdf002e6-8136-46a8-a9b6-5eae0089958b"
                   }

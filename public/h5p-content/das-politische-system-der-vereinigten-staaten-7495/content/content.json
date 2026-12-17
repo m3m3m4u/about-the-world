@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Verfassung legt fest ...* - ... wie die Regierung arbeitet.\n*Washington, D.C. liegt an ...* - ... der Ostküste der USA.\n*Der Präsident führt die Exekutive ...* - ... und die Streitkräfte.",
+                "textField": "Die US-Verfassung wurde auf dem Konvent 1787 unterzeichnet; die neue Bundesregierung nahm ihre Arbeit *1789* auf.\nDer Kongress besteht aus *Repräsentantenhaus und Senat*.\nAls Bill of Rights bezeichnet man *die ersten zehn Zusätze zur US-Verfassung*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Kongress besteht aus ...* - ... zwei Kammern in Washington.\n*Der Oberste Gerichtshof prüft ...* - ... die Übereinstimmung der Gesetze.\n*Checks and Balances verhindern ...* - ... dass eine Macht zu groß wird.",
+                "textField": "Der Supreme Court gehört zur *Judikative*.\nDer Präsident leitet die *Exekutive* der Bundesregierung.\nDie *Bundesstaaten* haben eigene Verfassungen und Institutionen.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Die Verfassung wurde 1787 beschlossen.",
-                      "Washington, D.C. ist ein Bundesstaat."
+                      "Die US-Verfassung wurde auf dem Konvent 1787 unterzeichnet; die neue Bundesregierung nahm ihre Arbeit 1789 auf.",
+                      "Die US-Verfassung wurde auf dem Konvent 1787 unterzeichnet; die neue Bundesregierung nahm ihre Arbeit 1776 auf."
                     ],
                     "subContentId": "19aab091-be92-4641-976e-45da81bc79df",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Washington, D.C. ist die Hauptstadt der USA.",
-                      "Der Präsident ist das höchste Gericht."
+                      "Der Kongress besteht aus Repräsentantenhaus und Senat.",
+                      "Der Kongress besteht aus Kabinett und Senat."
                     ],
                     "subContentId": "d54513de-eeef-450e-b161-a268f0b99c5b",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die USA haben 50 Bundesstaaten.",
-                      "Die Bill of Rights besteht aus sieben Artikeln."
+                      "Als Bill of Rights bezeichnet man die ersten zehn Zusätze zur US-Verfassung.",
+                      "Als Bill of Rights bezeichnet man die ursprüngliche Unabhängigkeitserklärung."
                     ],
                     "subContentId": "865c6236-bec5-4336-af5e-45694d0d77cb",
                     "tip": ""
@@ -697,11 +697,11 @@
                 },
                 "choices": [
                   {
-                    "question": "Wann wurde die Verfassung beschlossen?",
+                    "question": "Die US-Verfassung wurde auf dem Konvent 1787 unterzeichnet; die neue Bundesregierung nahm ihre Arbeit ___ auf.",
                     "answers": [
-                      "1787",
+                      "1789",
                       "1776",
-                      "1800"
+                      "1791"
                     ],
                     "subContentId": "df42d3e4-1d73-4fb8-8532-312741cea9a4"
                   },
@@ -724,29 +724,29 @@
                     "subContentId": "11e1e055-0065-45ca-8a06-a38e06b79c6a"
                   },
                   {
-                    "question": "Welche Kammern hat der Kongress?",
+                    "question": "Der Kongress besteht aus ___.",
                     "answers": [
                       "Repräsentantenhaus und Senat",
-                      "Senat und Präsident",
-                      "Oberster Gerichtshof und Senat"
+                      "Kabinett und Senat",
+                      "Supreme Court und Repräsentantenhaus"
                     ],
                     "subContentId": "e55100f4-cc8a-4d85-ba19-3481812f6a8a"
                   },
                   {
-                    "question": "Wie viele Richter hat der Oberste Gerichtshof?",
+                    "question": "Die Zahl der Richterstellen am Supreme Court ergibt sich aus ___.",
                     "answers": [
-                      "9",
-                      "7",
-                      "10"
+                      "einem Bundesgesetz",
+                      "einer für alle Zeiten festgeschriebenen Zahl in der Verfassung",
+                      "der Zahl der Bundesstaaten"
                     ],
                     "subContentId": "7f59be03-34b6-42ce-b249-774bff0dc903"
                   },
                   {
-                    "question": "Was schützt die Bill of Rights?",
+                    "question": "Als Bill of Rights bezeichnet man ___.",
                     "answers": [
-                      "Rechte der Bürger",
-                      "Die Bundesstaaten",
-                      "Die Präsidentenwahl"
+                      "die ersten zehn Zusätze zur US-Verfassung",
+                      "die ursprüngliche Unabhängigkeitserklärung",
+                      "die Liste der Bundesstaaten"
                     ],
                     "subContentId": "ac0cd7c7-5442-4ed4-8adf-6cbcad9fd935"
                   }

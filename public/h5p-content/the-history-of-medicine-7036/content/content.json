@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Ebers Papyrus* - ancient Egyptian medical document\n*Hippocrates* - Father of Medicine, ethical doctor\n*Galen* - Roman doctor, studied anatomy\n*Canon of Medicine* - Islamic medical encyclopedia",
+                "textField": "*Ebers Papyrus* - ancient Egyptian medical document\n*Hippocrates* - ancient Greek physician traditionally associated with a collection of medical writings\n*Galen* - Roman doctor, studied anatomy\n*Canon of Medicine* - Islamic medical encyclopedia",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Antisepsis* - infection prevention by disinfection\n*Germ theory* - diseases caused by microorganisms\n*Anesthesia* - drug-induced pain relief during surgery\n*Antibiotic* - medicine killing bacteria",
+                "textField": "*Antisepsis* - infection prevention by disinfection\n*Germ theory* - the theory that microorganisms cause many infectious diseases, not all illnesses\n*Anesthesia* - medically induced loss of sensation, sometimes accompanied by loss of consciousness\n*Antibiotic* - a medicine that kills bacteria or inhibits their growth",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Ancient Egyptians treated diseases ...* - ... with herbs and magic.\n*Hippocrates set ethical ...* - ... rules for all doctors.\n*Galen studied anatomy ...* - ... through animal dissections carefully.",
+                "textField": "The ancient Greek physician traditionally associated with an oath of medical ethics is *Hippocrates*.\nJoseph Lister helped introduce *antisepsis* into surgical practice.\nIn the late eighteenth century Edward Jenner pioneered vaccination against *smallpox*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Islamic doctors wrote ...* - ... the Canon of Medicine.\n*William Harvey discovered ...* - ... how the heart pumps blood.\n*Vaccinations became an ...* - ... important tool in medicine.",
+                "textField": "Germ theory showed that microorganisms can cause many *infectious* diseases, not that they cause every illness.\nWilhelm Röntgen discovered *X-rays* in 1895.\nProviding clinical care at a distance using communications technology is called *telemedicine*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Hippocrates believed diseases had natural causes.",
-                      "Doctors in the Middle Ages used antibiotics."
+                      "The ancient Greek physician traditionally associated with an oath of medical ethics is Hippocrates.",
+                      "The ancient Greek physician traditionally associated with an oath of medical ethics is Galen."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Romans built hospitals for soldiers.",
-                      "Galileo discovered the circulation of blood."
+                      "In the late eighteenth century Edward Jenner pioneered vaccination against smallpox.",
+                      "In the late eighteenth century Edward Jenner pioneered vaccination against measles."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Vaccines protect people from diseases.",
-                      "MRI uses harmful radiation."
+                      "Wilhelm Röntgen discovered X-rays in 1895.",
+                      "Wilhelm Röntgen discovered penicillin in 1895."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,7 +712,7 @@
                 },
                 "choices": [
                   {
-                    "question": "Who is called the Father of Medicine?",
+                    "question": "The ancient Greek physician traditionally associated with an oath of medical ethics is ___.",
                     "answers": [
                       "Hippocrates",
                       "Galen",
@@ -730,20 +730,20 @@
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What did Edward Jenner develop?",
+                    "question": "In the late eighteenth century Edward Jenner pioneered vaccination against ___.",
                     "answers": [
-                      "First vaccine",
-                      "X-rays",
-                      "Blood groups"
+                      "smallpox",
+                      "measles",
+                      "polio"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What caused diseases according to germ theory?",
+                    "question": "Germ theory showed that microorganisms can cause many ___ diseases, not that they cause every illness.",
                     "answers": [
-                      "Microorganisms",
-                      "Blood groups",
-                      "Magic"
+                      "infectious",
+                      "hereditary",
+                      "traumatic"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
@@ -757,11 +757,11 @@
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What is telemedicine?",
+                    "question": "Providing clinical care at a distance using communications technology is called ___.",
                     "answers": [
-                      "Doctors consult via video",
-                      "Animal dissection",
-                      "Bloodletting"
+                      "telemedicine",
+                      "hospital admission",
+                      "bedside examination"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

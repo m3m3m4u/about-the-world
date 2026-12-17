@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Yo* - idea que una persona tiene de sí misma\n*Conciencia* - conocimiento de la propia existencia\n*Descartes* - filósofo francés, autor de Pienso, luego existo\n*Superyó* - parte del psicoanálisis relacionada con la moral",
+                "textField": "*Yo* - el sujeto de la experiencia o la persona entendida como individuo, según la teoría\n*Conciencia* - experiencia de percibir, sentir o pensar, sin exigir siempre reflexión sobre uno mismo\n*Descartes* - filósofo francés, autor de Pienso, luego existo\n*Superyó* - en Freud, instancia asociada a normas, ideales y prohibiciones interiorizados",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Psicoanálisis* - teoría psicológica de Sigmund Freud\n*Existencialismo* - filosofía que niega una esencia predeterminada\n*Digital* - relacionado con la tecnología y las redes sociales\n*Interacciones* - intercambio de comunicación entre personas",
+                "textField": "*Psicoanálisis* - teoría psicológica de Sigmund Freud\n*Existencialismo* - familia de corrientes que examinan la existencia concreta, la libertad y la responsabilidad\n*Digital* - relacionado con la tecnología y las redes sociales\n*Interacciones* - intercambio de comunicación entre personas",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El yo es algo que se desarrolla|a lo largo de la vida. ...* - ... 0\n*Las experiencias juegan un papel importante|en cómo te percibes a ti mismo. ...* - ... 0\n*La conciencia te permite reflexionar|sobre tus propias emociones y acciones. ...* - ... 0",
+                "textField": "En el razonamiento de Descartes, mientras pienso no puedo dudar de mi propia *existencia* como sujeto que piensa.\nPreguntar qué hace que una persona siga siendo la misma con el paso del tiempo plantea un problema de identidad *personal*.\nLa imagen que una persona tiene de sí misma se llama *autoimagen*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Sigmund Freud dividió el yo|en ello, yo y superyó. ...* - ... 0\n*El existencialismo defiende que el yo|se crea a través de las decisiones. ...* - ... 0\n*Las redes sociales distorsionan|la imagen del yo real. ...* - ... 0",
+                "textField": "Un papel que desempeñamos en un grupo y que influye en cómo nos vemos es un rol *social*.\nEn el modelo psicoanalítico de Freud, el *yo* media entre las exigencias internas y la realidad externa.\nSeleccionar qué aspectos compartir en un perfil digital es una forma de *presentación* de uno mismo.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "El yo se desarrolla a lo largo de la vida.",
-                      "El yo es siempre influenciado por los demás."
+                      "En el razonamiento de Descartes, mientras pienso no puedo dudar de mi propia existencia como sujeto que piensa.",
+                      "En el razonamiento de Descartes, mientras pienso no puedo dudar de mi propia edad como sujeto que piensa."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La conciencia permite reflexionar sobre la propia existencia.",
-                      "La imagen del yo nunca cambia con el tiempo."
+                      "La imagen que una persona tiene de sí misma se llama autoimagen.",
+                      "La imagen que una persona tiene de sí misma se llama reputación."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Sigmund Freud propuso una teoría sobre el yo.",
-                      "El superyó es la parte de los deseos inconscientes."
+                      "En el modelo psicoanalítico de Freud, el yo media entre las exigencias internas y la realidad externa.",
+                      "En el modelo psicoanalítico de Freud, el ello media entre las exigencias internas y la realidad externa."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Quién fue René Descartes?",
+                    "question": "En el razonamiento de Descartes, mientras pienso no puedo dudar de mi propia ___ como sujeto que piensa.",
                     "answers": [
-                      "Filósofo francés que dijo Pienso, luego existo (r)",
-                      "Un psicoanalista famoso",
-                      "Un filósofo existencialista"
+                      "existencia",
+                      "edad",
+                      "naturaleza corporal completa"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué defendía el existencialismo?",
+                    "question": "Preguntar qué hace que una persona siga siendo la misma con el paso del tiempo plantea un problema de identidad ___.",
                     "answers": [
-                      "Que el yo se crea a través de las decisiones (r)",
-                      "Que el yo está determinado por la biología",
-                      "Que el yo es fijo desde el nacimiento"
+                      "personal",
+                      "tipográfica",
+                      "geográfica"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué significa el yo en el texto?",
+                    "question": "La imagen que una persona tiene de sí misma se llama ___.",
                     "answers": [
-                      "Es la idea que tenemos de nosotros mismos (r)",
-                      "Es el conjunto de nuestros deseos",
-                      "Es nuestra identidad social"
+                      "autoimagen",
+                      "reputación",
+                      "diagnóstico"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Cómo influye la sociedad en el yo?",
+                    "question": "Un papel que desempeñamos en un grupo y que influye en cómo nos vemos es un rol ___.",
                     "answers": [
-                      "A través de los roles y las normas sociales (r)",
-                      "A través del control emocional",
-                      "A través de las ideas religiosas"
+                      "social",
+                      "genético",
+                      "astronómico"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué dijo Sigmund Freud sobre el yo?",
+                    "question": "En el modelo psicoanalítico de Freud, el ___ media entre las exigencias internas y la realidad externa.",
                     "answers": [
-                      "Que está compuesto por ello, yo y superyó (r)",
-                      "Que el yo es solo una construcción social",
-                      "Que el yo es una ilusión creada por el lenguaje"
+                      "yo",
+                      "ello",
+                      "superyó exclusivamente"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué ocurre con el yo en la era digital?",
+                    "question": "Seleccionar qué aspectos compartir en un perfil digital es una forma de ___ de uno mismo.",
                     "answers": [
-                      "La imagen del yo puede distorsionarse (r)",
-                      "La gente muestra su verdadera personalidad",
-                      "El yo se vuelve más claro y firme"
+                      "presentación",
+                      "registro exhaustivo",
+                      "diagnóstico"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

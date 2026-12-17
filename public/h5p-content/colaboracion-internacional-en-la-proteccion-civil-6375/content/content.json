@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Colaboración* - trabajo conjunto entre países\n*Protección civil* - asistencia en desastres\n*Recursos* - medios necesarios para ayudar\n*Especializado* - con conocimientos específicos",
+                "textField": "*Colaboración* - trabajo conjunto entre países\n*Protección civil* - medidas para prevenir riesgos, prepararse y proteger a la población durante emergencias\n*Recursos* - medios necesarios para ayudar\n*Especializado* - con conocimientos específicos",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Infraestructura* - estructuras básicas de una zona\n*Logística* - organización de procesos complejos\n*Organización* - grupo estructurado con un fin\n*Distribución* - reparto equitativo de ayuda",
+                "textField": "*Infraestructura* - estructuras básicas de una zona\n*Logística* - organización de procesos complejos\n*Organización* - grupo estructurado con un fin\n*Distribución* - reparto de suministros a las personas o lugares que deben recibirlos",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Los países colaboran ante desastres graves ...* - ... para compartir recursos y expertos\n*Las Naciones Unidas coordinan la ayuda ...* - ... para asegurar distribución equitativa\n*La ayuda llega mediante organizaciones ...* - ... que trabajan con gobiernos y ONGs",
+                "textField": "La asistencia internacional debe apoyar la respuesta que dirigen las autoridades del país *afectado*.\nUna evaluación conjunta sirve para identificar las *necesidades* de la población antes de distribuir ayuda.\nCuando un gobierno solicita apoyo, la ONU puede ayudar a *coordinar* la respuesta internacional junto con las autoridades locales.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Algunos países tienen más experiencia ...* - ... y ayudan con rapidez y técnica\n*Las ONGs actúan con flexibilidad ...* - ... en contacto directo con comunidades\n*El éxito se mide en rapidez ...* - ... y en apoyo real a los afectados",
+                "textField": "Compartir información sobre dónde operan los equipos evita duplicar tareas y facilita llegar a zonas *desatendidas*.\nLas organizaciones comunitarias aportan *conocimiento* local que puede faltar a los equipos que llegan de fuera.\nNo basta contar personas rescatadas: también importa si los servicios y suministros llegan a quienes los *necesitan*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La Cruz Roja coordina ayuda internacional.",
-                      "Japón nunca participa en ayuda internacional."
+                      "La asistencia internacional debe apoyar la respuesta que dirigen las autoridades del país afectado.",
+                      "La asistencia internacional debe apoyar la respuesta que dirigen las autoridades del país donante que aporta más personal."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Alemania participa activamente en protección civil.",
-                      "Las ONGs solo ofrecen apoyo financiero."
+                      "Cuando un gobierno solicita apoyo, la ONU puede ayudar a coordinar la respuesta internacional junto con las autoridades locales.",
+                      "Cuando un gobierno solicita apoyo, la ONU puede ayudar a reemplazar de manera automática la respuesta internacional junto con las autoridades locales."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Las ONGs ofrecen atención médica.",
-                      "La colaboración internacional no tiene desafíos."
+                      "Las organizaciones comunitarias aportan conocimiento local que puede faltar a los equipos que llegan de fuera.",
+                      "Las organizaciones comunitarias aportan una evaluación idéntica en todos los países local que puede faltar a los equipos que llegan de fuera."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Quién coordina la ayuda internacional?",
+                    "question": "La asistencia internacional debe apoyar la respuesta que dirigen las autoridades del país ___.",
                     "answers": [
-                      "Las Naciones Unidas",
-                      "La Unión Europea",
-                      "El gobierno local"
+                      "afectado",
+                      "donante que aporta más personal",
+                      "más distante"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué países son especialmente activos?",
+                    "question": "Una evaluación conjunta sirve para identificar las ___ de la población antes de distribuir ayuda.",
                     "answers": [
-                      "Alemania, Estados Unidos y Japón",
-                      "Francia, Brasil y Chile",
-                      "México, India y Canadá"
+                      "necesidades",
+                      "preferencias de los donantes como única prioridad",
+                      "fronteras de otros países"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué ofrecen los países activos?",
+                    "question": "Cuando un gobierno solicita apoyo, la ONU puede ayudar a ___ la respuesta internacional junto con las autoridades locales.",
                     "answers": [
-                      "Apoyo técnico y médico",
-                      "Sólo apoyo moral",
-                      "Solamente dinero"
+                      "coordinar",
+                      "reemplazar de manera automática",
+                      "restringir a un solo organismo"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Cuál es un desafío frecuente?",
+                    "question": "Compartir información sobre dónde operan los equipos evita duplicar tareas y facilita llegar a zonas ___.",
                     "answers": [
-                      "Barreras idiomáticas",
-                      "Abundancia de recursos",
-                      "Falta de voluntarios"
+                      "desatendidas",
+                      "que ya reciben toda la ayuda necesaria",
+                      "elegidas solo por su interés mediático"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué hacen las ONGs?",
+                    "question": "Las organizaciones comunitarias aportan ___ local que puede faltar a los equipos que llegan de fuera.",
                     "answers": [
-                      "Brindan ayuda flexible y rápida",
-                      "Recaudan impuestos",
-                      "Sólo dan alimentos"
+                      "conocimiento",
+                      "una evaluación idéntica en todos los países",
+                      "información necesariamente obsoleta"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Cómo se mide el éxito de la ayuda?",
+                    "question": "No basta contar personas rescatadas: también importa si los servicios y suministros llegan a quienes los ___.",
                     "answers": [
-                      "Por número de personas rescatadas",
-                      "Por cantidad de dinero gastado",
-                      "Por duración del desastre"
+                      "necesitan",
+                      "producen en el país donante",
+                      "publicitan"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

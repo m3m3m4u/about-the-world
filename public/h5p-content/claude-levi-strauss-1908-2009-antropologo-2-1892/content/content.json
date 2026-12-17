@@ -247,7 +247,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "a7:a10\n*Fauvismo - Estilo artístico con énfasis en colores puros y vívidos* - \n*Cubismo - Tendencia artística que rompe con la perspectiva tradicional* - \n*Textura - Característica táctil y visual de una superficie en el arte* - \n*Simbolismo - Uso de símbolos para representar ideas o cualidades* -",
+                "textField": "*Bruselas* - ¿Dónde nació Lévi-Strauss?\n*filosofía* - ¿Qué disciplina estudió en París?\n*São Paulo* - ¿En qué ciudad brasileña enseñó?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -341,7 +341,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Abstracto - Arte que no representa objetos de la realidad de manera directa* - \n*Cerámica - Arte de crear objetos de arcilla endurecida por el calor* - \n*Constelaciones - Serie famosa de obras de Joan Miró* - \n*Folklore - Tradición y cultura popular de una comunidad* -",
+                "textField": "*antropología estructural* - ¿Con qué enfoque se asocia su obra?\n*Tristes Trópicos* - ¿Qué obra combina relato autobiográfico y etnografía?\n*mitologías* - ¿Qué relatos comparaba para estudiar patrones culturales?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -435,7 +435,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Joan Miró nació en Barcelona ...* - ... el 20 de abril de 1893.\n*Estudió en la Escuela de Bellas ...* - ... Artes de Barcelona.\n*Miró fue influido por el surrealismo ...* - ... y el cubismo.",
+                "textField": "Lévi-Strauss nació en *Bruselas*.\nEn París estudió *filosofía*.\nEn Brasil enseñó en una universidad de *São Paulo*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -529,7 +529,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Sus obras incluyen texturas ...* - ... y materiales no convencionales.\n*Miró expandió los límites ...* - ... del surrealismo.\n*Recibió reconocimientos y ...* - ... exposiciones internacionales.\n*Su legado sigue inspirando ...* - ... a artistas contemporáneos.",
+                "textField": "Sus estudios se asocian con la *antropología estructural*.\nSu relato autobiográfico y etnográfico se titula *Tristes Trópicos*.\nUtilizó el estudio comparado de las *mitologías* para buscar patrones culturales.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -635,32 +635,32 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Miró es conocido por su estilo surrealista y abstracto.",
-                      "Joan Miró nunca experimentó con técnicas no convencionales."
+                      "Lévi-Strauss nació en Bruselas.",
+                      "Lévi-Strauss nació en París."
                     ],
                     "subContentId": "94677559-0b77-41e2-8e1c-76d6a1f3c6da",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Contribuyó al arte con pinturas, esculturas y cerámicas.",
-                      "Su estilo se mantuvo constante a lo largo de su carrera."
+                      "En París estudió filosofía.",
+                      "En París estudió medicina."
                     ],
                     "subContentId": "7c079cf6-93d8-4db8-8e78-d65774c0241c",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Su primera exposición individual fue en Barcelona en 1918.",
-                      "Miró no tuvo influencia en la cultura popular."
+                      "En Brasil enseñó en una universidad de São Paulo.",
+                      "En Brasil enseñó en una universidad de Salvador."
                     ],
                     "subContentId": "d0cc9460-76be-4d24-bab1-a8f7bc229389",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Incorporó elementos de la cultura catalana en su obra.",
-                      "Rechazó la abstracción y el simbolismo en su arte."
+                      "Sus estudios se asocian con la antropología estructural.",
+                      "Sus estudios se asocian con la arqueología submarina."
                     ],
                     "subContentId": "9e99243f-e393-4592-ac21-991b3f922d09",
                     "tip": ""
@@ -756,62 +756,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿En qué ciudad nació Joan Miró?",
+                    "question": "¿Dónde nació Lévi-Strauss?",
                     "answers": [
-                      "Barcelona",
-                      "Madrid",
+                      "Bruselas",
                       "París",
-                      "Roma"
+                      "Lyon"
                     ],
                     "subContentId": "6aedf638-ca39-41b4-8594-295dc4c86f08"
                   },
                   {
-                    "question": "¿Qué movimiento artístico influenció fuertemente a Miró?",
+                    "question": "¿Qué disciplina estudió en París?",
                     "answers": [
-                      "Surrealismo",
-                      "Impresionismo",
-                      "Realismo",
-                      "Expresionismo"
+                      "filosofía",
+                      "medicina",
+                      "derecho"
                     ],
                     "subContentId": "2812560c-1d21-46c2-8de4-99a928731b9f"
                   },
                   {
-                    "question": "¿Cuál es una serie famosa de Miró?",
+                    "question": "¿En qué ciudad brasileña enseñó?",
                     "answers": [
-                      "Constelaciones",
-                      "Naturalezas muertas",
-                      "Paisajes urbanos",
-                      "Retratos"
+                      "São Paulo",
+                      "Salvador",
+                      "Brasília"
                     ],
                     "subContentId": "edcca5fd-6806-4fbf-8eb6-65baf8aea2d0"
                   },
                   {
-                    "question": "¿Qué técnica es notable en la obra de Miró?",
+                    "question": "¿Con qué enfoque se asocia su obra?",
                     "answers": [
-                      "Uso de texturas y materiales inusuales",
-                      "Pinceladas gruesas",
-                      "Dibujo detallado",
-                      "Pintura al óleo tradicional"
+                      "antropología estructural",
+                      "arqueología submarina",
+                      "geología histórica"
                     ],
                     "subContentId": "748e594f-8ac8-4b5b-af49-be2238f1636f"
                   },
                   {
-                    "question": "¿Dónde se encuentra la Fundación Joan Miró?",
+                    "question": "¿Qué obra combina relato autobiográfico y etnografía?",
                     "answers": [
-                      "Barcelona",
-                      "Madrid",
-                      "Londres",
-                      "Nueva York"
+                      "Tristes Trópicos",
+                      "Naven",
+                      "Patterns of Culture"
                     ],
                     "subContentId": "0a1fd927-3bae-4dec-96a2-3bf82c15a2c1"
                   },
                   {
-                    "question": "¿En qué se destacó Miró además de la pintura?",
+                    "question": "¿Qué relatos comparaba para estudiar patrones culturales?",
                     "answers": [
-                      "Escultura y cerámica",
-                      "Fotografía",
-                      "Arquitectura",
-                      "Música"
+                      "mitologías",
+                      "cartografías",
+                      "biografías de reyes"
                     ],
                     "subContentId": "a700a91f-944a-473a-a8b9-0bf9e2957532"
                   }

@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Philosophy* - study of fundamental questions about life\n*Digitalization* - conversion of analog data to digital form\n*Artificial Intelligence (AI)* - machines with human-like abilities to think\n*Ethics* - principles for determining right and wrong behavior",
+                "textField": "*Philosophy* - study of fundamental questions about life\n*Digitalization* - adopting digital technologies in processes or activities\n*Artificial Intelligence (AI)* - systems that produce outputs such as predictions, recommendations or generated content\n*Ethics* - principles for determining right and wrong behavior",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Critical thinking* - evaluating arguments and claims logically\n*Privacy* - protection of personal information\n*Digital freedom* - unrestricted access to the internet\n*Communication* - exchange of information between people",
+                "textField": "*Critical thinking* - evaluating arguments and claims logically\n*Privacy* - protection of personal information\n*Digital freedom* - freedoms such as expression, access and association in digital settings\n*Communication* - exchange of information between people",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Philosophy ...* - ... asks deep questions about life and truth.\n*Digitalization ...* - ... affects every part of modern society.\n*Ethics ...* - ... guides behavior in digital technologies.",
+                "textField": "Converting a paper record into a digital file without otherwise changing the record-keeping process is an example of *digitisation*.\nDigitalisation can also change the way a service is *organised*, rather than only converting a file.\nCollecting only data necessary for a stated purpose illustrates data *minimisation*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Privacy ...* - ... is becoming more important in the digital age.\n*Artificial intelligence ...* - ... is changing industries like medicine and business.\n*Philosophers  ...* - ...  think about how technology shapes our behavior.",
+                "textField": "Giving users a genuine choice about whether to follow an automated recommendation protects their *autonomy*.\nIf an automated decision has unfair effects, sending a person to the tool alone can obscure who bears *responsibility*.\nAccess to services may be unequal when a service is available only *online* and some users lack a connection.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Philosophy asks fundamental questions about life and truth.",
-                      "Digitalization is not connected to new technologies."
+                      "Converting a paper record into a digital file without otherwise changing the record-keeping process is an example of digitisation.",
+                      "Converting a paper record into a digital file without otherwise changing the record-keeping process is an example of automation of decisions."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Digitalization affects all areas of life, from work to communication.",
-                      "Privacy is irrelevant in the digital world."
+                      "Collecting only data necessary for a stated purpose illustrates data minimisation.",
+                      "Collecting only data necessary for a stated purpose illustrates data maximisation."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Artificial intelligence is used in medicine and business.",
-                      "Artificial intelligence can think like humans."
+                      "If an automated decision has unfair effects, sending a person to the tool alone can obscure who bears responsibility.",
+                      "If an automated decision has unfair effects, sending a person to the tool alone can obscure who bears the file size."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What is philosophy about?",
+                    "question": "Converting a paper record into a digital file without otherwise changing the record-keeping process is an example of ___.",
                     "answers": [
-                      "fundamental questions of life and thought",
-                      "mathematical formulas and logic",
-                      "scientific research and discoveries"
+                      "digitisation",
+                      "automation of decisions",
+                      "data anonymisation"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What is digitalization?",
+                    "question": "Digitalisation can also change the way a service is ___, rather than only converting a file.",
                     "answers": [
-                      "conversion of analog data to digital form",
-                      "a form of artificial intelligence",
-                      "the process of teaching machines to think"
+                      "organised",
+                      "pronounced",
+                      "located at a different latitude"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What ethical question does digitalization raise?",
+                    "question": "Collecting only data necessary for a stated purpose illustrates data ___.",
                     "answers": [
-                      "How much control companies should have over personal data",
-                      "How to build better machines",
-                      "What is the best digital platform?"
+                      "minimisation",
+                      "maximisation",
+                      "publication"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What is artificial intelligence?",
+                    "question": "Giving users a genuine choice about whether to follow an automated recommendation protects their ___.",
                     "answers": [
-                      "machines or programs with human-like abilities",
-                      "human-made technologies that cannot learn",
-                      "machines that only copy human actions"
+                      "autonomy",
+                      "anonymity",
+                      "accuracy of prediction"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "How does digitalization change our thinking?",
+                    "question": "If an automated decision has unfair effects, sending a person to the tool alone can obscure who bears ___.",
                     "answers": [
-                      "It influences how we think and learn",
-                      "It prevents us from thinking critically",
-                      "It makes us more focused on facts"
+                      "responsibility",
+                      "the file size",
+                      "the typing speed"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What is digital freedom?",
+                    "question": "Access to services may be unequal when a service is available only ___ and some users lack a connection.",
                     "answers": [
-                      "the ability to move around the internet without restrictions",
-                      "the freedom to use any device",
-                      "the ability to create new technologies"
+                      "online",
+                      "in print",
+                      "at a public counter"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

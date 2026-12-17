@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Memoria* - capacità di immagazzinare e richiamare informazioni\n*Acquisizione* - raccogliere informazioni dai sensi\n*Conservazione* - mantenere informazioni nel cervello\n*Richiamo* - evocare informazioni dalla memoria",
+                "textField": "*Memoria* - capacità di immagazzinare e richiamare informazioni\n*Acquisizione* - fase iniziale in cui nuove informazioni vengono codificate\n*Conservazione* - mantenere informazioni nel cervello\n*Richiamo* - evocare informazioni dalla memoria",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Memoria a breve termine* - conserva informazioni brevemente\n*Memoria a lungo termine* - conserva informazioni durature\n*Memoria di lavoro* - elabora e usa informazioni brevi\n*Ripetizione a intervalli* - ripetere per rafforzare la memoria",
+                "textField": "*Memoria a breve termine* - conserva informazioni brevemente\n*Memoria a lungo termine* - conserva informazioni durature\n*Memoria di lavoro* - capacità di mantenere temporaneamente e usare informazioni durante un compito\n*Ripetizione a intervalli* - pratica in cui lo studio dello stesso materiale è distribuito in sessioni separate",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*La memoria aiuta a conservare esperienze ...* - ... e a mantenere conoscenze.\n*La memoria a breve termine conserva ...* - ... informazioni per un breve periodo.\n*La memoria a lungo termine è ...* - ... illimitata e conserva esperienze.",
+                "textField": "La memoria di lavoro ci permette di mantenere temporaneamente informazioni e *usarle mentre svolgiamo un compito*.\nLa memoria a lungo termine può conservare informazioni per periodi estesi, senza garantire *un ricordo permanente e fedele*.\nLa pratica distribuita consiste nel riprendere lo stesso materiale in *più sessioni separate nel tempo*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*L’attenzione è fondamentale ...* - ... per acquisire nuove informazioni.\n*Ripetere aiuta a mantenere ...* - ... meglio le informazioni nella memoria.\n*La memoria di lavoro è utile ...* - ... per risolvere problemi complessi.",
+                "textField": "L’attenzione può aiutare a *codificare* nuove informazioni.\nIl *recupero* è il processo con cui si richiama un’informazione già appresa.\nLe informazioni apprese in seguito possono *interferire* con un ricordo precedente.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La memoria è importante per la vita quotidiana.",
-                      "La memoria di lavoro conserva informazioni per anni."
+                      "La memoria di lavoro ci permette di mantenere temporaneamente informazioni e usarle mentre svolgiamo un compito.",
+                      "La memoria di lavoro ci permette di mantenere temporaneamente informazioni e conservarle tutte per sempre."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Il cervello conserva informazioni per un breve periodo.",
-                      "La memoria a breve termine è permanente."
+                      "La memoria a lungo termine può conservare informazioni per periodi estesi, senza garantire un ricordo permanente e fedele.",
+                      "La memoria a lungo termine può conservare informazioni per periodi estesi, senza garantire la possibilità di apprendere."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La memoria a lungo termine è illimitata.",
-                      "Gli errori di memoria non sono influenzati dalle distrazioni."
+                      "La pratica distribuita consiste nel riprendere lo stesso materiale in più sessioni separate nel tempo.",
+                      "La pratica distribuita consiste nel riprendere lo stesso materiale in una sola sessione senza pause."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Cos'è la memoria?",
+                    "question": "I tre processi spesso distinti nello studio della memoria sono codifica, conservazione e ___.",
                     "answers": [
-                      "la capacità di immagazzinare e richiamare informazioni (r)",
-                      "un sistema di sensi nel cervello",
-                      "un meccanismo per dimenticare informazioni"
+                      "recupero",
+                      "misurazione del tempo",
+                      "distrazione intenzionale"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Cos'è la memoria di lavoro?",
+                    "question": "La memoria di lavoro ci permette di mantenere temporaneamente informazioni e ___.",
                     "answers": [
-                      "aiuta a elaborare informazioni brevi (r)",
-                      "memorizza informazioni per lungo tempo",
-                      "serve per acquisire informazioni a lungo termine"
+                      "usarle mentre svolgiamo un compito",
+                      "conservarle tutte per sempre",
+                      "impedire ogni distrazione"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Come funziona la memoria a lungo termine?",
+                    "question": "La memoria a lungo termine può conservare informazioni per periodi estesi, senza garantire ___.",
                     "answers": [
-                      "memorizza informazioni in modo permanente (r)",
-                      "mantiene solo informazioni per pochi giorni",
-                      "elabora solo informazioni verbali"
+                      "un ricordo permanente e fedele",
+                      "la possibilità di apprendere",
+                      "l’esistenza di ricordi duraturi"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Cosa è la ripetizione a intervalli?",
+                    "question": "La pratica distribuita consiste nel riprendere lo stesso materiale in ___.",
                     "answers": [
-                      "ripetere per rafforzare la memoria (r)",
-                      "memorizzare una volta per tutte",
-                      "ascoltare attentamente senza ripetere"
+                      "più sessioni separate nel tempo",
+                      "una sola sessione senza pause",
+                      "ordine casuale senza mai ripeterlo"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
                     "question": "Qual è il ruolo dell'attenzione nella memoria?",
                     "answers": [
-                      "aiuta a memorizzare efficacemente (r)",
+                      "aiuta a memorizzare efficacemente",
                       "permette di dimenticare più velocemente",
                       "distrae il cervello durante il processo di memorizzazione"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Cosa causa gli errori di memoria?",
+                    "question": "Ricordare un fatto in modo diverso dopo aver ricevuto nuove informazioni mostra che il ricordo può essere ___.",
                     "answers": [
-                      "distrazioni o disturbi nel cervello (r)",
-                      "mancanza di ripetizione delle informazioni",
-                      "memorizzare in un luogo troppo rumoroso"
+                      "ricostruttivo",
+                      "una registrazione sempre fedele",
+                      "impossibile da modificare"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

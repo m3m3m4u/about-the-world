@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Decisione* - processo di scelta tra opzioni\n*Informazioni* - dati necessari per una scelta\n*Valutare* - confrontare opzioni con attenzione\n*Sentimenti* - emozioni che influenzano le scelte",
+                "textField": "*Decisione* - scelta di un’opzione tra alternative possibili\n*Informazioni* - dati necessari per una scelta\n*Valutare* - confrontare opzioni con attenzione\n*Sentimenti* - emozioni che influenzano le scelte",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Intuizione* - percezione immediata senza ragioni\n*Razionale* - basato su logica e analisi\n*Incertezza* - mancanza di informazioni complete\n*Riflessioni* - pensieri post-decisione per migliorare",
+                "textField": "*Intuizione* - giudizio rapido il cui ragionamento non è interamente consapevole\n*Razionale* - basato su logica e analisi\n*Incertezza* - mancanza di informazioni complete\n*Riflessioni* - pensieri post-decisione per migliorare",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Il processo decisionale si basa su vari fattori. ...* - ... La responsabilità riguarda solo le scelte personali.\n*La riflessione aiuta a migliorare le decisioni future. ...* - ... Le informazioni sono inutili per prendere una decisione.\n*Prendere decisioni implica scegliere un&#039;opzione definitiva. ...* - ... Il pensiero razionale elimina ogni incertezza.",
+                "textField": "Prima di una decisione complessa, è utile chiarire l’obiettivo e raccogliere informazioni *pertinenti*.\nUna decisione non è sempre definitiva. Può essere riveduta se emergono *nuovi elementi rilevanti*.\nAssumersi la responsabilità di una scelta comprende riconoscere anche gli effetti *su altre persone*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Le intuizioni derivano dalle esperienze passate. ...* - ... Le emozioni non influiscono sulle decisioni importanti.\n*Valutare i pro e contro aiuta a scegliere meglio. ...* - ... Non sempre è possibile raccogliere tutte le informazioni.\n*Le decisioni sotto incertezza sono spesso difficili. ...* - ... È sempre facile prendere una decisione informata.",
+                "textField": "L’*intuizione* può orientare una scelta rapida, ma può essere influenzata da errori sistematici.\nConfrontare più *alternative* rende visibili vantaggi e costi.\nDopo una decisione, confrontare attese e *risultati* può aiutare a imparare.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Le decisioni influenzano vita e comportamento.",
-                      "L'intuizione è sempre irrazionale."
+                      "Prima di una decisione complessa, è utile chiarire l’obiettivo e raccogliere informazioni pertinenti.",
+                      "Prima di una decisione complessa, è utile chiarire l’obiettivo e raccogliere informazioni scelte soltanto per confermare la prima idea."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La scelta dipende solo da preferenze personali.",
-                      "Le decisioni non comportano alcuna responsabilità."
+                      "Una decisione non è sempre definitiva. Può essere riveduta se emergono nuovi elementi rilevanti.",
+                      "Una decisione non è sempre definitiva. Può essere riveduta se emergono solo dettagli irrilevanti."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Le informazioni sono necessarie per decidere correttamente.",
-                      "Non è mai utile riflettere dopo una decisione."
+                      "Assumersi la responsabilità di una scelta comprende riconoscere anche gli effetti su altre persone.",
+                      "Assumersi la responsabilità di una scelta comprende riconoscere anche gli effetti soltanto sulle proprie intenzioni."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Cosa è necessario fare prima di prendere una decisione?",
+                    "question": "Prima di una decisione complessa, è utile chiarire l’obiettivo e raccogliere informazioni ___.",
                     "answers": [
-                      "Raccogliere informazioni (r)",
-                      "Prendere una scelta immediata",
-                      "Ignorare le emozioni"
+                      "pertinenti",
+                      "scelte soltanto per confermare la prima idea",
+                      "necessariamente complete in ogni dettaglio"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Qual è il ruolo dell'intuizione nelle decisioni?",
+                    "question": "L’intuizione può essere utile in scelte rapide e familiari, ma quando le conseguenze sono importanti vale la pena ___.",
                     "answers": [
-                      "Aiuta a fare scelte rapide (r)",
-                      "Dà risposte logiche e precise",
-                      "Evita ogni tipo di rischio"
+                      "controllare i presupposti",
+                      "ignorarne i rischi",
+                      "prenderla come certezza"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Cosa implica prendere una decisione?",
+                    "question": "Una decisione non è sempre definitiva. Può essere riveduta se emergono ___.",
                     "answers": [
-                      "Scegliere un'opzione definitiva (r)",
-                      "Non fare più scelte",
-                      "Considerare solo i fatti"
+                      "nuovi elementi rilevanti",
+                      "solo dettagli irrilevanti",
+                      "le stesse condizioni già considerate"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Cosa succede dopo aver preso una decisione?",
+                    "question": "Dopo una decisione, confrontare gli esiti con gli obiettivi permette di capire se sia utile ___.",
                     "answers": [
-                      "Si riflette sulle conseguenze (r)",
-                      "Si rifiutano tutte le alternative",
-                      "Non si può cambiare idea"
+                      "modificare il piano",
+                      "rifiutare ogni alternativa per principio",
+                      "ignorare le informazioni nuove"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Perché è importante riflettere sulle decisioni?",
+                    "question": "Riflettere su una scelta passata è utile per scoprire che cosa ripetere e che cosa ___.",
                     "answers": [
-                      "Aiuta a migliorare future scelte (r)",
-                      "Permette di dimenticare gli errori",
-                      "Evita decisioni sbagliate in futuro"
+                      "correggere",
+                      "dimenticare per forza",
+                      "considerare sempre inevitabile"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Cosa significa responsabilità nelle decisioni?",
+                    "question": "Assumersi la responsabilità di una scelta comprende riconoscere anche gli effetti ___.",
                     "answers": [
-                      "Gestire le conseguenze della scelta (r)",
-                      "Non preoccuparsi dei risultati",
-                      "Non dover giustificare le scelte"
+                      "su altre persone",
+                      "soltanto sulle proprie intenzioni",
+                      "che non hanno alcun legame con la scelta"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

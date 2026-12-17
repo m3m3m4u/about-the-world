@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Hipnoterapia* - método terapéutico que usa hipnosis para tratar problemas\n*Hipnosis* - estado de relajación profunda para tratar problemas\n*Subconsciente* - parte de la mente fuera del control consciente\n*Sugestiones* - indicaciones dadas para promover cambios en el comportamiento",
+                "textField": "*Hipnoterapia* - aplicación de la hipnosis en un contexto terapéutico profesional, con indicaciones y evidencias que varían según el objetivo\n*Hipnosis* - estado de atención focalizada y menor atención periférica que puede aumentar la respuesta a sugerencias\n*Procesos no conscientes* - procesos que ocurren fuera de la conciencia inmediata; no es una entidad que la hipnosis permita explorar directamente\n*Sugestiones* - propuestas verbales que invitan a imaginar o experimentar algo, sin anular la capacidad de decidir",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Trastornos de ansiedad* - problemas emocionales relacionados con miedo y nerviosismo\n*Autoayuda* - método de mejora personal sin intervención externa\n*Terapia* - tratamiento que busca mejorar la salud mental o física\n*Relajación* - estado de calma física y mental",
+                "textField": "*Trastornos de ansiedad* - condiciones en las que el miedo, la ansiedad o la preocupación causan malestar significativo o interfieren en la vida diaria\n*Autoayuda* - método de mejora personal sin intervención externa\n*Terapia* - tratamiento que busca mejorar la salud mental o física\n*Relajación* - estado de calma física y mental",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El terapeuta ayuda ...* - ... al paciente a relajarse profundamente.\n*La hipnoterapia actúa ...* - ... sobre el subconsciente para cambios.\n*La hipnosis no es ...* - ... un estado de inconsciencia total.",
+                "textField": "La hipnoterapia es el uso de la hipnosis en un contexto *terapéutico*.\nEn la hipnosis clínica se trabaja con la atención focalizada y la respuesta a *sugerencias*.\nAntes de usar hipnosis en terapia, debe explicarse el procedimiento y obtener el consentimiento *informado*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El éxito de la terapia depende ...* - ... de la disposición del paciente.\n*En la hipnosis, el paciente está ...* - ... concentrado pero relajado.\n*La hipnoterapia no requiere ...* - ... medicamentos ni intervenciones invasivas.",
+                "textField": "La respuesta a la hipnosis varía entre personas: un efecto observado en un caso no permite hacer una *predicción segura* individual.\nUn recuerdo surgido en hipnosis necesita corroboración para usarse como *prueba* de un hecho pasado.\nPara decidir si una aplicación está respaldada conviene examinar la evidencia sobre el *problema concreto* que se busca tratar.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La hipnoterapia puede ayudar a reducir el estrés.",
-                      "Durante la hipnosis, el paciente pierde el control."
+                      "La hipnoterapia es el uso de la hipnosis en un contexto terapéutico.",
+                      "La hipnoterapia es el uso de la hipnosis en un contexto de entretenimiento por definición."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El terapeuta guía al paciente durante la hipnosis.",
-                      "La hipnoterapia no puede ayudar con miedos."
+                      "Antes de usar hipnosis en terapia, debe explicarse el procedimiento y obtener el consentimiento informado.",
+                      "Antes de usar hipnosis en terapia, debe explicarse el procedimiento y obtener el consentimiento implícito en todos los casos."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La hipnosis no es lo mismo que dormir.",
-                      "La hipnosis es un estado de inconsciencia profunda."
+                      "Un recuerdo surgido en hipnosis necesita corroboración para usarse como prueba de un hecho pasado.",
+                      "Un recuerdo surgido en hipnosis necesita corroboración para usarse como impresión personal de un hecho pasado."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué es la hipnoterapia?",
+                    "question": "La hipnoterapia es el uso de la hipnosis en un contexto ___.",
                     "answers": [
-                      "Es un método terapéutico que utiliza la hipnosis (r)",
-                      "Es una forma de magia para tratar enfermedades",
-                      "Es una técnica que usa medicamentos para tratar problemas"
+                      "terapéutico",
+                      "de entretenimiento por definición",
+                      "de diagnóstico por imágenes"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué puede tratar la hipnoterapia?",
+                    "question": "En la hipnosis clínica se trabaja con la atención focalizada y la respuesta a ___.",
                     "answers": [
-                      "Puede tratar problemas como estrés y ansiedad (r)",
-                      "Solo puede tratar enfermedades físicas graves",
-                      "Ayuda a resolver únicamente problemas emocionales"
+                      "sugerencias",
+                      "radiografías",
+                      "estímulos quirúrgicos"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué hace un buen hipnoterapeuta?",
+                    "question": "Antes de usar hipnosis en terapia, debe explicarse el procedimiento y obtener el consentimiento ___.",
                     "answers": [
-                      "Guía al paciente para alcanzar sus objetivos (r)",
-                      "Mantiene al paciente en un estado de inconsciencia",
-                      "Usa medicamentos durante la terapia"
+                      "informado",
+                      "implícito en todos los casos",
+                      "sustituido por publicidad"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Cuál es un malentendido común sobre la hipnosis?",
+                    "question": "La respuesta a la hipnosis varía entre personas: un efecto observado en un caso no permite hacer una ___ individual.",
                     "answers": [
-                      "Que el paciente pierde el control durante la hipnosis (r)",
-                      "Que la hipnosis es completamente peligrosa",
-                      "Que la hipnoterapia requiere cirugía"
+                      "predicción segura",
+                      "observación",
+                      "pregunta"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué diferencia la hipnoterapia de otras terapias?",
+                    "question": "Un recuerdo surgido en hipnosis necesita corroboración para usarse como ___ de un hecho pasado.",
                     "answers": [
-                      "Se enfoca en el subconsciente para lograr cambios (r)",
-                      "Solo usa medicamentos para tratar los problemas",
-                      "Requiere de largas sesiones para ser efectiva"
+                      "prueba",
+                      "impresión personal",
+                      "imagen evocada"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿En qué casos no es adecuada la hipnoterapia?",
+                    "question": "Para decidir si una aplicación está respaldada conviene examinar la evidencia sobre el ___ que se busca tratar.",
                     "answers": [
-                      "En personas con enfermedades mentales graves (r)",
-                      "Cuando el paciente no está relajado",
-                      "Cuando el paciente se siente demasiado seguro"
+                      "problema concreto",
+                      "nombre comercial",
+                      "resultado deseado sin mediciones"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

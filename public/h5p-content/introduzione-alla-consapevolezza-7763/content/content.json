@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Consapevolezza* - essere pienamente presenti nel momento\n*Meditazione* - pratica per concentrarsi sul respiro\n*Benessere* - stato di salute fisica e mentale\n*Percezione corporea* - attenzione alle sensazioni fisiche",
+                "textField": "*Consapevolezza* - attenzione a ciò che si percepisce, si prova o si sta facendo\n*Meditazione* - insieme di pratiche che possono orientare l’attenzione o favorire l’osservazione dell’esperienza\n*Benessere* - stato di salute fisica e mentale\n*Percezione corporea* - attenzione alle sensazioni fisiche",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*La consapevolezza ti aiuta ...* - ... a comprendere meglio i tuoi sentimenti.\n*Quando pratichi la consapevolezza, ...* - ... puoi ridurre lo stress facilmente.\n*La meditazione è uno degli ...* - ... strumenti più efficaci per concentrarsi.",
+                "textField": "Nella pratica della mindfulness, essere consapevoli significa prestare attenzione all’esperienza presente *senza giudicarla subito*.\nSe durante una pratica l’attenzione si distrae, si può riportarla con gentilezza al *respiro*.\nGli effetti delle pratiche di consapevolezza sullo stress possono *variare da persona a persona*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Le emozioni come la rabbia ...* - ... possono essere gestite con consapevolezza.\n*La consapevolezza aiuta a ...* - ... essere più attenti al corpo.\n*Se sei consapevole, puoi ...* - ... affrontare meglio le situazioni difficili.",
+                "textField": "La consapevolezza corporea include il notare sensazioni come la *tensione* delle spalle.\n*Riconoscere* un’emozione non implica doverla cambiare immediatamente.\nAlcune pratiche usano i *suoni* o il contatto dei piedi con il pavimento come punti di attenzione.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La consapevolezza aiuta a concentrarsi meglio.",
-                      "La consapevolezza aumenta i conflitti nelle relazioni."
+                      "Nella pratica della mindfulness, essere consapevoli significa prestare attenzione all’esperienza presente senza giudicarla subito.",
+                      "Nella pratica della mindfulness, essere consapevoli significa prestare attenzione all’esperienza presente cercando di eliminare ogni pensiero."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La consapevolezza migliora la gestione dello stress.",
-                      "La consapevolezza non ha effetti sul benessere."
+                      "Se durante una pratica l’attenzione si distrae, si può riportarla con gentilezza al respiro.",
+                      "Se durante una pratica l’attenzione si distrae, si può riportarla con gentilezza al giudizio su ciò che non riesce."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La meditazione è uno strumento per praticare la consapevolezza.",
-                      "La consapevolezza non aiuta nella gestione dell'ansia."
+                      "Gli effetti delle pratiche di consapevolezza sullo stress possono variare da persona a persona.",
+                      "Gli effetti delle pratiche di consapevolezza sullo stress possono essere identici per tutti."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Cos'è la consapevolezza?",
+                    "question": "Nella pratica della mindfulness, essere consapevoli significa prestare attenzione all’esperienza presente ___.",
                     "answers": [
-                      "essere pienamente presenti nel momento (r)",
-                      "prestare attenzione ai propri pensieri",
-                      "meditare per più tempo possibile"
+                      "senza giudicarla subito",
+                      "cercando di eliminare ogni pensiero",
+                      "controllando ogni sensazione"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Come può la consapevolezza aiutarti nella vita quotidiana?",
+                    "question": "Durante un’attività quotidiana, una pratica di consapevolezza può consistere nel notare ciò che si sta facendo invece di agire ___.",
                     "answers": [
-                      "aiuta a concentrarsi meglio (r)",
-                      "riduce la concentrazione sugli altri",
-                      "aumenta la fatica quotidiana"
+                      "in modo automatico",
+                      "con attenzione",
+                      "con una scelta deliberata"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Qual è un esempio di pratica della consapevolezza?",
+                    "question": "Se durante una pratica l’attenzione si distrae, si può riportarla con gentilezza al ___.",
                     "answers": [
-                      "meditazione e respiro profondo (r)",
-                      "compilare liste di cose da fare",
-                      "parlare velocemente senza pensare"
+                      "respiro",
+                      "giudizio su ciò che non riesce",
+                      "tentativo di non avere più pensieri"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Che cosa fa la consapevolezza per i sentimenti?",
+                    "question": "Nella pratica di consapevolezza, notare un’emozione non richiede di ___.",
                     "answers": [
-                      "aiuta a comprenderli meglio (r)",
-                      "aumenta il controllo su di essi",
-                      "li ignora completamente"
+                      "sopprimerla immediatamente",
+                      "riconoscerne la presenza",
+                      "prestarle attenzione"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Che cosa aiuta la consapevolezza nella gestione dello stress?",
+                    "question": "Gli effetti delle pratiche di consapevolezza sullo stress possono ___.",
                     "answers": [
-                      "riduce l'intensità delle tensioni (r)",
-                      "porta maggiore agitazione",
-                      "aumenta i pensieri stressanti"
+                      "variare da persona a persona",
+                      "essere identici per tutti",
+                      "sostituire necessariamente ogni cura"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Quale aspetto della vita scolastica migliora con la consapevolezza?",
+                    "question": "A scuola una breve pratica di attenzione può essere proposta senza promettere ___.",
                     "answers": [
-                      "concentrazione e gestione dell'ansia (r)",
-                      "frustrazione e nervosismo aumentano",
-                      "la performance fisica migliora"
+                      "che elimini l’ansia o funzioni per tutti",
+                      "che alcune persone la trovino utile",
+                      "che l’attenzione possa fluttuare"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

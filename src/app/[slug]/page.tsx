@@ -1,6 +1,3 @@
-'use client';
-
-import React, { use } from 'react';
 import Link from 'next/link';
 import { SiteLayout } from '@/components/SiteLayout';
 import { NahostSection } from '@/components/NahostSection';
@@ -8,37 +5,32 @@ import { CountriesSection } from '@/components/CountriesSection';
 import { USStatesSection } from '@/components/USStatesSection';
 import { TopicView } from '@/components/TopicView';
 import { H5PPlayer } from '@/components/H5PPlayer';
-import { useLanguage } from '@/context/LanguageContext';
-import { ModuleItem } from '@/types';
+import { getExerciseByPackageSlug, getRenamedExerciseUrl, resolveExercisePackageSlug } from '@/lib/exercise-catalog';
+import type { ModuleItem } from '@/types';
 import mappingData from '@/data/slug_and_id_map.json';
-import { notFound } from 'next/navigation';
+import { notFound, permanentRedirect } from 'next/navigation';
 import { AlertCircle } from 'lucide-react';
+import { BackToOverviewLink } from './BackToOverviewLink';
 
 interface PageProps {
   params: Promise<{ slug: string }>;
 }
 
-export default function DynamicSlugPage({ params }: PageProps) {
-  const resolvedParams = use(params);
-  const rawSlug = resolvedParams.slug || '';
+export default async function DynamicSlugPage({ params }: PageProps) {
+  const { slug: rawSlug = '' } = await params;
   const slug = rawSlug.toLowerCase();
-  const { language, setLanguage, t } = useLanguage();
 
   if (slug.includes('.')) {
     notFound();
   }
 
   // 1. Check topic & chapter aliases (e.g. /the-middle-east-conflict, /pays-du-monde-h5p, /geschichte-israels-und-palaestinas)
-  const alias = (mappingData.topic_aliases as Record<string, any>)[slug];
+  const alias = (mappingData.topic_aliases as Record<string, { topic: string; chapter?: string }>)[slug];
   if (alias) {
     if (alias.topic === 'middle-east') {
       return (
         <SiteLayout activeSection="middle-east">
-          <div style={{ marginBottom: 20 }}>
-            <Link href="/" className="nav-btn active" style={{ textDecoration: 'none', display: 'inline-flex', alignItems: 'center' }}>
-              ← {t.backToOverview}
-            </Link>
-          </div>
+          <BackToOverviewLink />
           <NahostSection initialChapterId={alias.chapter} />
         </SiteLayout>
       );
@@ -46,11 +38,7 @@ export default function DynamicSlugPage({ params }: PageProps) {
     if (alias.topic === 'countries') {
       return (
         <SiteLayout activeSection="countries">
-          <div style={{ marginBottom: 20 }}>
-            <Link href="/" className="nav-btn active" style={{ textDecoration: 'none', display: 'inline-flex', alignItems: 'center' }}>
-              ← {t.backToOverview}
-            </Link>
-          </div>
+          <BackToOverviewLink />
           <CountriesSection />
         </SiteLayout>
       );
@@ -58,11 +46,7 @@ export default function DynamicSlugPage({ params }: PageProps) {
     if (alias.topic === 'us-states') {
       return (
         <SiteLayout activeSection="us-states">
-          <div style={{ marginBottom: 20 }}>
-            <Link href="/" className="nav-btn active" style={{ textDecoration: 'none', display: 'inline-flex', alignItems: 'center' }}>
-              ← {t.backToOverview}
-            </Link>
-          </div>
+          <BackToOverviewLink />
           <USStatesSection />
         </SiteLayout>
       );
@@ -70,11 +54,7 @@ export default function DynamicSlugPage({ params }: PageProps) {
     if (alias.topic === 'presidents') {
       return (
         <SiteLayout activeSection="presidents">
-          <div style={{ marginBottom: 20 }}>
-            <Link href="/" className="nav-btn active" style={{ textDecoration: 'none', display: 'inline-flex', alignItems: 'center' }}>
-              ← {t.backToOverview}
-            </Link>
-          </div>
+          <BackToOverviewLink />
           <TopicView sectionId="presidents" />
         </SiteLayout>
       );
@@ -82,37 +62,24 @@ export default function DynamicSlugPage({ params }: PageProps) {
     if (alias.topic === 'geography') {
       return (
         <SiteLayout activeSection="geography">
-          <div style={{ marginBottom: 20 }}>
-            <Link href="/" className="nav-btn active" style={{ textDecoration: 'none', display: 'inline-flex', alignItems: 'center' }}>
-              ← {t.backToOverview}
-            </Link>
-          </div>
+          <BackToOverviewLink />
           <TopicView sectionId="geography" />
         </SiteLayout>
       );
     }
   }
 
-  // 2. Check numeric ID (e.g. /2942, /5987, /1, /2)
-  let targetPackageSlug: string | null = null;
-  if (/^\d+$/.test(slug)) {
-    targetPackageSlug = (mappingData.id_to_package as Record<string, string>)[slug] || null;
-  }
-
-  // 3. Check standalone post / page slug (e.g. /deutschland, /frankreich, /kalifornien)
-  const pageInfo = (mappingData.slug_to_page as Record<string, any>)[slug];
-  if (!targetPackageSlug && pageInfo && pageInfo.h5p_slugs && pageInfo.h5p_slugs.length > 0) {
-    targetPackageSlug = pageInfo.h5p_slugs[0];
-  }
-
-  // 4. Direct package slug fallback (e.g. /nao-balfour-4, /deutschland-2942)
-  if (!targetPackageSlug && Object.values(mappingData.id_to_package).includes(slug)) {
-    targetPackageSlug = slug;
-  }
-
-  // If a matching H5P package was resolved:
+  const targetPackageSlug = resolveExercisePackageSlug(slug);
+  const pageInfo = (mappingData.slug_to_page as Record<string, { title?: string }>)[slug];
   if (targetPackageSlug) {
-    const formattedTitle = pageInfo?.title || targetPackageSlug.replace(/-/g, ' ').replace(/\b\w/g, l => l.toUpperCase());
+    const renamedUrl = getRenamedExerciseUrl(targetPackageSlug);
+    if (renamedUrl && slug === targetPackageSlug) {
+      permanentRedirect(renamedUrl);
+    }
+
+    const exercise = pageInfo?.title ? null : await getExerciseByPackageSlug(targetPackageSlug);
+    const packageTitle = exercise && exercise.title !== targetPackageSlug ? exercise.title : undefined;
+    const formattedTitle = pageInfo?.title || packageTitle || targetPackageSlug.replace(/-/g, ' ').replace(/\b\w/g, l => l.toUpperCase());
     const moduleItem: ModuleItem = {
       id: `h5p-${targetPackageSlug}`,
       slug: targetPackageSlug,
@@ -128,11 +95,7 @@ export default function DynamicSlugPage({ params }: PageProps) {
 
     return (
       <SiteLayout>
-        <div style={{ marginBottom: 20 }}>
-          <Link href="/" className="nav-btn active" style={{ textDecoration: 'none', display: 'inline-flex', alignItems: 'center' }}>
-            ← {t.backToOverview}
-          </Link>
-        </div>
+        <BackToOverviewLink />
 
         <div className="section-block" style={{ margin: 0 }}>
           <H5PPlayer module={moduleItem} />
@@ -141,14 +104,10 @@ export default function DynamicSlugPage({ params }: PageProps) {
     );
   }
 
-  // 5. 404 / Not Found Fallback with clean UI
+  // Not found fallback for unchanged legacy URLs.
   return (
     <SiteLayout>
-      <div style={{ marginBottom: 20 }}>
-        <Link href="/" className="nav-btn active" style={{ textDecoration: 'none', display: 'inline-flex', alignItems: 'center' }}>
-          ← {t.backToOverview}
-        </Link>
-      </div>
+      <BackToOverviewLink />
 
       <div className="info-box-section" style={{ textAlign: 'center', padding: '48px 24px' }}>
         <div style={{

@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Mercados clave* - regiones importantes para vender\n*Eficiencia* - uso óptimo de recursos\n*Automatización* - uso de máquinas sin intervención humana\n*Contaminación* - daño ambiental por sustancias nocivas",
+                "textField": "*Mercados clave* - regiones importantes para vender\n*Eficiencia* - uso óptimo de recursos\n*Automatización* - uso de sistemas que ejecutan tareas con menos intervención humana directa\n*Contaminación* - daño ambiental por sustancias nocivas",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La tecnología conecta fábricas alrededor del mundo ...* - ... para una producción más eficiente\n*Las empresas trasladan partes de su producción ...* - ... a países con mano de obra barata\n*Los consumidores disfrutan productos más baratos ...* - ... gracias a la globalización",
+                "textField": "Si un producto se diseña en un país y sus componentes se fabrican y montan en otros, forma parte de una cadena *global* de producción.\nEncargar a otra empresa una tarea que antes se realizaba internamente es *subcontratar*.\nEl precio total de un producto exportado no equivale al *valor añadido* nacional si parte de sus insumos se importaron.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La contaminación puede aumentar por el transporte ...* - ... entre países productores\n*El trabajo se divide entre diferentes países ...* - ... para aprovechar sus fortalezas\n*Las empresas enfrentan riesgos políticos ...* - ... cuando producen en otros países",
+                "textField": "Además del coste, al elegir dónde fabricar un producto puede importar la disponibilidad de personal *cualificado*.\nSi todos los componentes de un tipo proceden del mismo proveedor, aumenta la *dependencia* ante un fallo de ese proveedor.\nPara comparar el impacto ambiental de dos productos, conviene considerar la fabricación, el uso y su gestión al final de la vida *útil*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Las empresas buscan reducir costos con producción global.",
-                      "Todas las empresas fabrican en un solo país."
+                      "Si un producto se diseña en un país y sus componentes se fabrican y montan en otros, forma parte de una cadena global de producción.",
+                      "Si un producto se diseña en un país y sus componentes se fabrican y montan en otros, forma parte de una cadena limitada a la localidad de montaje de producción."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La tecnología mejora la comunicación en la producción.",
-                      "La producción global elimina los desafíos logísticos."
+                      "El precio total de un producto exportado no equivale al valor añadido nacional si parte de sus insumos se importaron.",
+                      "El precio total de un producto exportado no equivale al horario comercial nacional si parte de sus insumos se importaron."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La globalización crea empleos en países en desarrollo.",
-                      "No hay impactos en el mercado laboral."
+                      "Si todos los componentes de un tipo proceden del mismo proveedor, aumenta la dependencia ante un fallo de ese proveedor.",
+                      "Si todos los componentes de un tipo proceden del mismo proveedor, aumenta la redundancia ante un fallo de ese proveedor."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué significa producción global?",
+                    "question": "Si un producto se diseña en un país y sus componentes se fabrican y montan en otros, forma parte de una cadena ___ de producción.",
                     "answers": [
-                      "fabricación en varios países",
-                      "fabricación solo en Europa",
-                      "solo transporte internacional"
+                      "global",
+                      "limitada a la localidad de montaje",
+                      "sin intercambio"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Por qué eligen las empresas la producción global?",
+                    "question": "Encargar a otra empresa una tarea que antes se realizaba internamente es ___.",
                     "answers": [
-                      "para reducir costos",
-                      "para aumentar la contaminación",
-                      "para vender menos"
+                      "subcontratar",
+                      "integrar la tarea en plantilla propia",
+                      "suprimir la tarea"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué aporta la tecnología a la producción global?",
+                    "question": "El precio total de un producto exportado no equivale al ___ nacional si parte de sus insumos se importaron.",
                     "answers": [
-                      "eficiencia y mejor comunicación",
-                      "precios más altos",
-                      "menos productos"
+                      "valor añadido",
+                      "horario comercial",
+                      "volumen del embalaje"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué problema puede surgir sin supervisión?",
+                    "question": "Además del coste, al elegir dónde fabricar un producto puede importar la disponibilidad de personal ___.",
                     "answers": [
-                      "condiciones laborales deficientes",
-                      "mejores salarios",
-                      "más ventas"
+                      "cualificado",
+                      "sin relación con el sector",
+                      "dedicado solo a la venta final"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué efecto ambiental tiene la producción global?",
+                    "question": "Si todos los componentes de un tipo proceden del mismo proveedor, aumenta la ___ ante un fallo de ese proveedor.",
                     "answers": [
-                      "genera CO2 y contaminación",
-                      "limpia los océanos",
-                      "reduce la energía verde"
+                      "dependencia",
+                      "redundancia",
+                      "diversificación"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué influirá en el futuro de la producción global?",
+                    "question": "Para comparar el impacto ambiental de dos productos, conviene considerar la fabricación, el uso y su gestión al final de la vida ___.",
                     "answers": [
-                      "tecnología y sostenibilidad",
-                      "menos transporte",
-                      "menos innovación"
+                      "útil",
+                      "laboral de los compradores",
+                      "del contrato publicitario"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Englisch* - wichtigste Sprache in den USA\n*Spanisch* - zweithäufigste Sprache in den USA\n*Kantonesisch* - chinesischer Dialekt an der Westküste\n*Pennsylvania Deitsch* - deutscher Dialekt in Pennsylvania",
+                "textField": "*Englisch* - wichtigste Sprache in den USA\n*Spanisch* - zweithäufigste Sprache in den USA\n*Kantonesisch* - chinesische Sprache aus der Yue-Gruppe\n*Pennsylvania Deitsch* - westmitteldeutsche Sprachvarietät, die sich in Nordamerika entwickelt hat",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Navajo* - größte uramerikanische Sprache\n*Hawaiisch* - Amtssprache in Hawaii\n*Indianerreservate* - Gebiete für Ureinwohner in den USA\n*Amtssprache* - offiziell anerkannte Sprache",
+                "textField": "*Navajo* - indigene Sprache der Diné, auch Diné Bizaad genannt\n*Hawaiisch* - Amtssprache in Hawaii\n*Indigene Reservate* - rechtlich abgegrenzte Gebiete für indigene Nationen\n*Amtssprache* - offiziell anerkannte Sprache",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Englisch ist die Hauptsprache ...* - ... in allen Bundesstaaten verbreitet.\n*Spanisch wird besonders ...* - ... in Kalifornien und Florida gesprochen.\n*Chinesisch spricht man ...* - ... vor allem an der Westküste.",
+                "textField": "Nach Englisch ist *Spanisch* die in US-Haushalten am häufigsten gesprochene Sprache.\nHawaii erkennt neben Englisch auch *Hawaiisch* als Amtssprache des Bundesstaates an.\nNavajo, auch Diné Bizaad genannt, ist eine indigene Sprache aus dem *Südwesten* der USA.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Französisch hat Tradition ...* - ... besonders im Bundesstaat Louisiana.\n*Deutsch wird gesprochen ...* - ... in North Dakota und South Dakota.\n*Navajo spricht man ...* - ... in Arizona und New Mexico.",
+                "textField": "Die am weitesten verbreitete Sprache der USA ist *Englisch*.\nAuf *Puerto Rico* sind Spanisch und Englisch Amtssprachen.\n*Louisiana* ist für regionale Traditionen des Französischen bekannt.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Englisch wird in 31 Bundesstaaten offiziell genutzt.",
-                      "Spanisch ist die meistgesprochene Sprache der USA."
+                      "Nach Englisch ist Spanisch die in US-Haushalten am häufigsten gesprochene Sprache.",
+                      "Nach Englisch ist Französisch die in US-Haushalten am häufigsten gesprochene Sprache."
                     ],
                     "subContentId": "2018fb44-e38c-4113-8b12-251148e71771",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Über 50 Millionen Menschen sprechen Spanisch.",
-                      "Chinesisch wird nur in Texas gesprochen."
+                      "Hawaii erkennt neben Englisch auch Hawaiisch als Amtssprache des Bundesstaates an.",
+                      "Hawaii erkennt neben Englisch auch Japanisch als Amtssprache des Bundesstaates an."
                     ],
                     "subContentId": "a342a073-0209-4f70-bb32-02dc7eb88abd",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Deutsch ist zweithäufigste Sprache in North Dakota.",
-                      "Französisch ist Amtssprache in Kalifornien."
+                      "Navajo, auch Diné Bizaad genannt, ist eine indigene Sprache aus dem Südwesten der USA.",
+                      "Navajo, auch Diné Bizaad genannt, ist eine indigene Sprache aus dem Nordosten der USA."
                     ],
                     "subContentId": "3dac96ae-421e-4be1-94df-a3a7dfa0158d",
                     "tip": ""
@@ -706,38 +706,38 @@
                     "subContentId": "a9eca4ab-6fce-43f6-a88f-e084763d9469"
                   },
                   {
-                    "question": "Wo lebt die größte Zahl der Chinesischsprecher?",
+                    "question": "Nach Englisch ist ___ die in US-Haushalten am häufigsten gesprochene Sprache.",
                     "answers": [
-                      "An der Westküste",
-                      "In Maine",
-                      "In Pennsylvania"
+                      "Spanisch",
+                      "Französisch",
+                      "Polnisch"
                     ],
                     "subContentId": "c360fc22-d368-4a09-8a0f-501d786110c4"
                   },
                   {
-                    "question": "Welche Sprache ist Amtssprache in Hawaii?",
+                    "question": "Hawaii erkennt neben Englisch auch ___ als Amtssprache des Bundesstaates an.",
                     "answers": [
                       "Hawaiisch",
-                      "Spanisch",
-                      "Navajo"
+                      "Japanisch",
+                      "Samoanisch"
                     ],
                     "subContentId": "eb5619b7-285c-41dd-9e57-6cf976e32bfc"
                   },
                   {
-                    "question": "In welchen Bundesstaaten wird Französisch vor allem gesprochen?",
+                    "question": "Per Executive Order wurde 2025 ___ als offizielle Sprache der USA festgelegt.",
                     "answers": [
-                      "Maine und Louisiana",
-                      "Arizona und New Mexico",
-                      "Kalifornien und Texas"
+                      "Englisch",
+                      "Spanisch",
+                      "Französisch"
                     ],
                     "subContentId": "38cfea6a-dbec-48f2-b535-f4c31c7c7628"
                   },
                   {
-                    "question": "Welche Sprache ist die größte unter uramerikanischen Sprachen?",
+                    "question": "Navajo, auch Diné Bizaad genannt, ist eine indigene Sprache aus dem ___ der USA.",
                     "answers": [
-                      "Navajo",
-                      "Chamorro",
-                      "Samoanisch"
+                      "Südwesten",
+                      "Nordosten",
+                      "äußersten Südosten"
                     ],
                     "subContentId": "8984a0c7-f24f-4e92-b6cc-9c4f254101fb"
                   },

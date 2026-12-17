@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Chinatown ist berühmt ...* - ... für viele Restaurants und Geschäfte.\n*Little Fuzhou zeigt ...* - ... lebendige Märkte und kulturelle Feste.\n*Avenue U in Brooklyn ...* - ... hat viele chinesische Supermärkte.",
+                "textField": "Der Name Little Fuzhou verweist auf eine Stadt in der chinesischen Provinz *Fujian*.\nSunset Park und Bensonhurst sind Beispiele für chinesisch geprägte Geschäftsviertel in *Brooklyn*.\nBei Angaben zur Größe einer Bevölkerungsgruppe in New York müssen Bezugsjahr, Kategorie und *Gebietsgrenzen* klar sein.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Bensonhurst pflegt ...* - ... alte chinesische Traditionen in der Stadt.\n*Sunset Park zieht ...* - ... viele Menschen zum Einkaufen asiatischer Produkte.\n*Flushing veranstaltet ...* - ... große Events für die chinesische Gemeinschaft.",
+                "textField": "Manhattans bekannteste Chinatown liegt in *Lower Manhattan*.\nAuch Flushing in *Queens* hat ein großes chinesisch geprägtes Geschäftsviertel.\nEine einzige Chinatown bildet nicht die gesamte *Vielfalt* chinesischen Lebens in New York ab.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Chinatown liegt im Süden von Manhattan.",
-                      "Corona liegt in Manhattan."
+                      "Der Name Little Fuzhou verweist auf eine Stadt in der chinesischen Provinz Fujian.",
+                      "Der Name Little Fuzhou verweist auf eine Stadt in der chinesischen Provinz Sichuan."
                     ],
                     "subContentId": "f758c167-7b19-4b52-a3c6-3148ad348253",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Little Fuzhou liegt im Stadtteil Two Bridges.",
-                      "Bensonhurst ist im Norden von Brooklyn."
+                      "Sunset Park und Bensonhurst sind Beispiele für chinesisch geprägte Geschäftsviertel in Brooklyn.",
+                      "Sunset Park und Bensonhurst sind Beispiele für chinesisch geprägte Geschäftsviertel in Staten Island."
                     ],
                     "subContentId": "de36d2c0-ae1e-48a3-b116-11dfdf3b23fc",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Sunset Park hat viele asiatische Märkte.",
-                      "Elmhurst hat keine chinesischen Geschäfte."
+                      "Bei Angaben zur Größe einer Bevölkerungsgruppe in New York müssen Bezugsjahr, Kategorie und Gebietsgrenzen klar sein.",
+                      "Bei Angaben zur Größe einer Bevölkerungsgruppe in New York müssen Bezugsjahr, Kategorie und Wetterlage klar sein."
                     ],
                     "subContentId": "3f4fa145-27b3-4946-935a-009e74f28cdf",
                     "tip": ""
@@ -697,29 +697,29 @@
                 },
                 "choices": [
                   {
-                    "question": "Wo liegt die bekannteste Chinatown in New York?",
+                    "question": "Die historische Chinatown von Manhattan liegt in ___.",
                     "answers": [
                       "Lower Manhattan",
-                      "Brooklyn",
-                      "Queens"
+                      "Midtown Manhattan",
+                      "Upper Manhattan"
                     ],
                     "subContentId": "a8552deb-4474-4bd2-b871-12eb08c7d113"
                   },
                   {
-                    "question": "Welche Provinz hat viele Bewohner in Little Fuzhou?",
+                    "question": "Der Name Little Fuzhou verweist auf eine Stadt in der chinesischen Provinz ___.",
                     "answers": [
                       "Fujian",
-                      "Guangdong",
-                      "Shandong"
+                      "Sichuan",
+                      "Yunnan"
                     ],
                     "subContentId": "924bc9b2-955f-4169-ba00-8de0d7c9e6a7"
                   },
                   {
-                    "question": "Wie wird die Chinatown an der Avenue U auch genannt?",
+                    "question": "Die Avenue U mit chinesisch geprägten Geschäften liegt im New Yorker Stadtbezirk ___.",
                     "answers": [
-                      "Little Hong Kong",
-                      "Little Beijing",
-                      "Little Shanghai"
+                      "Brooklyn",
+                      "Queens",
+                      "Manhattan"
                     ],
                     "subContentId": "237ba70a-1990-4daa-848b-e8b25b3ea1d2"
                   },
@@ -733,20 +733,20 @@
                     "subContentId": "73dace58-bf30-42e4-a8c4-1027b8913fa0"
                   },
                   {
-                    "question": "Welche Chinatown hat zahlreiche asiatische Märkte?",
+                    "question": "Sunset Park und Bensonhurst sind Beispiele für chinesisch geprägte Geschäftsviertel in ___.",
                     "answers": [
-                      "Sunset Park",
-                      "Elmhurst",
-                      "Corona"
+                      "Brooklyn",
+                      "Staten Island",
+                      "der Bronx"
                     ],
                     "subContentId": "a883851c-4a79-4c05-90fb-f38fc5dadf5a"
                   },
                   {
-                    "question": "Wie viele Menschen mit chinesischer Abstammung lebten 2017 in New York?",
+                    "question": "Bei Angaben zur Größe einer Bevölkerungsgruppe in New York müssen Bezugsjahr, Kategorie und ___ klar sein.",
                     "answers": [
-                      "628.000",
-                      "570",
-                      "700"
+                      "Gebietsgrenzen",
+                      "Wetterlage",
+                      "Baujahr der ältesten U-Bahn-Station"
                     ],
                     "subContentId": "2c1ef2ba-9454-4e24-9f6e-fedc5727a4a0"
                   }

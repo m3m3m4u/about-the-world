@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Social network* - piattaforme online per comunicare\n*Sicurezza* - protezione dei dati e privacy\n*Cyberbullismo* - abuso online tramite minacce o insulti\n*Truffe* - inganni per ottenere denaro o dati",
+                "textField": "*Social network* - piattaforme online per comunicare\n*Sicurezza* - misure che proteggono dati e account da danni o accessi non autorizzati\n*Cyberbullismo* - condotte di bullismo attuate attraverso strumenti e servizi digitali\n*Truffe* - inganni per ottenere denaro o dati",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*I social network permettono di condividere foto ...* - ... con amici e altre persone online.\n*Su Internet è importante proteggere la propria sicurezza ...* - ... per evitare rischi e danni.\n*Nei social network bisogna trattare tutti ...* - ... con rispetto e cortesia sempre.",
+                "textField": "Un dato che non si dovrebbe condividere pubblicamente è *la password del proprio account*.\nPer scegliere chi può vedere i propri post, si possono usare le *impostazioni di privacy*.\nPrima di condividere una notizia dubbia, è utile confrontarla con *fonti indipendenti e attendibili*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Le password forti sono necessarie ...* - ... per la protezione degli account online.\n*Gli utenti dei social network devono sempre ...* - ... riflettere prima di caricare contenuti.\n*È fondamentale non condividere dati sensibili ...* - ... per evitare rischi di truffe.",
+                "textField": "Il *cyberbullismo* può comprendere molestie ripetute attraverso canali digitali.\nUna password *diversa* per ogni account limita i danni in caso di furto di credenziali.\nL’*autenticazione* a più fattori aggiunge una verifica oltre alla password.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "I social network permettono di condividere foto.",
-                      "I social network non permettono di inviare messaggi."
+                      "Un dato che non si dovrebbe condividere pubblicamente è la password del proprio account.",
+                      "Un dato che non si dovrebbe condividere pubblicamente è il titolo di un libro."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Le impostazioni della privacy sono personalizzabili.",
-                      "Non è importante trattare gli altri con rispetto online."
+                      "Per scegliere chi può vedere i propri post, si possono usare le impostazioni di privacy.",
+                      "Per scegliere chi può vedere i propri post, si possono usare le impostazioni della luminosità."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Le password forti proteggono i tuoi account.",
-                      "Non è necessario controllare le impostazioni della privacy."
+                      "Prima di condividere una notizia dubbia, è utile confrontarla con fonti indipendenti e attendibili.",
+                      "Prima di condividere una notizia dubbia, è utile confrontarla con una copia identica dello stesso post."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Qual è la funzione principale dei social network?",
+                    "question": "Una piattaforma di social networking consente di creare contatti e ___.",
                     "answers": [
-                      "Permettono di comunicare tra persone (r)",
-                      "Permettono di creare video",
-                      "Permettono di fare acquisti online"
+                      "condividere contenuti",
+                      "garantire la verità di ogni notizia",
+                      "mantenere ogni post automaticamente privato"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Quali dati non devono essere mai rivelati?",
+                    "question": "Un dato che non si dovrebbe condividere pubblicamente è ___.",
                     "answers": [
-                      "Il numero di telefono (r)",
-                      "Il colore preferito",
-                      "La data di nascita"
+                      "la password del proprio account",
+                      "il titolo di un libro",
+                      "il nome di un museo pubblico"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Cosa devono fare gli utenti per proteggere la propria privacy?",
+                    "question": "Per scegliere chi può vedere i propri post, si possono usare le ___.",
                     "answers": [
-                      "Controllare regolarmente le impostazioni (r)",
-                      "Aggiungere più amici possibili",
-                      "Caricare solo video divertenti"
+                      "impostazioni di privacy",
+                      "impostazioni della luminosità",
+                      "opzioni della tastiera"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Qual è un esempio di pericolo su Internet?",
+                    "question": "Di fronte a molestie ripetute sui social, si può ___.",
                     "answers": [
-                      "Cyberbullismo (r)",
-                      "Giocare online",
-                      "Navigare su siti web"
+                      "bloccare e segnalare l’account",
+                      "rendere pubblici i propri dati di accesso",
+                      "rilanciare le molestie"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Cosa significa gestione delle informazioni false?",
+                    "question": "Prima di condividere una notizia dubbia, è utile confrontarla con ___.",
                     "answers": [
-                      "Verificare le informazioni su altre fonti (r)",
-                      "Diffondere tutte le informazioni senza controllarle",
-                      "Condividere informazioni solo tramite social"
+                      "fonti indipendenti e attendibili",
+                      "una copia identica dello stesso post",
+                      "il numero di reazioni positive"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Perché è importante usare password forti?",
+                    "question": "Una password lunga e diversa per ogni servizio serve a ___.",
                     "answers": [
-                      "Per proteggere gli account online (r)",
-                      "Per fare accesso più veloce",
-                      "Per cambiare l'immagine del profilo"
+                      "ridurre il rischio di accessi non autorizzati",
+                      "verificare la verità delle notizie",
+                      "nascondere automaticamente tutti i post"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

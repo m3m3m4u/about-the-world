@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Haushaltsplan* - Dokument mit Einnahmen und Ausgaben\n*Bundesregierung* - zentrale Verwaltung eines Landes\n*Kongress* - gesetzgebende Institution der USA\n*Präsident* - Staatsoberhaupt und Haushaltsvorschlaggeber",
+                "textField": "*Haushaltsplan* - Dokument mit Einnahmen und Ausgaben\n*Bundesregierung* - Regierung auf Bundesebene, im Unterschied zu den Regierungen einzelner Bundesstaaten\n*Kongress* - gesetzgebende Institution der USA\n*Präsident* - Staatsoberhaupt und Haushaltsvorschlaggeber",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Pflichtausgaben* - gesetzlich festgelegte Ausgaben\n*Ermessensausgaben* - jährlich neu beschlossene Ausgaben\n*Verteidigungsministerium* - Ministerium für Militär und Sicherheit\n*Bundesstaaten* - einzelne Gliedstaaten der USA",
+                "textField": "*Pflichtausgaben* - Ausgaben auf Grundlage bereits bestehender gesetzlicher Ansprüche und Vorgaben\n*Ermessensausgaben* - Ausgaben, deren Mittel der Kongress in den jährlichen Bewilligungsverfahren festlegt\n*Verteidigungsministerium* - Ministerium für Militär und Sicherheit\n*Bundesstaaten* - einzelne Gliedstaaten der USA",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Präsident schlägt den Haushalt vor ...* - ... im Februar jedes Jahres.\n*Der Kongress entscheidet über den Plan ...* - ... nach eigenen Beratungen.\n*Pflichtausgaben sichern Sozialhilfe ...* - ... für alle Bürger des Landes.",
+                "textField": "Der Haushaltsentwurf des Präsidenten ist *ein Vorschlag an den Kongress*.\nBeide Kammern bewilligen viele Bundesausgaben durch *Ausgabengesetze*.\nDie Angabe eines festen Dollarbetrags für ein Ministerium ist nur aussagekräftig mit Haushaltsjahr und *Definition der erfassten Mittel oder Ausgaben*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Ermessensausgaben finanzieren das Militär ...* - ... und andere Projekte jährlich neu.\n*Washington, D.C. wurde gegründet ...* - ... als Regierungssitz der Vereinigten Staaten.\n*Das Verteidigungsministerium bekam ...* - ... 773 Milliarden Dollar im Jahr 2023.",
+                "textField": "Das Haushaltsjahr der US-Bundesregierung beginnt am 1. *Oktober*.\nGesetzliche Ansprüche können zu *Pflichtausgaben* führen.\nDas Budgetdefizit ist der Betrag, um den die Ausgaben eines Jahres die *Einnahmen* übersteigen.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Der Haushaltsplan beginnt am 1. Oktober.",
-                      "Der Haushaltsplan beginnt am 1. Januar."
+                      "Der Haushaltsentwurf des Präsidenten ist ein Vorschlag an den Kongress.",
+                      "Der Haushaltsentwurf des Präsidenten ist ein Ausgabengesetz ohne Abstimmung."
                     ],
                     "subContentId": "97309b37-3820-47e8-ac77-4242f479df0f",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Präsident schickt einen Haushaltsvorschlag an den Kongress.",
-                      "Der Kongress erstellt alleine den Haushaltsplan."
+                      "Beide Kammern bewilligen viele Bundesausgaben durch Ausgabengesetze.",
+                      "Beide Kammern bewilligen viele Bundesausgaben durch einen Beschluss des Supreme Court."
                     ],
                     "subContentId": "f7a8ad04-ab5f-4bc8-a6ae-101c0386b3cf",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Pflichtausgaben sind gesetzlich festgelegt.",
-                      "Ermessensausgaben sind gesetzlich festgelegt."
+                      "Die Angabe eines festen Dollarbetrags für ein Ministerium ist nur aussagekräftig mit Haushaltsjahr und Definition der erfassten Mittel oder Ausgaben.",
+                      "Die Angabe eines festen Dollarbetrags für ein Ministerium ist nur aussagekräftig mit Haushaltsjahr und Zahl der Buchstaben im Namen des Ministeriums."
                     ],
                     "subContentId": "cf2e5598-54d9-4844-8d66-3e66987935ba",
                     "tip": ""
@@ -697,56 +697,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Wann beginnt das Haushaltsjahr?",
+                    "question": "An welchem Tag beginnt das Haushaltsjahr der US-Bundesregierung?",
                     "answers": [
-                      "45931",
-                      "2. Januar",
-                      "3. Juli"
+                      "1. Oktober",
+                      "1. Januar",
+                      "1. Juli"
                     ],
                     "subContentId": "764da8d7-e0fd-4c6e-8236-1d122e8a33b1"
                   },
                   {
-                    "question": "Wer erstellt den Haushaltsplanvorschlag?",
+                    "question": "Der Haushaltsentwurf des Präsidenten ist ___.",
                     "answers": [
-                      "Der Präsident",
-                      "Der Kongress",
-                      "Der Senat"
+                      "ein Vorschlag an den Kongress",
+                      "ein Ausgabengesetz ohne Abstimmung",
+                      "der Jahresabschluss aller Bundesstaaten"
                     ],
                     "subContentId": "ed3f5ac8-2f91-4ae7-ab2f-f489044c8664"
                   },
                   {
-                    "question": "Welche Ausgabenart ist gesetzlich festgelegt?",
+                    "question": "Pflichtausgaben ergeben sich vor allem aus ___.",
                     "answers": [
-                      "Pflichtausgaben",
-                      "Ermessensausgaben",
-                      "Verteidigungsausgaben"
+                      "Ansprüchen und Regeln in geltenden Bundesgesetzen",
+                      "einer jährlich frei festgelegten Zuteilung für jeden einzelnen Anspruch",
+                      "einem Beschluss des Supreme Court zum gesamten Budget"
                     ],
                     "subContentId": "9dccf071-1b93-443d-bf66-bd1f75a5ec03"
                   },
                   {
-                    "question": "Wie viele Bundesstaaten hat die USA?",
+                    "question": "Beide Kammern bewilligen viele Bundesausgaben durch ___.",
                     "answers": [
-                      "50",
-                      "48",
-                      "55"
+                      "Ausgabengesetze",
+                      "einen Beschluss des Supreme Court",
+                      "eine Weisung der Zentralbank"
                     ],
                     "subContentId": "21324bd3-42e6-4539-adf8-9cc1166d4d1a"
                   },
                   {
-                    "question": "Welches Ministerium erhielt 2023 138 Milliarden Dollar?",
+                    "question": "Die Angabe eines festen Dollarbetrags für ein Ministerium ist nur aussagekräftig mit Haushaltsjahr und ___.",
                     "answers": [
-                      "Gesundheitsministerium",
-                      "Bildungsministerium",
-                      "Verteidigungsministerium"
+                      "Definition der erfassten Mittel oder Ausgaben",
+                      "Zahl der Buchstaben im Namen des Ministeriums",
+                      "Ort des Ministeriumssitzes"
                     ],
                     "subContentId": "b17151ea-245f-4ca3-bdc9-b7cbbaf0f2ed"
                   },
                   {
-                    "question": "Welche Rolle spielt der Kongress?",
+                    "question": "Beim Bundeshaushalt entscheidet der Kongress über Gesetze zur Mittelbewilligung, während der Präsident ___.",
                     "answers": [
-                      "Entscheidung über Haushaltsverwendung",
-                      "Erstellt den Vorschlag",
-                      "Verteidigt nur Gesetze"
+                      "zunächst einen Entwurf vorlegt",
+                      "die Entscheidung des Kongresses durch seinen Entwurf ersetzt",
+                      "die Bundesgerichte beauftragt, alle Mittel freizugeben"
                     ],
                     "subContentId": "03ad0127-6cd2-4376-a797-c3cae54653d8"
                   }

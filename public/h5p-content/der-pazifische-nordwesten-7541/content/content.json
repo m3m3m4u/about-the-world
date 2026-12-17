@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Silicon Forest* - Technik- und Industriezentrum\n*Lewis-und-Clark-Expedition* - Erkundungsreise der USA\n*Oregon Country* - früheres gemeinsames Gebiet USA und Großbritannien\n*Oregon-Vertrag* - Vereinbarung über Grenzziehung 1846",
+                "textField": "*Silicon Forest* - Technik- und Industriezentrum\n*Lewis-und-Clark-Expedition* - Erkundungsreise der USA\n*Oregon Country* - historische Bezeichnung für ein Gebiet im Nordwesten, dessen Grenze zwischen den USA und britischem Gebiet 1846 vereinbart wurde\n*Oregon-Vertrag* - Vereinbarung über Grenzziehung 1846",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Seattle liegt am Pazifischen Ozean ...* - ... und hat große Häfen.\n*Mount Hood ist beliebt bei Wanderern ...* - ... und Kletterern gleichermaßen.\n*Der Columbia River fließt durch Oregon ...* - ... und Washington gleichzeitig.",
+                "textField": "Washington und Oregon werden meist zum Pazifischen Nordwesten gerechnet; ob Idaho oder Teile Kanadas dazugehören, hängt ab von *der verwendeten Abgrenzung*.\nDer Mount Rainier ist der höchste Gipfel der Kaskadenkette und liegt im Bundesstaat *Washington*.\nDie indigene Nordwestküste war und ist geprägt durch verschiedene *eigenständige Nationen und Sprachen*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Vancouver ist bekannt für Industrie ...* - ... und moderne Technologiezentren.\n*Die Kaskadenkette besteht aus hohen ...* - ... und oft vulkanischen Bergen.\n*Indianische Kulturen lebten lange ...* - ... vor den Europäern in der Region.",
+                "textField": "Der *Columbia River* mündet zwischen Washington und Oregon in den Pazifik.\nSilicon Forest ist ein Spitzname für den Technologiestandort im Raum *Portland*.\nDie Küste und das innere Hochland unterscheiden sich unter anderem in ihren *Niederschlägen*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Seattle ist eine große Stadt der Region.",
-                      "Idaho liegt immer außerhalb der Region."
+                      "Washington und Oregon werden meist zum Pazifischen Nordwesten gerechnet; ob Idaho oder Teile Kanadas dazugehören, hängt ab von der verwendeten Abgrenzung.",
+                      "Washington und Oregon werden meist zum Pazifischen Nordwesten gerechnet; ob Idaho oder Teile Kanadas dazugehören, hängt ab von der Einwohnerzahl von Portland allein."
                     ],
                     "subContentId": "970c0e24-2ee7-4889-83f4-aef1ec734dcd",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Columbia River ist 1953 Kilometer lang.",
-                      "Kalifornien gehört vollständig zum Pazifischen Nordwesten."
+                      "Der Mount Rainier ist der höchste Gipfel der Kaskadenkette und liegt im Bundesstaat Washington.",
+                      "Der Mount Rainier ist der höchste Gipfel der Kaskadenkette und liegt im Bundesstaat Oregon."
                     ],
                     "subContentId": "39bdd2b0-5204-42b9-a4e1-8ed49fb4acb3",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Mount Rainier ist der höchste Berg der Region.",
-                      "Der Pazifische Nordwesten hat nur flache Landschaften."
+                      "Die indigene Nordwestküste war und ist geprägt durch verschiedene eigenständige Nationen und Sprachen.",
+                      "Die indigene Nordwestküste war und ist geprägt durch eine einzige Nation mit einer einheitlichen Sprache."
                     ],
                     "subContentId": "d5fccb24-5afa-4fa6-bbbc-86530f0c6c8e",
                     "tip": ""
@@ -697,20 +697,20 @@
                 },
                 "choices": [
                   {
-                    "question": "Welche US-Bundesstaaten gehören zum Kernbereich?",
+                    "question": "Washington und Oregon werden meist zum Pazifischen Nordwesten gerechnet; ob Idaho oder Teile Kanadas dazugehören, hängt ab von ___.",
                     "answers": [
-                      "Oregon, Washington und Idaho",
-                      "Kalifornien, Montana, Wyoming",
-                      "Texas, Arizona, New Mexico"
+                      "der verwendeten Abgrenzung",
+                      "der Einwohnerzahl von Portland allein",
+                      "der Anzahl der Vulkane in Kalifornien"
                     ],
                     "subContentId": "554871be-76d0-4f65-bb36-f19176332f86"
                   },
                   {
-                    "question": "Welcher Fluss ist der größte?",
+                    "question": "Der Columbia River ist ein bedeutender Fluss des Pazifischen Nordwestens, dessen Quelle ___ liegt.",
                     "answers": [
-                      "Columbia River",
-                      "Mississippi River",
-                      "Colorado River"
+                      "in British Columbia in Kanada",
+                      "in der Sierra Nevada in Kalifornien",
+                      "in New England nahe dem Atlantik"
                     ],
                     "subContentId": "eb32ad51-6daa-47e3-82a0-8d7cbacdc9a9"
                   },
@@ -724,29 +724,29 @@
                     "subContentId": "77340953-d0a0-468f-8eff-a50686bb09db"
                   },
                   {
-                    "question": "Welcher Berg ist der höchste?",
+                    "question": "Der Mount Rainier ist der höchste Gipfel der Kaskadenkette und liegt im Bundesstaat ___.",
                     "answers": [
-                      "Mount Rainier",
-                      "Mount Adams",
-                      "Mount Hood"
+                      "Washington",
+                      "Oregon",
+                      "Idaho"
                     ],
                     "subContentId": "19f7bd56-7e80-4afd-8b82-521cd568bcb0"
                   },
                   {
-                    "question": "Wann sank der Dampfer Valencia?",
+                    "question": "In der Region des Pazifischen Nordwestens treffen die Kaskaden auf feuchte Luft vom Pazifik; dadurch ist ihre Westseite im Allgemeinen ___.",
                     "answers": [
-                      "22. Januar 1906",
-                      "15. März 1910",
-                      "30. Juli 1898"
+                      "feuchter als die Ostseite",
+                      "trockener als die Ostseite",
+                      "überall gleich trocken"
                     ],
                     "subContentId": "008851b2-3c0b-445b-a6e5-0335a4cd7294"
                   },
                   {
-                    "question": "Welche Kultur gehörte zu den Indianern?",
+                    "question": "Die indigene Nordwestküste war und ist geprägt durch ___.",
                     "answers": [
-                      "Nordwestküstenkultur",
-                      "Pueblo-Kultur",
-                      "Plains-Kultur"
+                      "verschiedene eigenständige Nationen und Sprachen",
+                      "eine einzige Nation mit einer einheitlichen Sprache",
+                      "ausschließlich europäische Siedlungstraditionen"
                     ],
                     "subContentId": "c12aaf28-ab73-43ba-af09-d4012d2acd37"
                   }

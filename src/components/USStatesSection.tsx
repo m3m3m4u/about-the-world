@@ -18,6 +18,14 @@ interface USStatesSectionProps {
   initialRegionId?: string;
 }
 
+const stateLabels = {
+  de: { capital: 'Hauptstadt', nickname: 'Beiname' },
+  en: { capital: 'Capital', nickname: 'Nickname' },
+  fr: { capital: 'Capitale', nickname: 'Surnom' },
+  es: { capital: 'Capital', nickname: 'Apodo' },
+  it: { capital: 'Capitale', nickname: 'Soprannome' },
+};
+
 export function USStatesSection({ initialRegionId }: USStatesSectionProps = {}) {
   const { language } = useLanguage();
 
@@ -30,7 +38,7 @@ export function USStatesSection({ initialRegionId }: USStatesSectionProps = {}) 
 
   const currentModule: ModuleItem | null = activeState ? {
     id: `state-${activeState.slug}`,
-    slug: activeState.h5p,
+    slug: activeState.h5p_folders[language] || activeState.h5p,
     title: {
       de: `Der US-Bundesstaat ${activeState.name}`,
       en: `US State: ${activeState.name}`,
@@ -235,19 +243,19 @@ export function USStatesSection({ initialRegionId }: USStatesSectionProps = {}) 
               <div className="h5p-player-card" style={{ margin: '0 0 16px 0', textAlign: 'left', padding: '12px 18px' }}>
                 <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: 10 }}>
                   <h4 style={{ fontSize: '16px', color: 'var(--green-dark)', margin: 0, fontWeight: 700 }}>
-                    Der US-Bundesstaat {activeState.name}
+                    {currentModule?.title[language]}
                   </h4>
                   <div style={{ display: 'flex', alignItems: 'center', gap: 14, fontSize: '13px', color: 'var(--text-color)', fontWeight: 600 }}>
                     {activeState.cap && (
                       <div style={{ display: 'flex', alignItems: 'center', gap: 4 }}>
                         <MapPin style={{ width: 14, height: 14, color: 'var(--green-primary)' }} />
-                        <span>Hauptstadt: {activeState.cap}</span>
+                        <span>{stateLabels[language].capital}: {activeState.cap}</span>
                       </div>
                     )}
                     {activeState.nick && (
                       <div style={{ display: 'flex', alignItems: 'center', gap: 4 }}>
                         <Sparkles style={{ width: 14, height: 14, color: 'var(--green-primary)' }} />
-                        <span>Beiname: „{activeState.nick}“</span>
+                        <span>{stateLabels[language].nickname}: {activeState.nick}</span>
                       </div>
                     )}
                   </div>
@@ -259,7 +267,7 @@ export function USStatesSection({ initialRegionId }: USStatesSectionProps = {}) 
             {currentModule && (
               <div>
                 <H5PPlayer
-                  key={currentModule.id}
+                  key={currentModule.slug}
                   module={currentModule}
                   onComplete={() => {}}
                 />

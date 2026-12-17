@@ -11,13 +11,13 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:3em;\"><strong>L'État américain de la Caroline du Sud</strong></span></p>\n\n<p><strong><span style=\"font-size:1.5em;\">Información y ejercicios</span></strong></p>\n"
+                "text": "<p><span style=\"font-size:2em;\"><strong>L'État américain de la Caroline du Sud</strong></span></p>\n<p><strong>Sources:</strong> <a href=\"https://www.senate.gov/states/SC/timeline.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Sénat des États-Unis</a> · <a href=\"https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/south-carolina.html\" target=\"_blank\" rel=\"noopener noreferrer\">Bureau du recensement</a> · <a href=\"https://www.nps.gov/cong/index.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Service des parcs nationaux</a></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
                 "license": "U",
                 "title": "Unbenannt: Text",
-                "defaultLanguage": "es"
+                "defaultLanguage": "fr"
               },
               "subContentId": "dff56334-2e6b-4f64-ab5f-fd72e6484f52"
             },
@@ -54,7 +54,7 @@
               "subContentId": "3edf7327-b96a-474e-8779-cee27eb3f112",
               "metadata": {
                 "contentType": "Shapes",
-                "defaultLanguage": "es",
+                "defaultLanguage": "fr",
                 "license": "U"
               }
             },
@@ -72,14 +72,14 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p style=\"text-align:center;\"><span style=\"font-size:1.625em;\"><strong>VÍDEO</strong></span></p>\n"
+                "text": "<p style=\"text-align:center;\"><span style=\"font-size:1.625em;\"><strong>VIDÉO</strong></span></p>\n"
               },
               "subContentId": "fce1d368-0835-455c-9e36-adf6320b2149",
               "metadata": {
                 "contentType": "Text",
                 "license": "U",
                 "title": "Unbenannt: Text",
-                "defaultLanguage": "es"
+                "defaultLanguage": "fr"
               }
             },
             "alwaysDisplayComments": false,
@@ -124,19 +124,19 @@
                   "loop": false
                 },
                 "l10n": {
-                  "name": "Vídeo",
-                  "loading": "Reproductor de vídeo cargando...",
-                  "noPlayers": "No se encontraron reproductores de vídeo que soporten el formato de vídeo dado.",
-                  "noSources": "Faltan las fuentes del vídeo.",
-                  "aborted": "El reproductor de medios ha sido abortado.",
-                  "networkFailure": "Falla de la red.",
-                  "cannotDecode": "No se pueden decodificar los medios.",
-                  "formatNotSupported": "Formato de vídeo no soportado.",
-                  "mediaEncrypted": "Medio encriptado.",
-                  "unknownError": "Error desconocido.",
-                  "invalidYtId": "ID de YouTube inválida.",
-                  "unknownYtId": "No se puede encontrar vídeo con la ID de YouTube dada.",
-                  "restrictedYt": "El propietario de este vídeo no permite que sea incrustado."
+                  "name": "Video",
+                  "loading": "Chargement du lecteur vidéo...",
+                  "noPlayers": "Aucun lecteur vidéo trouvé pour supporter le format video utilisé.",
+                  "noSources": "La vidéo n&#039;a pas de source associée.",
+                  "aborted": "La lecture du média a été abandonnée.",
+                  "networkFailure": "Problème de connexion au réseau.",
+                  "cannotDecode": "Impossible de décoder la vidéo.",
+                  "formatNotSupported": "Format vidéo non supporté.",
+                  "mediaEncrypted": "Vidéo cryptée.",
+                  "unknownError": "Erreur inconnue.",
+                  "invalidYtId": "Identifiant YouTube invalide.",
+                  "unknownYtId": "Impossible de trouver la vidéo avec cet identifiant YouTube.",
+                  "restrictedYt": "Le propriétaire de cette vidéo n&#039;autorise pas son inclusion."
                 },
                 "sources": [
                   {
@@ -153,7 +153,7 @@
                 "contentType": "Video",
                 "license": "U",
                 "title": "Unbenannt: Video",
-                "defaultLanguage": "es"
+                "defaultLanguage": "fr"
               }
             },
             "alwaysDisplayComments": false,
@@ -177,41 +177,41 @@
             "action": {
               "library": "H5P.DragText 1.10",
               "params": {
-                "taskDescription": "<p>¡Arrastra las palabras a las casillas correctas!</p>\n",
+                "taskDescription": "<p>Complétez les phrases !</p>\n",
                 "overallFeedback": [
                   {
                     "from": 0,
                     "to": 100
                   }
                 ],
-                "checkAnswer": "Comprobar",
-                "submitAnswer": "Enviar",
-                "tryAgain": "Reintentar",
-                "showSolution": "Mostrar solución",
-                "dropZoneIndex": "Zona de colocación @index.",
-                "empty": "La zona de Colocación @index está vacía.",
-                "contains": "la zona de Colocación @index contiene elemento @draggable.",
-                "ariaDraggableIndex": "@index de @count elementos que se pueden colocar.",
-                "tipLabel": "Mostrar pista",
-                "correctText": "¡Correcto!",
-                "incorrectText": "¡Incorrecto!",
-                "resetDropTitle": "Restablecer colocación",
-                "resetDropDescription": "¿Seguro que quieres restablecer esta zona de colocación?",
-                "grabbed": "Has cogido el elemento a arrastrar.",
-                "cancelledDragging": "Arrastre cancelado.",
-                "correctAnswer": "Respuesta correcta:",
-                "feedbackHeader": "Retroalimentación",
+                "checkAnswer": "Vérifier",
+                "submitAnswer": "Vérifier",
+                "tryAgain": "Recommencer",
+                "showSolution": "Voir la correction",
+                "dropZoneIndex": "Zone de dépôt @index.",
+                "empty": "La zone de dépôt @index est vide.",
+                "contains": "La zone de dépôt @index contient un élément déplaçable @draggable.",
+                "ariaDraggableIndex": "@index sur @count éléments déplaçables.",
+                "tipLabel": "Montrer l&#039;indice",
+                "correctText": "Correct !",
+                "incorrectText": "Incorrect !",
+                "resetDropTitle": "Reparamétrer le déplacement",
+                "resetDropDescription": "Etes-vous certain de vouloir reparamétrer cet élément déplaçable ?",
+                "grabbed": "L&#039;élément déplaçable est saisi.",
+                "cancelledDragging": "Annuler le déplacement.",
+                "correctAnswer": "Réponse correcte :",
+                "feedbackHeader": "Commentaire de retour",
                 "behaviour": {
                   "enableRetry": true,
                   "enableSolutionsButton": true,
                   "enableCheckButton": true,
                   "instantFeedback": false
                 },
-                "scoreBarLabel": "Has obtenido :num de un total de :total puntos",
-                "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
-                "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
-                "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Caroline du Sud* - État américain dans le sud-est\n*Appalaches* - Chaîne de montagnes à l&#039;ouest\n*Piedmont* - Région de collines au centre\n*Plaine côtière* - Zone plate près de la mer",
+                "scoreBarLabel": "Vous avez obtenu :num sur un total de :points",
+                "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+                "a11yShowSolution": "Afficher la solution. La tâche sera notée avec sa solution correcte.",
+                "a11yRetry": "Réessayer la tâche. Réinitialiser toutes les réponses et recommencer la tâche.",
+                "textField": "*côte atlantique* – La Caroline du Sud se trouve sur la ___ des États-Unis.\n*Columbia* – La capitale de cet État est ___.\n*fleuve Savannah* – Le ___ marque une grande partie de la frontière avec la Géorgie.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -220,7 +220,7 @@
                 "contentType": "Drag the Words",
                 "license": "U",
                 "title": "Términos 1",
-                "defaultLanguage": "es"
+                "defaultLanguage": "fr"
               },
               "subContentId": "4a94ce62-c440-4215-bc76-32408bcec41d"
             },
@@ -240,13 +240,13 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:1.5em;\"><strong>Términos importantes (1)</strong></span></p>\n"
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Mots-clés (1)</strong></span></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
                 "license": "U",
                 "title": "Unbenannt: Text",
-                "defaultLanguage": "es"
+                "defaultLanguage": "fr"
               },
               "subContentId": "e773caca-acd3-4ee8-9ed2-b80b588d3a60"
             },
@@ -271,41 +271,41 @@
             "action": {
               "library": "H5P.DragText 1.10",
               "params": {
-                "taskDescription": "<p>¡Arrastra las palabras a las casillas correctas!</p>\n",
+                "taskDescription": "<p>Complétez les phrases !</p>\n",
                 "overallFeedback": [
                   {
                     "from": 0,
                     "to": 100
                   }
                 ],
-                "checkAnswer": "Comprobar",
-                "submitAnswer": "Enviar",
-                "tryAgain": "Reintentar",
-                "showSolution": "Mostrar solución",
-                "dropZoneIndex": "Zona de colocación @index.",
-                "empty": "La zona de Colocación @index está vacía.",
-                "contains": "la zona de Colocación @index contiene elemento @draggable.",
-                "ariaDraggableIndex": "@index de @count elementos que se pueden colocar.",
-                "tipLabel": "Mostrar pista",
-                "correctText": "¡Correcto!",
-                "incorrectText": "¡Incorrecto!",
-                "resetDropTitle": "Restablecer colocación",
-                "resetDropDescription": "¿Seguro que quieres restablecer esta zona de colocación?",
-                "grabbed": "Has cogido el elemento a arrastrar.",
-                "cancelledDragging": "Arrastre cancelado.",
-                "correctAnswer": "Respuesta correcta:",
-                "feedbackHeader": "Retroalimentación",
+                "checkAnswer": "Vérifier",
+                "submitAnswer": "Vérifier",
+                "tryAgain": "Recommencer",
+                "showSolution": "Voir la correction",
+                "dropZoneIndex": "Zone de dépôt @index.",
+                "empty": "La zone de dépôt @index est vide.",
+                "contains": "La zone de dépôt @index contient un élément déplaçable @draggable.",
+                "ariaDraggableIndex": "@index sur @count éléments déplaçables.",
+                "tipLabel": "Montrer l&#039;indice",
+                "correctText": "Correct !",
+                "incorrectText": "Incorrect !",
+                "resetDropTitle": "Reparamétrer le déplacement",
+                "resetDropDescription": "Etes-vous certain de vouloir reparamétrer cet élément déplaçable ?",
+                "grabbed": "L&#039;élément déplaçable est saisi.",
+                "cancelledDragging": "Annuler le déplacement.",
+                "correctAnswer": "Réponse correcte :",
+                "feedbackHeader": "Commentaire de retour",
                 "behaviour": {
                   "enableRetry": true,
                   "enableSolutionsButton": true,
                   "enableCheckButton": true,
                   "instantFeedback": false
                 },
-                "scoreBarLabel": "Has obtenido :num de un total de :total puntos",
-                "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
-                "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
-                "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Savannah* - Grande rivière importante\n*Santee* - Autre grande rivière locale\n*Columbia* - Capitale et grande ville\n*Climat chaud* - Températures élevées surtout en été",
+                "scoreBarLabel": "Vous avez obtenu :num sur un total de :points",
+                "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+                "a11yShowSolution": "Afficher la solution. La tâche sera notée avec sa solution correcte.",
+                "a11yRetry": "Réessayer la tâche. Réinitialiser toutes les réponses et recommencer la tâche.",
+                "textField": "*Charleston* – La ville portuaire historique de ___ se trouve sur le littoral atlantique.\n*Congaree* – Le parc national de ___ protège une grande forêt de plaine inondable à l’intérieur des terres.\n*1788* – La Caroline du Sud a ratifié la Constitution des États-Unis en ___.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -314,7 +314,7 @@
                 "contentType": "Drag the Words",
                 "license": "U",
                 "title": "Términos 2",
-                "defaultLanguage": "es"
+                "defaultLanguage": "fr"
               },
               "subContentId": "b74a36f9-2aa3-417a-814c-50e58208f7b3"
             },
@@ -334,13 +334,13 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:1.5em;\"><strong>Términos importantes (2)</strong></span></p>\n"
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Mots-clés (2)</strong></span></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
                 "license": "U",
                 "title": "Unbenannt: Text",
-                "defaultLanguage": "es"
+                "defaultLanguage": "fr"
               },
               "subContentId": "be59e194-86c9-4928-9194-f6e496790bc1"
             },
@@ -365,41 +365,41 @@
             "action": {
               "library": "H5P.DragText 1.10",
               "params": {
-                "taskDescription": "<p>¡Completa las frases!</p>\n",
+                "taskDescription": "<p>Complétez les phrases !</p>\n",
                 "overallFeedback": [
                   {
                     "from": 0,
                     "to": 100
                   }
                 ],
-                "checkAnswer": "Comprobar",
-                "submitAnswer": "Enviar",
-                "tryAgain": "Reintentar",
-                "showSolution": "Mostrar solución",
-                "dropZoneIndex": "Zona de colocación @index.",
-                "empty": "La zona de Colocación @index está vacía.",
-                "contains": "la zona de Colocación @index contiene elemento @draggable.",
-                "ariaDraggableIndex": "@index de @count elementos que se pueden colocar.",
-                "tipLabel": "Mostrar pista",
-                "correctText": "¡Correcto!",
-                "incorrectText": "¡Incorrecto!",
-                "resetDropTitle": "Restablecer colocación",
-                "resetDropDescription": "¿Seguro que quieres restablecer esta zona de colocación?",
-                "grabbed": "Has cogido el elemento a arrastrar.",
-                "cancelledDragging": "Arrastre cancelado.",
-                "correctAnswer": "Respuesta correcta:",
-                "feedbackHeader": "Retroalimentación",
+                "checkAnswer": "Vérifier",
+                "submitAnswer": "Vérifier",
+                "tryAgain": "Recommencer",
+                "showSolution": "Voir la correction",
+                "dropZoneIndex": "Zone de dépôt @index.",
+                "empty": "La zone de dépôt @index est vide.",
+                "contains": "La zone de dépôt @index contient un élément déplaçable @draggable.",
+                "ariaDraggableIndex": "@index sur @count éléments déplaçables.",
+                "tipLabel": "Montrer l&#039;indice",
+                "correctText": "Correct !",
+                "incorrectText": "Incorrect !",
+                "resetDropTitle": "Reparamétrer le déplacement",
+                "resetDropDescription": "Etes-vous certain de vouloir reparamétrer cet élément déplaçable ?",
+                "grabbed": "L&#039;élément déplaçable est saisi.",
+                "cancelledDragging": "Annuler le déplacement.",
+                "correctAnswer": "Réponse correcte :",
+                "feedbackHeader": "Commentaire de retour",
                 "behaviour": {
                   "enableRetry": true,
                   "enableSolutionsButton": true,
                   "enableCheckButton": true,
                   "instantFeedback": false
                 },
-                "scoreBarLabel": "Has obtenido :num de un total de :total puntos",
-                "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
-                "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
-                "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La Caroline du Sud borde la Géorgie ...* - ... au sud du territoire.\n*Columbia se trouve environ au centre ...* - ... de l&#039;État américain.\n*Les montagnes à l&#039;ouest font partie ...* - ... de la chaîne des Appalaches.",
+                "scoreBarLabel": "Vous avez obtenu :num sur un total de :points",
+                "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+                "a11yShowSolution": "Afficher la solution. La tâche sera notée avec sa solution correcte.",
+                "a11yRetry": "Réessayer la tâche. Réinitialiser toutes les réponses et recommencer la tâche.",
+                "textField": "La Caroline du Sud se trouve sur la *côte atlantique* des États-Unis.\nLa capitale de cet État est *Columbia*.\nLe *fleuve Savannah* marque une grande partie de la frontière avec la Géorgie.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -408,7 +408,7 @@
                 "contentType": "Drag the Words",
                 "license": "U",
                 "title": "Registros",
-                "defaultLanguage": "es"
+                "defaultLanguage": "fr"
               },
               "subContentId": "fc5741fc-cbfd-45c8-9433-cf39572a4b81"
             },
@@ -428,13 +428,13 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:1.5em;\"><strong>Frases completas (1)</strong></span></p>\n"
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Complétez les phrases (1)</strong></span></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
                 "license": "U",
                 "title": "Unbenannt: Text",
-                "defaultLanguage": "es"
+                "defaultLanguage": "fr"
               },
               "subContentId": "ecb45d14-3fe2-4a02-ab8f-6c03ba60ef4c"
             },
@@ -459,41 +459,41 @@
             "action": {
               "library": "H5P.DragText 1.10",
               "params": {
-                "taskDescription": "<p>¡Completa las frases!</p>\n",
+                "taskDescription": "<p>Complétez les phrases !</p>\n",
                 "overallFeedback": [
                   {
                     "from": 0,
                     "to": 100
                   }
                 ],
-                "checkAnswer": "Comprobar",
-                "submitAnswer": "Enviar",
-                "tryAgain": "Reintentar",
-                "showSolution": "Mostrar solución",
-                "dropZoneIndex": "Zona de colocación @index.",
-                "empty": "La zona de Colocación @index está vacía.",
-                "contains": "la zona de Colocación @index contiene elemento @draggable.",
-                "ariaDraggableIndex": "@index de @count elementos que se pueden colocar.",
-                "tipLabel": "Mostrar pista",
-                "correctText": "¡Correcto!",
-                "incorrectText": "¡Incorrecto!",
-                "resetDropTitle": "Restablecer colocación",
-                "resetDropDescription": "¿Seguro que quieres restablecer esta zona de colocación?",
-                "grabbed": "Has cogido el elemento a arrastrar.",
-                "cancelledDragging": "Arrastre cancelado.",
-                "correctAnswer": "Respuesta correcta:",
-                "feedbackHeader": "Retroalimentación",
+                "checkAnswer": "Vérifier",
+                "submitAnswer": "Vérifier",
+                "tryAgain": "Recommencer",
+                "showSolution": "Voir la correction",
+                "dropZoneIndex": "Zone de dépôt @index.",
+                "empty": "La zone de dépôt @index est vide.",
+                "contains": "La zone de dépôt @index contient un élément déplaçable @draggable.",
+                "ariaDraggableIndex": "@index sur @count éléments déplaçables.",
+                "tipLabel": "Montrer l&#039;indice",
+                "correctText": "Correct !",
+                "incorrectText": "Incorrect !",
+                "resetDropTitle": "Reparamétrer le déplacement",
+                "resetDropDescription": "Etes-vous certain de vouloir reparamétrer cet élément déplaçable ?",
+                "grabbed": "L&#039;élément déplaçable est saisi.",
+                "cancelledDragging": "Annuler le déplacement.",
+                "correctAnswer": "Réponse correcte :",
+                "feedbackHeader": "Commentaire de retour",
                 "behaviour": {
                   "enableRetry": true,
                   "enableSolutionsButton": true,
                   "enableCheckButton": true,
                   "instantFeedback": false
                 },
-                "scoreBarLabel": "Has obtenido :num de un total de :total puntos",
-                "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
-                "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
-                "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La plaine côtière s&#039;étend jusqu&#039;à ...* - ... l&#039;océan Atlantique à l&#039;est.\n*Les rivières Savannah et Santee ...* - ... se jettent dans l&#039;océan.\n*Le climat est chaud et humide ...* - ... surtout pendant l&#039;été.",
+                "scoreBarLabel": "Vous avez obtenu :num sur un total de :points",
+                "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+                "a11yShowSolution": "Afficher la solution. La tâche sera notée avec sa solution correcte.",
+                "a11yRetry": "Réessayer la tâche. Réinitialiser toutes les réponses et recommencer la tâche.",
+                "textField": "La ville portuaire historique de *Charleston* se trouve sur le littoral atlantique.\nLe parc national de *Congaree* protège une grande forêt de plaine inondable à l’intérieur des terres.\nLa Caroline du Sud a ratifié la Constitution des États-Unis en *1788*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -502,7 +502,7 @@
                 "contentType": "Drag the Words",
                 "license": "U",
                 "title": "Registros",
-                "defaultLanguage": "es"
+                "defaultLanguage": "fr"
               },
               "subContentId": "a8bdf3b3-dac7-40e5-bdfd-f199401a2c3e"
             },
@@ -522,13 +522,13 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:1.5em;\"><strong>Frases completas (2)</strong></span></p>\n"
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Complétez les phrases (2)</strong></span></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
                 "license": "U",
                 "title": "Unbenannt: Text",
-                "defaultLanguage": "es"
+                "defaultLanguage": "fr"
               },
               "subContentId": "1351cab9-7952-442e-bc32-7d4a3895ab3d"
             },
@@ -553,13 +553,13 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:1.5em;\"><strong>¿Verdadero o falso?</strong></span></p>\n"
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Choisissez les affirmations vraies</strong></span></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
                 "license": "U",
                 "title": "Unbenannt: Text",
-                "defaultLanguage": "es"
+                "defaultLanguage": "fr"
               },
               "subContentId": "3f4bfb9e-6eb5-4097-abf6-f0c1308dfc3f"
             },
@@ -579,44 +579,44 @@
             "action": {
               "library": "H5P.Summary 1.10",
               "params": {
-                "intro": "<p>Elija la afirmación correcta</p>\n",
+                "intro": "<p>Choisissez l'affirmation correcte</p>\n",
                 "overallFeedback": [
                   {
                     "from": 0,
                     "to": 100
                   }
                 ],
-                "solvedLabel": "Progreso:",
-                "scoreLabel": "Respuestas incorrectas:",
-                "resultLabel": "Tu resultado",
-                "labelCorrect": "Correcta.",
-                "labelIncorrect": "¡Incorrecto! Por favor inténtalo otra vez.",
-                "alternativeIncorrectLabel": "Incorrecto",
-                "labelCorrectAnswers": "Respuestas correctas.",
-                "tipButtonLabel": "Mostrar pista",
-                "scoreBarLabel": "Has conseguido :num de un total de :total puntos",
-                "progressText": "Progreso :num de :total",
+                "solvedLabel": "Progression :",
+                "scoreLabel": "Erreurs :",
+                "resultLabel": "Votre résultat :",
+                "labelCorrect": "Correct.",
+                "labelIncorrect": "Incorrect! Please try again.",
+                "alternativeIncorrectLabel": "Incorrect",
+                "labelCorrectAnswers": "Réponses correctes.",
+                "tipButtonLabel": "Montrer l&#039;indice",
+                "scoreBarLabel": "Vous avez :num points sur un total de :total",
+                "progressText": "Progression de :num sur :total",
                 "summaries": [
                   {
                     "summary": [
-                      "La Caroline du Sud borde la Caroline du Nord.",
-                      "La Caroline du Sud est au nord-ouest des États-Unis."
+                      "La Caroline du Sud se trouve sur la côte atlantique des États-Unis.",
+                      "La Caroline du Sud se trouve sur la côte pacifique des États-Unis."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Columbia est la capitale de l'État.",
-                      "La capitale est Charleston."
+                      "La capitale de cet État est Columbia.",
+                      "La capitale de cet État est Charleston."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Le climat est chaud et humide.",
-                      "Il ne pleut jamais en Caroline du Sud."
+                      "Le fleuve Savannah marque une grande partie de la frontière avec la Géorgie.",
+                      "Le Missouri marque une grande partie de la frontière avec la Géorgie."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -628,7 +628,7 @@
                 "contentType": "Summary",
                 "license": "U",
                 "title": "¿Verdadero o falso?",
-                "defaultLanguage": "es"
+                "defaultLanguage": "fr"
               }
             },
             "alwaysDisplayComments": false,
@@ -652,13 +652,13 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:1.5em;\"><strong>Preguntas</strong></span></p>\n"
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Complétez les affirmations</strong></span></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
                 "license": "U",
                 "title": "Unbenannt: Text",
-                "defaultLanguage": "es"
+                "defaultLanguage": "fr"
               },
               "subContentId": "303d8e49-9df8-4ebb-bb74-21e0f7344e25"
             },
@@ -694,74 +694,74 @@
                   "passPercentage": 100
                 },
                 "l10n": {
-                  "nextButtonLabel": "Siguiente pregunta",
-                  "showSolutionButtonLabel": "Mostrar solución",
-                  "retryButtonLabel": "Intentar de nuevo",
-                  "solutionViewTitle": "Lista Solución",
-                  "correctText": "¡Correcto!",
-                  "incorrectText": "¡Incorrecto!",
-                  "muteButtonLabel": "Silenciar sonido de retroalimentación",
-                  "closeButtonLabel": "Cerrar",
-                  "slideOfTotal": "Diapositiva :num de :total",
-                  "scoreBarLabel": "Has conseguido :num de un total de :total puntos",
-                  "solutionListQuestionNumber": "Pregunta :num",
-                  "a11yShowSolution": "Mostrar la solución. La tarea se calificará con su solución correcta.",
-                  "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                  "shouldSelect": "Debería haber sido seleccionada",
-                  "shouldNotSelect": "NO debería haber sido seleccionada"
+                  "nextButtonLabel": "Question suivante",
+                  "showSolutionButtonLabel": "Voir la solution",
+                  "retryButtonLabel": "Correction",
+                  "solutionViewTitle": "Recommencer",
+                  "correctText": "Correct !",
+                  "incorrectText": "Incorrect !",
+                  "muteButtonLabel": "Couper les retours sons",
+                  "closeButtonLabel": "Fermer",
+                  "slideOfTotal": "Diapositive :num sur :total",
+                  "scoreBarLabel": "Vous avez :num points sur un total de :total",
+                  "solutionListQuestionNumber": "Question :num",
+                  "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+                  "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
+                  "shouldSelect": "Should have been selected",
+                  "shouldNotSelect": "Should not have been selected"
                 },
                 "choices": [
                   {
-                    "question": "Quelle ville est la capitale de la Caroline du Sud ?",
+                    "question": "La Caroline du Sud se trouve sur la ___ des États-Unis.",
                     "answers": [
-                      "Columbia",
-                      "Charleston",
-                      "Savannah"
+                      "côte atlantique",
+                      "côte pacifique",
+                      "rive du lac Michigan"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Où se situe la Caroline du Sud aux États-Unis ?",
+                    "question": "La capitale de cet État est ___.",
                     "answers": [
-                      "Sud-est",
-                      "Nord-ouest",
-                      "Nord-est"
+                      "Columbia",
+                      "Charleston",
+                      "Greenville"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Quelle chaîne de montagnes est à l'ouest ?",
+                    "question": "Le ___ marque une grande partie de la frontière avec la Géorgie.",
                     "answers": [
-                      "Appalaches",
-                      "Rocheuses",
-                      "Sierra Nevada"
+                      "fleuve Savannah",
+                      "Missouri",
+                      "fleuve Hudson"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Quelle région géographique est au centre ?",
+                    "question": "La ville portuaire historique de ___ se trouve sur le littoral atlantique.",
                     "answers": [
-                      "Piedmont",
-                      "Plaine côtière",
-                      "Montagnes"
+                      "Charleston",
+                      "Greenville",
+                      "Columbia"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Quelle rivière ne fait pas partie de la Caroline du Sud ?",
+                    "question": "Le parc national de ___ protège une grande forêt de plaine inondable à l’intérieur des terres.",
                     "answers": [
-                      "Mississippi",
-                      "Savannah",
-                      "Santee"
+                      "Congaree",
+                      "Acadia",
+                      "Crater Lake"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Quel port est important pour le commerce ?",
+                    "question": "La Caroline du Sud a ratifié la Constitution des États-Unis en ___.",
                     "answers": [
-                      "Charleston",
-                      "Columbia",
-                      "Atlanta"
+                      "1788",
+                      "1803",
+                      "1863"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }
@@ -772,7 +772,7 @@
                 "contentType": "Single Choice Set",
                 "license": "U",
                 "title": "Preguntas",
-                "defaultLanguage": "es"
+                "defaultLanguage": "fr"
               }
             },
             "alwaysDisplayComments": false,
@@ -816,53 +816,53 @@
     }
   },
   "l10n": {
-    "slide": "Diapositiva",
-    "score": "Puntuación",
-    "yourScore": "Tu puntuación",
-    "maxScore": "Puntuación Máxima",
+    "slide": "Diapositive",
+    "score": "Score",
+    "yourScore": "Votre score",
+    "maxScore": "Score maximum",
     "total": "Total",
-    "totalScore": "Puntuación Total",
-    "showSolutions": "Mostrar soluciones",
-    "retry": "Intentar de nuevo",
-    "exportAnswers": "Exportar texto",
-    "hideKeywords": "Ocultar lista de palabras clave",
-    "showKeywords": "Mostrar lista de palabras clave",
-    "fullscreen": "Pantalla Completa",
-    "exitFullscreen": "Salir de Pantalla completa",
-    "prevSlide": "Diapositiva anterior",
-    "nextSlide": "Diapositiva siguiente",
-    "currentSlide": "Diapositiva actual",
-    "lastSlide": "Última Diapositiva",
-    "solutionModeTitle": "Salir del modo de solución",
-    "solutionModeText": "Modo de solución",
-    "summaryMultipleTaskText": "Tareas múltiples",
-    "scoreMessage": "Has obtenido:",
-    "shareFacebook": "Compartir en Facebook",
-    "shareTwitter": "Compartir en Twitter",
-    "shareGoogle": "Compartir en Google+",
-    "summary": "Resumen",
-    "solutionsButtonTitle": "Mostrar comentarios",
-    "printTitle": "Imprimir",
-    "printIngress": "¿Cómo te gustaría imprimir esta presentación?",
-    "printAllSlides": "Imprimir todas las diapositivas",
-    "printCurrentSlide": "Imprimir diapositiva actual",
-    "noTitle": "Sin título",
-    "accessibilitySlideNavigationExplanation": "Usa las flecha izquierda y derecha para cambiar la diapositiva en esa dirección siempre que se haya seleccionado el lienzo",
-    "accessibilityCanvasLabel": "Lienzo de presentación. Usa las flechas izquierda y derecha para moverte entre diapositivas.",
-    "containsNotCompleted": "@slideName contiene una interacción no completada",
-    "containsCompleted": "@slideName contiene una interacción completada",
-    "slideCount": "Diapositiva @index de @total",
-    "containsOnlyCorrect": "@slideName solamente contiene respuestas correctas",
-    "containsIncorrectAnswers": "@slideName contiene respuestas incorrectas",
-    "shareResult": "Compartir resultado",
-    "accessibilityTotalScore": "Has obtenido @score de un total de @maxScore puntos",
-    "accessibilityEnteredFullscreen": "Has pasado a pantalla completa",
-    "accessibilityExitedFullscreen": "Has salido de pantalla completa",
-    "confirmDialogHeader": "Envía tus respuestas",
-    "confirmDialogText": "Esto enviará tus resultados, ¿quieres continuar?",
-    "confirmDialogConfirmText": "Enviar y ver resultados",
-    "accessibilityProgressBarLabel": "Elegir diapositiva para mostrar",
-    "slideshowNavigationLabel": "Navegación por la presentación de diapositivas",
+    "totalScore": "Score total",
+    "showSolutions": "Voir la correction",
+    "retry": "Recommencer",
+    "exportAnswers": "Exporter",
+    "hideKeywords": "Cacher la liste des mots-clés",
+    "showKeywords": "Afficher la liste des mots-clés",
+    "fullscreen": "Plein écran",
+    "exitFullscreen": "Quitter le plein écran",
+    "prevSlide": "Diapositive précédente",
+    "nextSlide": "Diapositive suivante",
+    "currentSlide": "Diapositive courante",
+    "lastSlide": "Dernière diapositive",
+    "solutionModeTitle": "Sortir du mode &quot;Correction&quot;",
+    "solutionModeText": "Passer en mode &quot;correction&quot;",
+    "summaryMultipleTaskText": "Activités multiples",
+    "scoreMessage": "Votre score :",
+    "shareFacebook": "Partager sur Facebook",
+    "shareTwitter": "Partager sur Twitter",
+    "shareGoogle": "Partager sur Google+",
+    "summary": "Résumé",
+    "solutionsButtonTitle": "Afficher les commentaires",
+    "printTitle": "Imprimer",
+    "printIngress": "Comment souhaitez-vous imprimer cette présentation ?",
+    "printAllSlides": "Imprimer toutes les diapositives",
+    "printCurrentSlide": "Imprimer la diapositive courante",
+    "noTitle": "Sans intitulé",
+    "accessibilitySlideNavigationExplanation": "Utilisez les flèches gauche et droite pour pour naviguer entre les diapositives",
+    "accessibilityCanvasLabel": "Zone de présentation. Utilisez les flèches gauche et droite pour naviguer entre les diapositives.",
+    "containsNotCompleted": "@slideName contient des interactions incomplètes",
+    "containsCompleted": "@slideName ccontient des interactions complètes",
+    "slideCount": "Diapositive a @index de @total",
+    "containsOnlyCorrect": "toutes les réponses sont bonnes sur @slideName",
+    "containsIncorrectAnswers": "@slideName contient des réponses incorrectes",
+    "shareResult": "Partager le résultat",
+    "accessibilityTotalScore": "Vous avez obtenu @score sur @maxScore points au total",
+    "accessibilityEnteredFullscreen": "Mode plein-écran activé",
+    "accessibilityExitedFullscreen": "Mode plein-écran désactivé",
+    "confirmDialogHeader": "Envoyer vos réponses",
+    "confirmDialogText": "Cette action va envoyer vos réponses, voulez-vous continuer?",
+    "confirmDialogConfirmText": "Envoyer et voir les résultats",
+    "accessibilityProgressBarLabel": "Choose slide to display",
+    "slideshowNavigationLabel": "Slideshow navigation",
     "confirmDialogConfirmLabel": "Confirm",
     "confirmDialogCancelLabel": "Cancel"
   }

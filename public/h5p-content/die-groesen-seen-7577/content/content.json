@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Obere See ...* - ... ist der größte aller Seen.\n*Toronto liegt am Ontariosee ...* - ... und ist wirtschaftlich wichtig.\n*Manitoulin Island ...* - ... ist die größte Insel im Huronsee.",
+                "textField": "Zu den fünf Großen Seen zählen Oberer See, Michigansee, Huronsee, Eriesee und *Ontariosee*.\nAus dem Ontariosee fließt das Wasser der Großen Seen zum Atlantik über *den Sankt-Lorenz-Strom*.\nDas invasive Meerneunauge schädigt viele Fische in den Großen Seen, weil es *als Parasit an ihnen lebt*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Gletscher haben die Form ...* - ... der Seen geprägt.\n*Schiffe transportieren Waren ...* - ... über die Großen Seen.\n*Die Niagarafälle ...* - ... haben eine Fallhöhe von 51 Metern.",
+                "textField": "Der *Michigansee* liegt als einziger der fünf Großen Seen ganz in den USA.\n*Manitoulin Island* im Huronsee ist die größte Insel der Großen Seen.\nDie *Niagarafälle* liegen am Abfluss des Eriesees zum Ontariosee.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Die Großen Seen liegen zwischen USA und Kanada.",
-                      "Der Obere See liegt komplett in Kanada."
+                      "Zu den fünf Großen Seen zählen Oberer See, Michigansee, Huronsee, Eriesee und Ontariosee.",
+                      "Zu den fünf Großen Seen zählen Oberer See, Michigansee, Huronsee, Eriesee und Großer Salzsee."
                     ],
                     "subContentId": "260ee08d-bf1a-4407-8ccf-a4879ec6e162",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Michigansee liegt komplett in den USA.",
-                      "Alle Inseln sind unbewohnt."
+                      "Aus dem Ontariosee fließt das Wasser der Großen Seen zum Atlantik über den Sankt-Lorenz-Strom.",
+                      "Aus dem Ontariosee fließt das Wasser der Großen Seen zum Atlantik über den Ohio River."
                     ],
                     "subContentId": "99b566ec-ffb0-44a7-88cc-524282501bbf",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Chicago liegt am Michigansee.",
-                      "Die Großen Seen entwässern ins Mittelmeer."
+                      "Das invasive Meerneunauge schädigt viele Fische in den Großen Seen, weil es als Parasit an ihnen lebt.",
+                      "Das invasive Meerneunauge schädigt viele Fische in den Großen Seen, weil es ihren Lebensraum in Salzwasser umwandelt."
                     ],
                     "subContentId": "40fb99f4-8cca-447d-9dc0-822120641410",
                     "tip": ""
@@ -697,11 +697,11 @@
                 },
                 "choices": [
                   {
-                    "question": "Wie viele Große Seen gibt es?",
+                    "question": "Zu den fünf Großen Seen zählen Oberer See, Michigansee, Huronsee, Eriesee und ___.",
                     "answers": [
-                      "Fünf",
-                      "Drei",
-                      "Sechs"
+                      "Ontariosee",
+                      "Großer Salzsee",
+                      "Lake Champlain"
                     ],
                     "subContentId": "026f27b1-9810-4d44-9257-ebd53557f65d"
                   },
@@ -724,11 +724,11 @@
                     "subContentId": "c799700e-918d-49a9-a89b-367572f1819b"
                   },
                   {
-                    "question": "Wie hoch liegt der Obere See über Meer?",
+                    "question": "Aus dem Ontariosee fließt das Wasser der Großen Seen zum Atlantik über ___.",
                     "answers": [
-                      "183 Meter",
-                      "75 Meter",
-                      "51 Meter"
+                      "den Sankt-Lorenz-Strom",
+                      "den Ohio River",
+                      "den Hudson River als direkten natürlichen Abfluss"
                     ],
                     "subContentId": "879d554d-f0e3-4c8b-bb6c-32818df8f2de"
                   },
@@ -742,11 +742,11 @@
                     "subContentId": "2527c8b7-0080-480c-880e-f43d0a116fe7"
                   },
                   {
-                    "question": "Welches Tier ist invasive Art?",
+                    "question": "Das invasive Meerneunauge schädigt viele Fische in den Großen Seen, weil es ___.",
                     "answers": [
-                      "Meerneunauge",
-                      "Lachs",
-                      "Biber"
+                      "als Parasit an ihnen lebt",
+                      "ihren Lebensraum in Salzwasser umwandelt",
+                      "die Verbindung zwischen den Seen mechanisch versperrt"
                     ],
                     "subContentId": "75981344-43a4-4d47-b21b-9ba40d2d4f38"
                   }

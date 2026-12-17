@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Vulcanismo* - actividad de los volcanes\n*Magma* - roca fundida bajo la superficie\n*Erupción* - salida violenta de magma o gases\n*Tectónica* - estudio del movimiento de placas",
+                "textField": "*Vulcanismo* - actividad de los volcanes\n*Magma* - roca fundida bajo la superficie\n*Erupción* - salida de lava, gases o material fragmentado que puede ser explosiva o efusiva\n*Tectónica* - estudio del movimiento de placas",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Subducción* - hundimiento de una placa bajo otra\n*Falla transformante* - zona donde placas se deslizan\n*Cámara magmática* - espacio con magma bajo un volcán\n*Anillo de Fuego* - región sísmica del Pacífico",
+                "textField": "*Subducción* - hundimiento de una placa bajo otra\n*Falla transformante* - límite en el que dos placas se desplazan lateralmente una respecto de la otra\n*Cámara magmática* - espacio con magma bajo un volcán\n*Anillo de Fuego* - cinturón de volcanes y actividad sísmica alrededor de gran parte del océano Pacífico",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El magma sube lentamente a la superficie ...* - ... creando presión en la corteza.\n*Los terremotos liberan energía acumulada ...* - ... causando fuertes sacudidas terrestres.\n*La actividad tectónica cambia el paisaje ...* - ... alterando ciudades y ecosistemas enteros.",
+                "textField": "En una zona de subducción se pueden producir sismos y volcanismo porque una placa *se hunde* bajo otra.\nAl moverse, el magma puede fracturar roca y provocar pequeños *sismos*.\nUna serie de sismos pequeños cerca de un volcán puede indicar *movimiento de magma* sin demostrar que habrá una erupción.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Pequeños terremotos en un volcán ...* - ... anuncian posible actividad eruptiva.\n*Las placas se mueven constantemente ...* - ... generando tensiones en su contacto.\n*Una erupción puede seguir a un sismo ...* - ... si aumenta la presión interna.",
+                "textField": "Para evaluar la actividad de un volcán se comparan sismos, gases y *deformación* del suelo.\nUn sismo grande puede influir en un volcán cercano en ciertas condiciones, pero no es una causa *habitual* de erupciones.\nLa energía de un sismo se transmite en forma de ondas *sísmicas*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "El magma asciende por grietas o cráteres.",
-                      "Las erupciones siempre causan terremotos."
+                      "En una zona de subducción se pueden producir sismos y volcanismo porque una placa se hunde bajo otra.",
+                      "En una zona de subducción se pueden producir sismos y volcanismo porque una placa se aleja sin hundirse bajo otra."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los terremotos liberan ondas sísmicas.",
-                      "Los terremotos solo ocurren bajo el mar."
+                      "Una serie de sismos pequeños cerca de un volcán puede indicar movimiento de magma sin demostrar que habrá una erupción.",
+                      "Una serie de sismos pequeños cerca de un volcán puede indicar aumento de la marejada costera sin demostrar que habrá una erupción."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Una erupción puede ser precedida por un terremoto.",
-                      "El magma no puede mover el subsuelo."
+                      "Un sismo grande puede influir en un volcán cercano en ciertas condiciones, pero no es una causa habitual de erupciones.",
+                      "Un sismo grande puede influir en un volcán cercano en ciertas condiciones, pero no es una causa posible en algunos casos de erupciones."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué causa un terremoto?",
+                    "question": "En una zona de subducción se pueden producir sismos y volcanismo porque una placa ___ bajo otra.",
                     "answers": [
-                      "Liberación de tensiones en la corteza",
-                      "Evaporación de magma",
-                      "Movimiento del viento"
+                      "se hunde",
+                      "se aleja sin hundirse",
+                      "permanece inmóvil"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué es el Anillo de Fuego?",
+                    "question": "Al moverse, el magma puede fracturar roca y provocar pequeños ___.",
                     "answers": [
-                      "Zona sísmica del Pacífico",
-                      "Un volcán en Islandia",
-                      "Una cordillera montañosa"
+                      "sismos",
+                      "ciclones",
+                      "cambios de la duración del día"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué puede preceder una erupción?",
+                    "question": "Una serie de sismos pequeños cerca de un volcán puede indicar ___ sin demostrar que habrá una erupción.",
                     "answers": [
-                      "Un fuerte terremoto",
-                      "Una tormenta",
-                      "Un huracán"
+                      "movimiento de magma",
+                      "aumento de la marejada costera",
+                      "cambio en la órbita de la Tierra"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué indica una serie de sismos pequeños en un volcán?",
+                    "question": "Para evaluar la actividad de un volcán se comparan sismos, gases y ___ del suelo.",
                     "answers": [
-                      "Ascenso de magma",
-                      "Fin de la actividad",
-                      "Enfriamiento del magma"
+                      "deformación",
+                      "nombres de las estaciones",
+                      "distancia al ecuador como único indicador"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Dónde ocurre comúnmente el vulcanismo?",
+                    "question": "Un sismo grande puede influir en un volcán cercano en ciertas condiciones, pero no es una causa ___ de erupciones.",
                     "answers": [
-                      "En los bordes de placas",
-                      "En desiertos sin actividad",
-                      "En zonas sin montañas"
+                      "habitual",
+                      "posible en algunos casos",
+                      "que deba evaluarse con otros datos"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué pueden causar los volcanes durante una erupción?",
+                    "question": "La energía de un sismo se transmite en forma de ondas ___.",
                     "answers": [
-                      "Terremotos locales",
-                      "Huracanes",
-                      "Mareas rojas"
+                      "sísmicas",
+                      "de radio",
+                      "de luz"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

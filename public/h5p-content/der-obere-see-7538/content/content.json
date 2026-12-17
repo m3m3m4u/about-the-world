@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Obere See ...* - ... liegt zwischen Kanada und USA.\n*Die Keweenaw-Halbinsel ...* - ... ragt weit in den See.\n*Der Saint Louis River ...* - ... ist ein wichtiger Zufluss.",
+                "textField": "Der Obere See ist mit rund 82.100 Quadratkilometern der größte der fünf Großen Seen nach seiner *Wasserfläche*.\nDie größte Insel im Oberen See ist *Isle Royale*.\nAm Oberen See verläuft eine internationale Grenze zwischen den USA und *Kanada*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Schiffe überwinden Höhenunterschiede ...* - ... durch die Soo Locks.\n*Touristen genießen im Sommer ...* - ... Bootfahren und Wandern dort.\n*Die Wasserqualität ...* - ... ist die beste aller Großen Seen.",
+                "textField": "Der Saint Marys River leitet Wasser aus dem Oberen See zum *Huronsee*.\nAn die US-Seite grenzen Minnesota, *Wisconsin* und Michigan.\nDer Frachter *Edmund Fitzgerald* sank 1975 bei einem Sturm.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Der Obere See liegt an der Grenze von Kanada.",
-                      "Der Obere See ist kleiner als Österreich."
+                      "Der Obere See ist mit rund 82.100 Quadratkilometern der größte der fünf Großen Seen nach seiner Wasserfläche.",
+                      "Der Obere See ist mit rund 82.100 Quadratkilometern der größte der fünf Großen Seen nach seiner Durchschnittstiefe."
                     ],
                     "subContentId": "f79a06f6-16d0-4008-a9ff-39d6449df1cf",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die Isle Royale ist die größte Insel im See.",
-                      "Der See liegt ausschließlich in den USA."
+                      "Die größte Insel im Oberen See ist Isle Royale.",
+                      "Die größte Insel im Oberen See ist Manitoulin Island."
                     ],
                     "subContentId": "e507ddb7-c01e-42d3-8592-b115145c9a2a",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Saint Marys River führt Wasser aus dem See.",
-                      "Es gibt viele Industrieanlagen an den Ufern."
+                      "Am Oberen See verläuft eine internationale Grenze zwischen den USA und Kanada.",
+                      "Am Oberen See verläuft eine internationale Grenze zwischen den USA und Mexiko."
                     ],
                     "subContentId": "78c965d1-140f-42e5-b167-bda3507fa67f",
                     "tip": ""
@@ -697,20 +697,20 @@
                 },
                 "choices": [
                   {
-                    "question": "Welche Fläche hat der Obere See?",
+                    "question": "Der Obere See ist mit rund 82.100 Quadratkilometern der größte der fünf Großen Seen nach seiner ___.",
                     "answers": [
-                      "82.103 Quadratkilometer",
-                      "29.847 Quadratkilometer",
-                      "52.256 Quadratkilometer"
+                      "Wasserfläche",
+                      "Durchschnittstiefe",
+                      "Zahl der großen Hafenstädte"
                     ],
                     "subContentId": "a5d5fbbf-4463-44d2-943b-e6caccffe957"
                   },
                   {
-                    "question": "Welche Insel ist die größte im Oberen See?",
+                    "question": "Die größte Insel im Oberen See ist ___.",
                     "answers": [
                       "Isle Royale",
-                      "Keweenaw",
-                      "Grand Marais"
+                      "Manitoulin Island",
+                      "Mackinac Island"
                     ],
                     "subContentId": "8ff88e8b-d6fd-41b4-8fd1-8dc22271448d"
                   },
@@ -733,20 +733,20 @@
                     "subContentId": "5d7e5c40-3980-4612-9474-f675fb972906"
                   },
                   {
-                    "question": "Welche Aktivität ist im Winter am Oberen See beliebt?",
+                    "question": "Am Oberen See verläuft eine internationale Grenze zwischen den USA und ___.",
                     "answers": [
-                      "Skilanglauf",
-                      "Segeln",
-                      "Schwimmen"
+                      "Kanada",
+                      "Mexiko",
+                      "Grönland"
                     ],
                     "subContentId": "64851308-d723-4ca6-93d8-5c9bb8293ed7"
                   },
                   {
-                    "question": "Wie heißt das berühmte gesunkene Frachtschiff?",
+                    "question": "Das 1975 auf dem Oberen See gesunkene Frachtschiff hieß ___.",
                     "answers": [
                       "Edmund Fitzgerald",
-                      "Titanic",
-                      "Queen Mary"
+                      "RMS Titanic",
+                      "SS Andrea Doria"
                     ],
                     "subContentId": "ced16faf-33eb-4271-81d8-2269e2a9bcd9"
                   }

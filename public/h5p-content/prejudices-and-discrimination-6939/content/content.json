@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Prejudices* - fixed, unfounded opinions about others\n*Stereotypes* - oversimplified generalizations about a group\n*Discrimination* - unfair treatment based on characteristics\n*Exaggerated* - made larger or more important than reality",
+                "textField": "*Prejudices* - preconceived attitudes towards people based on perceived group membership\n*Stereotypes* - generalised beliefs about a group that overlook differences among its members\n*Discrimination* - unfair treatment based on an actual or perceived group membership or characteristic\n*Exaggerated* - made larger or more important than reality",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Prejudices can lead to false perceptions ...* - ... about people or groups.\n*Discrimination can happen in many life areas ...* - ... like school or the workplace.\n*Treating others with respect reduces ...* - ... the chances of discrimination.",
+                "textField": "A generalised belief about a group's members is a *stereotype*.\nAn unfavourable attitude based on someone being perceived as a member of a group is *prejudice*.\nRefusing someone a service because of their ethnicity is an example of *discrimination*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Discrimination can trigger feelings of injustice ...* - ... and frustration in those affected.\n*Society helps prevent discrimination ...* - ... through laws and education.\n*By interacting with others, we  ...* - ...  can challenge our own prejudices.",
+                "textField": "A stairs-only entrance may place a disproportionate *burden* on visitors who cannot use stairs.\nEvaluating applicants with consistent criteria relevant to the work can help reduce biased *decisions*.\nLearning about a person as an individual challenges the assumption that group membership predicts all of their *traits*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Prejudices are based on stereotypes and assumptions.",
-                      "Prejudices are always based on real facts."
+                      "A generalised belief about a group's members is a stereotype.",
+                      "A generalised belief about a group's members is a policy."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Discrimination can occur at school or work.",
-                      "Discrimination only happens in the workplace."
+                      "Refusing someone a service because of their ethnicity is an example of discrimination.",
+                      "Refusing someone a service because of their ethnicity is an example of fair selection."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Society can help prevent prejudices and discrimination.",
-                      "Media has no influence on prejudices."
+                      "Evaluating applicants with consistent criteria relevant to the work can help reduce biased decisions.",
+                      "Evaluating applicants with consistent criteria relevant to the work can help reduce biased qualifications."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What is the main cause of prejudices?",
+                    "question": "A generalised belief about a group's members is a ___.",
                     "answers": [
-                      "They arise from experiences or information",
-                      "They are always based on facts.",
-                      "They are caused by genetics."
+                      "stereotype",
+                      "policy",
+                      "legal ruling"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What does discrimination mean?",
+                    "question": "An unfavourable attitude based on someone being perceived as a member of a group is ___.",
                     "answers": [
-                      "Unfair treatment based on characteristics",
-                      "Respecting everyone equally.",
-                      "Offering everyone the same opportunities."
+                      "prejudice",
+                      "an inference from individual evidence alone",
+                      "a recruitment criterion"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "How can society help prevent discrimination?",
+                    "question": "Refusing someone a service because of their ethnicity is an example of ___.",
                     "answers": [
-                      "Through laws and rules",
-                      "By encouraging prejudice.",
-                      "By ignoring differences."
+                      "discrimination",
+                      "fair selection",
+                      "an unrelated preference"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What can reduce prejudices?",
+                    "question": "A stairs-only entrance may place a disproportionate ___ on visitors who cannot use stairs.",
                     "answers": [
-                      "Approaching others openly and curiously",
-                      "Isolating ourselves from different cultures.",
-                      "Listening to negative stereotypes."
+                      "burden",
+                      "benefit",
+                      "advantage"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "Where can discrimination appear?",
+                    "question": "Evaluating applicants with consistent criteria relevant to the work can help reduce biased ___.",
                     "answers": [
-                      "In the workplace or school",
-                      "Only in large cities.",
-                      "Only in government institutions."
+                      "decisions",
+                      "qualifications",
+                      "feedback"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "Why is it important to recognize prejudices?",
+                    "question": "Learning about a person as an individual challenges the assumption that group membership predicts all of their ___.",
                     "answers": [
-                      "To actively change and reduce them",
-                      "To ignore differences in society.",
-                      "To create more stereotypes."
+                      "traits",
+                      "rights",
+                      "legal protections"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

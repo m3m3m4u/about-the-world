@@ -11,7 +11,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:3em;\"><strong>Johann Sebastian Bach</strong></span></p>\n\n<p><strong><span style=\"font-size:1.5em;\">Informationen und Übungen</span></strong></p>\n"
+                "text": "<p><span style=\"font-size:2em;\"><strong>Johann Sebastian Bach</strong></span></p>\n<p><strong>Quellen:</strong> <a href=\"https://www.bach-leipzig.de/en/neutral/bach300-300-years-bach-leipzig\" target=\"_blank\" rel=\"noopener noreferrer\">Bach-Archiv: Leipzig</a> · <a href=\"https://www.bach.de/leben/index.html\" target=\"_blank\" rel=\"noopener noreferrer\">Johann Sebastian Bach: chronology</a> · <a href=\"https://blogs.loc.gov/music/2014/02/pondering-bachs-brandenburg-concertos/\" target=\"_blank\" rel=\"noopener noreferrer\">Library of Congress: Brandenburg Concertos</a></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Thomaskantor* - Position in Leipzig, die Bach von 1723 bis zu seinem Tod innehatte\n*Lateinschule* - Bildungseinrichtung in Eisenach, die Bach besuchte\n*Brandenburgische Konzerte* - Bekannte Instrumentalwerke, die Bach in Köthen schuf\n*Matthäus-Passion* - Ein bedeutendes Vokalwerk, geschrieben während Bachs Zeit in Leipzig",
+                "textField": "*Eisenach* – In welcher Stadt wurde Bach geboren?\n*Arnstadt* – Wo trat er 1703 eine Organistenstelle an?\n*Köthen* – An welchem Hof war Bach Kapellmeister des Fürsten Leopold?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Carl Philipp Emanuel Bach* - Einer von Bachs Söhnen, ebenfalls ein bekannter Musiker\n*Barockmusik* - Musikstil des 17 und 18 Jahrhunderts, in dem Bach eine zentrale Figur ist\n*Arnstadt* - Eine der ersten Städte, in denen Bach als Organist tätig war\n*Kantate* - Musikalische Form, die Bach meisterte und erweiterte",
+                "textField": "*Brandenburgische Konzerte* – Wie heißt die Sammlung der sechs Konzerte in der Widmungshandschrift von 1721?\n*1723* – Wann begann Bachs Tätigkeit als Thomaskantor in Leipzig?\n*Matthäuspassion* – Welches große Vokalwerk stammt aus Bachs Leipziger Zeit?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Bach wurde 1685 in Eisenach ...* - ... geboren und entstammte einer musikalischen Familie.\n*Seine erste Anstellung fand ...* - ... in Arnstadt statt, wo er als Organist tätig war.\n*Am Hof von Köthen schuf ...* - ... Bach viele seiner bekanntesten Instrumentalwerke.",
+                "textField": "*Bach wurde 1685 in ...* – ... Eisenach geboren.\n*Die Stelle von 1703 lag in ...* – ... Arnstadt.\n*Fürst Leopold beschäftigte Bach am Hof in ...* – ... Köthen.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Während seiner Zeit in Leipzig ...* - ... entstanden viele seiner bedeutendsten Vokalwerke.\n*Seine Musik ist bekannt ...* - ... für ihre technische Vollkommenheit und emotionale Tiefe.\n*Bach hatte 20 Kinder ...* - ... und viele von ihnen wurden ebenfalls Musiker.\n*In seinen späteren Jahren ...* - ... erblindete Bach fast vollständig, komponierte jedoch weiterhin.",
+                "textField": "*Bekannt ist sie als ...* – ... Brandenburgische Konzerte; der Name verweist auf den Widmungsträger, nicht auf den Entstehungsort jedes einzelnen Konzerts.\n*Bach trat die Leipziger Stelle ...* – ... 1723 an.\n*Zu den großen Leipziger Vokalwerken gehört die ...* – ... Matthäuspassion.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,32 +586,32 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Bach wurde in Eisenach, Deutschland, geboren.",
-                      "Bach wurde in Leipzig geboren."
+                      "Bach wurde 1685 in Eisenach geboren.",
+                      "Bach wurde 1685 in Arnstadt geboren."
                     ],
                     "subContentId": "104cdbf1-2779-4937-aeb0-d1fd68ec637e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Bachs Vater war ebenfalls Musiker und sein erster Lehrer.",
-                      "Die Matthäus-Passion wurde während Bachs Zeit in Köthen komponiert."
+                      "Die Stelle von 1703 lag in Arnstadt.",
+                      "Die Stelle von 1703 lag in Weimar."
                     ],
                     "subContentId": "a24eb947-4c59-4d0c-8e49-f5f3dc7c8ad2",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die Brandenburgischen Konzerte wurden während Bachs Zeit in Köthen komponiert.",
-                      "Bach hatte keine Kinder."
+                      "Fürst Leopold beschäftigte Bach am Hof in Köthen.",
+                      "Fürst Leopold beschäftigte Bach am Hof in Eisenach."
                     ],
                     "subContentId": "bbf55423-98de-413c-8f43-b1f1711bbdc2",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Bach starb im Jahr 1750 in Leipzig.",
-                      "Bach war nie als Organist tätig."
+                      "Bekannt ist sie als Brandenburgische Konzerte; der Name verweist auf den Widmungsträger, nicht auf den Entstehungsort jedes einzelnen Konzerts.",
+                      "Bekannt ist sie als Englische Suiten; der Name verweist auf den Widmungsträger, nicht auf den Entstehungsort jedes einzelnen Konzerts."
                     ],
                     "subContentId": "f8ca9889-d896-4145-a8c3-86bde70688b4",
                     "tip": ""
@@ -705,62 +705,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Wo wurde Bach geboren?",
+                    "question": "In welcher Stadt wurde Bach geboren?",
                     "answers": [
                       "Eisenach",
-                      "Leipzig",
                       "Arnstadt",
-                      "Köthen"
+                      "Leipzig"
                     ],
                     "subContentId": "b2c55cac-7e9b-46c9-9025-cef373c2466a"
                   },
                   {
-                    "question": "In welcher Stadt wurde Bach Thomaskantor?",
+                    "question": "Wo trat er 1703 eine Organistenstelle an?",
                     "answers": [
-                      "Leipzig",
-                      "Köthen",
-                      "Mühlhausen",
-                      "Arnstadt"
+                      "Arnstadt",
+                      "Weimar",
+                      "Köthen"
                     ],
                     "subContentId": "de4fc3fc-a91f-44cd-ad1e-4cd532abf970"
                   },
                   {
-                    "question": "Wie viele Kinder hatte Bach?",
+                    "question": "An welchem Hof war Bach Kapellmeister des Fürsten Leopold?",
                     "answers": [
-                      "20",
-                      "10",
-                      "5",
-                      "0"
+                      "Köthen",
+                      "Eisenach",
+                      "Leipzig"
                     ],
                     "subContentId": "6aff102d-a1d4-41d6-8967-d3fb9b997fee"
                   },
                   {
-                    "question": "Was wurde in Köthen komponiert?",
+                    "question": "Wie heißt die Sammlung der sechs Konzerte in der Widmungshandschrift von 1721?",
                     "answers": [
                       "Brandenburgische Konzerte",
-                      "Matthäus-Passion",
-                      "Weihnachtsoratorium",
-                      "Kunst der Fuge"
+                      "Englische Suiten",
+                      "Goldberg-Variationen"
                     ],
                     "subContentId": "8c567da9-d8b7-43f2-b789-591765108a3b"
                   },
                   {
-                    "question": "In welcher Musikform war Bach besonders geübt?",
+                    "question": "Wann begann Bachs Tätigkeit als Thomaskantor in Leipzig?",
                     "answers": [
-                      "Kantate",
-                      "Symphonie",
-                      "Oper",
-                      "Requiem"
+                      "1723",
+                      "1703",
+                      "1721"
                     ],
                     "subContentId": "8dd95ebc-45f3-49bc-9fb3-7a25f1e327a0"
                   },
                   {
-                    "question": "Wer war einer von Bachs bekanntesten Schülern?",
+                    "question": "Welches große Vokalwerk stammt aus Bachs Leipziger Zeit?",
                     "answers": [
-                      "Carl Philipp Emanuel Bach",
-                      "Wolfgang Amadeus Mozart",
-                      "Ludwig van Beethoven",
-                      "Franz Schubert"
+                      "Matthäuspassion",
+                      "Kunst der Fuge",
+                      "Sammlung der Brandenburgischen Konzerte"
                     ],
                     "subContentId": "d934a3ca-9243-40a8-a580-a64085a09625"
                   }

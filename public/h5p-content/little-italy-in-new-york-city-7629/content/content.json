@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Little Italy* - Stadtteil in Manhattan New Yorks\n*Mulberry Street* - zentrale Straße in Little Italy\n*Grand Street* - wichtige Straße im Stadtteil\n*Festa di San Gennaro* - jährliches zehn Tage Fest",
+                "textField": "*Little Italy* - Stadtteil in Manhattan New Yorks\n*Mulberry Street* - zentrale Straße in Little Italy\n*Grand Street* - wichtige Straße im Stadtteil\n*Festa di San Gennaro* - jährliches Straßenfest zu Ehren des Schutzheiligen von Neapel",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Reliquie* - heiliges, verehrtes Objekt\n*Tuberkulose* - ansteckende Lungenerkrankung\n*Regisseur* - Person, die Filme leitet\n*Italoamerikaner* - italienische Einwanderer in Amerika",
+                "textField": "*Reliquie* - heiliges, verehrtes Objekt\n*Tuberkulose* - ansteckende Lungenerkrankung\n*Regisseur* - Person, die Filme leitet\n*Italoamerikaner* - Menschen in den USA mit italienischen familiären Wurzeln",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Mulberry Street ist ...* - ... das Herz von Little Italy.\n*Viele Italiener zogen ...* - ... in andere Stadtteile New Yorks.\n*Das Fest zieht Besucher ...* - ... aus der ganzen Stadt an.",
+                "textField": "Die Festa di San Gennaro findet in Manhattans Little Italy traditionell im *September* statt.\nDie zentrale Festmeile liegt an der *Mulberry Street*.\nDie Festa di San Gennaro ist dem Schutzheiligen von *Neapel* gewidmet.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Martin Scorsese wuchs ...* - ... in Little Italy auf.\n*Die Häuser waren früher ...* - ... eng und dunkel gebaut.\n*Pasta und Pizza sind ...* - ... typisch für diesen Stadtteil.",
+                "textField": "Little Italy ist ein historisches Viertel in *Manhattan*.\nDie italienische *Einwanderung* prägte das Viertel und seine Geschäfte.\nEin weiteres historisches italienisches Viertel liegt an der Arthur Avenue in der *Bronx*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Little Italy liegt in Manhattan, New York City.",
-                      "Little Italy liegt in Brooklyn, New York."
+                      "Die Festa di San Gennaro findet in Manhattans Little Italy traditionell im September statt.",
+                      "Die Festa di San Gennaro findet in Manhattans Little Italy traditionell im Januar statt."
                     ],
                     "subContentId": "be027ff9-17a9-4f54-a167-f2e552e619d8",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Früher lebten etwa 40.000 Süditaliener dort.",
-                      "Die Festa di San Gennaro findet im Juli statt."
+                      "Die zentrale Festmeile liegt an der Mulberry Street.",
+                      "Die zentrale Festmeile liegt an der Wall Street."
                     ],
                     "subContentId": "c085b35a-3be3-4eea-8b27-d403cc7e823e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Festa di San Gennaro dauert zehn Tage.",
-                      "Alle Häuser haben viel Tageslicht."
+                      "Die Festa di San Gennaro ist dem Schutzheiligen von Neapel gewidmet.",
+                      "Die Festa di San Gennaro ist dem Schutzheiligen von Mailand gewidmet."
                     ],
                     "subContentId": "0642b640-8997-4f82-a83b-d148d18b2450",
                     "tip": ""
@@ -697,56 +697,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Wie viele Tage dauert die Festa di San Gennaro?",
+                    "question": "Die Festa di San Gennaro findet in Manhattans Little Italy traditionell im ___ statt.",
                     "answers": [
-                      "zehn Tage",
-                      "fünf Tage",
-                      "sieben Tage"
+                      "September",
+                      "Januar",
+                      "Mai"
                     ],
                     "subContentId": "ee2d339b-2753-4788-ac30-2a4615d1c781"
                   },
                   {
-                    "question": "Welche Straße wird für das Fest umbenannt?",
+                    "question": "Die zentrale Festmeile liegt an der ___.",
                     "answers": [
                       "Mulberry Street",
-                      "Grand Street",
-                      "East Harlem"
+                      "Wall Street",
+                      "Fifth Avenue"
                     ],
                     "subContentId": "e8c5f262-3aa5-476c-981b-4d1fd69d6f2c"
                   },
                   {
-                    "question": "Wer wuchs in Little Italy auf?",
+                    "question": "Die Festa di San Gennaro erinnert an die Traditionen italienischer ___.",
                     "answers": [
-                      "Robert De Niro",
-                      "Al Pacino",
-                      "Leonardo DiCaprio"
+                      "Einwanderer und ihrer Nachkommen",
+                      "Fußballvereine aus Rom",
+                      "Hofmusiker aus Turin"
                     ],
                     "subContentId": "1950570f-07ca-41f0-ac5d-85d2a65536d1"
                   },
                   {
-                    "question": "Welche Krankheit trat früher in den Häusern häufig auf?",
+                    "question": "New Yorks Little Italy ist durch italienische Einwanderung geprägt. Eine ähnliche Geschichte hat das Viertel an der ___ in der Bronx.",
                     "answers": [
-                      "Tuberkulose",
-                      "Grippe",
-                      "Masern"
+                      "Arthur Avenue",
+                      "Atlantic Avenue",
+                      "Park Avenue South"
                     ],
                     "subContentId": "cd0b1926-6623-4c7e-9418-37f2ff442296"
                   },
                   {
-                    "question": "Welcher Roman spielt in Little Italy?",
+                    "question": "Die Festa di San Gennaro ist dem Schutzheiligen von ___ gewidmet.",
                     "answers": [
-                      "Der Pate",
-                      "Moby Dick",
-                      "Die Verwandlung"
+                      "Neapel",
+                      "Mailand",
+                      "Venedig"
                     ],
                     "subContentId": "09417db9-cace-4fc0-8255-b808aa6af44b"
                   },
                   {
-                    "question": "Welcher Stadtteil liegt auch in der Bronx?",
+                    "question": "Das Little Italy mit der Mulberry Street liegt im Stadtbezirk ___.",
                     "answers": [
-                      "Little Italy",
-                      "East Harlem",
-                      "Queens"
+                      "Manhattan",
+                      "Bronx",
+                      "Staten Island"
                     ],
                     "subContentId": "293f60f3-7084-41d2-8e06-5165aa2e59dc"
                   }

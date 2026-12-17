@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Pulitzer-Preis* - Auszeichnung für hervorragenden Journalismus\n*Atrium* - offener Innenraum in einem Gebäude\n*Redaktion* - Abteilung für Zeitungsinhalte\n*Auflage* - Anzahl gedruckter Exemplare",
+                "textField": "*Pulitzer-Preis* - Auszeichnung für hervorragenden Journalismus\n*Atrium* - offener Innenraum in einem Gebäude\n*Redaktion* - Abteilung für Zeitungsinhalte\n*Auflage* - Anzahl der Exemplare einer Ausgabe, etwa gedruckt oder verkauft",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Bezahlschranke* - Online-Zugang nur für zahlende Nutzer\n*Architekt* - Person, die Gebäude entwirft\n*Herausgeber* - Leiter einer Zeitung oder Zeitschrift\n*International Edition* - Zeitungsausgabe für andere Länder",
+                "textField": "*Bezahlschranke* - Online-Zugang nur für zahlende Nutzer\n*Architekt* - Person, die Gebäude entwirft\n*Herausgeber* - Person oder Institution, die für das Erscheinen einer Publikation verantwortlich ist\n*International Edition* - Zeitungsausgabe für andere Länder",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Redaktion nutzt nur ...* - ... die unteren 27 Etagen.\n*Online hat die Zeitung ...* - ... 9,6 Millionen Abonnenten.\n*Das Gebäude ist 319 Meter ...* - ... hoch in New York.",
+                "textField": "Wer bei einem Online-Artikel auf eine Bezahlschranke stößt, braucht oft *ein Abonnement*.\nDie Zeitung erschien zunächst unter dem Namen *New-York Daily Times*.\nDer Pulitzer-Preis zeichnet unter anderem herausragende Leistungen im *Journalismus* aus.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Seit 2007 befindet sich die Redaktion ...* - ... im Times Tower.\n*Arthur Gregg Sulzberger leitet ...* - ... die Zeitung seit 2018.\n*Die International Edition erscheint ...* - ... sechs Tage in der Woche.",
+                "textField": "Die erste Ausgabe der Zeitung erschien im Jahr *1851*.\nDie New York Times hat ihren Hauptsitz in *New York City*.\nIn einer *Redaktion* werden Beiträge ausgewählt und bearbeitet.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Die New York Times wurde 1851 gegründet.",
-                      "Die New York Times erscheint nur einmal wöchentlich."
+                      "Wer bei einem Online-Artikel auf eine Bezahlschranke stößt, braucht oft ein Abonnement.",
+                      "Wer bei einem Online-Artikel auf eine Bezahlschranke stößt, braucht oft eine Mitgliedschaft im Stadtrat."
                     ],
                     "subContentId": "d39f7f35-c1dd-4497-a6b8-34694f2de92c",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Henry J. Raymond und George Jones waren Gründer.",
-                      "Der Chefredakteur ist seit 2018 Joseph F. Kahn."
+                      "Die Zeitung erschien zunächst unter dem Namen New-York Daily Times.",
+                      "Die Zeitung erschien zunächst unter dem Namen The New York Post."
                     ],
                     "subContentId": "e0fc6e88-15a2-4e59-93b6-d890dc368333",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Das Redaktionsgebäude hat ein Atrium mit Birken.",
-                      "Das Gebäude ist 500 Meter hoch."
+                      "Der Pulitzer-Preis zeichnet unter anderem herausragende Leistungen im Journalismus aus.",
+                      "Der Pulitzer-Preis zeichnet unter anderem herausragende Leistungen im Profisport aus."
                     ],
                     "subContentId": "837a7754-fc30-45df-a5b1-37cc2cf79c92",
                     "tip": ""
@@ -706,29 +706,29 @@
                     "subContentId": "ebac6c7c-c521-4397-9ca8-454403ccf20e"
                   },
                   {
-                    "question": "Wer entwarf das Redaktionsgebäude?",
+                    "question": "Das Redaktionshochhaus der New York Times wurde unter Mitwirkung des Architekturbüros von ___ entworfen.",
                     "answers": [
                       "Renzo Piano",
-                      "Frank Gehry",
-                      "Zaha Hadid"
+                      "George B. Post",
+                      "Richard Upjohn"
                     ],
                     "subContentId": "952b73f3-bebc-4264-b846-ec633c5eb55b"
                   },
                   {
-                    "question": "Wie viele Exemplare wurden 2019 wochentags gedruckt?",
+                    "question": "Wer bei einem Online-Artikel auf eine Bezahlschranke stößt, braucht oft ___.",
                     "answers": [
-                      "483.701",
-                      "1.000.000",
-                      "250"
+                      "ein Abonnement",
+                      "eine Mitgliedschaft im Stadtrat",
+                      "einen Bibliotheksausweis der Redaktion"
                     ],
                     "subContentId": "1e0009b5-76f6-4c4d-98e6-e1695d88d332"
                   },
                   {
-                    "question": "Wer ist seit 2022 Chefredakteur?",
+                    "question": "Die Zeitung erschien zunächst unter dem Namen ___.",
                     "answers": [
-                      "Joseph F. Kahn",
-                      "Arthur Gregg Sulzberger",
-                      "Meredith Kopit Levien"
+                      "New-York Daily Times",
+                      "The New York Post",
+                      "New-York Daily News"
                     ],
                     "subContentId": "25b1583e-f7f4-4a50-aef4-75cd2637b7a1"
                   },
@@ -742,11 +742,11 @@
                     "subContentId": "da3ee759-108a-498e-8ae5-13f7d320f363"
                   },
                   {
-                    "question": "Wie viele Pulitzer-Preise gewann die Zeitung?",
+                    "question": "Der Pulitzer-Preis zeichnet unter anderem herausragende Leistungen im ___ aus.",
                     "answers": [
-                      "132",
-                      "100",
-                      "150"
+                      "Journalismus",
+                      "Profisport",
+                      "Städtebau"
                     ],
                     "subContentId": "155ce10e-50c1-46a5-b99c-050eebacffdb"
                   }

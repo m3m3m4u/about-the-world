@@ -211,7 +211,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*agression* - comportement exprimant colère ou frustration\n*violence* - comportement nuisible intentionnellement à autrui\n*stress* - tension psychologique ou émotionnelle\n*harcèlement* - comportement persistant et dérangeant",
+                "textField": "*agression* - acte ou menace dirigé contre quelqu’un, par exemple une insulte ou une intimidation\n*violence* - usage ou menace d’usage de la force ou du pouvoir susceptible de causer des dommages\n*stress* - tension psychologique ou émotionnelle\n*harcèlement* - comportements répétés qui intimident, humilient ou dégradent les conditions de vie de quelqu’un",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*traumatismes* - blessures physiques ou psychologiques graves\n*impuissance* - sentiment de ne pas pouvoir agir\n*malentendus* - incompréhension ou erreur de jugement\n*sanctions* - punitions légales imposées pour une infraction",
+                "textField": "*traumatismes* - atteintes physiques ou psychiques causées par un événement éprouvant ou violent\n*impuissance* - sentiment de ne pas pouvoir agir ou changer une situation\n*malentendus* - incompréhension ou erreur de jugement\n*sanctions* - mesures prévues en réponse au non-respect d’une règle",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*L&#039;agression peut être physique ...* - ... ou verbale.\n*La violence peut causer des traumatismes psychologiques ...* - ... ou des blessures physiques.\n*Les causes de l&#039;agression sont souvent le stress ...* - ... ou des conflits non résolus.",
+                "textField": "Une menace formulée à voix haute peut constituer *une agression verbale*.\nLe stress peut augmenter la tension, mais *il ne suffit pas à expliquer chaque agression*.\nDes moqueries humiliantes qui se répètent à l’école peuvent relever *du harcèlement*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*Les victimes de violence ont droit à un soutien ...* - ... juridique et émotionnel.\n*Le sport peut aider à faire baisser ...* - ... la pression liée à l&#039;agression.\n*La prévention de la violence repose sur ...* - ... l&#039;information et les compétences sociales.",
+                "textField": "Face à une menace, la priorité est de *chercher la sécurité et demander de l’aide*.\nUne personne victime de violence peut avoir besoin *d’être écoutée et dirigée vers une aide adaptée*.\nDans une école, on peut contribuer à la prévention en apprenant *à gérer les désaccords sans intimidation*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "L'agression peut être physique ou verbale.",
-                      "L'agression est toujours justifiée."
+                      "Une menace formulée à voix haute peut constituer une agression verbale.",
+                      "Une menace formulée à voix haute peut constituer une critique portant sur une idée."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Les malentendus sont souvent causés par l'agression.",
-                      "La violence ne peut avoir de conséquences juridiques."
+                      "Des moqueries humiliantes qui se répètent à l’école peuvent relever du harcèlement.",
+                      "Des moqueries humiliantes qui se répètent à l’école peuvent relever du débat contradictoire."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Les victimes de violence peuvent recevoir un soutien émotionnel.",
-                      "Les programmes scolaires n’aident pas à prévenir la violence."
+                      "Une personne victime de violence peut avoir besoin d’être écoutée et dirigée vers une aide adaptée.",
+                      "Une personne victime de violence peut avoir besoin d’être tenue responsable de ce qu’elle a subi."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Pourquoi l'agression peut-elle survenir ?",
+                    "question": "Une menace formulée à voix haute peut constituer ___.",
                     "answers": [
-                      "Parce qu'une personne se sent menacée ou blessée",
-                      "Parce qu'une personne est toujours en colère",
-                      "Parce qu'une personne cherche à causer de la violence"
+                      "une agression verbale",
+                      "une critique portant sur une idée",
+                      "un désaccord formulé sans intimidation"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Quel rôle joue le stress dans l'agression ?",
+                    "question": "Quel rôle le stress peut-il jouer dans une réaction agressive ?",
                     "answers": [
-                      "Il est une des causes possibles de l'agression",
-                      "Il empêche l'agression de se produire",
-                      "Il réduit l'agression en calmant les personnes"
+                      "il ne suffit pas à expliquer chaque agression",
+                      "il conduit toujours à une agression",
+                      "il retire toute responsabilité à la personne"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Qu'est-ce que la violence peut entraîner ?",
+                    "question": "Des moqueries humiliantes qui se répètent à l’école peuvent relever ___.",
                     "answers": [
-                      "Des blessures physiques ou des traumatismes psychiques",
-                      "Un sentiment de paix chez la victime",
-                      "Des relations positives entre les individus"
+                      "du harcèlement",
+                      "du débat contradictoire",
+                      "d’un désaccord isolé"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Que peut aider à prévenir la violence ?",
+                    "question": "Que faire en priorité si une personne est menacée ?",
                     "answers": [
-                      "L'information et le développement des compétences sociales",
-                      "Les sanctions juridiques sévères uniquement",
-                      "L'ignorance des émotions humaines"
+                      "chercher la sécurité et demander de l’aide",
+                      "attendre que la situation devienne plus grave",
+                      "obliger la personne menacée à négocier seule"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Quelles sont les conséquences de la violence ?",
+                    "question": "Une personne victime de violence peut avoir besoin ___.",
                     "answers": [
-                      "Elle entraîne des conséquences juridiques",
-                      "Elle est sans conséquence pour l'auteur",
-                      "Elle est toujours ignorée par la société"
+                      "d’être écoutée et dirigée vers une aide adaptée",
+                      "d’être tenue responsable de ce qu’elle a subi",
+                      "d’être forcée à rencontrer l’auteur des violences"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Qu'est-ce qui peut réduire les effets de l'agression ?",
+                    "question": "Quelle démarche peut contribuer à prévenir les agressions ?",
                     "answers": [
-                      "Un dialogue ouvert et des mesures ciblées",
-                      "L'isolement des personnes agressives",
-                      "Les sanctions physiques à l'égard des agresseurs"
+                      "à gérer les désaccords sans intimidation",
+                      "à ignorer les signalements répétés",
+                      "à confondre désaccord et menace"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

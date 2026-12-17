@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Skepticism* - questioning things before accepting them as true\n*Doubt* - feeling uncertain or not believing something\n*Cynicism* - doubting everything and believing nothing\n*Assumptions* - beliefs taken as true without evidence",
+                "textField": "*Skepticism* - questioning things before accepting them as true\n*Doubt* - feeling uncertain or not believing something\n*Cynicism* - a tendency to distrust others' motives, distinct from asking for evidence\n*Assumptions* - starting claims taken for granted in a discussion, with or without supporting evidence",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Misinformation* - false or inaccurate information\n*Insights* - understanding or discoveries based on evidence\n*Theories* - ideas or explanations based on evidence\n*Influenced* - being affected by something or someone",
+                "textField": "*Misinformation* - false or inaccurate information\n*Insights* - understanding or discoveries based on evidence\n*Theories* - organised frameworks for explaining phenomena\n*Influenced* - being affected by something or someone",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Skepticism helps us ...* - ... question things before accepting them.\n*Doubt arises when ...* - ... we are uncertain about information.\n*Scientists use skepticism ...* - ... to gain new insights and knowledge.",
+                "textField": "Sceptical inquiry tests a claim by asking what *evidence* supports it.\nWithholding judgement when the evidence is weak differs from declaring the claim *false*.\nDescartes uses doubt as a method for looking for a more secure foundation for *knowledge*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Doubt encourages us ...* - ... to search for more information.\n*Cynicism makes us ...* - ... believe nothing is true or proven.\n*Skepticism is useful ...* - ... for avoiding false information in life.",
+                "textField": "An investigator who is willing to change their mind is showing openness to *revision*, not automatic rejection.\nSeveral reposts that come from one account do not count as *independent* confirmation.\nIf two explanations fit the same facts, look for a test that could *distinguish* between them.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Skepticism helps us avoid believing false information.",
-                      "Cynicism always leads to better discoveries."
+                      "Sceptical inquiry tests a claim by asking what evidence supports it.",
+                      "Sceptical inquiry tests a claim by asking what publicity supports it."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Doubt arises when we are unsure about something.",
-                      "Doubt does not help us learn more."
+                      "Descartes uses doubt as a method for looking for a more secure foundation for knowledge.",
+                      "Descartes uses doubt as a method for looking for a more secure foundation for popularity."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Scientists use skepticism to question existing theories.",
-                      "Too much skepticism is helpful in making decisions."
+                      "Several reposts that come from one account do not count as independent confirmation.",
+                      "Several reposts that come from one account do not count as repeated confirmation."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What does skepticism mean?",
+                    "question": "Sceptical inquiry tests a claim by asking what ___ supports it.",
                     "answers": [
-                      "questioning things before accepting them as true",
-                      "accepting everything without evidence",
-                      "doubting everything without looking for proof"
+                      "evidence",
+                      "publicity",
+                      "repetition"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "Why is skepticism important?",
+                    "question": "Withholding judgement when the evidence is weak differs from declaring the claim ___.",
                     "answers": [
-                      "it protects us from false information",
-                      "it prevents us from learning new things",
-                      "it stops us from questioning assumptions"
+                      "false",
+                      "unsettled",
+                      "unconfirmed"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What does doubt arise from?",
+                    "question": "Descartes uses doubt as a method for looking for a more secure foundation for ___.",
                     "answers": [
-                      "being uncertain about something",
-                      "always believing something without evidence",
-                      "only accepting proven facts"
+                      "knowledge",
+                      "popularity",
+                      "custom"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What is the main difference between skepticism and cynicism?",
+                    "question": "An investigator who is willing to change their mind is showing openness to ___, not automatic rejection.",
                     "answers": [
-                      "skepticism seeks evidence, cynicism doubts everything",
-                      "skepticism believes everything is false",
-                      "cynicism searches for proof before believing anything"
+                      "revision",
+                      "hostility",
+                      "certainty in advance"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "How does skepticism help in everyday life?",
+                    "question": "Several reposts that come from one account do not count as ___ confirmation.",
                     "answers": [
-                      "it helps us avoid falling for misinformation",
-                      "it makes us believe everything we hear",
-                      "it stops us from making decisions"
+                      "independent",
+                      "repeated",
+                      "public"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What is the role of skepticism in science?",
+                    "question": "If two explanations fit the same facts, look for a test that could ___ between them.",
                     "answers": [
-                      "it helps scientists question assumptions and theories",
-                      "it prevents any new discoveries from being made",
-                      "it discourages learning and understanding new ideas"
+                      "distinguish",
+                      "ignore the difference",
+                      "make them identical"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

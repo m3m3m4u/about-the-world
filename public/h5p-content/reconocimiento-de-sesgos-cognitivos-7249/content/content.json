@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Sesgos cognitivos* - errores de juicio que afectan nuestra percepción\n*Percepción* - interpretación de los estímulos sensoriales\n*Error de confirmación* - buscar información que confirma creencias\n*Efecto ancla* - influir en decisiones por una primera información",
+                "textField": "*Sesgos cognitivos* - Tendencias sistemáticas del juicio que pueden producir errores de interpretación o decisión.\n*Percepción* - interpretación de los estímulos sensoriales\n*Sesgo de confirmación* - Tendencia a buscar o interpretar información a favor de lo que ya se cree.\n*Efecto de anclaje* - Influencia de una referencia inicial en estimaciones y decisiones posteriores.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Efecto halo* - evaluar positivamente basándose en una cualidad\n*Error retrospectivo* - ver eventos pasados como predecibles\n*Error de disponibilidad* - decidir basándose en información fácilmente accesible\n*Error de atribución* - atribuir mal el comportamiento a la personalidad",
+                "textField": "*Efecto halo* - Tendencia a extender una impresión general o un rasgo destacado a otros rasgos no evaluados.\n*Sesgo retrospectivo* - Tendencia a considerar un resultado más previsible tras conocerlo.\n*Heurística de disponibilidad* - Estimación de la frecuencia o probabilidad según la facilidad con que se recuerdan ejemplos.\n*Error fundamental de atribución* - Tendencia a sobrevalorar rasgos personales y subestimar la situación al explicar la conducta ajena.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Los sesgos cognitivos afectan nuestra percepción|y nuestras decisiones cotidianas. ...* - ... 0\n*El error de confirmación puede distorsionar nuestra comprensión|y hacernos perder perspectivas. ...* - ... 0\n*El efecto ancla es un sesgo cognitivo|que influye en nuestros juicios iniciales. ...* - ... 0",
+                "textField": "Aceptar solo noticias que apoyan lo que ya se cree ejemplifica *el sesgo de confirmación*.\nSi un precio inicial sirve de referencia incluso cuando es poco informativo, aparece *el efecto de anclaje*.\nSobreestimar un riesgo al recordar un caso llamativo ejemplifica *la heurística de disponibilidad*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El efecto halo puede afectar la forma en|que evaluamos a las personas. ...* - ... 0\n*El error retrospectivo hace que creamos|que podríamos haber previsto el pasado. ...* - ... 0\n*El error de disponibilidad nos hace sobrestimar|la frecuencia de ciertos eventos. ...* - ... 0",
+                "textField": "Extender una buena impresión a rasgos que no se han evaluado es *el efecto halo*.\nCreer que un desenlace era obvio después de conocerlo ejemplifica *el sesgo retrospectivo*.\nSi culpamos a alguien de llegar tarde e ignoramos el atasco, damos demasiado peso a *sus rasgos personales*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Los sesgos cognitivos afectan nuestras decisiones y opiniones.",
-                      "El efecto ancla no afecta nuestras decisiones."
+                      "Aceptar solo noticias que apoyan lo que ya se cree ejemplifica el sesgo de confirmación.",
+                      "Aceptar solo noticias que apoyan lo que ya se cree ejemplifica el efecto de mera exposición."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El error de confirmación nos lleva a conclusiones equivocadas.",
-                      "El error retrospectivo ayuda a prever eventos pasados."
+                      "Sobreestimar un riesgo al recordar un caso llamativo ejemplifica la heurística de disponibilidad.",
+                      "Sobreestimar un riesgo al recordar un caso llamativo ejemplifica la comprobación de tasas reales."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El error de disponibilidad distorsiona nuestra percepción de eventos.",
-                      "El error de optimismo nos hace evaluar los riesgos con precisión."
+                      "Creer que un desenlace era obvio después de conocerlo ejemplifica el sesgo retrospectivo.",
+                      "Creer que un desenlace era obvio después de conocerlo ejemplifica la evaluación previa de probabilidades."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué es un sesgo cognitivo?",
+                    "question": "Aceptar solo noticias que apoyan lo que ya se cree ejemplifica ___.",
                     "answers": [
-                      "Un error de juicio que distorsiona nuestra percepción (r)",
-                      "Una teoría psicológica sobre el pensamiento",
-                      "Una forma de evaluar eventos pasados"
+                      "el sesgo de confirmación",
+                      "el efecto de mera exposición",
+                      "el sesgo retrospectivo"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Cuál es el efecto ancla?",
+                    "question": "¿Qué sesgo aparece si el primer precio visto condiciona la estimación posterior?",
                     "answers": [
-                      "Influencia de la primera información sobre decisiones (r)",
-                      "Evaluación negativa de una persona",
-                      "Distorsión de la percepción por experiencias previas"
+                      "el efecto de anclaje",
+                      "el error fundamental de atribución",
+                      "el efecto halo"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué causa el error de confirmación?",
+                    "question": "Sobreestimar un riesgo al recordar un caso llamativo ejemplifica ___.",
                     "answers": [
-                      "Buscar solo información que confirme creencias (r)",
-                      "Evaluar a las personas basándose en su simpatía",
-                      "Estimar el éxito de manera realista"
+                      "la heurística de disponibilidad",
+                      "la comprobación de tasas reales",
+                      "la revisión de datos representativos"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué provoca el error de disponibilidad?",
+                    "question": "¿Qué sesgo explica atribuir mayor competencia a alguien solo porque resulta simpático?",
                     "answers": [
-                      "Tomar decisiones basadas en lo que es más accesible (r)",
-                      "Atribuir el comportamiento de otros a su personalidad",
-                      "Ver el pasado como si fuera predecible"
+                      "el efecto halo",
+                      "el sesgo de anclaje",
+                      "el sesgo retrospectivo"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué es el efecto halo?",
+                    "question": "Creer que un desenlace era obvio después de conocerlo ejemplifica ___.",
                     "answers": [
-                      "Evaluar positivamente basado en una sola cualidad (r)",
-                      "Ver eventos pasados como predecibles",
-                      "Sobrestimar las probabilidades de éxito"
+                      "el sesgo retrospectivo",
+                      "la evaluación previa de probabilidades",
+                      "la formulación de predicciones verificables"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué implica el error de atribución?",
+                    "question": "¿Qué se sobrevalora en el error fundamental de atribución?",
                     "answers": [
-                      "Atribuir el comportamiento de otros a su personalidad (r)",
-                      "Ver los eventos pasados de manera objetiva",
-                      "Buscar solo información que confirme nuestras creencias"
+                      "sus rasgos personales",
+                      "las circunstancias del trayecto",
+                      "el contexto de la situación"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

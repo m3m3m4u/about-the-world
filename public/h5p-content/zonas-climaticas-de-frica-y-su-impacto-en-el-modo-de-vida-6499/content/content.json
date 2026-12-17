@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*zona climática tropical* - clima cálido con lluvias abundantes\n*estación lluviosa* - periodo con muchas precipitaciones\n*zona climática desértica* - clima muy seco y caluroso\n*nómadas* - personas que se trasladan frecuentemente",
+                "textField": "*zona climática tropical* - región de temperaturas altas todo el año y precipitaciones variables\n*estación lluviosa* - periodo con muchas precipitaciones\n*zona climática desértica* - región muy seca que puede tener temperaturas altas o bajas\n*nómadas* - personas que se trasladan frecuentemente",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La sabana africana ...* - ... alberga grandes manadas de animales.\n*Las lluvias tropicales ...* - ... favorecen el crecimiento rápido de plantas.\n*Los habitantes del desierto ...* - ... recorren largas distancias buscando agua.",
+                "textField": "En algunas zonas de sabana de África alternan una estación lluviosa y otra *seca*.\nEn la cuenca del Congo hay zonas ecuatoriales con abundantes lluvias que sostienen la selva *húmeda*.\nEl Sahara no es solo cálido: el rasgo que lo define como desierto es la escasez de *lluvias*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El clima templado ...* - ... permite la agricultura y ganadería abundante.\n*Las montañas africanas ...* - ... tienen temperaturas frescas y vientos fuertes.\n*La zona costera ...* - ... es ideal para la pesca y comercio.",
+                "textField": "A igual latitud, una zona situada a más *altitud* puede ser más fresca que una llanura vecina.\nEn regiones donde las lluvias cambian a lo largo del año, los agricultores pueden ajustar la fecha de *siembra* al comienzo de la estación húmeda.\nEn algunas zonas de clima mediterráneo del norte y extremo suroeste de África, la estación más seca suele ser el *verano*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La zona tropical tiene altas temperaturas.",
-                      "La zona templada es extremadamente seca."
+                      "En algunas zonas de sabana de África alternan una estación lluviosa y otra seca.",
+                      "En algunas zonas de sabana de África alternan una estación lluviosa y otra con mareas más altas."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El Sahara es un gran desierto.",
-                      "Los nómadas viven en zonas templadas."
+                      "El Sahara no es solo cálido: el rasgo que lo define como desierto es la escasez de lluvias.",
+                      "El Sahara no es solo cálido: el rasgo que lo define como desierto es la escasez de radiación solar."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "En la sabana hay elefantes y leones.",
-                      "El clima de montaña es cálido."
+                      "En regiones donde las lluvias cambian a lo largo del año, los agricultores pueden ajustar la fecha de siembra al comienzo de la estación húmeda.",
+                      "En regiones donde las lluvias cambian a lo largo del año, los agricultores pueden ajustar la fecha de promedio térmico al comienzo de la estación húmeda."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Cuál es la característica principal de la zona tropical?",
+                    "question": "En algunas zonas de sabana de África alternan una estación lluviosa y otra ___.",
                     "answers": [
-                      "altas temperaturas y lluvias",
-                      "clima frío y seco",
-                      "poca vegetación"
+                      "seca",
+                      "con mareas más altas",
+                      "con sol de medianoche"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué tipo de vida tienen los nómadas del desierto?",
+                    "question": "En la cuenca del Congo hay zonas ecuatoriales con abundantes lluvias que sostienen la selva ___.",
                     "answers": [
-                      "crían animales y se trasladan",
-                      "cultivan arroz y maíz",
-                      "viven en ciudades grandes"
+                      "húmeda",
+                      "boreal",
+                      "mediterránea"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Dónde se encuentra la zona templada en África?",
+                    "question": "El Sahara no es solo cálido: el rasgo que lo define como desierto es la escasez de ___.",
                     "answers": [
-                      "principalmente en Sudáfrica",
-                      "en el Sahara",
-                      "en la selva tropical"
+                      "lluvias",
+                      "radiación solar",
+                      "suelos rocosos"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué animales se adaptan a la sabana?",
+                    "question": "A igual latitud, una zona situada a más ___ puede ser más fresca que una llanura vecina.",
                     "answers": [
-                      "elefantes y leones",
-                      "camellos y gorilas",
-                      "osos polares y pingüinos"
+                      "altitud",
+                      "humedad relativa como único factor",
+                      "proximidad al ecuador"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué cultivan en las tierras altas de montaña?",
+                    "question": "En regiones donde las lluvias cambian a lo largo del año, los agricultores pueden ajustar la fecha de ___ al comienzo de la estación húmeda.",
                     "answers": [
-                      "patatas y maíz",
-                      "arroz y café",
-                      "naranjas y aceitunas"
+                      "siembra",
+                      "promedio térmico",
+                      "medición de la latitud"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué caracteriza al clima subtropical africano?",
+                    "question": "En algunas zonas de clima mediterráneo del norte y extremo suroeste de África, la estación más seca suele ser el ___.",
                     "answers": [
-                      "veranos calurosos e inviernos suaves",
-                      "altas lluvias y frío constante",
-                      "sequías extremas todo el año"
+                      "verano",
+                      "invierno",
+                      "período de lluvias"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

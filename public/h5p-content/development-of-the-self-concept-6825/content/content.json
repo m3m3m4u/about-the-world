@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Self-concept* - image you have of yourself\n*Internalize* - absorb and make part of oneself\n*Reinforcement* - encouragement or positive feedback\n*Adolescence* - period between childhood and adulthood",
+                "textField": "*Self-concept* - image you have of yourself\n*Internalize* - absorb and make part of oneself\n*Reinforcement* - consequence that makes a behaviour more likely to occur again\n*Adolescence* - period between childhood and adulthood",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Your self-concept ...* - ... changes throughout life stages.\n*Friends during adolescence ...* - ... influence your social experience.\n*School provides ...* - ... feedback on your academic performance.",
+                "textField": "The self-concept is the set of *beliefs* people have about who they are.\nFeeling valuable or worthwhile concerns self-*esteem*, which is not the whole self-concept.\nReceiving specific feedback can change how someone views a particular skill without changing every part of their *identity*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Media often shows ...* - ... ideals about appearance and behavior.\n*Family gives ...* - ... positive or negative reinforcement early.\n*Adolescence marks ...* - ... searching for identity and values.",
+                "textField": "People may compare themselves with peers or media images; these are forms of social *comparison*.\nA person can see themselves as confident in one setting but uncertain in another; self-perceptions may depend on *context*.\nChanges in roles and relationships can shape the self-concept over *time*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "The self-concept influences your behavior.",
-                      "Self-concept stays the same forever."
+                      "The self-concept is the set of beliefs people have about who they are.",
+                      "The self-concept is the set of street addresses people have about who they are."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Family shapes your early self-image.",
-                      "Only family affects self-confidence."
+                      "Receiving specific feedback can change how someone views a particular skill without changing every part of their identity.",
+                      "Receiving specific feedback can change how someone views a particular skill without changing every part of their postcode."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Friends affect your self-worth in adolescence.",
-                      "Adolescence has no identity changes."
+                      "A person can see themselves as confident in one setting but uncertain in another; self-perceptions may depend on context.",
+                      "A person can see themselves as confident in one setting but uncertain in another; self-perceptions may depend on height alone."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What does the self-concept include?",
+                    "question": "The self-concept is the set of ___ people have about who they are.",
                     "answers": [
-                      "Your ideas about yourself",
-                      "Only your physical appearance",
-                      "Only your skills and talents"
+                      "beliefs",
+                      "street addresses",
+                      "blood groups"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "Who mainly influences self-concept in childhood?",
+                    "question": "Feeling valuable or worthwhile concerns self-___, which is not the whole self-concept.",
                     "answers": [
-                      "Family members",
-                      "Friends and peers",
-                      "Teachers at school"
+                      "esteem",
+                      "portraiture",
+                      "storage"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What becomes more important during adolescence?",
+                    "question": "Receiving specific feedback can change how someone views a particular skill without changing every part of their ___.",
                     "answers": [
-                      "Peer group and identity",
-                      "Family and childhood",
-                      "Media and television"
+                      "identity",
+                      "postcode",
+                      "handwriting"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "How does media influence self-concept?",
+                    "question": "People may compare themselves with peers or media images; these are forms of social ___.",
                     "answers": [
-                      "By presenting ideals to compare with",
-                      "By ignoring appearance standards",
-                      "By limiting social interactions"
+                      "comparison",
+                      "isolation",
+                      "inheritance"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What role does school play in self-concept?",
+                    "question": "A person can see themselves as confident in one setting but uncertain in another; self-perceptions may depend on ___.",
                     "answers": [
-                      "Provides academic and social feedback",
-                      "Only gives academic grades",
-                      "Ignores social acceptance"
+                      "context",
+                      "height alone",
+                      "favourite colour only"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What is a consequence of a positive self-concept?",
+                    "question": "Changes in roles and relationships can shape the self-concept over ___.",
                     "answers": [
-                      "Higher self-confidence",
-                      "More insecurity",
-                      "Less social recognition"
+                      "time",
+                      "longitude",
+                      "temperature"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

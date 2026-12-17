@@ -25,9 +25,12 @@ import {
 } from 'lucide-react';
 
 interface President {
+  // The catalogue ID stays stable even when a president's official number differs.
   number: number;
+  office_numbers?: number[];
   name: string;
   period: string;
+  lesson_period?: string;
   img: string;
   local_img?: string;
   youtube?: string;
@@ -63,6 +66,10 @@ interface PresidentsData {
 }
 
 const data = rawData as PresidentsData;
+
+function formatOfficeNumbers(president: President) {
+  return (president.office_numbers ?? [president.number]).map(number => `#${number}`).join(' / ');
+}
 
 const epochIcons: Record<string, any> = {
   gruendervaeter: Scroll,
@@ -280,15 +287,16 @@ export function PresidentsSection({ initialEpochId, initialTopicId }: Presidents
 
     if (activePresident) {
       const folder = activePresident.h5p_folders[currentLang] || activePresident.h5p_folders.de || '';
+      const lessonTitle = `${activePresident.name} (${activePresident.lesson_period ?? activePresident.period})`;
       return {
         id: `pres-${activePresident.number}-${currentLang}`,
         slug: folder,
         title: {
-          de: `${activePresident.number}. Präsident der USA: ${activePresident.name} (${activePresident.period})`,
-          en: `${activePresident.number}th US President: ${activePresident.name} (${activePresident.period})`,
-          fr: `${activePresident.number}e président des États-Unis : ${activePresident.name} (${activePresident.period})`,
-          es: `${activePresident.number}.º Presidente de EE.UU.: ${activePresident.name} (${activePresident.period})`,
-          it: `${activePresident.number}° Presidente degli USA: ${activePresident.name} (${activePresident.period})`,
+          de: lessonTitle,
+          en: lessonTitle,
+          fr: lessonTitle,
+          es: lessonTitle,
+          it: lessonTitle,
         },
         type: 'CoursePresentation',
       };
@@ -484,7 +492,7 @@ export function PresidentsSection({ initialEpochId, initialTopicId }: Presidents
                             color: 'var(--text-color)'
                           }}
                         >
-                          #{p.number} {p.name}
+                          {formatOfficeNumbers(p)} {p.name}
                         </span>
                       ))}
                     </div>
@@ -648,7 +656,7 @@ export function PresidentsSection({ initialEpochId, initialTopicId }: Presidents
                       textTransform: 'uppercase',
                       marginBottom: 2
                     }}>
-                      #{p.number}
+                      {formatOfficeNumbers(p)}
                     </span>
 
                     <h4 style={{ fontSize: '14.5px', fontWeight: 700, margin: '0 0 4px 0', color: 'var(--text-color)' }}>
@@ -907,7 +915,7 @@ export function PresidentsSection({ initialEpochId, initialTopicId }: Presidents
                           style={{ objectFit: 'cover' }}
                         />
                       </div>
-                      <span>#{p.number} {p.name}</span>
+                      <span>{formatOfficeNumbers(p)} {p.name}</span>
                     </button>
                   );
                 })}
@@ -952,7 +960,7 @@ export function PresidentsSection({ initialEpochId, initialTopicId }: Presidents
                       borderRadius: 3,
                       border: '1px solid var(--green-border)'
                     }}>
-                      #{activePresident.number}
+                      {formatOfficeNumbers(activePresident)}
                     </span>
                     <h3 style={{ fontSize: '18px', color: 'var(--green-dark)', margin: 0, fontWeight: 700 }}>
                       {activePresident.name}

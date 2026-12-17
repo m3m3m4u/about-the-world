@@ -247,7 +247,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "a7:a10\n*Fauvismo - Estilo artístico con énfasis en colores puros y vívidos* - \n*Cubismo - Tendencia artística que rompe con la perspectiva tradicional* - \n*Textura - Característica táctil y visual de una superficie en el arte* - \n*Simbolismo - Uso de símbolos para representar ideas o cualidades* -",
+                "textField": "*Massachusetts* - ¿En qué estado nació Clara Barton?\n*enseñanza* - ¿A qué se dedicó antes de trabajar en la ayuda humanitaria?\n*Guerra Civil Estadounidense* - ¿En qué conflicto ayudó a soldados heridos?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -341,7 +341,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Abstracto - Arte que no representa objetos de la realidad de manera directa* - \n*Cerámica - Arte de crear objetos de arcilla endurecida por el calor* - \n*Constelaciones - Serie famosa de obras de Joan Miró* - \n*Folklore - Tradición y cultura popular de una comunidad* -",
+                "textField": "*Cruz Roja Americana* - ¿Qué organización fundó?\n*1881* - ¿En qué año fundó esa organización?\n*1904* - ¿Cuándo se retiró de la organización?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -435,7 +435,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Joan Miró nació en Barcelona ...* - ... el 20 de abril de 1893.\n*Estudió en la Escuela de Bellas ...* - ... Artes de Barcelona.\n*Miró fue influido por el surrealismo ...* - ... y el cubismo.",
+                "textField": "Clara Barton nació en *Massachusetts*.\nAntes de la guerra se dedicó, entre otras tareas, a la *enseñanza*.\nBarton atendió a heridos durante la *Guerra Civil Estadounidense*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -529,7 +529,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Sus obras incluyen texturas ...* - ... y materiales no convencionales.\n*Miró expandió los límites ...* - ... del surrealismo.\n*Recibió reconocimientos y ...* - ... exposiciones internacionales.\n*Su legado sigue inspirando ...* - ... a artistas contemporáneos.",
+                "textField": "Barton fundó la *Cruz Roja Americana*.\nLa Cruz Roja Americana se fundó en *1881*.\nBarton se retiró de la Cruz Roja en *1904*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -635,32 +635,32 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Miró es conocido por su estilo surrealista y abstracto.",
-                      "Joan Miró nunca experimentó con técnicas no convencionales."
+                      "Clara Barton nació en Massachusetts.",
+                      "Clara Barton nació en Maryland."
                     ],
                     "subContentId": "83e5a90c-9609-4db8-82ae-92047ae82a67",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Contribuyó al arte con pinturas, esculturas y cerámicas.",
-                      "Su estilo se mantuvo constante a lo largo de su carrera."
+                      "Antes de la guerra se dedicó, entre otras tareas, a la enseñanza.",
+                      "Antes de la guerra se dedicó, entre otras tareas, a la ingeniería."
                     ],
                     "subContentId": "436ae061-b95e-4ebf-a740-3950e17967e2",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Su primera exposición individual fue en Barcelona en 1918.",
-                      "Miró no tuvo influencia en la cultura popular."
+                      "Barton atendió a heridos durante la Guerra Civil Estadounidense.",
+                      "Barton atendió a heridos durante la Guerra de Corea."
                     ],
                     "subContentId": "3d5b7b05-e0a8-4140-b2f7-679967e0b4ee",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Incorporó elementos de la cultura catalana en su obra.",
-                      "Rechazó la abstracción y el simbolismo en su arte."
+                      "Barton fundó la Cruz Roja Americana.",
+                      "Barton fundó la Sociedad de Naciones."
                     ],
                     "subContentId": "02345240-eded-42b9-82ea-ac0a76698564",
                     "tip": ""
@@ -756,62 +756,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿En qué ciudad nació Joan Miró?",
+                    "question": "¿En qué estado nació Clara Barton?",
                     "answers": [
-                      "Barcelona",
-                      "Madrid",
-                      "París",
-                      "Roma"
+                      "Massachusetts",
+                      "Maryland",
+                      "Nueva York"
                     ],
                     "subContentId": "aaa3a21c-ae9f-426c-9d00-dc1eaad14837"
                   },
                   {
-                    "question": "¿Qué movimiento artístico influenció fuertemente a Miró?",
+                    "question": "¿A qué se dedicó antes de trabajar en la ayuda humanitaria?",
                     "answers": [
-                      "Surrealismo",
-                      "Impresionismo",
-                      "Realismo",
-                      "Expresionismo"
+                      "enseñanza",
+                      "ingeniería",
+                      "arquitectura"
                     ],
                     "subContentId": "d1b33713-e44b-4843-a403-8dc26cf21b0a"
                   },
                   {
-                    "question": "¿Cuál es una serie famosa de Miró?",
+                    "question": "¿En qué conflicto ayudó a soldados heridos?",
                     "answers": [
-                      "Constelaciones",
-                      "Naturalezas muertas",
-                      "Paisajes urbanos",
-                      "Retratos"
+                      "Guerra Civil Estadounidense",
+                      "Guerra de Corea",
+                      "Guerra de Crimea"
                     ],
                     "subContentId": "60561635-e65a-4983-b92d-e904c7effc0e"
                   },
                   {
-                    "question": "¿Qué técnica es notable en la obra de Miró?",
+                    "question": "¿Qué organización fundó?",
                     "answers": [
-                      "Uso de texturas y materiales inusuales",
-                      "Pinceladas gruesas",
-                      "Dibujo detallado",
-                      "Pintura al óleo tradicional"
+                      "Cruz Roja Americana",
+                      "Sociedad de Naciones",
+                      "Asociación Médica Mundial"
                     ],
                     "subContentId": "56e8c4e4-8c09-468d-8222-c065b021b1a0"
                   },
                   {
-                    "question": "¿Dónde se encuentra la Fundación Joan Miró?",
+                    "question": "¿En qué año fundó esa organización?",
                     "answers": [
-                      "Barcelona",
-                      "Madrid",
-                      "Londres",
-                      "Nueva York"
+                      "1881",
+                      "1871",
+                      "1891"
                     ],
                     "subContentId": "a5a39197-cae0-4107-99c2-f1a757a0c15c"
                   },
                   {
-                    "question": "¿En qué se destacó Miró además de la pintura?",
+                    "question": "¿Cuándo se retiró de la organización?",
                     "answers": [
-                      "Escultura y cerámica",
-                      "Fotografía",
-                      "Arquitectura",
-                      "Música"
+                      "1904",
+                      "1894",
+                      "1914"
                     ],
                     "subContentId": "09d53425-5be0-4b86-9482-80d3b3cc6169"
                   }

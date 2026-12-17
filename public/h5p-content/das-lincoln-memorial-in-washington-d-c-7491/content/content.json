@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Das Lincoln Memorial steht ...* - ... im West Potomac Park.\n*Abraham Lincoln kämpfte ...* - ... gegen die Sklaverei in USA.\n*Die 36 Säulen symbolisieren ...* - ... die Staaten zur Lincoln-Zeit.",
+                "textField": "Der Grundstein für das Lincoln Memorial wurde 1915 gelegt; eingeweiht wurde es *1922*.\nAn der Südwand des Lincoln Memorial steht die *Gettysburg-Rede*.\nDie 36 dorischen Säulen rund um das Lincoln Memorial stehen für die *Bundesstaaten zum Zeitpunkt von Lincolns Tod*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Henry Bacon entwarf ...* - ... das Denkmal im griechischen Stil.\n*Daniel Chester French schuf ...* - ... die Statue von Abraham Lincoln.\n*Die Gettysburg-Rede ist ...* - ... an der Südseite eingraviert.",
+                "textField": "Der Architekt des Lincoln Memorial war *Henry Bacon*.\nDie sitzende Lincoln-Statue ist ohne *Sockel* etwa 5,8 Meter hoch.\nDas Denkmal befindet sich am westlichen Ende der *National Mall*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Das Memorial steht in Washington, D.C.",
-                      "Das Memorial steht in New York City."
+                      "Der Grundstein für das Lincoln Memorial wurde 1915 gelegt; eingeweiht wurde es 1922.",
+                      "Der Grundstein für das Lincoln Memorial wurde 1915 gelegt; eingeweiht wurde es 1915."
                     ],
                     "subContentId": "d75d3573-ebd8-4f55-8815-cfdfb642b12a",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Es hat 36 dorische Säulen im griechischen Stil.",
-                      "Lincoln war der erste Präsident der USA."
+                      "An der Südwand des Lincoln Memorial steht die Gettysburg-Rede.",
+                      "An der Südwand des Lincoln Memorial steht die Unabhängigkeitserklärung."
                     ],
                     "subContentId": "bd2b0b7f-bd50-43a3-a9a5-505d5d33cce0",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die Statue von Lincoln ist 5,80 Meter hoch.",
-                      "Die Statue besteht aus Holzblöcken."
+                      "Die 36 dorischen Säulen rund um das Lincoln Memorial stehen für die Bundesstaaten zum Zeitpunkt von Lincolns Tod.",
+                      "Die 36 dorischen Säulen rund um das Lincoln Memorial stehen für die Amtsjahre Abraham Lincolns."
                     ],
                     "subContentId": "03949bb7-9001-4c1f-933c-02d28f63d1bc",
                     "tip": ""
@@ -697,20 +697,20 @@
                 },
                 "choices": [
                   {
-                    "question": "Wann wurde das Lincoln Memorial gebaut?",
+                    "question": "Der Grundstein für das Lincoln Memorial wurde 1915 gelegt; eingeweiht wurde es ___.",
                     "answers": [
-                      "1915 bis 1922",
-                      "1900 bis 1905",
-                      "1930 bis 1935"
+                      "1922",
+                      "1915",
+                      "1931"
                     ],
                     "subContentId": "5bdafca9-2970-4362-b588-0023f670bb58"
                   },
                   {
-                    "question": "Wie hoch ist die Statue von Lincoln?",
+                    "question": "Die sitzende Lincoln-Statue ist ohne Sockel ungefähr ___ hoch.",
                     "answers": [
-                      "5,80 Meter",
-                      "3,50 Meter",
-                      "7,20 Meter"
+                      "5,8 Meter",
+                      "1,8 Meter",
+                      "15,8 Meter"
                     ],
                     "subContentId": "58c74dab-bf30-44a5-9efb-fbe4a4d71201"
                   },
@@ -724,20 +724,20 @@
                     "subContentId": "b50dec47-53f1-415d-8c1a-22a280984fdb"
                   },
                   {
-                    "question": "Welche Rede ist an der Südseite eingraviert?",
+                    "question": "An der Südwand des Lincoln Memorial steht die ___.",
                     "answers": [
                       "Gettysburg-Rede",
-                      "Zweite Antrittsrede",
-                      "I Have a Dream"
+                      "Unabhängigkeitserklärung",
+                      "Bill of Rights"
                     ],
                     "subContentId": "f1541173-81f8-4570-8cd8-038cc61d7f59"
                   },
                   {
-                    "question": "Wie viele dorische Säulen hat das Memorial?",
+                    "question": "Die 36 dorischen Säulen rund um das Lincoln Memorial stehen für ___.",
                     "answers": [
-                      "36",
-                      "12",
-                      "50"
+                      "die Bundesstaaten zum Zeitpunkt von Lincolns Tod",
+                      "die Amtsjahre Abraham Lincolns",
+                      "die Gründungsstaaten der Union"
                     ],
                     "subContentId": "b6c1714d-94a9-4e60-855a-66c67aa9613f"
                   },

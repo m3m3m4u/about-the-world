@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Interpersonal relationships* - connections between people through interaction\n*Communication* - exchanging thoughts and feelings clearly\n*Friendship* - trust-based bond with shared interests\n*Family relationships* - bonds with relatives shaping personality",
+                "textField": "*Interpersonal relationships* - connections between people through interaction\n*Communication* - exchanging thoughts and feelings clearly\n*Friendship* - a relationship typically involving mutual concern, trust or companionship\n*Family relationships* - connections within a family that can affect development without determining it",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Workplace relationships* - connections promoting teamwork and productivity\n*Conflicts* - disagreements caused by different opinions\n*Trust* - reliance and respect in relationships\n*Emotional support* - help coping with difficult feelings",
+                "textField": "*Workplace relationships* - connections promoting teamwork and productivity\n*Conflicts* - disagreements or tensions involving goals, needs or expectations\n*Trust* - reliance and respect in relationships\n*Emotional support* - help coping with difficult feelings",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Good communication ...* - ... helps express thoughts and feelings.\n*Friendships ...* - ... provide support and reduce daily stress.\n*Family bonds ...* - ... shape personality and offer security.",
+                "textField": "Restating what someone said to check whether you understood it is a form of active *listening*.\nTrust can grow when a person's actions are consistent with their *commitments*.\nStating what contact you are comfortable with helps communicate a personal *boundary*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Workplace teamwork ...* - ... promotes productivity and positive environment.\n*Trust ...* - ... is essential for strong relationships.\n*Conflicts  ...* - ...  need patience and willingness to compromise.",
+                "textField": "Early relationships can shape later expectations, but they do not determine every future *relationship*.\nDisagreement does not necessarily mean a relationship has failed; it can be addressed through respectful *dialogue*.\nA short message can be misread because written chat offers fewer cues about *tone*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Interpersonal relationships arise through communication.",
-                      "Conflicts never happen in workplace relationships."
+                      "Restating what someone said to check whether you understood it is a form of active listening.",
+                      "Restating what someone said to check whether you understood it is a form of active avoidance."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Good communication strengthens trust between people.",
-                      "Trust is not important in friendships."
+                      "Stating what contact you are comfortable with helps communicate a personal boundary.",
+                      "Stating what contact you are comfortable with helps communicate a personal accusation."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Friendships reduce stress and create closeness.",
-                      "Digital relationships are less meaningful than personal ones."
+                      "Disagreement does not necessarily mean a relationship has failed; it can be addressed through respectful dialogue.",
+                      "Disagreement does not necessarily mean a relationship has failed; it can be addressed through respectful retaliation."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What forms the basis of interpersonal relationships?",
+                    "question": "Restating what someone said to check whether you understood it is a form of active ___.",
                     "answers": [
-                      "communication",
-                      "money",
-                      "distance"
+                      "listening",
+                      "avoidance",
+                      "interruption"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "Why is communication important in relationships?",
+                    "question": "Trust can grow when a person's actions are consistent with their ___.",
                     "answers": [
-                      "it fosters trust and understanding",
-                      "it creates arguments",
-                      "it reduces interaction"
+                      "commitments",
+                      "status alone",
+                      "assumptions about everyone else"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What do friendships help reduce?",
+                    "question": "Stating what contact you are comfortable with helps communicate a personal ___.",
                     "answers": [
-                      "stress",
-                      "money problems",
-                      "workload"
+                      "boundary",
+                      "accusation",
+                      "diagnosis"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "Who influences personality the most in early life?",
+                    "question": "Early relationships can shape later expectations, but they do not determine every future ___.",
                     "answers": [
-                      "family relationships",
-                      "friends",
-                      "colleagues"
+                      "relationship",
+                      "birth date",
+                      "calendar year"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What helps avoid conflicts at work?",
+                    "question": "Disagreement does not necessarily mean a relationship has failed; it can be addressed through respectful ___.",
                     "answers": [
-                      "respect and understanding",
-                      "competition",
-                      "ignoring problems"
+                      "dialogue",
+                      "retaliation",
+                      "silence imposed on one side"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What is a risk in digital relationships?",
+                    "question": "A short message can be misread because written chat offers fewer cues about ___.",
                     "answers": [
-                      "misunderstandings",
-                      "physical fights",
-                      "lack of trust"
+                      "tone",
+                      "spelling",
+                      "who typed it in a named conversation"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

@@ -211,7 +211,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*numérisation* - transformation des domaines par les technologies numériques\n*réseaux sociaux* - plateformes pour échanger et partager en ligne\n*dépendance en ligne* - usage excessif d&#039;Internet affectant le quotidien\n*cyberharcèlement* - harcèlement sur Internet de manière anonyme",
+                "textField": "*numérisation* - transformation des domaines par les technologies numériques\n*réseaux sociaux* - plateformes pour échanger et partager en ligne\n*usage problématique* - pratique numérique difficile à réguler qui gêne le quotidien\n*cyberharcèlement* - comportements répétés d’intimidation ou d’humiliation par des moyens numériques",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*détox numérique* - pause régulière des médias numériques pour réduire le stress\n*estime de soi* - image et valorisation de soi-même\n*flux constant* - arrivée continue d&#039;informations nouvelles et distrayantes\n*concentration* - capacité à rester focalisé sur une tâche",
+                "textField": "*pause numérique* - réduction volontaire et temporaire de certains usages numériques\n*estime de soi* - image et valorisation de soi-même\n*flux constant* - arrivée continue d&#039;informations nouvelles et distrayantes\n*concentration* - capacité à rester focalisé sur une tâche",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*Les réseaux sociaux facilitent la communication ...* - ... mais créent des relations superficielles.\n*La numérisation peut nuire à notre concentration ...* - ... à cause des distractions constantes.\n*Les notifications sur nos téléphones sont omniprésentes ...* - ... ce qui perturbe notre attention.",
+                "textField": "Le soir, l’usage d’un écran peut perturber le sommeil notamment par *la lumière, le contenu ou le coucher retardé*.\nL’effet des réseaux sociaux sur l’estime de soi dépend notamment du type *d’usage, des contenus et du contexte personnel*.\nPour vérifier si des notifications interrompent une tâche, on peut comparer des *périodes comparables avec et sans notifications*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*L’utilisation des appareils avant de dormir ...* - ... peut rendre l’endormissement difficile.\n*La détox numérique permet de se détacher ...* - ... des effets négatifs des médias numériques.\n*Le cyberharcèlement est un problème grave ...* - ... provoquant des sentiments de solitude.",
+                "textField": "Un usage problématique se juge aussi à ses effets sur la vie *quotidienne*.\nLe cyberharcèlement n’est pas nécessairement *anonyme*.\nLes services de santé à *distance* peuvent être utiles selon la situation et l’accès aux soins.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La numérisation modifie notre manière de communiquer.",
-                      "La numérisation ne touche que le domaine professionnel."
+                      "Le soir, l’usage d’un écran peut perturber le sommeil notamment par la lumière, le contenu ou le coucher retardé.",
+                      "Le soir, l’usage d’un écran peut perturber le sommeil notamment par une réaction identique à toute lumière à n’importe quelle heure."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La lumière bleue des écrans perturbe le sommeil.",
-                      "Les notifications n'affectent pas notre concentration."
+                      "L’effet des réseaux sociaux sur l’estime de soi dépend notamment du type d’usage, des contenus et du contexte personnel.",
+                      "L’effet des réseaux sociaux sur l’estime de soi dépend notamment du seul nombre de comptes suivis."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La détox numérique permet de réduire le stress.",
-                      "La dépendance en ligne n’a pas de conséquences sur la santé."
+                      "Pour vérifier si des notifications interrompent une tâche, on peut comparer des périodes comparables avec et sans notifications.",
+                      "Pour vérifier si des notifications interrompent une tâche, on peut comparer la taille de l’appareil avec sa couleur."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,47 +712,47 @@
                 },
                 "choices": [
                   {
-                    "question": "Quel est l'effet des appareils numériques sur le sommeil ?",
+                    "question": "Le soir, l’usage d’un écran peut perturber le sommeil notamment par ___.",
                     "answers": [
-                      "La lumière bleue inhibe la production des hormones du sommeil",
-                      "Ils favorisent l'endormissement.",
-                      "Ils n'ont aucun effet sur le sommeil."
+                      "la lumière, le contenu ou le coucher retardé",
+                      "une réaction identique à toute lumière à n’importe quelle heure",
+                      "la disparition permanente de toute production de mélatonine"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Quel phénomène est lié à l'usage excessif d'Internet ?",
+                    "question": "Un usage numérique devient préoccupant notamment lorsqu’il ___.",
                     "answers": [
-                      "La dépendance en ligne",
-                      "La concentration améliorée.",
-                      "La détox numérique."
+                      "est difficile à réguler et gêne durablement le quotidien",
+                      "dépasse une durée identique pour chaque personne",
+                      "inclut une activité régulière pour le travail"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Quel est un effet négatif des réseaux sociaux ?",
+                    "question": "L’effet des réseaux sociaux sur l’estime de soi dépend notamment ___.",
                     "answers": [
-                      "Ils influencent négativement l'estime de soi",
-                      "Ils améliorent les relations.",
-                      "Ils aident à la concentration."
+                      "du type d’usage, des contenus et du contexte personnel",
+                      "du seul nombre de comptes suivis",
+                      "d’un mécanisme qui agit de façon identique sur chacun"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Que permet la détox numérique ?",
+                    "question": "Pour vérifier si des notifications interrompent une tâche, on peut comparer ___.",
                     "answers": [
-                      "Réduire le stress et libérer l’esprit",
-                      "Accroître l’usage des médias numériques.",
-                      "Améliorer la qualité du sommeil."
+                      "des périodes comparables avec et sans notifications",
+                      "la taille de l’appareil avec sa couleur",
+                      "des tâches différentes sans tenir compte de leur difficulté"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Comment la numérisation affecte-t-elle l'attention ?",
+                    "question": "Des notifications répétées peuvent ___.",
                     "answers": [
-                      "Elle provoque des distractions constantes",
-                      "Elle aide à se concentrer.",
-                      "Elle n’a aucun impact sur la concentration."
+                      "interrompre une tâche qui demande de l’attention",
+                      "démontrer que tout usage numérique nuit à l’attention",
+                      "provoquer le même effet chez chaque utilisateur"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },

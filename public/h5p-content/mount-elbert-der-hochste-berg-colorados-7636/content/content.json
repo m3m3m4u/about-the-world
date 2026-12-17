@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Mount Elbert* - höchster Berg in den Rocky Mountains\n*San Isabel National Forest* - geschütztes Waldgebiet in Colorado\n*Gouverneur* - führender Politiker eines Bundesstaates\n*metamorphen Gestein* - Gestein durch Hitze und Druck verändert",
+                "textField": "*Mount Elbert* - höchster Berg in den Rocky Mountains\n*San Isabel National Forest* - geschütztes Waldgebiet in Colorado\n*Gouverneur* - führender Politiker eines Bundesstaates\n*Metamorphes Gestein* - Gestein, das sich durch Druck oder Hitze im festen Zustand verändert hat",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Baumgrenze* - Höhe, ab der keine Bäume wachsen\n*Hochmoor* - Pflanzengemeinschaft in großer Höhe\n*Firnfelder* - dauerhafte Schneeflächen am Gipfel\n*Quarzvorkommen* - natürliche Mineralien aus Siliziumdioxid",
+                "textField": "*Baumgrenze* - Höhe, ab der keine Bäume wachsen\n*Hochmoor* - nährstoffarmes, vor allem vom Niederschlag gespeistes Moor\n*Firnfelder* - Flächen mit altem, körnigem Schnee\n*Quarzvorkommen* - natürliche Mineralien aus Siliziumdioxid",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Mount Elbert liegt ...* - ... im San Isabel National Forest.\n*Samuel Hitt Elbert war ...* - ... ein wichtiger Politiker in Colorado.\n*Die Stadt Denver ist ...* - ... etwa 209 Kilometer entfernt vom Berg.",
+                "textField": "Der Mount Elbert ist mit rund *4400 Metern* der höchste Gipfel der Rocky Mountains.\nOberhalb der Baumgrenze ist das Klima am Mount Elbert *kalt und oft windig*.\nFür alpine Tundra oberhalb der Baumgrenze sind *niedrig wachsende Gräser und Polsterpflanzen* typisch.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Berg hat viele ...* - ... Quarzvorkommen an seinen Hängen.\n*Nachmittags gibt es ...* - ... häufig Gewitter am Berggipfel.\n*Braunbären und Murmeltiere ...* - ... leben in den tieferen Bergzonen.",
+                "textField": "Der Mount Elbert liegt im US-Bundesstaat *Colorado*.\nDer Berg gehört zur *Sawatch Range*.\nDie *Baumgrenze* liegt dort, wo Bäume nicht mehr dauerhaft wachsen können.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Mount Elbert liegt in Colorado.",
-                      "Mount Elbert liegt in Kanada."
+                      "Der Mount Elbert ist mit rund 4400 Metern der höchste Gipfel der Rocky Mountains.",
+                      "Der Mount Elbert ist mit rund 3400 Metern der höchste Gipfel der Rocky Mountains."
                     ],
                     "subContentId": "fc4b5300-a7c5-454a-98ed-8ce6edd32f7c",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Berg ist 4399 Meter hoch.",
-                      "Der Berg ist kleiner als 3000 Meter."
+                      "Oberhalb der Baumgrenze ist das Klima am Mount Elbert kalt und oft windig.",
+                      "Oberhalb der Baumgrenze ist das Klima am Mount Elbert ganzjährig tropisch."
                     ],
                     "subContentId": "65f9a575-faab-49a4-a5c7-bbc0ad07cfb3",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Gipfel besteht aus metamorphen Gestein.",
-                      "Der Gipfel besteht aus Sandstein."
+                      "Für alpine Tundra oberhalb der Baumgrenze sind niedrig wachsende Gräser und Polsterpflanzen typisch.",
+                      "Für alpine Tundra oberhalb der Baumgrenze sind hoch wachsende Mangroven typisch."
                     ],
                     "subContentId": "74de3d72-7544-41d4-bc8d-d9fc2f02115e",
                     "tip": ""
@@ -697,56 +697,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Wie hoch ist der Mount Elbert?",
+                    "question": "Der Mount Elbert ist mit rund ___ der höchste Gipfel der Rocky Mountains.",
                     "answers": [
-                      "4399 Meter",
-                      "4230 Meter",
-                      "4500 Meter"
+                      "4400 Metern",
+                      "3400 Metern",
+                      "5400 Metern"
                     ],
                     "subContentId": "4de7eb9c-2d36-407d-bff1-82542b44e893"
                   },
                   {
-                    "question": "Wer bestieg den Berg 1874 zuerst?",
+                    "question": "Der Mount Elbert ist nach dem früheren Gouverneur des Colorado-Territoriums ___ benannt.",
                     "answers": [
-                      "Henry W. Stuckle",
-                      "Samuel Hitt Elbert",
-                      "Denver Bergsteiger"
+                      "Samuel H. Elbert",
+                      "John Muir",
+                      "Henry David Thoreau"
                     ],
                     "subContentId": "3c9d1d96-7d71-467b-b266-b42ca0f4bec1"
                   },
                   {
-                    "question": "Welche Gebirgsformation gehört der Mount Elbert an?",
+                    "question": "Der Mount Elbert ist Teil der Gebirgskette ___.",
                     "answers": [
                       "Sawatch Range",
-                      "Rocky Valley",
-                      "Appalachians"
+                      "Sangre de Cristo Mountains",
+                      "Front Range"
                     ],
                     "subContentId": "922fe53a-6e1c-4e40-b847-004e1d4cdd2a"
                   },
                   {
-                    "question": "Welche Tiere leben in den tieferen Zonen?",
+                    "question": "Oberhalb der Baumgrenze ist das Klima am Mount Elbert ___.",
                     "answers": [
-                      "Braunbären, Murmeltiere, Taschenratten",
-                      "Eisbären, Luchse, Rehe",
-                      "Wapitis, Adler, Hirsche"
+                      "kalt und oft windig",
+                      "ganzjährig tropisch",
+                      "durchgehend mild und windstill"
                     ],
                     "subContentId": "c059a01f-04ab-466f-8bd3-cd321c3ad24d"
                   },
                   {
-                    "question": "Welcher Trail ist der schwierigste?",
+                    "question": "Ein Wanderweg auf den Mount Elbert heißt ___.",
                     "answers": [
                       "Black Cloud Trail",
-                      "North Elbert Trail",
-                      "Colorado Trail"
+                      "Bright Angel Trail",
+                      "Mist Trail"
                     ],
                     "subContentId": "8e63174e-b233-4d15-92cd-46e28865e7b1"
                   },
                   {
-                    "question": "Welche Pflanzen wachsen oberhalb der Baumgrenze?",
+                    "question": "Für alpine Tundra oberhalb der Baumgrenze sind ___ typisch.",
                     "answers": [
-                      "Hochmoorpflanzen",
-                      "Tropische Bäume",
-                      "Bambusgewächse"
+                      "niedrig wachsende Gräser und Polsterpflanzen",
+                      "hoch wachsende Mangroven",
+                      "dichte Bestände tropischer Palmen"
                     ],
                     "subContentId": "c3f65feb-93a1-448a-820e-d65b07974546"
                   }

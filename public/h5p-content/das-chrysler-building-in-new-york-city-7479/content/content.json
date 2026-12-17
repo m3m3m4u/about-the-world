@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Das Chrysler Building ...* - ... wurde 1930 feierlich eröffnet.\n*Walter P. Chrysler ...* - ... finanzierte den Bau seiner Kinder.\n*Die Fassade zeigt ...* - ... Dekorationen mit Radkappenmotiven.",
+                "textField": "Die architektonische Höhe des Chrysler Building beträgt ungefähr *319 Meter*.\nDen Wolkenkratzer entwarf der Architekt *William Van Alen*.\nDer Name des Chrysler Building geht zurück auf *den Bauherrn Walter P. Chrysler*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Turmspitze wiegt ...* - ... 27 Tonnen aus Nickelstahl.\n*Die Fenster können ...* - ... in allen Etagen geöffnet werden.\n*Das Gebäude liegt ...* - ... nur einen Block vom Grand Central Terminal.",
+                "textField": "Das Chrysler Building wurde *1930* fertiggestellt.\nDie Stahlkrone und die Fassadendetails sind Beispiele für *Art déco*.\nDas Gebäude steht an der *Lexington Avenue* nahe dem Grand Central Terminal.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Das Chrysler Building steht in Manhattan.",
-                      "Das Gebäude liegt in Chicago."
+                      "Die architektonische Höhe des Chrysler Building beträgt ungefähr 319 Meter.",
+                      "Die architektonische Höhe des Chrysler Building beträgt ungefähr 381 Meter."
                     ],
                     "subContentId": "c4b0b820-1d5e-4271-b6de-a68b1b61b80e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Es hat 77 Etagen.",
-                      "Es hat 100 Etagen."
+                      "Den Wolkenkratzer entwarf der Architekt William Van Alen.",
+                      "Den Wolkenkratzer entwarf der Architekt Cass Gilbert."
                     ],
                     "subContentId": "0ae92303-dc79-4730-8fb1-6d429bed5919",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Walter P. Chrysler finanzierte den Bau privat.",
-                      "Die Bauarbeiten begannen 1930."
+                      "Der Name des Chrysler Building geht zurück auf den Bauherrn Walter P. Chrysler.",
+                      "Der Name des Chrysler Building geht zurück auf den Architekten Walter Gropius."
                     ],
                     "subContentId": "1ad2ab67-b81b-4be5-b567-e7f52e6be3e4",
                     "tip": ""
@@ -706,29 +706,29 @@
                     "subContentId": "a33123d6-8e99-42a5-bbd0-e39423afc6a9"
                   },
                   {
-                    "question": "Wie hoch ist das Gebäude?",
+                    "question": "Die architektonische Höhe des Chrysler Building beträgt ungefähr ___.",
                     "answers": [
-                      "318,8 Meter",
-                      "305 Meter",
-                      "381 Meter"
+                      "319 Meter",
+                      "381 Meter",
+                      "472 Meter"
                     ],
                     "subContentId": "9587bae4-2d74-4a1b-a907-24873ecfbcd9"
                   },
                   {
-                    "question": "Wer entwarf das Chrysler Building?",
+                    "question": "Den Wolkenkratzer entwarf der Architekt ___.",
                     "answers": [
                       "William Van Alen",
-                      "Walter P. Chrysler",
+                      "Cass Gilbert",
                       "Frank Lloyd Wright"
                     ],
                     "subContentId": "47123a79-c1ae-4adc-bacd-5250c1b66e1d"
                   },
                   {
-                    "question": "Wann begann der Bau des Chrysler Buildings?",
+                    "question": "In welchem Jahr begannen die Bauarbeiten am Chrysler Building?",
                     "answers": [
-                      "10490",
-                      "11105",
-                      "1. Januar 1929"
+                      "1928",
+                      "1929",
+                      "1930"
                     ],
                     "subContentId": "8d1d7d59-d20e-47ea-91c2-4ee9e727612b"
                   },
@@ -742,11 +742,11 @@
                     "subContentId": "b9cc3e81-3646-46a6-8c68-37607df3821e"
                   },
                   {
-                    "question": "Welche Firma zog zuerst ein?",
+                    "question": "Der Name des Chrysler Building geht zurück auf ___.",
                     "answers": [
-                      "Chrysler Corporation",
-                      "Time",
-                      "Texaco"
+                      "den Bauherrn Walter P. Chrysler",
+                      "den Architekten Walter Gropius",
+                      "den früheren Namen des Grundstücks"
                     ],
                     "subContentId": "068e42e1-a027-4de5-b4cc-1e59b6c5096b"
                   }

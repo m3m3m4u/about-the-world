@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Nationalpark* - großes Schutzgebiet für Natur und Tiere\n*National Park Service* - Behörde verwaltet Nationalparks in USA\n*Geysir* - heiße, springende Wasserquelle\n*Ausflugsziel* - beliebter Ort für Besucher",
+                "textField": "*Nationalpark* - großes Schutzgebiet für natürliche Landschaften und Lebensgemeinschaften\n*National Park Service* - US-Bundesbehörde für Nationalparks und weitere Schutz- und Gedenkstätten\n*Geysir* - heiße, springende Wasserquelle\n*Ausflugsziel* - beliebter Ort für Besucher",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Schlucht* - tiefe, enge Felsformation\n*Sequoia* - sehr großer Baum\n*Sumpf* - feuchtes, wasserreiches Gebiet\n*Größe* - Fläche eines Parks",
+                "textField": "*Schlucht* - tiefe, enge Felsformation\n*Sequoia* - Gattung, zu der der vielhundertjährige Küstenmammutbaum gehört\n*Sumpf* - feuchtes, wasserreiches Gebiet\n*Größe* - Fläche eines Parks",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Yellowstone-Park ...* - ... hat viele heiße Quellen und Geysire.\n*Gates of the Arctic ...* - ... ist sehr groß in Alaska gelegen.\n*Der Grand Canyon ...* - ... beeindruckt durch tiefe Felsen und Schluchten.",
+                "textField": "Die USA richteten 1872 den Nationalpark *Yellowstone* ein.\nDie US-Nationalparks werden von der Bundesbehörde *National Park Service* verwaltet.\nEin wesentliches Ziel von Nationalparks ist der Schutz von *Natur- und Kulturgütern* für kommende Generationen.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Sequoia schützt ...* - ... die höchsten Bäume der westlichen USA.\n*Acadia zieht ...* - ... jedes Jahr Millionen Besucher an.\n*Der Congaree-Park ...* - ... hat stille, wilde Sümpfe im Osten.",
+                "textField": "Der Yosemite-Nationalpark liegt in *Kalifornien*.\nYellowstone ist unter anderem für seine *Geysire* bekannt.\nDer Great-Smoky-Mountains-Nationalpark erstreckt sich über Tennessee und *North Carolina*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Yellowstone war der erste Nationalpark weltweit.",
-                      "Grand Canyon liegt in Maine."
+                      "Die USA richteten 1872 den Nationalpark Yellowstone ein.",
+                      "Die USA richteten 1872 den Nationalpark Everglades ein."
                     ],
                     "subContentId": "d0f4ac8b-8869-4add-b32f-a9738453a37e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Gates of the Arctic liegt in Alaska.",
-                      "Shenandoah befindet sich in Tennessee."
+                      "Die US-Nationalparks werden von der Bundesbehörde National Park Service verwaltet.",
+                      "Die US-Nationalparks werden von der Bundesbehörde US Postal Service verwaltet."
                     ],
                     "subContentId": "012aec9a-6ca3-4b9a-bfde-42f2c55e5552",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Sequoia schützt große Bäume in Kalifornien.",
-                      "Channel-Islands-Nationalpark liegt in Wyoming."
+                      "Ein wesentliches Ziel von Nationalparks ist der Schutz von Natur- und Kulturgütern für kommende Generationen.",
+                      "Ein wesentliches Ziel von Nationalparks ist der Schutz von privaten Bergbaurechten für kommende Generationen."
                     ],
                     "subContentId": "167b8d75-6c70-4fae-8fab-0cd1423d8066",
                     "tip": ""
@@ -706,47 +706,47 @@
                     "subContentId": "07d5f0ae-2bea-4582-94d9-788f590407e5"
                   },
                   {
-                    "question": "Welcher Park war der erste weltweit?",
+                    "question": "Die USA richteten 1872 den Nationalpark ___ ein.",
                     "answers": [
                       "Yellowstone",
-                      "Grand Canyon",
-                      "Sequoia"
+                      "Everglades",
+                      "Zion"
                     ],
                     "subContentId": "69d42000-9169-4443-abf3-5b1d577f75bb"
                   },
                   {
-                    "question": "Wie viele Nationalparks gibt es in den USA?",
+                    "question": "Die US-Nationalparks werden von der Bundesbehörde ___ verwaltet.",
                     "answers": [
-                      "63",
-                      "50",
-                      "75"
+                      "National Park Service",
+                      "US Postal Service",
+                      "Federal Reserve"
                     ],
                     "subContentId": "fe003846-9473-4b0e-b593-3d6bc3e28083"
                   },
                   {
-                    "question": "Wo liegt der Great Smoky Mountains Nationalpark?",
+                    "question": "Der Great-Smoky-Mountains-Nationalpark liegt in Tennessee und ___.",
                     "answers": [
-                      "Tennessee und North Carolina",
-                      "Kalifornien",
-                      "Wyoming"
+                      "North Carolina",
+                      "West Virginia",
+                      "Florida"
                     ],
                     "subContentId": "617590d4-d7e3-46ea-9157-19020c92267f"
                   },
                   {
-                    "question": "Welcher Nationalpark ist sehr groß und liegt in Alaska?",
+                    "question": "Gates of the Arctic ist ein Nationalpark in ___.",
                     "answers": [
-                      "Gates of the Arctic",
-                      "Acadia",
-                      "Channel Islands"
+                      "Alaska",
+                      "Colorado",
+                      "Louisiana"
                     ],
                     "subContentId": "1b726cf7-e642-4c06-a220-de2ef2676926"
                   },
                   {
-                    "question": "Welche Aktivität ist in Nationalparks meist verboten?",
+                    "question": "Ein wesentliches Ziel von Nationalparks ist der Schutz von ___ für kommende Generationen.",
                     "answers": [
-                      "Bergbau",
-                      "Wandern",
-                      "Fotografieren"
+                      "Natur- und Kulturgütern",
+                      "privaten Bergbaurechten",
+                      "innerstädtischen Parkplätzen"
                     ],
                     "subContentId": "9052ba10-cd63-43de-9536-d05ff1ffe33f"
                   }

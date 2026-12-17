@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Fauna* - conjunto de animales en un ecosistema\n*CO2* - dióxido de carbono, gas contaminante\n*Confort* - comodidad en un servicio o lugar\n*Turismo* - actividad de viajar por placer",
+                "textField": "*Fauna* - conjunto de animales en un ecosistema\n*CO2* - dióxido de carbono, uno de los gases de efecto invernadero\n*Confort* - comodidad en un servicio o lugar\n*Turismo* - actividad de viajar por placer",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La expansión ferroviaria ...* - ... mejora el transporte y turismo.\n*Los trenes modernos ...* - ... ofrecen confort y rapidez diaria.\n*Las vías rápidas ...* - ... reducen la congestión en carreteras.",
+                "textField": "El límite de velocidad de un tren en servicio depende de la vía, la señalización y *las características del tren*, no de un mínimo universal de 300 kilómetros por hora.\nReducir el tiempo entre estaciones no garantiza un viaje puerta a puerta más corto si el *acceso* a la estación tarda mucho.\nLos beneficios climáticos dependen de la electricidad utilizada, la ocupación y el medio de transporte que el tren *sustituye*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El medio ambiente ...* - ... se beneficia del uso del tren.\n*La construcción ...* - ... exige estabilidad y seguridad en vías.\n*Los costos elevados ...* - ... se justifican como inversión futura.",
+                "textField": "Antes de construir una línea conviene evaluar la demanda y el impacto sobre el *territorio*.\nUn buen enlace con autobuses y trenes locales amplía el área atendida por las *estaciones* de alta velocidad.\nEn muchas líneas de alta velocidad el uso principal es el transporte de *pasajeros*, no el de carga pesada.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Las líneas permiten trenes de más de 300 km-h.",
-                      "Los trenes de carga usan las líneas más rápidas."
+                      "El límite de velocidad de un tren en servicio depende de la vía, la señalización y las características del tren, no de un mínimo universal de 300 kilómetros por hora.",
+                      "El límite de velocidad de un tren en servicio depende de la vía, la señalización y la cantidad de tiendas en la estación, no de un mínimo universal de 300 kilómetros por hora."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La expansión mejora la fiabilidad en trayectos largos.",
-                      "Las líneas aumentan la emisión de CO2."
+                      "Los beneficios climáticos dependen de la electricidad utilizada, la ocupación y el medio de transporte que el tren sustituye.",
+                      "Los beneficios climáticos dependen de la electricidad utilizada, la ocupación y el medio de transporte que el tren denomina."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El tren es un medio de transporte ecológico.",
-                      "No se necesitan nuevos puentes para estas líneas."
+                      "Un buen enlace con autobuses y trenes locales amplía el área atendida por las estaciones de alta velocidad.",
+                      "Un buen enlace con autobuses y trenes locales amplía el área atendida por las catenarias de alta velocidad."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué velocidad alcanzan los trenes en estas líneas?",
+                    "question": "El límite de velocidad de un tren en servicio depende de la vía, la señalización y ___, no de un mínimo universal de 300 kilómetros por hora.",
                     "answers": [
-                      "más de 300 km-h",
-                      "menos de 100 km-h",
-                      "entre 150 y 200 km-h"
+                      "las características del tren",
+                      "la cantidad de tiendas en la estación",
+                      "el precio del billete por sí solo"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Por qué se construyen las líneas de alta velocidad?",
+                    "question": "Reducir el tiempo entre estaciones no garantiza un viaje puerta a puerta más corto si el ___ a la estación tarda mucho.",
                     "answers": [
-                      "para acelerar el transporte ferroviario",
-                      "para disminuir el turismo",
-                      "para eliminar trenes de carga"
+                      "acceso",
+                      "nombre",
+                      "material de los paneles"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué impacto tiene la expansión en el transporte de mercancías?",
+                    "question": "Los beneficios climáticos dependen de la electricidad utilizada, la ocupación y el medio de transporte que el tren ___.",
                     "answers": [
-                      "hace el transporte más eficiente",
-                      "aumenta los atascos en vías principales",
-                      "usa las mismas líneas que pasajeros"
+                      "sustituye",
+                      "denomina",
+                      "anuncia en sus billetes"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué desafíos técnicos se mencionan?",
+                    "question": "Antes de construir una línea conviene evaluar la demanda y el impacto sobre el ___.",
                     "answers": [
-                      "estabilidad de vías y señalización",
-                      "solo aumento de velocidad",
-                      "menos estaciones nuevas"
+                      "territorio",
+                      "nombre comercial del tren exclusivamente",
+                      "calendario escolar como único factor"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Cuál es un impacto negativo ambiental?",
+                    "question": "Un buen enlace con autobuses y trenes locales amplía el área atendida por las ___ de alta velocidad.",
                     "answers": [
-                      "sacrificio de bosques y tierras",
-                      "aumento de fauna local",
-                      "menos emisiones de CO2"
+                      "estaciones",
+                      "catenarias",
+                      "cabinas de conducción"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Por qué la expansión es económicamente importante?",
+                    "question": "En muchas líneas de alta velocidad el uso principal es el transporte de ___, no el de carga pesada.",
                     "answers": [
-                      "mejora conexiones y turismo",
-                      "reduce intercambios comerciales",
-                      "disminuye la velocidad de trenes"
+                      "pasajeros",
+                      "minerales",
+                      "petróleo"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

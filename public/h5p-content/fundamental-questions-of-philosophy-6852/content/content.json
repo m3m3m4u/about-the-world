@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Reflection* - careful thought on fundamental issues\n*Philosophers* - individuals who study fundamental questions\n*Morality* - principles of right and wrong behavior\n*Opinion* - personal belief without evidence",
+                "textField": "*Reflection* - careful thought on fundamental issues\n*Philosophers* - individuals who study fundamental questions\n*Morality* - principles of right and wrong behavior\n*Opinion* - a judgment or point of view that may be supported to varying degrees by evidence",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Ethical* - related to moral principles\n*Just* - fair, equitable treatment for all\n*Reality* - the state of things as they exist\n*Freedom* - ability to act without restrictions",
+                "textField": "*Ethical* - related to moral principles\n*Just* - fair, equitable treatment for all\n*Reality* - the state of things as they exist\n*Freedom* - ability to choose or act, understood differently depending on what kinds of constraints are at issue",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Philosophers ask ...* - ... what holds the world together.\n*Morality deals with ...* - ... principles of good and evil.\n*Freedom allows us ...* - ... to make decisions and act.",
+                "textField": "A question about what kinds of things exist belongs to *metaphysics*.\nAsking how we know something and what supports our beliefs belongs to *epistemology*.\nThe question of what makes a choice morally right is part of *ethics*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Truth is ...* - ... a central theme in philosophy.\n*Philosophy asks ...* - ... what defines the human being.\n*Philosophers seek  ...* - ...  answers that often have no simple solutions.",
+                "textField": "Testing whether a conclusion follows from its premises is a task for *logic*.\nAsking what makes a judgment about beauty defensible is a question in *aesthetics*.\nA philosophical argument becomes easier to assess when its *premises* and conclusion are clear.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Philosophy examines fundamental questions of life.",
-                      "Philosophers agree on the meaning of life."
+                      "A question about what kinds of things exist belongs to metaphysics.",
+                      "A question about what kinds of things exist belongs to phonetics."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Knowledge is based on evidence or experience.",
-                      "The mind and body are always connected."
+                      "The question of what makes a choice morally right is part of ethics.",
+                      "The question of what makes a choice morally right is part of arithmetic."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Philosophers explore the connection between mind and body.",
-                      "Morality is the same across all cultures."
+                      "Asking what makes a judgment about beauty defensible is a question in aesthetics.",
+                      "Asking what makes a judgment about beauty defensible is a question in geology."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What does philosophy focus on?",
+                    "question": "A question about what kinds of things exist belongs to ___.",
                     "answers": [
-                      "Reflection on fundamental questions of life",
-                      "Physical science",
-                      "The study of plants"
+                      "metaphysics",
+                      "phonetics",
+                      "accounting"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What distinguishes knowledge from opinion?",
+                    "question": "Asking how we know something and what supports our beliefs belongs to ___.",
                     "answers": [
-                      "Knowledge is based on evidence or experience",
-                      "Opinion is always proven",
-                      "Knowledge cannot change"
+                      "epistemology",
+                      "astronomy",
+                      "demography"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What is a key theme in philosophy?",
+                    "question": "The question of what makes a choice morally right is part of ___.",
                     "answers": [
-                      "The search for truth",
-                      "How to make money",
-                      "The evolution of language"
+                      "ethics",
+                      "arithmetic",
+                      "grammar"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What is morality concerned with?",
+                    "question": "Testing whether a conclusion follows from its premises is a task for ___.",
                     "answers": [
-                      "Principles of right and wrong behavior",
-                      "The weather patterns",
-                      "The behavior of animals"
+                      "logic",
+                      "geography",
+                      "physiology"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What does freedom mean?",
+                    "question": "Asking what makes a judgment about beauty defensible is a question in ___.",
                     "answers": [
-                      "Ability to make decisions and act",
-                      "Being limited by others",
-                      "Living under strict rules"
+                      "aesthetics",
+                      "geology",
+                      "engineering"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What is the origin of the world questioned by?",
+                    "question": "A philosophical argument becomes easier to assess when its ___ and conclusion are clear.",
                     "answers": [
-                      "Philosophers and scientists",
-                      "Only scientists",
-                      "Only religious leaders"
+                      "premises",
+                      "font",
+                      "page size"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

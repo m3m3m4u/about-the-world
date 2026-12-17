@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Schüler lernen Mathematik ...* - ... und besuchen verschiedene Kurse.\n*Washington, D.C. liegt an der Ostküste ...* - ... und wurde 1800 gegründet.\n*Die High School endet ...* - ... mit dem High School Diploma.",
+                "textField": "Eine Angabe zur Verbreitung des Homeschoolings ist nur verständlich, wenn *Erhebungsjahr und Definition angegeben sind*.\nJe nach Schulbezirk folgt auf die Elementary School zum Beispiel *eine Middle School oder Junior High School*.\nIm verbreiteten US-Buchstabensystem liegt A am oberen Ende der Skala, aber *nicht jede Schule nutzt dieselben Notenregeln*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Viele Kinder fahren ...* - ... morgens mit dem gelben Schulbus.\n*Die Elementary School dauert ...* - ... bis zur fünften Klasse.\n*Die Rocky Mountains prägen ...* - ... die Landschaft im Westen stark.",
+                "textField": "Im föderalen Bildungssystem setzen Bundesstaaten und *Schulbezirke* unterschiedliche Regeln um.\nEin High School Diploma bestätigt den *Abschluss* der High School.\n*Homeschooling* bezeichnet Unterricht außerhalb einer regulär besuchten Schule durch die Familie oder von ihr organisierte Angebote.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Die USA grenzen an Kanada und Mexiko.",
-                      "Die Hauptstadt der USA ist New York."
+                      "Eine Angabe zur Verbreitung des Homeschoolings ist nur verständlich, wenn Erhebungsjahr und Definition angegeben sind.",
+                      "Eine Angabe zur Verbreitung des Homeschoolings ist nur verständlich, wenn man nur die Zahl der gelben Schulbusse kennt."
                     ],
                     "subContentId": "5c45fac6-7b98-4b8d-9960-b16d8b49136f",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Washington, D.C. wurde im Jahr 1800 gegründet.",
-                      "Alle Schüler besuchen nur private Schulen."
+                      "Je nach Schulbezirk folgt auf die Elementary School zum Beispiel eine Middle School oder Junior High School.",
+                      "Je nach Schulbezirk folgt auf die Elementary School zum Beispiel in jedem Fall unmittelbar eine Universität."
                     ],
                     "subContentId": "902db804-0723-4b4d-a5fc-20b692225a26",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Etwa 87 Prozent besuchen öffentliche Schulen.",
-                      "Die Elementary School endet in der achten Klasse."
+                      "Im verbreiteten US-Buchstabensystem liegt A am oberen Ende der Skala, aber nicht jede Schule nutzt dieselben Notenregeln.",
+                      "Im verbreiteten US-Buchstabensystem liegt A am oberen Ende der Skala, aber alle Schulen ersetzen A durch dieselbe Zahl."
                     ],
                     "subContentId": "738219bc-c52e-4ca3-b575-2ba1645aafb6",
                     "tip": ""
@@ -697,47 +697,47 @@
                 },
                 "choices": [
                   {
-                    "question": "Wie viele Bundesstaaten gibt es in den USA?",
+                    "question": "In den USA wird die Schulbildung vor allem geregelt durch ___.",
                     "answers": [
-                      "50",
-                      "40",
-                      "45"
+                      "Bundesstaaten und örtliche Schulbezirke",
+                      "ein einziges landesweites Schulamt für jede Entscheidung",
+                      "die Regierung des District of Columbia"
                     ],
                     "subContentId": "21a8e29f-c75f-4510-891e-7c525a480c66"
                   },
                   {
-                    "question": "Wo liegt die Hauptstadt Washington, D.C.?",
+                    "question": "Die Elementary School gehört im US-Bildungssystem ___.",
                     "answers": [
-                      "an der Ostküste",
-                      "im Westen",
-                      "im Süden"
+                      "zur Primarstufe",
+                      "zum Hochschulstudium",
+                      "zur beruflichen Weiterbildung für Erwachsene"
                     ],
                     "subContentId": "e1eae7ce-14eb-4001-b7fa-497db2ed3687"
                   },
                   {
-                    "question": "Wie viele Kinder lernen zu Hause?",
+                    "question": "Eine Angabe zur Verbreitung des Homeschoolings ist nur verständlich, wenn ___.",
                     "answers": [
-                      "etwa zwei Prozent",
-                      "zehn Prozent",
-                      "fünfzehn Prozent"
+                      "Erhebungsjahr und Definition angegeben sind",
+                      "man nur die Zahl der gelben Schulbusse kennt",
+                      "sie für jedes Jahr unverändert übernommen wird"
                     ],
                     "subContentId": "88bdd0da-7186-478a-ba63-701729bf63cb"
                   },
                   {
-                    "question": "Welche Schulstufe folgt nach der Elementary School?",
+                    "question": "Je nach Schulbezirk folgt auf die Elementary School zum Beispiel ___.",
                     "answers": [
-                      "Middle School",
-                      "Kindergarten",
-                      "High School"
+                      "eine Middle School oder Junior High School",
+                      "in jedem Fall unmittelbar eine Universität",
+                      "ausschließlich ein Berufskolleg"
                     ],
                     "subContentId": "aaf10f40-c7e6-44ef-bc1d-941c813017d9"
                   },
                   {
-                    "question": "Welche Note ist die beste in den USA?",
+                    "question": "Im verbreiteten US-Buchstabensystem liegt A am oberen Ende der Skala, aber ___.",
                     "answers": [
-                      "A",
-                      "B",
-                      "C"
+                      "nicht jede Schule nutzt dieselben Notenregeln",
+                      "alle Schulen ersetzen A durch dieselbe Zahl",
+                      "A bezeichnet dann immer einen Schulabschluss"
                     ],
                     "subContentId": "bf2f9148-af28-48e2-851a-1e259e75e21d"
                   },

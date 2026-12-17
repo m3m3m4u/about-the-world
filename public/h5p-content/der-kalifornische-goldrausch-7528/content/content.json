@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Goldnugget* - natürliches Goldstück\n*Sutter’s Mill* - Ort der Goldentdeckung\n*American River* - Fluss in Kalifornien\n*Zuwanderung* - Einwanderung vieler Menschen",
+                "textField": "*Goldnugget* - natürliches Goldstück\n*Sutter’s Mill* - Ort der Goldentdeckung\n*American River* - Fluss in Kalifornien\n*Zuwanderung* - Wanderung von Menschen in eine Region, auch innerhalb desselben Landes",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*James W. Marshall fand ...* - ... ein Goldnugget 1848.\n*San Francisco wuchs schnell ...* - ... durch neue Einwohner.\n*Goldsucher arbeiteten hart ...* - ... an den Flüssen.",
+                "textField": "Die Entdeckung, die den kalifornischen Goldrausch auslöste, machte James W. Marshall 1848 bei *Sutter’s Mill*.\nHeute noch nachweisbare Quecksilberbelastung geht unter anderem zurück auf *historische Verfahren der Goldgewinnung*.\nDer Goldrausch führte neben raschem Bevölkerungswachstum auch zu Vertreibung *und Gewalt gegen indigene Gemeinschaften*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Quecksilber verschmutzte die Flüsse ...* - ... beim Goldabbau.\n*Sacramento wurde Hauptstadt ...* - ... im Central Valley gelegen.\n*Kalifornien erhielt Staatstatus ...* - ... durch Goldreichtum 1850.",
+                "textField": "*San Francisco* wuchs während des Goldrauschs stark.\nViele Goldfelder lagen im Vorland der *Sierra Nevada*.\nKalifornien wurde *1850* als Bundesstaat aufgenommen.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "James W. Marshall fand Gold 1848.",
-                      "Gold wurde zuerst in Nevada gefunden."
+                      "Die Entdeckung, die den kalifornischen Goldrausch auslöste, machte James W. Marshall 1848 bei Sutter’s Mill.",
+                      "Die Entdeckung, die den kalifornischen Goldrausch auslöste, machte James W. Marshall 1848 bei Fort Sumter."
                     ],
                     "subContentId": "c97330cf-6972-4448-a48c-a8ac0e4461b1",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "San Francisco wuchs sehr schnell.",
-                      "San Francisco lag im Central Valley."
+                      "Heute noch nachweisbare Quecksilberbelastung geht unter anderem zurück auf historische Verfahren der Goldgewinnung.",
+                      "Heute noch nachweisbare Quecksilberbelastung geht unter anderem zurück auf die ausschließliche Verwendung von Wasser beim Goldwaschen."
                     ],
                     "subContentId": "891536a9-e87c-4dc8-bd98-f66ce0a115c8",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Goldfelder lagen in Sierra Nevada.",
-                      "Indianer wurden reiche Goldbesitzer."
+                      "Der Goldrausch führte neben raschem Bevölkerungswachstum auch zu Vertreibung und Gewalt gegen indigene Gemeinschaften.",
+                      "Der Goldrausch führte neben raschem Bevölkerungswachstum auch zu der Rückgabe der Goldfelder an ihre früheren Besitzer."
                     ],
                     "subContentId": "f32559ad-8a9a-4945-9cf1-1e30b5f6a993",
                     "tip": ""
@@ -697,20 +697,20 @@
                 },
                 "choices": [
                   {
-                    "question": "Wann entdeckte Marshall das Gold?",
+                    "question": "Die Entdeckung, die den kalifornischen Goldrausch auslöste, machte James W. Marshall 1848 bei ___.",
                     "answers": [
-                      "1848",
-                      "1850",
-                      "1845"
+                      "Sutter’s Mill",
+                      "Fort Sumter",
+                      "Bodie"
                     ],
                     "subContentId": "e7b5877b-7349-4693-9c6e-7050d593ec0c"
                   },
                   {
-                    "question": "Welche Stadt wuchs stark während Goldrausch?",
+                    "question": "San Francisco wuchs während des Goldrauschs auch, weil die Stadt ___.",
                     "answers": [
-                      "San Francisco",
-                      "Sacramento",
-                      "Nevada City"
+                      "ein Ankunfts- und Versorgungshafen für Zuwandernde war",
+                      "direkt in den wichtigsten Bergwerken der Sierra Nevada lag",
+                      "erst nach dem Ende des Goldrauschs besiedelt wurde"
                     ],
                     "subContentId": "732ba243-3c25-4aac-bd77-318b49d16216"
                   },
@@ -724,11 +724,11 @@
                     "subContentId": "2edfa4c4-7775-49b2-8508-5961548218d1"
                   },
                   {
-                    "question": "Wer verschmutzte die Flüsse mit Quecksilber?",
+                    "question": "Heute noch nachweisbare Quecksilberbelastung geht unter anderem zurück auf ___.",
                     "answers": [
-                      "Goldsucher",
-                      "Indianer",
-                      "Präsident Polk"
+                      "historische Verfahren der Goldgewinnung",
+                      "die ausschließliche Verwendung von Wasser beim Goldwaschen",
+                      "die Ankunft der ersten Eisenbahn als alleinige Ursache"
                     ],
                     "subContentId": "41b9c9cb-5538-458c-8b36-84a83dd2bd33"
                   },
@@ -742,11 +742,11 @@
                     "subContentId": "5beaea4e-0f93-4945-b18d-217f91dd1651"
                   },
                   {
-                    "question": "Welche Stadt begann industriellen Goldabbau?",
+                    "question": "Der Goldrausch führte neben raschem Bevölkerungswachstum auch zu ___.",
                     "answers": [
-                      "Nevada City",
-                      "San Francisco",
-                      "Sacramento"
+                      "Vertreibung und Gewalt gegen indigene Gemeinschaften",
+                      "der Rückgabe der Goldfelder an ihre früheren Besitzer",
+                      "einem Rückgang der Besiedlung Kaliforniens"
                     ],
                     "subContentId": "da374bb6-44c5-4901-976e-710d58d45ef2"
                   }

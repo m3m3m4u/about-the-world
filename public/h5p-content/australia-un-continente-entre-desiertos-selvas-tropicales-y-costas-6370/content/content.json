@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Desierto* - zona muy seca y calurosa\n*Eucalipto* - árbol típico de Australia\n*Ecosistema* - conjunto de seres vivos y entorno\n*Selva tropical* - bosque húmedo con mucha vegetación",
+                "textField": "*Desierto* - región con muy poca precipitación, que puede ser cálida o fría\n*Eucalipto* - árbol típico de Australia\n*Ecosistema* - conjunto de seres vivos y entorno\n*Selva tropical* - bosque húmedo con mucha vegetación",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Fauna* - conjunto de animales de un lugar\n*Flora* - conjunto de plantas de un lugar\n*Aborígenes* - pueblos originarios de Australia\n*Gran Barrera de Coral* - arrecife marino famoso de Australia",
+                "textField": "*Fauna* - conjunto de animales de un lugar\n*Flora* - conjunto de plantas de un lugar\n*Pueblos aborígenes* - pueblos originarios del continente australiano y de islas como Tasmania, diferenciados de los pueblos isleños del estrecho de Torres\n*Gran Barrera de Coral* - sistema de arrecifes frente a la costa de Queensland",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La selva tropical alberga muchas especies animales ...* - ... y también vegetales\n*Los desiertos australianos son extremadamente áridos ...* - ... y poco poblados\n*Las playas atraen turistas de todo el mundo ...* - ... y también fauna marina",
+                "textField": "Gran parte del interior de Australia es seco y contiene extensos *desiertos*.\nLos bosques húmedos de los trópicos de Queensland se encuentran en el *noreste* del continente australiano.\nFrente a la costa de Queensland se encuentra la *Gran Barrera de Coral*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Los aborígenes conocen bien la tierra australiana ...* - ... y su ecosistema\n*Australia posee una fauna única y diversa ...* - ... como el koala o canguro\n*Las ciudades tienen servicios modernos ...* - ... y están rodeadas por naturaleza",
+                "textField": "La aridez del interior y el clima húmedo del noreste muestran cuánto varían las *precipitaciones* en Australia.\nLas playas, los estuarios y los arrecifes son paisajes *costeros*.\nLos pueblos aborígenes e isleños del estrecho de Torres mantienen relaciones diversas con sus territorios terrestres y *marinos*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "El eucalipto es un árbol muy conocido en Australia.",
-                      "Las ciudades australianas no tienen centros culturales."
+                      "Gran parte del interior de Australia es seco y contiene extensos desiertos.",
+                      "Gran parte del interior de Australia es seco y contiene extensos glaciares."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El desierto cubre gran parte del territorio australiano.",
-                      "En Australia solo hay animales comunes."
+                      "Frente a la costa de Queensland se encuentra la Gran Barrera de Coral.",
+                      "Frente a la costa de Queensland se encuentra la Gran Cordillera Divisoria."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "En la selva viven aves, serpientes e insectos.",
-                      "El clima es siempre frío en Australia."
+                      "Las playas, los estuarios y los arrecifes son paisajes costeros.",
+                      "Las playas, los estuarios y los arrecifes son paisajes glaciares."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Dónde se encuentra la selva tropical australiana?",
+                    "question": "Gran parte del interior de Australia es seco y contiene extensos ___.",
                     "answers": [
-                      "en el noreste de Australia",
-                      "en el centro del país",
-                      "en el sur del continente"
+                      "desiertos",
+                      "glaciares",
+                      "manglares"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué tipo de clima hay en el norte de Australia?",
+                    "question": "Los bosques húmedos de los trópicos de Queensland se encuentran en el ___ del continente australiano.",
                     "answers": [
-                      "clima tropical y cálido",
-                      "clima seco y desértico",
-                      "clima frío y montañoso"
+                      "noreste",
+                      "suroeste",
+                      "sureste"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué animal es típico de Australia?",
+                    "question": "Frente a la costa de Queensland se encuentra la ___.",
                     "answers": [
-                      "el canguro",
-                      "el tigre",
-                      "el oso polar"
+                      "Gran Barrera de Coral",
+                      "Gran Cordillera Divisoria",
+                      "llanura de Nullarbor"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué es el eucalipto?",
+                    "question": "La aridez del interior y el clima húmedo del noreste muestran cuánto varían las ___ en Australia.",
                     "answers": [
-                      "un árbol típico de Australia",
-                      "un río del sur",
-                      "una montaña del norte"
+                      "precipitaciones",
+                      "horas de cada día solar de 24 horas",
+                      "propiedades químicas del agua por ley"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué es la Gran Barrera de Coral?",
+                    "question": "Las playas, los estuarios y los arrecifes son paisajes ___.",
                     "answers": [
-                      "un arrecife marino en la costa",
-                      "una selva tropical",
-                      "una ciudad del norte"
+                      "costeros",
+                      "glaciares",
+                      "desérticos del interior"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Dónde viven la mayoría de los australianos?",
+                    "question": "Los pueblos aborígenes e isleños del estrecho de Torres mantienen relaciones diversas con sus territorios terrestres y ___.",
                     "answers": [
-                      "en las grandes ciudades",
-                      "en las zonas rurales",
-                      "en los desiertos"
+                      "marinos",
+                      "exclusivamente alpinos",
+                      "sin conexión con ninguna costa"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

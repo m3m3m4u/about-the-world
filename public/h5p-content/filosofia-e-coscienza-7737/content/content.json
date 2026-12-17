@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Autodifesa* - protezione da un attacco esterno\n*Violenza* - uso della forza fisica o morale\n*Etica* - studio delle azioni morali\n*Responsabilità* - obbligo di rispondere delle proprie azioni",
+                "textField": "*Autodifesa* - difesa da un attacco, distinta da un diritto generale di iniziare una guerra\n*Violenza* - uso della forza o della coercizione che può provocare danni alle persone\n*Etica* - studio delle azioni morali\n*Responsabilità* - obbligo di rispondere delle proprie azioni",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*La guerra è un conflitto ...* - ... tra paesi o gruppi di persone.\n*Gli effetti della guerra sono devastanti ...* - ... e coinvolgono molta gente.\n*Alcuni filosofi credono che ...* - ... la guerra sia inevitabile per l’uomo.",
+                "textField": "La teoria della guerra giusta distingue la giustificazione del ricorso alla guerra dalle regole che riguardano *la condotta durante il conflitto*.\nLa Carta delle Nazioni Unite pone, come regola generale tra gli Stati, il divieto *della minaccia o dell’uso della forza*.\nIl diritto internazionale umanitario si applica al conflitto armato indipendentemente da *quale parte ritenga giusta la propria causa*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*La guerra giusta è legittima ...* - ... se mira alla protezione degli innocenti.\n*L’etica della guerra studia ...* - ... le questioni morali legate ai conflitti.\n*I soldati devono avere ...* - ... una responsabilità morale durante la guerra.",
+                "textField": "Il diritto umanitario protegge chi non partecipa o non partecipa più alle *ostilità*.\nUna *tregua* è una sospensione concordata delle ostilità.\nL’*assistenza umanitaria* mira ad alleviare le sofferenze delle persone colpite.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La guerra può nascere da conflitti irrisolvibili.",
-                      "La guerra non ha mai cambiato la storia."
+                      "La teoria della guerra giusta distingue la giustificazione del ricorso alla guerra dalle regole che riguardano la condotta durante il conflitto.",
+                      "La teoria della guerra giusta distingue la giustificazione del ricorso alla guerra dalle regole che riguardano la sola data di inizio del conflitto."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La guerra ha avuto un ruolo storico importante.",
-                      "Le guerre non hanno effetti sulla società."
+                      "La Carta delle Nazioni Unite pone, come regola generale tra gli Stati, il divieto della minaccia o dell’uso della forza.",
+                      "La Carta delle Nazioni Unite pone, come regola generale tra gli Stati, il divieto della mediazione diplomatica."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Alcuni filosofi vedono la guerra come inevitabile.",
-                      "Tutti i filosofi approvano l'uso della guerra."
+                      "Il diritto internazionale umanitario si applica al conflitto armato indipendentemente da quale parte ritenga giusta la propria causa.",
+                      "Il diritto internazionale umanitario si applica al conflitto armato indipendentemente da quali persone abbiano bisogno di assistenza."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -714,54 +714,54 @@
                   {
                     "question": "Cos'è la guerra?",
                     "answers": [
-                      "Un conflitto armato tra gruppi o paesi (r)",
+                      "Un conflitto armato tra gruppi o paesi",
                       "Un accordo tra due paesi",
                       "Una filosofia per la pace"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Cosa pensa un filosofo della guerra?",
+                    "question": "Chi difende il pacifismo mette in discussione la giustificazione del ricorso alla ___.",
                     "answers": [
-                      "Alcuni la considerano inevitabile (r)",
-                      "Tutti la condannano",
-                      "Nessuno ne parla"
+                      "guerra",
+                      "mediazione",
+                      "diplomazia"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Cosa intende con guerra giusta?",
+                    "question": "La teoria della guerra giusta distingue la giustificazione del ricorso alla guerra dalle regole che riguardano ___.",
                     "answers": [
-                      "Una guerra moralmente legittima (r)",
-                      "Una guerra giustificata solo dal potere",
-                      "Una guerra per distruggere il nemico"
+                      "la condotta durante il conflitto",
+                      "la sola data di inizio del conflitto",
+                      "la denominazione ufficiale degli Stati"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Che ruolo ha l’individuo nella guerra?",
+                    "question": "Una domanda etica sul ruolo individuale in guerra riguarda la responsabilità per ___.",
                     "answers": [
-                      "Il soldato ha responsabilità morale (r)",
-                      "Il soldato deve seguire ordini senza riflettere",
-                      "Il soldato è solo una pedina"
+                      "le proprie azioni",
+                      "il clima del luogo",
+                      "il significato di ogni evento storico"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Cosa sostiene la filosofia sullo Stato e la guerra?",
+                    "question": "La Carta delle Nazioni Unite pone, come regola generale tra gli Stati, il divieto ___.",
                     "answers": [
-                      "Lo Stato ha il diritto di fare la guerra (r)",
-                      "Lo Stato deve evitare la guerra sempre",
-                      "Lo Stato non ha legittimità in guerra"
+                      "della minaccia o dell’uso della forza",
+                      "della mediazione diplomatica",
+                      "degli accordi di cessate il fuoco"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Cosa sono le guerre per molti filosofi?",
+                    "question": "Il diritto internazionale umanitario si applica al conflitto armato indipendentemente da ___.",
                     "answers": [
-                      "Una tragedia per l’umanità (r)",
-                      "Un’opportunità di crescita economica",
-                      "Un processo necessario per cambiare la società"
+                      "quale parte ritenga giusta la propria causa",
+                      "quali persone abbiano bisogno di assistenza",
+                      "quali danni si siano già verificati"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

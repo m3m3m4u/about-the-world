@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Long Island* - große Insel im US-Bundesstaat New York\n*Long Island Sound* - Meeresarm nördlich der Insel\n*Great South Bay* - Bucht südlich von Long Island\n*Jamaica Bay* - Bucht südlich von Long Island",
+                "textField": "*Long Island* - große Insel im US-Bundesstaat New York\n*Long Island Sound* - Meeresarm nördlich der Insel\n*Great South Bay* - Bucht zwischen Long Island und der vorgelagerten Insel Fire Island\n*Jamaica Bay* - Bucht zwischen Brooklyn, Queens und der Rockaway-Halbinsel",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*County* - Verwaltungsbezirk innerhalb eines Bundesstaates\n*Reservation* - Gebiet für Ureinwohner reserviert\n*Expressway* - wichtige, schnelle Hauptstraße\n*Calverton National Cemetery* - großer Friedhof für Veteranen",
+                "textField": "*County* - Verwaltungsbezirk innerhalb eines Bundesstaates\n*Reservation* - rechtlich abgegrenztes Gebiet für eine oder mehrere indigene Nationen\n*Expressway* - wichtige, schnelle Hauptstraße\n*Calverton National Cemetery* - großer Friedhof für Veteranen",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Long Island liegt ...* - ... an der Ostküste der USA.\n*Die Insel hat ...* - ... sandige und lockere Böden.\n*Queens County gehört ...* - ... zu New York City.",
+                "textField": "Zwischen der Südküste Long Islands und der vorgelagerten Insel Fire Island liegt die *Great South Bay*.\nAuf Long Island liegen geografisch Brooklyn, Queens, Nassau und *Suffolk*.\nDer Calverton National Cemetery ist ein nationaler Friedhof für US-Veteranen und *bestattungsberechtigte Angehörige*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Long Island Expressway ...* - ... führt von Westen nach Osten.\n*Poospatuck Reservation schützt ...* - ... die Kultur der Ureinwohner.\n*Hamptons ziehen ...* - ... viele wohlhabende Menschen an.",
+                "textField": "Der *Long Island Sound* liegt nördlich von Long Island.\n*F. Scott Fitzgerald* schrieb den Roman Der große Gatsby.\nDer John F. Kennedy International Airport liegt im New Yorker Stadtbezirk *Queens*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Long Island ist etwa 193 Kilometer lang.",
-                      "Long Island ist eine Insel in Kanada."
+                      "Zwischen der Südküste Long Islands und der vorgelagerten Insel Fire Island liegt die Great South Bay.",
+                      "Zwischen der Südküste Long Islands und der vorgelagerten Insel Fire Island liegt die Chesapeake Bay."
                     ],
                     "subContentId": "02cfa734-086e-4734-b0bf-368c12a950fe",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Kings County gehört zu New York City.",
-                      "Suffolk County liegt westlich von New York City."
+                      "Auf Long Island liegen geografisch Brooklyn, Queens, Nassau und Suffolk.",
+                      "Auf Long Island liegen geografisch Brooklyn, Queens, Nassau und Bronx."
                     ],
                     "subContentId": "dc0f8fbb-c831-4bc6-8caf-6c382d95a2b3",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Plum Island hat ein Tierforschungszentrum.",
-                      "Die Insel ist nur 10 Kilometer breit."
+                      "Der Calverton National Cemetery ist ein nationaler Friedhof für US-Veteranen und bestattungsberechtigte Angehörige.",
+                      "Der Calverton National Cemetery ist ein nationaler Friedhof für US-Veteranen und alle Bürgermeister von New York."
                     ],
                     "subContentId": "8a7694d2-279a-4eb4-8dc1-0dde29e6158b",
                     "tip": ""
@@ -697,29 +697,29 @@
                 },
                 "choices": [
                   {
-                    "question": "Wie lang ist Long Island?",
+                    "question": "Long Island gehört zum Bundesstaat ___.",
                     "answers": [
-                      "193 Kilometer",
-                      "120 Kilometer",
-                      "250 Kilometer"
+                      "New York",
+                      "New Jersey",
+                      "Rhode Island"
                     ],
                     "subContentId": "44326b7d-c289-4833-9896-dd46c8a62a9f"
                   },
                   {
-                    "question": "Welche Bucht liegt südlich von Long Island?",
+                    "question": "Zwischen der Südküste Long Islands und der vorgelagerten Insel Fire Island liegt die ___.",
                     "answers": [
                       "Great South Bay",
-                      "Long Island Sound",
-                      "Hudson Bay"
+                      "Chesapeake Bay",
+                      "Massachusetts Bay"
                     ],
                     "subContentId": "fa2d52f1-1d12-4302-a807-f436f109fd1d"
                   },
                   {
-                    "question": "Wie viele Countys hat Long Island?",
+                    "question": "Auf Long Island liegen geografisch Brooklyn, Queens, Nassau und ___.",
                     "answers": [
-                      "Vier",
-                      "Drei",
-                      "Fünf"
+                      "Suffolk",
+                      "Bronx",
+                      "Westchester"
                     ],
                     "subContentId": "2ab054eb-2d96-4b63-966e-4a5a84ce9ed6"
                   },
@@ -733,20 +733,20 @@
                     "subContentId": "4c10b7da-409a-4462-b892-ad2fa8922b54"
                   },
                   {
-                    "question": "Welcher Flughafen liegt auf Long Island?",
+                    "question": "Der John F. Kennedy International Airport liegt in ___.",
                     "answers": [
-                      "John F. Kennedy",
-                      "LaGuardia",
-                      "Newark"
+                      "Queens",
+                      "Manhattan",
+                      "Staten Island"
                     ],
                     "subContentId": "798e51f6-a692-434a-b604-640b9c49121a"
                   },
                   {
-                    "question": "Wie groß ist der Calverton National Cemetery?",
+                    "question": "Der Calverton National Cemetery ist ein nationaler Friedhof für US-Veteranen und ___.",
                     "answers": [
-                      "4,23 Quadratkilometer",
-                      "2,5 Quadratkilometer",
-                      "10 Quadratkilometer"
+                      "bestattungsberechtigte Angehörige",
+                      "alle Bürgermeister von New York",
+                      "alle Professoren der State University"
                     ],
                     "subContentId": "10ec7a4c-5db2-4be1-920b-339997006a53"
                   }

@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Moralità* - distinzione tra giusto e sbagliato\n*Valori* - principi che guidano l&#039;azione morale\n*Etica* - ramo della filosofia morale\n*Utilitarismo* - massimizzare il bene per il maggior numero",
+                "textField": "*Moralità* - distinzione tra giusto e sbagliato\n*Valori* - principi che guidano l&#039;azione morale\n*Etica* - riflessione filosofica sulle azioni, sui valori e sui giudizi morali\n*Utilitarismo* - teoria morale che valuta le alternative in base al contributo al benessere complessivo",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Etica deontologica* - teoria del dovere e delle regole\n*Virtù* - qualità che aiutano a un comportamento morale\n*Dilemma morale* - scelta tra azioni giuste ma contraddittorie\n*Visioni religiose* - opinioni morali influenzate dalla religione",
+                "textField": "*Etica deontologica* - teoria del dovere e delle regole\n*Virtù* - qualità che aiutano a un comportamento morale\n*Dilemma morale* - situazione in cui obblighi incompatibili non possono essere tutti rispettati\n*Visioni religiose* - opinioni morali influenzate dalla religione",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*La moralità guida le scelte nei rapporti ...* - ... con gli altri e nella vita sociale.\n*I valori sono principi morali che aiutano ...* - ... a prendere decisioni giuste o sbagliate.\n*L&#039;etica deontologica enfatizza l&#039;importanza delle ...* - ... regole morali e dei doveri.",
+                "textField": "L’utilitarismo classico valuta le azioni in base al loro contributo al *benessere complessivo*.\nPer le teorie deontologiche, alcuni doveri e divieti hanno un peso che non si esaurisce nel *calcolo delle conseguenze*.\nL’etica delle virtù dà particolare rilievo alla formazione del *carattere*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*L&#039;utilitarismo mira a promuovere il benessere ...* - ... della maggioranza nelle decisioni morali.\n*L&#039;approccio della virtù si concentra sulle ...* - ... virtù personali come la giustizia e il coraggio.\n*Un dilemma morale mette una persona di fronte ...* - ... a scelte difficili e contrastanti tra giusto e sbagliato.",
+                "textField": "Un dilemma morale può opporre due *obblighi* che non si possono adempiere insieme.\nLe tradizioni *religiose* possono offrire motivazioni morali differenti.\nLa filosofia morale chiede anche perché un’azione sia *giusta* o sbagliata.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "I valori influenzano ciò che consideriamo giusto o sbagliato.",
-                      "L'etica deontologica non considera le regole morali."
+                      "L’utilitarismo classico valuta le azioni in base al loro contributo al benessere complessivo.",
+                      "L’utilitarismo classico valuta le azioni in base al loro contributo al benessere del solo agente."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "L'utilitarismo cerca il benessere del maggior numero.",
-                      "L'approccio della virtù ignora lo sviluppo del carattere."
+                      "Per le teorie deontologiche, alcuni doveri e divieti hanno un peso che non si esaurisce nel calcolo delle conseguenze.",
+                      "Per le teorie deontologiche, alcuni doveri e divieti hanno un peso che non si esaurisce nel rispetto di principi morali."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "L'etica deontologica si basa su regole morali.",
-                      "Il valore della giustizia non è considerato nei valori morali."
+                      "L’etica delle virtù dà particolare rilievo alla formazione del carattere.",
+                      "L’etica delle virtù dà particolare rilievo alla formazione del patrimonio."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Cos'è la moralità?",
+                    "question": "La moralità comprende norme e giudizi su come sia giusto ___.",
                     "answers": [
-                      "la distinzione tra giusto e sbagliato (r)",
-                      "un'azione che promuove il bene comune",
-                      "un comportamento che ignora le regole morali"
+                      "agire verso sé stessi e gli altri",
+                      "mettere i titoli in ordine alfabetico",
+                      "misurare la massa"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Qual è l'obiettivo principale dell'utilitarismo?",
+                    "question": "L’utilitarismo classico valuta le azioni in base al loro contributo al ___.",
                     "answers": [
-                      "raggiungere il massimo benessere per il maggior numero (r)",
-                      "sostenere che le azioni sono giuste in sé",
-                      "sviluppare il carattere morale di una persona"
+                      "benessere complessivo",
+                      "benessere del solo agente",
+                      "numero di regole rispettate"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Cosa sostiene l'etica deontologica?",
+                    "question": "Per le teorie deontologiche, alcuni doveri e divieti hanno un peso che non si esaurisce nel ___.",
                     "answers": [
-                      "alcune azioni sono giuste in sé (r)",
-                      "le azioni dipendono dalle conseguenze",
-                      "il benessere della maggioranza è prioritario"
+                      "calcolo delle conseguenze",
+                      "rispetto di principi morali",
+                      "riconoscimento dei doveri"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Che cosa sono i dilemmi morali?",
+                    "question": "Una promessa e il dovere di prevenire un danno possono entrare in conflitto, creando ___.",
                     "answers": [
-                      "scelte difficili tra azioni giuste contraddittorie (r)",
-                      "decisioni facili tra buono e cattivo",
-                      "decisioni basate sul benessere della maggioranza"
+                      "un dilemma morale",
+                      "una prova matematica",
+                      "una distinzione puramente grammaticale"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Cosa distingue l'approccio della virtù?",
+                    "question": "L’etica delle virtù dà particolare rilievo alla formazione del ___.",
                     "answers": [
-                      "l'importanza di sviluppare virtù personali (r)",
-                      "l'importanza di seguire le regole morali",
-                      "l'analisi delle conseguenze delle azioni"
+                      "carattere",
+                      "patrimonio",
+                      "consenso elettorale"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Le visioni religiose influenzano la moralità?",
+                    "question": "Le idee religiose possono orientare giudizi morali, ma non implicano che tutte le tradizioni abbiano ___.",
                     "answers": [
-                      "sì, le religioni hanno opinioni morali diverse (r)",
-                      "no, la moralità è universale per tutti",
-                      "le religioni non influenzano le decisioni morali"
+                      "le stesse norme",
+                      "pratiche proprie",
+                      "modi di giustificare obblighi"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

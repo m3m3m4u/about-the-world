@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Death Valley* - heißester Teil der Mojave-Wüste\n*Geisterstadt* - verlassener Ort in der Wüste\n*Joshua Tree* - Agavenpflanze typisch für Mojave\n*Mojave National Preserve* - Schutzgebiet in der Wüste",
+                "textField": "*Death Valley* - extrem heißes und trockenes Tal in Kalifornien\n*Geisterstadt* - verlassener Ort in der Wüste\n*Joshua Tree* - baumförmige Yucca, die für die Mojave-Wüste typisch ist\n*Mojave National Preserve* - Schutzgebiet in der Wüste",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Las Vegas ist bekannt ...* - ... für seine großen Hotels.\n*Die Route 66 verbindet ...* - ... mehrere Städte der Wüste.\n*Klapperschlangen leben ...* - ... in heißen Gebieten der Mojave.",
+                "textField": "Für die Mojave-Wüste sind *geringe Niederschläge* typisch.\nDie Großstadt Las Vegas liegt in einem Tal in der *Mojave-Wüste*.\nDer Joshua Tree ist eine Art der Gattung *Yucca*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Joshua-Tree-Nationalpark schützt ...* - ... Pflanzen und Tiere der Wüste.\n*Mojave Air &amp; Space Port dient ...* - ... als Flugzeuglagerplatz.\n*Solarkraftwerke erzeugen ...* - ... Energie durch die starke Sonne.",
+                "textField": "*Death Valley* gehört zur Mojave-Wüste.\nDas Mojave National Preserve ist ein Schutzgebiet in *Kalifornien*.\nDie historische *Route 66* führt durch Teile der Mojave-Wüste.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Las Vegas ist größte Stadt in der Mojave-Wüste.",
-                      "Mojave-Wüste liegt nur in Kalifornien."
+                      "Für die Mojave-Wüste sind geringe Niederschläge typisch.",
+                      "Für die Mojave-Wüste sind tägliche tropische Regenschauer typisch."
                     ],
                     "subContentId": "c8232d5d-8c82-4495-a806-9dab879ee8df",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Mojave-Wüste liegt in Kalifornien, Nevada, Arizona, Utah.",
-                      "Colorado River fließt im Westen der Wüste."
+                      "Die Großstadt Las Vegas liegt in einem Tal in der Mojave-Wüste.",
+                      "Die Großstadt Las Vegas liegt in einem Tal in der Sonora-Wüste."
                     ],
                     "subContentId": "d9f1781e-54ae-4bbb-8156-116564a8ab4e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Temperaturen erreichen im Death Valley über 45 Grad.",
-                      "Calico ist ein belebter Industrieort."
+                      "Der Joshua Tree ist eine Art der Gattung Yucca.",
+                      "Der Joshua Tree ist eine Art der Gattung Eiche."
                     ],
                     "subContentId": "0c88f161-7a0b-4f9b-a627-7dcac4ac021f",
                     "tip": ""
@@ -697,56 +697,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Welche Staaten umfasst die Mojave-Wüste?",
+                    "question": "Die Mojave-Wüste erstreckt sich über Teile von Kalifornien, Nevada, Arizona und ___.",
                     "answers": [
-                      "Kalifornien, Nevada, Arizona, Utah",
-                      "Texas, Nevada, Arizona, Utah",
-                      "Kalifornien, Nevada, Oregon, Utah"
+                      "Utah",
+                      "Colorado",
+                      "New Mexico"
                     ],
                     "subContentId": "5388bee7-286a-4c85-a01d-d7a3df49dfc9"
                   },
                   {
-                    "question": "Wie viel Regen fällt maximal pro Jahr?",
+                    "question": "Für die Mojave-Wüste sind ___ typisch.",
                     "answers": [
-                      "150 Millimeter",
-                      "500 Millimeter",
-                      "50 Millimeter"
+                      "geringe Niederschläge",
+                      "tägliche tropische Regenschauer",
+                      "ganzjährig anhaltende Schneefälle"
                     ],
                     "subContentId": "749290d0-66f2-41f5-b996-e6f33f9b40f7"
                   },
                   {
-                    "question": "Welche Stadt ist die größte in der Mojave-Wüste?",
+                    "question": "Die Großstadt Las Vegas liegt in einem Tal in der ___.",
                     "answers": [
-                      "Las Vegas",
-                      "Victorville",
-                      "Barstow"
+                      "Mojave-Wüste",
+                      "Sonora-Wüste",
+                      "Chihuahua-Wüste"
                     ],
                     "subContentId": "7d3c1442-bfc9-48ee-8deb-ff221e2daef3"
                   },
                   {
-                    "question": "Welche Pflanze ist typisch für die Mojave-Wüste?",
+                    "question": "Der Joshua Tree ist eine Art der Gattung ___.",
                     "answers": [
-                      "Joshua Tree",
-                      "Saguaro-Kaktus",
-                      "Mohngewächse"
+                      "Yucca",
+                      "Eiche",
+                      "Zeder"
                     ],
                     "subContentId": "3322ae7a-e8dd-41db-af81-e6edfbf6d17b"
                   },
                   {
-                    "question": "Welches Schutzgebiet liegt in der Mojave-Wüste?",
+                    "question": "Ein Schutzgebiet in der kalifornischen Mojave-Wüste ist das ___.",
                     "answers": [
                       "Mojave National Preserve",
-                      "Yellowstone Nationalpark",
-                      "Grand Canyon Nationalpark"
+                      "Everglades National Park",
+                      "Cape Cod National Seashore"
                     ],
                     "subContentId": "b77ab4bb-0102-4848-b839-38a7cdae6630"
                   },
                   {
-                    "question": "Welche Straße führt durch die Mojave-Wüste?",
+                    "question": "Die historische Fernstraße ___ führt durch Teile der Mojave-Wüste.",
                     "answers": [
                       "Route 66",
-                      "Interstate 95",
-                      "Pacific Coast Highway"
+                      "Blue Ridge Parkway",
+                      "Natchez Trace Parkway"
                     ],
                     "subContentId": "a585c071-bfd8-4316-9728-5315b027b6e2"
                   }

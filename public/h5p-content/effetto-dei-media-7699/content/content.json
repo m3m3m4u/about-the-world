@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*valori* - principi morali e culturali di una società\n*norme* - regole comportamentali socialmente accettate\n*opinion* - visione o giudizio su un argomento\n*educazione* - processo di apprendimento e insegnamento",
+                "textField": "*valori* - principi morali e culturali di una società\n*norme* - regole comportamentali socialmente accettate\n*opinione* - giudizio o punto di vista su un argomento\n*educazione* - processo di apprendimento e insegnamento",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*I social media cambiano ...* - ... il nostro modo di comunicare.\n*La pubblicità suscita bisogni ...* - ... per vendere prodotti.\n*I media possono influenzare ...* - ... le opinioni della gente.",
+                "textField": "Un annuncio pubblicitario può orientare le scelte mettendo in risalto *alcune caratteristiche* di un prodotto.\nI media possono influenzare il dibattito anche con la scelta di *quali temi* trattare con maggiore evidenza.\nPer valutare una notizia, conviene distinguere i fatti documentati dalle *opinioni*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*L’uso dei media è ...* - ... parte della vita quotidiana.\n*Il comportamento delle persone dipende ...* - ... da ciò che vedono nei media.\n*Le scuole usano i media ...* - ... per rendere interessanti le lezioni.",
+                "textField": "I social media possono *diffondere* una notizia in poco tempo.\nVerificare chi ha pubblicato un contenuto aiuta a valutarne l’*attendibilità*.\nUna *sponsorizzazione* va distinta da un articolo informativo indipendente.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "I media possono influenzare la nostra opinione.",
-                      "I media sono sempre veritieri."
+                      "Un annuncio pubblicitario può orientare le scelte mettendo in risalto alcune caratteristiche di un prodotto.",
+                      "Un annuncio pubblicitario può orientare le scelte mettendo in risalto sempre e solo tutti i difetti di un prodotto."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "I social media permettono un rapido scambio di informazioni.",
-                      "La pubblicità non ha impatti sulla nostra visione del mondo."
+                      "I media possono influenzare il dibattito anche con la scelta di quali temi trattare con maggiore evidenza.",
+                      "I media possono influenzare il dibattito anche con la scelta di quali dati cancellare dal mondo trattare con maggiore evidenza."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La pubblicità cerca di vendere prodotti e servizi.",
-                      "I social media non hanno effetti negativi."
+                      "Per valutare una notizia, conviene distinguere i fatti documentati dalle opinioni.",
+                      "Per valutare una notizia, conviene distinguere i fatti documentati dalle date verificabili."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Cosa sono i media?",
+                    "question": "Giornali, radio e piattaforme online sono esempi di strumenti che possono ___ informazioni.",
                     "answers": [
-                      "forme di comunicazione che diffondono informazioni (r)",
-                      "televisioni e radio",
-                      "un tipo di pubblicità"
+                      "diffondere",
+                      "rendere vere per definizione le",
+                      "sostituire ogni verifica delle"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Cosa fa la pubblicità?",
+                    "question": "Un annuncio pubblicitario può orientare le scelte mettendo in risalto ___ di un prodotto.",
                     "answers": [
-                      "vende prodotti o servizi (r)",
-                      "comunica eventi politici",
-                      "offre opinioni personali"
+                      "alcune caratteristiche",
+                      "sempre e solo tutti i difetti",
+                      "informazioni necessariamente imparziali"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Cosa può causare l'uso eccessivo dei media?",
+                    "question": "Durante lo studio, il continuo passaggio fra notifiche e lettura può frammentare ___.",
                     "answers": [
-                      "problemi di salute fisica (r)",
-                      "aumento dell’intelligenza",
-                      "miglioramento delle relazioni sociali"
+                      "l’attenzione",
+                      "il calendario",
+                      "il contenuto già stampato"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Qual è il ruolo dei social media?",
+                    "question": "La rapidità con cui una notizia viene condivisa non dimostra ___.",
                     "answers": [
-                      "favorire il rapido scambio di informazioni (r)",
-                      "aumentare il prezzo dei prodotti",
-                      "limitare la comunicazione personale"
+                      "la sua accuratezza",
+                      "che è stata condivisa",
+                      "che alcuni utenti l’hanno vista"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Come influenzano i media le opinioni?",
+                    "question": "I media possono influenzare il dibattito anche con la scelta di ___ trattare con maggiore evidenza.",
                     "answers": [
-                      "raccontano eventi e argomenti (r)",
-                      "non hanno impatti sulle opinioni",
-                      "forniscono solo notizie scientifiche"
+                      "quali temi",
+                      "quali dati cancellare dal mondo",
+                      "quali eventi non siano mai accaduti"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Cosa devono fare i creatori di media?",
+                    "question": "Per valutare una notizia, conviene distinguere i fatti documentati dalle ___.",
                     "answers": [
-                      "riportare notizie vere (r)",
-                      "fornire solo opinioni personali",
-                      "ignorare i problemi sociali"
+                      "opinioni",
+                      "date verificabili",
+                      "persone citate"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

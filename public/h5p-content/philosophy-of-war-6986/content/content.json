@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Conflict* - a serious disagreement or argument\n*Territory* - an area of land controlled by a group\n*Philosophies* - beliefs or systems of thought\n*Violence* - the use of physical force to harm",
+                "textField": "*Conflict* - a serious clash of interests or aims; armed conflict is one form\n*Territory* - an area of land controlled by a group\n*Philosophies* - beliefs or systems of thought\n*Violence* - the use of physical force to harm",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Ethics* - moral principles guiding behavior\n*Morally* - in a way that relates to right or wrong\n*Tragedy* - an event causing great suffering or destruction\n*Conscience* - a person&#039;s sense of right and wrong",
+                "textField": "*Ethics* - systematic inquiry into moral questions, such as whether an action is permissible\n*Morally* - in a way that relates to right or wrong\n*Tragedy* - an event causing great suffering or destruction\n*Conscience* - a person's sense of moral responsibility or judgement about right and wrong",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Philosophers often debate the meaning ...* - ... and necessity of war.\n*War is sometimes seen as an inevitable part ...* - ... of human nature.\n*The state has the right to protect ...* - ... its citizens through war.",
+                "textField": "In just war theory, the question of whether going to war is permissible is called jus ad *bellum*.\nThe question of what is permissible during a war falls under jus in *bello*.\nJust war theory treats the morality of starting a war separately from the morality of its *conduct*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Morality questions continue to shape the debate ...* - ... about ethics in war.\n*Some wars are justified when they protect ...* - ... innocent people from harm.\n*The consequences of war affect  ...* - ...  the lives of many people.",
+                "textField": "The view that war should be rejected on moral grounds is one form of *pacifism*.\nAfter fighting ends, compensating people for harm can be a question of post-war *reparation*.\nAsking whether war is ever justified is a moral question, not simply a factual question about its *occurrence*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "War often concerns power, territory, or ideals.",
-                      "War always ends with peace."
+                      "In just war theory, the question of whether going to war is permissible is called jus ad bellum.",
+                      "In just war theory, the question of whether going to war is permissible is called jus ad bello."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Some philosophers see war as inevitable.",
-                      "Philosophers believe that war is never justified."
+                      "Just war theory treats the morality of starting a war separately from the morality of its conduct.",
+                      "Just war theory treats the morality of starting a war separately from the morality of its causes alone."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "War can result in political and social changes.",
-                      "War never changes a society's culture."
+                      "After fighting ends, compensating people for harm can be a question of post-war reparation.",
+                      "After fighting ends, compensating people for harm can be a question of post-war ceasefire."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What is war?",
+                    "question": "In just war theory, the question of whether going to war is permissible is called jus ad ___.",
                     "answers": [
-                      "An armed conflict between groups or countries",
-                      "A peaceful negotiation between states",
-                      "A treaty signed to avoid conflict"
+                      "bellum",
+                      "bello",
+                      "pacem"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What do philosophers debate about war?",
+                    "question": "The question of what is permissible during a war falls under jus in ___.",
                     "answers": [
-                      "The meaning and necessity of war",
-                      "The benefits of war for society",
-                      "The timing of war in history"
+                      "bello",
+                      "bellum",
+                      "pacem"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What is the just war?",
+                    "question": "Just war theory treats the morality of starting a war separately from the morality of its ___.",
                     "answers": [
-                      "A war considered morally justified",
-                      "A war fought for economic gain",
-                      "A war that ends in a treaty"
+                      "conduct",
+                      "causes alone",
+                      "declaration alone"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What does ethics of war deal with?",
+                    "question": "The view that war should be rejected on moral grounds is one form of ___.",
                     "answers": [
-                      "The moral questions raised by war",
-                      "The strategies to win a war",
-                      "The economic benefits of war"
+                      "pacifism",
+                      "militarism",
+                      "political realism"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What is the role of the individual in war?",
+                    "question": "After fighting ends, compensating people for harm can be a question of post-war ___.",
                     "answers": [
-                      "To make moral decisions in combat",
-                      "To blindly follow orders during war",
-                      "To lead the army into battle"
+                      "reparation",
+                      "ceasefire",
+                      "mobilisation"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "How do wars impact society?",
+                    "question": "Asking whether war is ever justified is a moral question, not simply a factual question about its ___.",
                     "answers": [
-                      "They change social structures, economy, and culture",
-                      "They have no lasting effects on society",
-                      "They strengthen society without change"
+                      "occurrence",
+                      "legitimacy",
+                      "moral permissibility"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

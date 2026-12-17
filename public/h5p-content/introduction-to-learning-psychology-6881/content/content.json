@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Learning psychology* - study of brain processes during learning\n*Motivation* - driving force to keep learning effort\n*Nerve cells* - brain cells that form connections\n*Repetition* - repeating information to remember longer",
+                "textField": "*Learning psychology* - study of how experience changes knowledge, skills or behaviour and how those changes are retained\n*Motivation* - driving force to keep learning effort\n*Neurons* - cells in the nervous system that receive and transmit signals\n*Repetition* - repeating information to remember longer",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Attention* - focus on task to absorb information\n*Emotions* - feelings affecting how we learn\n*Consolidate* - strengthen memory through processing\n*Practical exercises* - hands-on learning activities",
+                "textField": "*Attention* - focus on task to absorb information\n*Emotions* - feelings affecting how we learn\n*Memory consolidation* - process by which a newly formed memory becomes more stable\n*Practical exercises* - hands-on learning activities",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Learning psychology ...* - ... studies brain during learning processes.\n*Motivation helps us ...* - ... keep effort when learning is hard.\n*Repetition makes ...* - ... our knowledge stronger and more permanent.",
+                "textField": "Learning is a relatively lasting change in knowledge or behaviour due to *experience*.\nTrying to remember an answer before checking it is *retrieval* practice.\nSeveral shorter study sessions across a week illustrate *spaced* practice.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Attention focuses ...* - ... the mind to absorb information better.\n*Emotions affect ...* - ... learning by making it easier or harder.\n*Sleep helps ...* - ... the brain consolidate new information.",
+                "textField": "Feedback can help a learner locate and correct an *error*.\nUsing a skill in a new situation is an example of learning *transfer*.\nSleep can help stabilise some memories, a process known as *consolidation*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Learning happens by forming nerve cell connections.",
-                      "Learning is only about memorizing facts."
+                      "Learning is a relatively lasting change in knowledge or behaviour due to experience.",
+                      "Learning is a relatively lasting change in knowledge or behaviour due to temporary tiredness alone."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Repetition helps store knowledge long term.",
-                      "Mistakes always mean failure in learning."
+                      "Several shorter study sessions across a week illustrate spaced practice.",
+                      "Several shorter study sessions across a week illustrate massed practice."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Motivation improves concentration and retention.",
-                      "Distractions help us learn better."
+                      "Using a skill in a new situation is an example of learning transfer.",
+                      "Using a skill in a new situation is an example of learning decay."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What does learning psychology study?",
+                    "question": "Learning is a relatively lasting change in knowledge or behaviour due to ___.",
                     "answers": [
-                      "Processes in the brain during learning",
-                      "Only memorizing facts",
-                      "How to teach others"
+                      "experience",
+                      "temporary tiredness alone",
+                      "the passing of time alone"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "Why is motivation important?",
+                    "question": "Trying to remember an answer before checking it is ___ practice.",
                     "answers": [
-                      "It keeps effort and focus high",
-                      "It makes learning faster automatically",
-                      "It replaces repetition"
+                      "retrieval",
+                      "copying",
+                      "passive rereading"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "How does learning happen in the brain?",
+                    "question": "Several shorter study sessions across a week illustrate ___ practice.",
                     "answers": [
-                      "By forming connections between nerve cells",
-                      "By forgetting old information",
-                      "By repeating mistakes"
+                      "spaced",
+                      "massed",
+                      "single-session"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What helps store knowledge permanently?",
+                    "question": "Feedback can help a learner locate and correct an ___.",
                     "answers": [
-                      "Repetition of information",
-                      "Ignoring distractions",
-                      "Sleeping less"
+                      "error",
+                      "address",
+                      "unrelated date"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "How does attention influence learning?",
+                    "question": "Using a skill in a new situation is an example of learning ___.",
                     "answers": [
-                      "Focus improves information absorption",
-                      "Distractions increase learning",
-                      "Attention is not needed"
+                      "transfer",
+                      "decay",
+                      "measurement error"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "Why is sleep important for learning?",
+                    "question": "Sleep can help stabilise some memories, a process known as ___.",
                     "answers": [
-                      "It consolidates and processes memory",
-                      "It makes us forget more",
-                      "It stops motivation"
+                      "consolidation",
+                      "immediate erasure",
+                      "distraction"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

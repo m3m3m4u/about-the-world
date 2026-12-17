@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Dogmi filosofici* - convinzioni fisse accettate senza critica\n*Sicurezza* - stato di stabilità e certezza\n*Stabilità* - condizione di solidità e fermezza\n*Pensiero critico* - analisi approfondita e valutazione",
+                "textField": "*Dogmi filosofici* - tesi trattate come indiscutibili anziché sottoposte a esame critico\n*Sicurezza* - stato di stabilità e certezza\n*Stabilità* - condizione di solidità e fermezza\n*Pensiero critico* - analisi approfondita e valutazione",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Il pensiero critico aiuta a sviluppare nuove idee ...* - ... critiche ai dogmi favoriscono il progresso della filosofia.\n*Le influenze culturali rinforzano le convinzioni filosofiche ...* - ... ma non sempre determinano il pensiero critico.\n*Superare i dogmi è fondamentale per crescere filosoficamente ...* - ... altrimenti si resta ancorati a idee statiche.",
+                "textField": "Una convinzione è trattata come dogma quando viene sottratta alla *discussione critica*.\nSe una convinzione non può mai essere messa in dubbio, diventa difficile *rivederla* alla luce di nuove ragioni.\nPer esaminare criticamente un’affermazione è utile chiedere quali *argomenti* la sostengono.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*La filosofia vive della varietà di opinioni ...* - ... e del confronto continuo tra pensieri diversi.\n*Mettere in discussusione i dogmi permette di progredire ...* - ... aprendo nuovi spazi per il pensiero critico.\n*Il dogma filosofico può limitare la libertà di pensiero ...* - ... creando convinzioni rigide e fisse nel tempo.",
+                "textField": "Il pensiero critico distingue una *tesi* dalle ragioni a suo favore.\nUn’*obiezione* può mettere alla prova un presupposto implicito.\nEssere aperti al confronto non significa accettare qualsiasi idea senza *verificarla*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "I dogmi filosofici non sono mai messi in discussione.",
-                      "La filosofia non si preoccupa dei dogmi."
+                      "Una convinzione è trattata come dogma quando viene sottratta alla discussione critica.",
+                      "Una convinzione è trattata come dogma quando viene sottratta alla ripetizione meccanica."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "I dogmi offrono un orientamento stabile nel pensiero.",
-                      "I dogmi impediscono la creazione di nuove idee."
+                      "Se una convinzione non può mai essere messa in dubbio, diventa difficile rivederla alla luce di nuove ragioni.",
+                      "Se una convinzione non può mai essere messa in dubbio, diventa difficile ripeterla alla luce di nuove ragioni."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La critica ai dogmi favorisce l'apertura mentale.",
-                      "Il pensiero critico blocca il progresso filosofico."
+                      "Per esaminare criticamente un’affermazione è utile chiedere quali argomenti la sostengono.",
+                      "Per esaminare criticamente un’affermazione è utile chiedere quali decorazioni la sostengono."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Cosa sono i dogmi filosofici?",
+                    "question": "Una convinzione è trattata come dogma quando viene sottratta alla ___.",
                     "answers": [
-                      "convinzioni fisse accettate senza critica (r)",
-                      "risposte definitive a questioni complesse",
-                      "idee che vengono costantemente messe in discussione"
+                      "discussione critica",
+                      "ripetizione meccanica",
+                      "trasmissione della tradizione"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Qual è la causa principale dei dogmi filosofici?",
+                    "question": "Una convinzione si mantiene dogmaticamente quando si rifiuta in anticipo qualunque ___.",
                     "answers": [
-                      "desiderio di sicurezza e stabilità (r)",
-                      "influenze culturali e religiose",
-                      "influenza di correnti filosofiche moderne"
+                      "obiezione",
+                      "conferma",
+                      "adesione"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Cosa succede se i dogmi non vengono messi in discussione?",
+                    "question": "Se una convinzione non può mai essere messa in dubbio, diventa difficile ___ alla luce di nuove ragioni.",
                     "answers": [
-                      "si limita la possibilità di nuove scoperte (r)",
-                      "si rafforza il pensiero critico",
-                      "si sviluppano nuove idee innovative"
+                      "rivederla",
+                      "ripeterla",
+                      "tramandarla"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Che effetto ha la critica ai dogmi filosofici?",
+                    "question": "La critica razionale di un’idea può far emergere ___ prima trascurati.",
                     "answers": [
-                      "amplia gli orizzonti del pensiero (r)",
-                      "ferma il progresso della filosofia",
-                      "rende più rigide le convinzioni"
+                      "presupposti",
+                      "dati meteorologici",
+                      "segni di punteggiatura casuali"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Cosa significa pensiero aperto nella filosofia?",
+                    "question": "Un pensiero aperto è disposto a ___ le proprie idee se emergono buone ragioni.",
                     "answers": [
-                      "accettare nuove idee e rivedere convinzioni (r)",
-                      "insistere su idee già consolidate",
-                      "ignorare le idee di altri filosofi"
+                      "rivedere",
+                      "considerare intoccabili",
+                      "difendere senza ascolto"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Come si superano i dogmi filosofici?",
+                    "question": "Per esaminare criticamente un’affermazione è utile chiedere quali ___ la sostengono.",
                     "answers": [
-                      "mettendo in discussione le convinzioni rigide (r)",
-                      "rinunciando completamente alla filosofia",
-                      "rimanendo fermi nelle proprie idee"
+                      "argomenti",
+                      "decorazioni",
+                      "regole ortografiche"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

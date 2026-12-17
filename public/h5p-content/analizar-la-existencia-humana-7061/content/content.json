@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Existencia humana* - vida y percepción de sí misma.\n*Percepción* - forma de ver el entorno y uno mismo.\n*Sentido de la vida* - búsqueda de propósito y significado.\n*Libertad* - capacidad de tomar decisiones.",
+                "textField": "*Existencia humana* - la condición de vivir como seres humanos en un mundo compartido\n*Percepción* - forma de ver el entorno y uno mismo.\n*Sentido de la vida* - significado o propósito que una persona o una tradición atribuye a la vida\n*Libertad* - capacidad de tomar decisiones.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Responsabilidad* - obligación de asumir consecuencias.\n*Muerte* - fin inevitable de la vida.\n*Relaciones* - interacciones sociales que influyen en la vida.\n*Sociedad* - grupo humano con normas y valores comunes.",
+                "textField": "*Responsabilidad* - deber de responder por decisiones, acciones u obligaciones\n*Muerte* - fin inevitable de la vida.\n*Relaciones* - interacciones sociales que influyen en la vida.\n*Sociedad* - grupo humano con normas y valores comunes.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La percepción influye en la forma en que actuamos.|Cada ser humano tiene su propia visión del mundo. ...* - ... 0\n*Las emociones juegan un papel fundamental en la vida.|Son esenciales para nuestra relación con los demás. ...* - ... 0\n*La sociedad da orientación al individuo.|Al mismo tiempo, genera conflictos y desafíos. ...* - ... 0",
+                "textField": "Preguntarse para qué vale la pena vivir plantea una cuestión sobre el *sentido* de la existencia.\nLa percepción no es una copia pasiva del entorno; también implica *interpretar* la información sensorial.\nLa libertad de elegir va acompañada de la *responsabilidad* de responder por decisiones propias.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La libertad trae consigo una gran responsabilidad.|Cada decisión tiene sus consecuencias. ...* - ... 0\n*La muerte es inevitable en la vida humana.|Muchos creen en una vida después de la muerte. ...* - ... 0\n*El desarrollo personal ocurre a lo largo de la vida.|Cada fase de la vida presenta nuevos retos. ...* - ... 0",
+                "textField": "Elegir entre dos compromisos importantes puede revelar un conflicto de *valores*.\nLas relaciones con otras personas pueden modificar la forma en que entendemos nuestra propia *identidad*.\nPara algunas corrientes existencialistas, el sentido no está dado de antemano y puede construirse mediante *decisiones*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La existencia humana está influenciada por varios factores.",
-                      "La muerte no es parte de la existencia humana."
+                      "Preguntarse para qué vale la pena vivir plantea una cuestión sobre el sentido de la existencia.",
+                      "Preguntarse para qué vale la pena vivir plantea una cuestión sobre el origen biológico de la existencia."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Las personas tienen diferentes percepciones de sí mismas.",
-                      "El conocimiento no es importante para el ser humano."
+                      "La libertad de elegir va acompañada de la responsabilidad de responder por decisiones propias.",
+                      "La libertad de elegir va acompañada de la certeza de responder por decisiones propias."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Las emociones juegan un papel central en la existencia.",
-                      "La percepción humana es igual para todas las personas."
+                      "Las relaciones con otras personas pueden modificar la forma en que entendemos nuestra propia identidad.",
+                      "Las relaciones con otras personas pueden modificar la forma en que entendemos nuestra propia fecha de nacimiento."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Cuál es un factor que influye en la existencia humana?",
+                    "question": "Preguntarse para qué vale la pena vivir plantea una cuestión sobre el ___ de la existencia.",
                     "answers": [
-                      "Experiencias y percepciones (r)",
-                      "La ubicación geográfica",
-                      "El número de amigos"
+                      "sentido",
+                      "origen biológico",
+                      "peso"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué es la percepción humana?",
+                    "question": "La percepción no es una copia pasiva del entorno; también implica ___ la información sensorial.",
                     "answers": [
-                      "Es la forma de ver el entorno y uno mismo. (r)",
-                      "Es un tipo de conocimiento académico.",
-                      "Es un proceso biológico sin influencia externa."
+                      "interpretar",
+                      "almacenar toda",
+                      "ignorar toda"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Cuál es el objetivo principal de la búsqueda del sentido de la vida?",
+                    "question": "La libertad de elegir va acompañada de la ___ de responder por decisiones propias.",
                     "answers": [
-                      "Encontrar propósito y significado (r)",
-                      "Asegurar una larga vida.",
-                      "Conseguir riqueza material."
+                      "responsabilidad",
+                      "certeza",
+                      "indiferencia"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué ocurre con la libertad humana?",
+                    "question": "Elegir entre dos compromisos importantes puede revelar un conflicto de ___.",
                     "answers": [
-                      "Está relacionada con la responsabilidad (r)",
-                      "Es ilimitada y sin consecuencias.",
-                      "Es opuesta a la percepción de uno mismo."
+                      "valores",
+                      "fechas",
+                      "medidas"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué influye en las emociones humanas?",
+                    "question": "Las relaciones con otras personas pueden modificar la forma en que entendemos nuestra propia ___.",
                     "answers": [
-                      "Las relaciones con los demás (r)",
-                      "La cantidad de dinero que se posee.",
-                      "El lugar de nacimiento de una persona."
+                      "identidad",
+                      "fecha de nacimiento",
+                      "estatura pasada"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué es el desarrollo humano?",
+                    "question": "Para algunas corrientes existencialistas, el sentido no está dado de antemano y puede construirse mediante ___.",
                     "answers": [
-                      "Cambio físico, mental y emocional (r)",
-                      "Un proceso que no ocurre en la juventud.",
-                      "Solo incluye aspectos físicos."
+                      "decisiones",
+                      "un destino fijo",
+                      "un guion obligatorio"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

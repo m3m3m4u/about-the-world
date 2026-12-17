@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Bering Strait* - sea route between Asia and America\n*Anasazi* - ancient Native American civilization\n*Colonization* - control of land by foreign power\n*Puritan* - strict Protestant religious group",
+                "textField": "*Bering Strait* - the narrow sea passage between northeastern Asia and Alaska\n*Ancestral Puebloans* - ancestors of present-day Pueblo peoples who built communities in the US Southwest\n*Colonization* - control of land by foreign power\n*Puritan* - a member of a Protestant movement that sought further reform of the Church of England",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Plantation* - large farm with forced labor\n*Constitution* - basic laws of a country\n*Suffragettes* - women fighting for voting rights\n*Segregation* - enforced racial separation",
+                "textField": "*Plantation* - a large agricultural estate; many in the American South relied on enslaved labour\n*Constitution* - basic laws of a country\n*Suffragettes* - women fighting for voting rights\n*Segregation* - enforced racial separation",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Millions crossed the ocean ...* - ... to reach a better life.\n*Native Americans built cities ...* - ... from clay and stone.\n*Pilgrims came for freedom ...* - ... and founded Plymouth Colony.",
+                "textField": "In 1492 Columbus reached islands in the *Caribbean* that were already inhabited by Indigenous peoples.\nMartin Luther King Jr. was one of many organisers of the US *civil rights* movement.\nIn 1621, English settlers and Wampanoag people shared a harvest gathering at *Plymouth*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Slavery fueled plantations ...* - ... and shaped Southern society.\n*The Constitution promised rights ...* - ... but excluded many people.\n*Workers protested injustice ...* - ... and formed strong labor unions.",
+                "textField": "The Trail of Tears refers to forced *removal* of Indigenous peoples, including the Cherokee.\nEllis Island served as a federal station for processing arriving *immigrants* from 1892 to 1954.\nThe September 11 attacks occurred in *2001* and were followed by policies described as the War on Terror.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Columbus landed in the Caribbean in 1492.",
-                      "Jamestown was founded by the French in 1607."
+                      "In 1492 Columbus reached islands in the Caribbean that were already inhabited by Indigenous peoples.",
+                      "In 1492 Columbus reached islands in the Mediterranean that were already inhabited by Indigenous peoples."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "George Washington led the colonial army to victory.",
-                      "The Civil War ended in seventeen seventy-six."
+                      "In 1621, English settlers and Wampanoag people shared a harvest gathering at Plymouth.",
+                      "In 1621, English settlers and Wampanoag people shared a harvest gathering at Jamestown."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Slavery ended in the year eighteen sixty-five.",
-                      "The moon landing occurred in nineteen thirty-nine."
+                      "Ellis Island served as a federal station for processing arriving immigrants from 1892 to 1954.",
+                      "Ellis Island served as a federal station for processing arriving colonial governors from 1892 to 1954."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "When did Columbus arrive in the Americas?",
+                    "question": "In 1492 Columbus reached islands in the ___ that were already inhabited by Indigenous peoples.",
                     "answers": [
-                      "in fourteen ninety-two",
-                      "in sixteen twenty",
-                      "in seventeen seventy-six"
+                      "Caribbean",
+                      "Mediterranean",
+                      "Baltic"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "Who led the fight for civil rights?",
+                    "question": "Martin Luther King Jr. was one of many organisers of the US ___ movement.",
                     "answers": [
-                      "Martin Luther King",
-                      "George Washington",
-                      "Abraham Lincoln"
+                      "civil rights",
+                      "temperance before 1900",
+                      "women's suffrage in 1920"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What did the Pilgrims celebrate in sixteen twenty-one?",
+                    "question": "In 1621, English settlers and Wampanoag people shared a harvest gathering at ___.",
                     "answers": [
-                      "Thanksgiving with Wampanoag",
-                      "Independence Day",
-                      "New Year’s Eve"
+                      "Plymouth",
+                      "Jamestown",
+                      "New Amsterdam"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What caused the Trail of Tears?",
+                    "question": "The Trail of Tears refers to forced ___ of Indigenous peoples, including the Cherokee.",
                     "answers": [
-                      "Forced Native relocation",
-                      "Gold discovery in California",
-                      "Railroad expansion"
+                      "removal",
+                      "voluntary tourism",
+                      "natural migration with the seasons"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "Why did immigrants come to Ellis Island?",
+                    "question": "Ellis Island served as a federal station for processing arriving ___ from 1892 to 1954.",
                     "answers": [
-                      "To seek a better life",
-                      "To fight in wars",
-                      "To meet the president"
+                      "immigrants",
+                      "colonial governors",
+                      "elected members of Congress"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What event started the “War on Terror”?",
+                    "question": "The September 11 attacks occurred in ___ and were followed by policies described as the War on Terror.",
                     "answers": [
-                      "September eleventh attacks",
-                      "Vietnam War",
-                      "Watergate Scandal"
+                      "2001",
+                      "1991",
+                      "2011"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

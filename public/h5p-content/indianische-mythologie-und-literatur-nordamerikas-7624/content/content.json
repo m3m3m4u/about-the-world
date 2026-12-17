@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*mündlich* - ohne Schrift erzählt\n*Stammessprachen* - Sprache einzelner Stämme\n*Mythen* - religiöse Erzählungen über Götter\n*Piktogramme* - Bilder als Nachrichtensystem",
+                "textField": "*mündlich* - ohne Schrift erzählt\n*Indigene Sprachen* - Sprachen indigener Gemeinschaften, etwa die Cherokee-Sprache\n*Mythen* - überlieferte Erzählungen, etwa über Ursprünge oder das Verhältnis von Menschen und Natur\n*Piktogramme* - Bilder als Nachrichtensystem",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Silbenschrift* - Schrift aus Silbenzeichen\n*Reservate* - Wohngebiete für Indianer\n*Traditionen* - überlieferte Bräuche und Geschichten\n*Redner* - Person, die öffentlich spricht",
+                "textField": "*Silbenschrift* - Schrift aus Silbenzeichen\n*Reservate* - rechtlich abgegrenzte Gebiete für indigene Nationen\n*Traditionen* - überlieferte Bräuche und Geschichten\n*Redner* - Person, die öffentlich spricht",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Pueblo-Indianer glaubten ...* - ... an die Göttin Iyatiku.\n*Red Jacket erzählte Geschichten ...* - ... bei Festen und Hochzeiten.\n*Piktogramme dienten ...* - ... als einfaches Nachrichtensystem der Indianer.",
+                "textField": "Mündliche Überlieferung umfasst unter anderem Erzählungen und *Lieder*.\nEin Zeichen der Cherokee-Silbenschrift steht normalerweise für *eine Silbe*.\nDer Cherokee Phoenix erschien in Cherokee und *Englisch*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Sequoyah erfand ...* - ... eine Silbenschrift mit 85 Zeichen.\n*Indianische Autoren schrieben ...* - ... Romane, Gedichte und Dramen.\n*Louise Erdrich erzählte ...* - ... von Indianern und Weißen in Nordamerika.",
+                "textField": "*Sequoyah* entwickelte die Cherokee-Silbenschrift.\nDie erste Ausgabe des Cherokee Phoenix erschien *1828*.\n*N. Scott Momaday* schrieb den Roman House Made of Dawn.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Indianer erzählten Geschichten ohne Schrift.",
-                      "Indianer nutzten eine einheitliche Schrift."
+                      "Mündliche Überlieferung umfasst unter anderem Erzählungen und Lieder.",
+                      "Mündliche Überlieferung umfasst unter anderem Erzählungen und gedruckte Zeitungen."
                     ],
                     "subContentId": "a2cafa8c-310a-4712-be84-29088441079c",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Religiöse Mythen unterscheiden sich je Stamm.",
-                      "Alle Geschichten handelten nur von Religion."
+                      "Ein Zeichen der Cherokee-Silbenschrift steht normalerweise für eine Silbe.",
+                      "Ein Zeichen der Cherokee-Silbenschrift steht normalerweise für ein ganzes Buch."
                     ],
                     "subContentId": "9a3c8b77-1d2c-4c7e-800f-9adf985c54a7",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Cherokee Phoenix erschien in Cherokee und Englisch.",
-                      "Sequoyah erfand die lateinische Schrift."
+                      "Der Cherokee Phoenix erschien in Cherokee und Englisch.",
+                      "Der Cherokee Phoenix erschien in Cherokee und Spanisch."
                     ],
                     "subContentId": "ca53c2f4-b90a-420c-8bf0-c0edb4a4397c",
                     "tip": ""
@@ -715,20 +715,20 @@
                     "subContentId": "9d800862-09c6-44cd-af03-ab5bba74215d"
                   },
                   {
-                    "question": "Welche Geschichten erzählten die Indianer mündlich?",
+                    "question": "Mündliche Überlieferung umfasst unter anderem Erzählungen und ___.",
                     "answers": [
-                      "Mythen, Märchen und Lieder",
-                      "Nur Märchen",
-                      "Nur Reden"
+                      "Lieder",
+                      "gedruckte Zeitungen",
+                      "handschriftliche Geburtsregister"
                     ],
                     "subContentId": "4f9c1f67-c98e-42ed-bc76-4aef32d34966"
                   },
                   {
-                    "question": "Welche Schrift nutzten die Indianer vor Sequoyah?",
+                    "question": "Ein Zeichen der Cherokee-Silbenschrift steht normalerweise für ___.",
                     "answers": [
-                      "Piktogramme",
-                      "Lateinische Schrift",
-                      "Arabische Schrift"
+                      "eine Silbe",
+                      "ein ganzes Buch",
+                      "einen Satz"
                     ],
                     "subContentId": "a650f169-6a2a-436d-a84f-d0b163eec9d0"
                   },
@@ -742,11 +742,11 @@
                     "subContentId": "6b80080d-b3c4-4f61-b3a7-1a9143df9d71"
                   },
                   {
-                    "question": "Welche Zeitung berichtete über Indianerrechte 1916–1923?",
+                    "question": "Der Cherokee Phoenix erschien in Cherokee und ___.",
                     "answers": [
-                      "Wassaja",
-                      "Cherokee Phoenix",
-                      "New York Times"
+                      "Englisch",
+                      "Spanisch",
+                      "Französisch"
                     ],
                     "subContentId": "a213a5f9-f382-4e71-aa0b-dca8b3811be9"
                   }

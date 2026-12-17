@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Etica* - studio dell&#039;azione giusta\n*Filosofia morale* - riflessione sulle azioni giuste e sbagliate\n*Utilitarismo* - teoria che punta alla felicità della maggioranza\n*Deontologia* - teoria che considera giuste o sbagliate le azioni indipendentemente dalle conseguenze",
+                "textField": "*Etica* - studio dell&#039;azione giusta\n*Filosofia morale* - riflessione sulle azioni giuste e sbagliate\n*Utilitarismo* - teoria morale che valuta le azioni alla luce del loro effetto sul benessere complessivo\n*Deontologia* - insieme di teorie per cui doveri e divieti non dipendono soltanto dagli esiti",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Imperativo categorico* - principio universale di Kant per le azioni morali\n*Virtù* - qualità morale positiva di una persona\n*Dilemma etico* - situazione difficile con vantaggi e svantaggi in ogni scelta\n*Responsabilità* - obbligo di assumersi le conseguenze delle proprie azioni",
+                "textField": "*Imperativo categorico* - principio universale di Kant per le azioni morali\n*Virtù* - qualità morale positiva di una persona\n*Dilemma etico* - scelta in cui doveri o valori in conflitto non si possono rispettare pienamente insieme\n*Responsabilità* - obbligo di assumersi le conseguenze delle proprie azioni",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*L’etica ci aiuta a riconoscere i valori ...* - ... che orientano il nostro comportamento.\n*La filosofia morale ci insegna a riflettere ...* - ... sulle ragioni dietro le nostre azioni.\n*L’utilitarismo mira a massimizzare la felicità ...* - ... per il maggior numero di persone.",
+                "textField": "La filosofia morale non elenca soltanto regole, ma chiede come *giustificarle*.\nNelle teorie deontologiche, alcuni doveri contano indipendentemente da *un semplice calcolo dei benefici*.\nUn dilemma etico nasce quando non si possono conciliare tutti i *doveri o valori* in gioco.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Le virtù come coraggio e giustizia ci rendono ...* - ... persone migliori e più responsabili.\n*I dilemmi etici ci obbligano a riflettere ...* - ... sulle scelte difficili che dobbiamo fare.\n*L’imperativo categorico di Kant ci chiede di agire ...* - ... come se le nostre azioni fossero leggi universali.",
+                "textField": "L’etica delle virtù dà rilievo al *carattere* di chi agisce.\nIl consequenzialismo valuta le azioni in funzione dei loro *esiti*.\nLa *medicina* è uno degli ambiti di applicazione della riflessione etica.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "L’etica studia le azioni giuste e sbagliate.",
-                      "La morale riguarda solo le scelte personali."
+                      "La filosofia morale non elenca soltanto regole, ma chiede come giustificarle.",
+                      "La filosofia morale non elenca soltanto regole, ma chiede come impararle in ordine alfabetico."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La filosofia morale riguarda il comportamento e le sue ragioni.",
-                      "L’etica si occupa solo della felicità individuale."
+                      "Nelle teorie deontologiche, alcuni doveri contano indipendentemente da un semplice calcolo dei benefici.",
+                      "Nelle teorie deontologiche, alcuni doveri contano indipendentemente da ogni questione morale."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "L’etica aiuta a prendere buone decisioni in situazioni difficili.",
-                      "L’etica deontologica ignora le conseguenze delle azioni."
+                      "Un dilemma etico nasce quando non si possono conciliare tutti i doveri o valori in gioco.",
+                      "Un dilemma etico nasce quando non si possono conciliare tutti i risultati equivalenti in gioco."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Che cosa studia l’etica?",
+                    "question": "L’etica studia anche la differenza tra descrivere ciò che le persone fanno e giustificare ciò che ___.",
                     "answers": [
-                      "L'azione giusta (r)",
-                      "Il comportamento umano",
-                      "Le teorie morali"
+                      "dovrebbero fare",
+                      "hanno già fatto per definizione",
+                      "hanno detto senza sentirsi"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Cosa riguarda la filosofia morale?",
+                    "question": "La filosofia morale non elenca soltanto regole, ma chiede come ___.",
                     "answers": [
-                      "Il perché delle azioni giuste o sbagliate (r)",
-                      "Le decisioni in situazioni difficili",
-                      "I principi morali universali"
+                      "giustificarle",
+                      "impararle in ordine alfabetico",
+                      "evitare ogni confronto tra esse"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Cosa dice l’etica deontologica?",
+                    "question": "Nelle teorie deontologiche, alcuni doveri contano indipendentemente da ___.",
                     "answers": [
-                      "Le azioni giuste non dipendono dalle conseguenze (r)",
-                      "La felicità della maggioranza è importante",
-                      "La virtù è il fine principale"
+                      "un semplice calcolo dei benefici",
+                      "ogni questione morale",
+                      "qualsiasi ragione per agire"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Cosa mira a fare l’etica della virtù?",
+                    "question": "Per l’etica della virtù, qualità come coraggio e giustizia sono disposizioni del ___.",
                     "answers": [
-                      "Valutare il carattere di una persona (r)",
-                      "Massimizzare la felicità per tutti",
-                      "Trovare regole morali universali"
+                      "carattere",
+                      "reddito",
+                      "titolo di studio"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Cos’è un dilemma etico?",
+                    "question": "Un dilemma etico nasce quando non si possono conciliare tutti i ___ in gioco.",
                     "answers": [
-                      "Una situazione con vantaggi e svantaggi in ogni scelta (r)",
-                      "Una scelta facile tra giusto e sbagliato",
-                      "Una decisione che non ha conseguenze morali"
+                      "doveri o valori",
+                      "risultati equivalenti",
+                      "modi di formulare la stessa scelta"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Qual è un ambito di applicazione dell’etica?",
+                    "question": "La scelta su come distribuire cure limitate è un esempio di problema di ___.",
                     "answers": [
-                      "Medicina (r)",
-                      "Sport",
-                      "Geografia"
+                      "bioetica",
+                      "estetica",
+                      "fonetica"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

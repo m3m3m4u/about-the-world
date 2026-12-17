@@ -11,7 +11,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:3em;\"><strong>Japan</strong></span></p>\n\n<p><strong><span style=\"font-size:1.5em;\">Informationen und Übungen</span></strong></p>\n"
+                "text": "<p><span style=\"font-size:2em;\"><strong>Japan</strong></span></p>\n<p><strong>Quellen:</strong> <a href=\"https://www.japan.travel/en/things-to-do/wellness/onsen/\" target=\"_blank\" rel=\"noopener noreferrer\">Japan National Tourism Organization: Onsen</a> · <a href=\"https://whc.unesco.org/en/list/1418/\" target=\"_blank\" rel=\"noopener noreferrer\">UNESCO: Fujisan</a> · <a href=\"https://whc.unesco.org/en/list/688/\" target=\"_blank\" rel=\"noopener noreferrer\">UNESCO: Historic Monuments of Ancient Kyoto</a></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -136,7 +136,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Inselstaat* - Land, das aus Inseln besteht, im Meer liegt\n*Taifun* - tropischer Wirbelsturm, trifft oft Asien\n*Achsenmächte* - Länder im Zweiten Weltkrieg, Verbündete Deutschlands\n*parlamentarische Demokratie* - Regierungssystem, durch Wahlen bestimmt",
+                "textField": "*Tokio* – Wie heißt die Hauptstadt?\n*vier* – Wie viele große Hauptinseln hat Japan?\n*der Fuji* – Wie heißt der höchste Gipfel des Landes?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -228,7 +228,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Volkswirtschaft* - Wirtschaft eines Landes, Produktion und Konsum\n*Exporteur* - Land, das Produkte ins Ausland verkauft\n*Kalligraphie* - Kunst des Schönschreibens, traditionell in Asien\n*Onsen* - heiße Quellen, oft in Japan gefunden",
+                "textField": "*heiße Quelle* – Was bezeichnet das japanische Wort Onsen?\n*Yen* – Welche Währung wird verwendet?\n*die historischen Denkmäler des alten Kyōto* – Welche Stätte gehört zum UNESCO-Welterbe?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -320,7 +320,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Japan grenzt im Westen ...* - ... an das Japanische Meer.\n*Die Hauptinseln Japans sind ...* - ... Honshu, Hokkaido, Kyushu und Shikoku.\n*In Japan gibt es ...* - ... subtropische und subpolare Klimazonen.",
+                "textField": "Die Hauptstadt heißt *Tokio*.\nJapan hat *vier* große Hauptinseln: Hokkaidō, Honshū, Shikoku und Kyūshū.\nDer höchste Gipfel des Landes ist *der Fuji*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -412,7 +412,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Nach der Niederlage im Zweiten Weltkrieg ...* - ... wurde Japan eine Demokratie.\n*Tokio ist ein wichtiges ...* - ... wirtschaftliches und kulturelles Zentrum.\n*Japan ist für seine ...* - ... fortschrittliche Technologie bekannt.\n*Japanische Kultur umfasst ...* - ... Teezeremonien und Anime.",
+                "textField": "Ein Onsen ist eine *heiße Quelle*; der Name bezeichnet auch ein Bad, das ihr Wasser nutzt.\nDie Währung ist der *Yen*.\nEin Beispiel aus der UNESCO-Welterbeliste: *die historischen Denkmäler des alten Kyōto*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -470,7 +470,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:1.5em;\"><strong>Wahr oder falsch?</strong></span></p>\n"
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Richtig oder falsch?</strong></span></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -515,32 +515,32 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Japan hat eine der höchsten Lebenserwartungen weltweit.",
-                      "Japan grenzt direkt an die USA."
+                      "Die Hauptstadt heißt Tokio.",
+                      "Die Hauptstadt heißt Kyōto."
                     ],
                     "subContentId": "bd87f199-be70-4838-b2de-1a2880849083",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Japan ist die drittgrößte Volkswirtschaft der Welt.",
-                      "Die Hauptstadt Japans ist Kyoto."
+                      "Japan hat vier große Hauptinseln: Hokkaidō, Honshū, Shikoku und Kyūshū.",
+                      "Japan hat zwei große Hauptinseln: Hokkaidō, Honshū, Shikoku und Kyūshū."
                     ],
                     "subContentId": "5e0d5c0f-6f28-4323-a4e1-eb39d47e4084",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die japanische Gesellschaft legt großen Wert auf Tradition und Kultur.",
-                      "Japan war im Ersten Weltkrieg eine Achsenmacht."
+                      "Der höchste Gipfel des Landes ist der Fuji.",
+                      "Der höchste Gipfel des Landes ist der Hallasan."
                     ],
                     "subContentId": "61bdc2c3-6b0a-481b-9b16-8e3a14be59d3",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "In Japan können Taifune zwischen Juli und Oktober auftreten.",
-                      "Die Tierwelt Japans umfasst vor allem Wüstentiere."
+                      "Ein Onsen ist eine heiße Quelle; der Name bezeichnet auch ein Bad, das ihr Wasser nutzt.",
+                      "Ein Onsen ist eine Bergbahn; der Name bezeichnet auch ein Bad, das ihr Wasser nutzt."
                     ],
                     "subContentId": "a8baf583-7b11-466c-be37-f885882304fa",
                     "tip": ""
@@ -634,62 +634,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Was ist die Hauptstadt von Japan?",
+                    "question": "Wie heißt die Hauptstadt?",
                     "answers": [
                       "Tokio",
-                      "Kyoto",
-                      "Osaka",
-                      "Sapporo"
+                      "Kyōto",
+                      "Osaka"
                     ],
                     "subContentId": "b451f671-df04-4a13-b768-e8c7b628bd11"
                   },
                   {
-                    "question": "Welche Insel gehört nicht zu den Hauptinseln Japans?",
+                    "question": "Wie viele große Hauptinseln hat Japan?",
                     "answers": [
-                      "Okinawa",
-                      "Hokkaido",
-                      "Honshu",
-                      "Shikoku"
+                      "vier",
+                      "zwei",
+                      "sechs"
                     ],
                     "subContentId": "7cb33226-eb00-4caa-9071-54f17f4d327b"
                   },
                   {
-                    "question": "Wann können Taifune in Japan auftreten?",
+                    "question": "Wie heißt der höchste Gipfel des Landes?",
                     "answers": [
-                      "zwischen Juli und Oktober",
-                      "im Winter",
-                      "ganzjährig",
-                      "nur im Frühling"
+                      "der Fuji",
+                      "der Hallasan",
+                      "der Yushan"
                     ],
                     "subContentId": "9ac69404-cdaa-43b6-b715-f4f9db320269"
                   },
                   {
-                    "question": "Was ist Onsen?",
+                    "question": "Was bezeichnet das japanische Wort Onsen?",
                     "answers": [
-                      "eine Stadt",
-                      "ein Fluss",
-                      "heiße Quellen",
-                      "ein Berg"
+                      "heiße Quelle",
+                      "Bergbahn",
+                      "Tanzschule"
                     ],
                     "subContentId": "cad7fdb2-791e-4c09-bb9c-c67a50b0a4b0"
                   },
                   {
-                    "question": "Was ist keine traditionelle japanische Kunst?",
+                    "question": "Welche Währung wird verwendet?",
                     "answers": [
-                      "Origami",
-                      "Graffiti",
-                      "Kalligraphie",
-                      "Ikebana"
+                      "Yen",
+                      "Won",
+                      "Baht"
                     ],
                     "subContentId": "1bc37143-cd3d-4caf-9bb0-0ed75b2358cc"
                   },
                   {
-                    "question": "Welcher Sektor spielt in Japans Wirtschaft eine kleinere Rolle?",
+                    "question": "Welche Stätte gehört zum UNESCO-Welterbe?",
                     "answers": [
-                      "Landwirtschaft",
-                      "Technologie",
-                      "Automobilindustrie",
-                      "Fischerei"
+                      "die historischen Denkmäler des alten Kyōto",
+                      "die Tempel von Bagan",
+                      "die Chinesische Mauer"
                     ],
                     "subContentId": "a7fa5360-4b82-405e-927f-21283b3607ab"
                   }

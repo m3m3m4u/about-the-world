@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Perspective* - viewpoint or way of thinking\n*Collaboration* - working together to achieve a common goal\n*Insight* - deep understanding of a subject\n*Assumptions* - beliefs accepted without evidence",
+                "textField": "*Perspective* - viewpoint or way of thinking\n*Collaboration* - working together to achieve a common goal\n*Insight* - deep understanding of a subject\n*Assumptions* - claims taken for granted in a discussion or argument, which may or may not have supporting evidence",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Socrates was famous ...* - ... for leading thoughtful dialogues.\n*Respect in conversation ...* - ... helps to achieve mutual understanding.\n*Different cultures influence ...* - ... the way people communicate in dialogue.",
+                "textField": "Philosophical dialogue involves giving and examining *reasons*, not merely taking turns speaking.\nA Socratic question can test whether a definition fits a counterexample and so reveal an unstated *assumption*.\nRestating a view before replying helps check whether it has been *understood*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Dialogue promotes the exchange ...* - ... of knowledge and different perspectives.\n*Open questions in dialogue ...* - ... help to find deeper truths.\n*Philosophy uses conversation  ...* - ...  to explore fundamental life questions.",
+                "textField": "People can explain their reasons for disagreeing without reaching immediate *agreement*.\nInviting quieter participants to contribute helps address unequal opportunities to *speak*.\nShowing that an argument fails is different from attacking the *person* who offered it.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Conversation helps to gain deeper truth.",
-                      "Everyone agrees in a philosophical dialogue."
+                      "Philosophical dialogue involves giving and examining reasons, not merely taking turns speaking.",
+                      "Philosophical dialogue involves giving and examining room numbers, not merely taking turns speaking."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Dialogue can lead to new insights.",
-                      "Ethics is not relevant to dialogue."
+                      "Restating a view before replying helps check whether it has been understood.",
+                      "Restating a view before replying helps check whether it has been accepted unconditionally."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Socrates used dialogue to encourage thinking.",
-                      "Dialogues always provide simple answers."
+                      "Inviting quieter participants to contribute helps address unequal opportunities to speak.",
+                      "Inviting quieter participants to contribute helps address unequal opportunities to own the room."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What is the philosophy of dialogue?",
+                    "question": "Philosophical dialogue involves giving and examining ___, not merely taking turns speaking.",
                     "answers": [
-                      "It deals with the meaning of conversation",
-                      "It is a study of ethics",
-                      "It explores the history of philosophy"
+                      "reasons",
+                      "room numbers",
+                      "scores"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What role did Socrates play in dialogues?",
+                    "question": "A Socratic question can test whether a definition fits a counterexample and so reveal an unstated ___.",
                     "answers": [
-                      "He led conversations to encourage thinking",
-                      "He simply shared his views",
-                      "He avoided asking questions"
+                      "assumption",
+                      "chapter number",
+                      "punctuation mark"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What is the goal of respectful interaction in dialogue?",
+                    "question": "Restating a view before replying helps check whether it has been ___.",
                     "answers": [
-                      "To respect others' opinions",
-                      "To criticize others' views",
-                      "To dominate the conversation"
+                      "understood",
+                      "accepted unconditionally",
+                      "refuted"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What does dialogue promote in daily life?",
+                    "question": "People can explain their reasons for disagreeing without reaching immediate ___.",
                     "answers": [
-                      "Mutual understanding and problem-solving",
-                      "Conflict and misunderstanding",
-                      "Isolation of viewpoints"
+                      "agreement",
+                      "awareness of the disagreement",
+                      "clarification"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What does collaboration in dialogue lead to?",
+                    "question": "Inviting quieter participants to contribute helps address unequal opportunities to ___.",
                     "answers": [
-                      "Stronger collective intelligence",
-                      "Individual superiority",
-                      "Reduced understanding"
+                      "speak",
+                      "own the room",
+                      "set the calendar"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "How does culture affect dialogue?",
+                    "question": "Showing that an argument fails is different from attacking the ___ who offered it.",
                     "answers": [
-                      "It influences viewpoints and communication styles",
-                      "It prevents respectful conversations",
-                      "It makes dialogue less meaningful"
+                      "person",
+                      "inference",
+                      "logic itself"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

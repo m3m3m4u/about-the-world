@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Moralidad* - distinción entre lo correcto e incorrecto\n*Valores* - principios que guían el comportamiento moral\n*Ética* - rama de la filosofía sobre lo moral\n*Utilitarismo* - teoría que busca el mayor bien común",
+                "textField": "*Moralidad* - distinción entre lo correcto e incorrecto\n*Valores* - principios que guían el comportamiento moral\n*Ética* - rama de la filosofía sobre lo moral\n*Utilitarismo* - familia de teorías que evalúa las acciones por sus efectos globales sobre el bienestar",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Deontología* - ética basada en el deber y reglas\n*Virtud* - cualidad que guía el comportamiento moral\n*Dilema moral* - elección entre acciones moralmente correctas\n*Perspectiva religiosa* - creencias que influyen en lo moral",
+                "textField": "*Deontología* - enfoque moral que concede un papel central a deberes o restricciones\n*Virtud* - cualidad que guía el comportamiento moral\n*Dilema moral* - situación en la que obligaciones o razones morales importantes apuntan a opciones incompatibles\n*Perspectiva religiosa* - creencias que influyen en lo moral",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La moralidad ...* - ... influye en nuestras decisiones diarias.\n*El utilitarismo ...* - ... busca el bienestar de la mayoría.\n*La ética deontológica ...* - ... se basa en el cumplimiento de reglas.",
+                "textField": "El estudio filosófico de cómo debemos actuar y qué debemos valorar se llama *ética*.\nEl utilitarismo evalúa opciones por sus efectos globales sobre el *bienestar*.\nUn enfoque deontológico puede objetar una acción porque viola un *deber*, aun si tiene efectos favorables.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El enfoque de la virtud ...* - ... fomenta un carácter moral positivo.\n*La religión ...* - ... influye en las creencias morales de las personas.\n*Los dilemas morales ...* - ... nos desafían a tomar decisiones difíciles.",
+                "textField": "Un dilema moral puede surgir cuando hay obligaciones *incompatibles*.\nComprobar que dos culturas evalúan de forma distinta una práctica establece una diferencia *descriptiva*, no que alguna tenga razón moral.\nPreguntar qué se debe a las generaciones futuras pertenece a la ética *ambiental*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La moralidad distingue entre lo correcto e incorrecto.",
-                      "El utilitarismo prioriza los intereses individuales."
+                      "El estudio filosófico de cómo debemos actuar y qué debemos valorar se llama ética.",
+                      "El estudio filosófico de cómo debemos actuar y qué debemos valorar se llama estadística."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los valores ayudan a tomar decisiones morales.",
-                      "La ética deontológica ignora las reglas morales."
+                      "Un enfoque deontológico puede objetar una acción porque viola un deber, aun si tiene efectos favorables.",
+                      "Un enfoque deontológico puede objetar una acción porque viola un calendario, aun si tiene efectos favorables."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El utilitarismo valora las consecuencias de las acciones.",
-                      "Los dilemas morales siempre tienen una solución clara."
+                      "Comprobar que dos culturas evalúan de forma distinta una práctica establece una diferencia descriptiva, no que alguna tenga razón moral.",
+                      "Comprobar que dos culturas evalúan de forma distinta una práctica establece una diferencia normativa demostrada, no que alguna tenga razón moral."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué estudia la ética?",
+                    "question": "El estudio filosófico de cómo debemos actuar y qué debemos valorar se llama ___.",
                     "answers": [
-                      "Lo que es moralmente correcto o incorrecto (r)",
-                      "El comportamiento de los animales",
-                      "Las consecuencias de las acciones"
+                      "ética",
+                      "estadística",
+                      "ortografía"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué busca el utilitarismo?",
+                    "question": "El utilitarismo evalúa opciones por sus efectos globales sobre el ___.",
                     "answers": [
-                      "El mayor bien para el mayor número (r)",
-                      "La máxima felicidad para individuos aislados",
-                      "La justicia en todos los casos"
+                      "bienestar",
+                      "cumplimiento de una regla sin atender a efectos",
+                      "prestigio del autor"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué plantea la ética deontológica?",
+                    "question": "Un enfoque deontológico puede objetar una acción porque viola un ___, aun si tiene efectos favorables.",
                     "answers": [
-                      "Cumplir con reglas independientemente de las consecuencias (r)",
-                      "Buscar la mayor felicidad para la mayoría",
-                      "Actuar solo con buenas intenciones"
+                      "deber",
+                      "calendario",
+                      "precio"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué son los dilemas morales?",
+                    "question": "Un dilema moral puede surgir cuando hay obligaciones ___.",
                     "answers": [
-                      "Decisiones difíciles con opciones contradictorias (r)",
-                      "Situaciones donde no se debe decidir nada",
-                      "Problemas sin ninguna implicación moral"
+                      "incompatibles",
+                      "idénticas",
+                      "sin relación con la decisión"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué influencia tienen las perspectivas religiosas?",
+                    "question": "Comprobar que dos culturas evalúan de forma distinta una práctica establece una diferencia ___, no que alguna tenga razón moral.",
                     "answers": [
-                      "Afectan las decisiones y comportamientos morales (r)",
-                      "Solo afectan las decisiones legales",
-                      "No influyen en la vida diaria"
+                      "descriptiva",
+                      "normativa demostrada",
+                      "jurídica en todos los casos"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué es la conciencia ambiental?",
+                    "question": "Preguntar qué se debe a las generaciones futuras pertenece a la ética ___.",
                     "answers": [
-                      "Preocupación por el bienestar del planeta (r)",
-                      "El estudio de los ecosistemas",
-                      "Un movimiento político relacionado con la ética"
+                      "ambiental",
+                      "tipográfica",
+                      "aritmética"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

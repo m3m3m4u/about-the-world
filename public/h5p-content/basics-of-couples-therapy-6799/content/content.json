@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Psychotherapy* - treatment through psychological methods\n*Infidelity* - violation of trust through unfaithfulness\n*Empathy* - ability to understand others&#039; feelings\n*Conflict resolution* - solving disputes or disagreements",
+                "textField": "*Psychotherapy* - treatment through psychological methods\n*Infidelity* - break of a relationship agreement about romantic or sexual exclusivity\n*Empathy* - ability to understand others&#039; feelings\n*Conflict resolution* - solving disputes or disagreements",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Role-playing* - acting out scenarios for practice\n*Misunderstandings* - failure to interpret correctly\n*Communication training* - learning how to express thoughts\n*Trust* - belief in someone&#039;s reliability",
+                "textField": "*Role-playing* - acting out scenarios for practice\n*Misunderstandings* - failure to interpret correctly\n*Communication practice* - practising listening, expressing needs and clarifying misunderstandings\n*Trust* - belief in someone&#039;s reliability",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Couples therapy can help resolve relationship issues ...* - ... by promoting communication and understanding.\n*Role-playing helps partners practice new behaviors ...* - ... to improve their communication skills.\n*Therapists guide couples through conflict resolution ...* - ... and help them find mutual solutions.",
+                "textField": "Partners in couples therapy may agree on shared *goals* such as changing the way they handle disagreements.\nA therapist may invite each partner to describe what they heard before replying, to check their *understanding*.\nWilling participation matters; a person can withdraw their *consent* to take part.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Therapy sessions usually last between 60 and 90 minutes ...* - ... depending on the couple&#039;s needs.\n*Some couples stay in contact with therapists ...* - ... to ensure continued progress in their relationship.\n*Communication training is a key method in therapy  ...* - ...  to help partners express their feelings openly.",
+                "textField": "If there are threats or coercive control, assessing *safety* comes before treating the situation as an ordinary disagreement.\nThe number and length of sessions can vary with the couple's needs and the therapist's *approach*.\nA couple can disagree about a particular *issue* without being unable to work on how they communicate.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Couples therapy helps resolve relationship problems.",
-                      "Couples therapy is only for long-term relationships."
+                      "Partners in couples therapy may agree on shared goals such as changing the way they handle disagreements.",
+                      "Partners in couples therapy may agree on shared grades such as changing the way they handle disagreements."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Partners can learn to communicate better.",
-                      "Therapists never use role-playing in therapy."
+                      "Willing participation matters; a person can withdraw their consent to take part.",
+                      "Willing participation matters; a person can withdraw their medical history to take part."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Therapists help couples develop solutions.",
-                      "All couples experience the same therapy duration."
+                      "The number and length of sessions can vary with the couple's needs and the therapist's approach.",
+                      "The number and length of sessions can vary with the couple's needs and the therapist's favourite colour."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What is the main goal of couples therapy?",
+                    "question": "Partners in couples therapy may agree on shared ___ such as changing the way they handle disagreements.",
                     "answers": [
-                      "To improve communication and resolve issues",
-                      "To break up couples who are struggling",
-                      "To force partners to change"
+                      "goals",
+                      "grades",
+                      "standards of handwriting"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What do partners discuss at the start of therapy?",
+                    "question": "A therapist may invite each partner to describe what they heard before replying, to check their ___.",
                     "answers": [
-                      "Their problems and wishes",
-                      "The therapist’s qualifications",
-                      "What to have for dinner"
+                      "understanding",
+                      "height",
+                      "income"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "Which method is used to practice new behaviors?",
+                    "question": "Willing participation matters; a person can withdraw their ___ to take part.",
                     "answers": [
-                      "Role-playing",
-                      "Mindfulness exercises",
-                      "Art therapy"
+                      "consent",
+                      "medical history",
+                      "birth date"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What is a common reason for seeking therapy?",
+                    "question": "If there are threats or coercive control, assessing ___ comes before treating the situation as an ordinary disagreement.",
                     "answers": [
-                      "Unresolved conflicts",
-                      "Lack of financial resources",
-                      "The desire for individual therapy"
+                      "safety",
+                      "session duration",
+                      "who argues more persuasively"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "How long does a typical therapy session last?",
+                    "question": "The number and length of sessions can vary with the couple's needs and the therapist's ___.",
                     "answers": [
-                      "60 to 90 minutes",
-                      "30 minutes",
-                      "2 hours"
+                      "approach",
+                      "favourite colour",
+                      "educational grades"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "How can couples find a good therapist?",
+                    "question": "A couple can disagree about a particular ___ without being unable to work on how they communicate.",
                     "answers": [
-                      "Getting recommendations or initial consultations",
-                      "Waiting until problems disappear",
-                      "Therapists are chosen randomly"
+                      "issue",
+                      "postcode",
+                      "number on a clock"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

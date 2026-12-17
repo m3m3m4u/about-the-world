@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Kirche* - religiöse Gemeinschaft von Gläubigen\n*Visionen* - göttliche Erscheinungen oder Offenbarungen\n*Hauptsitz* - zentrale Verwaltung einer Organisation\n*Tempel* - heiliger Ort für Mitglieder",
+                "textField": "*Kirche* - religiöse Gemeinschaft von Gläubigen\n*Visionen* - als religiöse Erscheinungen oder Offenbarungen gedeutete Erfahrungen\n*Hauptsitz* - zentrale Verwaltung einer Organisation\n*Tempel* - heiliger Ort für Mitglieder",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Gemeinde* - lokale Gruppe von Kirchenmitgliedern\n*Pfahl* - Zusammenschluss mehrerer Gemeinden\n*Missionare* - Menschen, die Glauben verbreiten\n*Weihe* - offizielle Einweihung eines Tempels",
+                "textField": "*Gemeinde* - lokale Gruppe von Kirchenmitgliedern\n*Pfahl* - kirchlicher Verwaltungsbezirk, der mehrere Gemeinden umfasst\n*Missionare* - Menschen, die Glauben verbreiten\n*Weihe* - offizielle Einweihung eines Tempels",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Kirche wurde gegründet ...* - ... von Joseph Smith in New York.\n*Salt Lake City entwickelte sich ...* - ... zu einer modernen Großstadt.\n*Tempel sind Orte ...* - ... die nur Mitglieder betreten dürfen.",
+                "textField": "Mitgliederzahl und Anzahl der Länder mit einem Tempel sind verschiedene Angaben: Ein Land kann *Gemeinden, aber keinen Tempel haben*.\nDer Tempel in Freiberg wurde 1985 geweiht, als die Stadt *in der DDR* lag.\nMitglieder- und Tempelzahlen der Kirche sollte man mit *Bezugsjahr und klarer Definition der Zählgröße* angeben.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*In Deutschland leben Mitglieder ...* - ... vor allem in großen Städten.\n*Die erste Gemeinde in Österreich ...* - ... wurde 1901 gegründet.\n*Bern beherbergt den ältesten Tempel ...* - ... Europas seit 1955.",
+                "textField": "Die Kirche wurde *1830* im US-Bundesstaat New York gegründet.\nIhr Hauptsitz befindet sich in *Salt Lake City*.\nTempel unterscheiden sich in ihrer Funktion von *Gemeindehäusern*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Joseph Smith gründete die Kirche 1830 in New York.",
-                      "Der erste Tempel in Europa steht in Hamburg."
+                      "Mitgliederzahl und Anzahl der Länder mit einem Tempel sind verschiedene Angaben: Ein Land kann Gemeinden, aber keinen Tempel haben.",
+                      "Mitgliederzahl und Anzahl der Länder mit einem Tempel sind verschiedene Angaben: Ein Land kann nur dann Mitglieder haben, wenn es einen Tempel besitzt."
                     ],
                     "subContentId": "e471a44b-4cd9-4ae1-a2ed-39a66dd54f50",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Salt Lake City ist seit 1847 Hauptsitz der Kirche.",
-                      "Joseph Smith gründete die Kirche in Utah."
+                      "Der Tempel in Freiberg wurde 1985 geweiht, als die Stadt in der DDR lag.",
+                      "Der Tempel in Freiberg wurde 1985 geweiht, als die Stadt in der Bundesrepublik Deutschland lag."
                     ],
                     "subContentId": "0858e94e-6d42-4b10-abb5-fa4388a175fe",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die Kirche hat Tempel in 176 Ländern.",
-                      "In Deutschland leben über 100.000 Mitglieder."
+                      "Mitglieder- und Tempelzahlen der Kirche sollte man mit Bezugsjahr und klarer Definition der Zählgröße angeben.",
+                      "Mitglieder- und Tempelzahlen der Kirche sollte man mit einem dauerhaften Wert ohne Datum angeben."
                     ],
                     "subContentId": "8a7d4810-1d91-4228-9c13-0e0f78e02067",
                     "tip": ""
@@ -715,38 +715,38 @@
                     "subContentId": "6b3b93c2-bfb1-48ba-ba16-56ac43aa87ba"
                   },
                   {
-                    "question": "Wie viele Länder haben Tempel?",
+                    "question": "Mitgliederzahl und Anzahl der Länder mit einem Tempel sind verschiedene Angaben: Ein Land kann ___.",
                     "answers": [
-                      "176",
-                      "36",
-                      "62"
+                      "Gemeinden, aber keinen Tempel haben",
+                      "nur dann Mitglieder haben, wenn es einen Tempel besitzt",
+                      "genau so viele Tempel wie Mitglieder haben"
                     ],
                     "subContentId": "3b00c12e-343f-4e19-871f-99c23dad7a74"
                   },
                   {
-                    "question": "Wann wurde der Freiberg-Tempel geweiht?",
+                    "question": "Der Tempel in Freiberg wurde 1985 geweiht, als die Stadt ___ lag.",
                     "answers": [
-                      "1985",
-                      "1955",
-                      "1901"
+                      "in der DDR",
+                      "in der Bundesrepublik Deutschland",
+                      "in Österreich"
                     ],
                     "subContentId": "f12e2e62-df15-48a2-a3e9-fcf187c3bd25"
                   },
                   {
-                    "question": "Wie viele Mitglieder hat die Kirche weltweit?",
+                    "question": "Mitglieder- und Tempelzahlen der Kirche sollte man mit ___ angeben.",
                     "answers": [
-                      "Über 17 Millionen",
-                      "40",
-                      "9,071"
+                      "Bezugsjahr und klarer Definition der Zählgröße",
+                      "einem dauerhaften Wert ohne Datum",
+                      "der Jahreszahl der Gründung als einzigem Bezug"
                     ],
                     "subContentId": "6f2f6fb3-2b4e-4278-9dd6-27ad6f721cf0"
                   },
                   {
-                    "question": "In welchem Jahr wurde die Kirche in Österreich offiziell anerkannt?",
+                    "question": "In dieser Kirche bezeichnet ein „Pfahl“ ___.",
                     "answers": [
-                      "1955",
-                      "1830",
-                      "1901"
+                      "einen regionalen Zusammenschluss von Gemeinden",
+                      "ein einzelnes Tempelgebäude",
+                      "ein bestimmtes Weihejahr"
                     ],
                     "subContentId": "9070f027-5e19-4035-bc55-1952cc38e35d"
                   }

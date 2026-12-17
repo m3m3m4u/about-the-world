@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Lavoro* - relazioni professionali sul posto di lavoro\n*Conflitti* - divergenze in opinioni o bisogni\n*Fiducia* - base di una relazione solida\n*Sostegno* - aiuto emotivo in momenti difficili",
+                "textField": "*Lavoro* - ambito di attività in cui si instaurano anche rapporti professionali\n*Conflitti* - divergenze in opinioni o bisogni\n*Fiducia* - disponibilità a fare affidamento su qualcuno o sui suoi impegni\n*Sostegno* - aiuto emotivo in momenti difficili",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Le relazioni interpersonali sono fondamentali ...* - ... per il benessere personale.\n*Una buona comunicazione è essenziale ...* - ... per evitare malintesi e conflitti.\n*Le amicizie sono legami basati sulla ...* - ... fiducia e il sostegno reciproco.",
+                "textField": "Nell’ascolto attivo è utile *riformulare ciò che si è capito*.\nPer affrontare un conflitto, può aiutare distinguere le posizioni espresse dai *bisogni* delle persone.\nNei messaggi scritti è più facile fraintendere un tono, perché spesso mancano *intonazione e linguaggio del corpo*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*I conflitti possono nascere da ...* - ... opinioni diverse tra le persone.\n*La fiducia è la base di ...* - ... ogni relazione duratura e solida.\n*Il sostegno emotivo è importante ...* - ... in momenti di stress e difficoltà.",
+                "textField": "Mantenere gli impegni presi contribuisce a costruire la *fiducia*.\nUn *confine* personale chiarisce ciò che una persona accetta in una relazione.\nIl *sostegno* può essere pratico o emotivo.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Le relazioni interpersonali nascono dalla comunicazione.",
-                      "Le relazioni familiari non influenzano la personalità."
+                      "Nell’ascolto attivo è utile riformulare ciò che si è capito.",
+                      "Nell’ascolto attivo è utile interrompere ogni volta che si dissente."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Una buona comunicazione favorisce la fiducia.",
-                      "Le relazioni digitali non richiedono attenzione."
+                      "Per affrontare un conflitto, può aiutare distinguere le posizioni espresse dai bisogni delle persone.",
+                      "Per affrontare un conflitto, può aiutare distinguere le posizioni espresse dai titoli di studio delle persone."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Le amicizie sono sempre prive di conflitti.",
-                      "I conflitti non sono mai risolvibili."
+                      "Nei messaggi scritti è più facile fraintendere un tono, perché spesso mancano intonazione e linguaggio del corpo.",
+                      "Nei messaggi scritti è più facile fraintendere un tono, perché spesso mancano tutte le parole."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Qual è la base di una relazione solida?",
+                    "question": "La fiducia cresce quando una persona può ___ sul rispetto degli impegni presi dall’altra.",
                     "answers": [
-                      "la fiducia (r)",
-                      "la comunicazione",
-                      "l'amicizia"
+                      "contare",
+                      "dubitare sempre",
+                      "rinunciare a fare affidamento"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Cos'è un aspetto essenziale nelle relazioni?",
+                    "question": "Nell’ascolto attivo è utile ___.",
                     "answers": [
-                      "la comunicazione (r)",
-                      "la produttività",
-                      "il conflitto"
+                      "riformulare ciò che si è capito",
+                      "interrompere ogni volta che si dissente",
+                      "decidere in anticipo cosa pensa l’altro"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Cosa aiuta a risolvere i conflitti?",
+                    "question": "Per affrontare un conflitto, può aiutare distinguere le posizioni espresse dai ___ delle persone.",
                     "answers": [
-                      "la pazienza (r)",
-                      "l'indifferenza",
-                      "l'aggressività"
+                      "bisogni",
+                      "titoli di studio",
+                      "luoghi di nascita"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Che cosa facilita la produttività sul lavoro?",
+                    "question": "In un gruppo di lavoro, chiarire compiti e aspettative può favorire ___.",
                     "answers": [
-                      "buone relazioni (r)",
-                      "conflitti frequenti",
-                      "l'isolamento"
+                      "la collaborazione",
+                      "l’aumento automatico dei conflitti",
+                      "la rinuncia a ogni scambio"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Cosa favorisce il benessere in un'amicizia?",
+                    "question": "Rispettare un limite espresso da un amico significa ___.",
                     "answers": [
-                      "la fiducia reciproca (r)",
-                      "il disinteresse",
-                      "il risentimento"
+                      "tenerne conto senza imporre la propria volontà",
+                      "insistere finché cambia idea",
+                      "ignorarlo se non coincide con i propri desideri"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Quali relazioni sono influenzate dalla digitalizzazione?",
+                    "question": "Nei messaggi scritti è più facile fraintendere un tono, perché spesso mancano ___.",
                     "answers": [
-                      "le relazioni online (r)",
-                      "le relazioni familiari",
-                      "le amicizie tradizionali"
+                      "intonazione e linguaggio del corpo",
+                      "tutte le parole",
+                      "le opinioni del mittente"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

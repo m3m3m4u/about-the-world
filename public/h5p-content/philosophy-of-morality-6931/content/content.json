@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Deontological Ethics* - duty-based moral theory\n*Virtue Approach* - emphasizes virtues for moral behavior\n*Moral Dilemmas* - choices between two right actions\n*Religious Views* - morality shaped by religion",
+                "textField": "*Deontological Ethics* - duty-based moral theory\n*Virtue Approach* - emphasizes virtues for moral behavior\n*Moral Dilemmas* - situations in which moral obligations or reasons point toward incompatible choices\n*Religious Views* - ethical perspectives informed by religious beliefs, teachings or practices",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*People make decisions based on their moral values ...* - ... according to ethical theories.\n*The virtue approach emphasizes developing a good character ...* - ... rather than following strict rules.\n*Ethics helps us understand complex moral dilemmas ...* - ... that challenge our decision-making.",
+                "textField": "A consequentialist evaluates conduct centrally by its *outcomes*.\nA deontologist may oppose an action because it violates a *duty* even if some consequences are favourable.\nA virtue-ethical question asks what an action expresses about someone's *character*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*In moral dilemmas, there are two conflicting choices ...* - ... that both seem right in different ways.\n*Utilitarianism focuses on individual happiness ...* - ... over the welfare of the majority.\n*Different cultures have unique views on morality  ...* - ...  which influence people’s actions and decisions.",
+                "textField": "A moral dilemma can involve conflicting *obligations* rather than a choice between obvious right and obvious wrong.\nA study comparing what communities believe about a practice is *descriptive* rather than a verdict about what they should do.\nAn argument about morality should distinguish the reasons for a conclusion from the speaker's personal *preference*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Morality serves as a foundation for behavior.",
-                      "Ethics does not concern moral judgments."
+                      "A consequentialist evaluates conduct centrally by its outcomes.",
+                      "A consequentialist evaluates conduct centrally by its adherence to duties regardless of results."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Values shape how we act in situations.",
-                      "The virtue approach focuses on following rules."
+                      "A virtue-ethical question asks what an action expresses about someone's character.",
+                      "A virtue-ethical question asks what an action expresses about someone's eye colour."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Utilitarianism prioritizes the happiness of the majority.",
-                      "Moral dilemmas always have clear solutions."
+                      "A study comparing what communities believe about a practice is descriptive rather than a verdict about what they should do.",
+                      "A study comparing what communities believe about a practice is prescriptive rather than a verdict about what they should do."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What is the main goal of utilitarianism?",
+                    "question": "A consequentialist evaluates conduct centrally by its ___.",
                     "answers": [
-                      "To achieve the greatest good for the greatest number",
-                      "To follow specific duties and rules",
-                      "To develop good virtues in a person"
+                      "outcomes",
+                      "adherence to duties regardless of results",
+                      "display of virtues irrespective of results"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What does deontological ethics focus on?",
+                    "question": "A deontologist may oppose an action because it violates a ___ even if some consequences are favourable.",
                     "answers": [
-                      "Following duties and rules regardless of consequences",
-                      "Maximizing happiness for the most people",
-                      "Focusing on virtues and moral character"
+                      "duty",
+                      "calendar date",
+                      "price"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "Which approach emphasizes virtues for moral behavior?",
+                    "question": "A virtue-ethical question asks what an action expresses about someone's ___.",
                     "answers": [
-                      "The virtue approach",
-                      "Deontological ethics",
-                      "Utilitarianism"
+                      "character",
+                      "eye colour",
+                      "official title alone"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What does morality help us with in everyday life?",
+                    "question": "A moral dilemma can involve conflicting ___ rather than a choice between obvious right and obvious wrong.",
                     "answers": [
-                      "Making decisions based on values and ethics",
-                      "Deciding which ethical theory to follow",
-                      "Understanding moral dilemmas without judgment"
+                      "obligations",
+                      "measurement units",
+                      "alphabets"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What is the main idea behind moral dilemmas?",
+                    "question": "A study comparing what communities believe about a practice is ___ rather than a verdict about what they should do.",
                     "answers": [
-                      "Choosing between two morally right actions",
-                      "Following a set of clear rules",
-                      "Prioritizing the happiness of the majority"
+                      "descriptive",
+                      "prescriptive",
+                      "a moral justification"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What influences moral actions in different cultures?",
+                    "question": "An argument about morality should distinguish the reasons for a conclusion from the speaker's personal ___.",
                     "answers": [
-                      "Religious and cultural beliefs",
-                      "Ethical theories like utilitarianism",
-                      "The theory of moral dilemmas"
+                      "preference",
+                      "evidence relevant to the argument",
+                      "careful reasoning"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

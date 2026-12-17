@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Virtual reality* - simulated digital environment experienced immersively\n*VR headset* - device worn on head for VR experience\n*Anxiety disorders* - mental conditions causing excessive worry\n*Therapeutic approaches* - methods to treat psychological problems",
+                "textField": "*Virtual reality* - simulated digital environment experienced immersively\n*VR headset* - device worn on head for VR experience\n*Anxiety disorders* - conditions involving fear, anxiety or worry that cause significant distress or interfere with daily life\n*Therapeutic approaches* - methods to treat psychological problems",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Chronic pain* - long-lasting physical discomfort\n*Post-Traumatic Stress Disorder* - mental condition after traumatic events\n*Perception* - process of interpreting sensory information\n*Stimuli* - events or objects causing a response",
+                "textField": "*Chronic pain* - pain that persists or recurs over an extended period\n*Post-Traumatic Stress Disorder* - a condition that can develop after trauma and involves a particular pattern of persistent symptoms\n*Perception* - process of interpreting sensory information\n*Stimuli* - events or objects causing a response",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Virtual reality ...* - ... allows immersion in digital worlds.\n*Researchers use VR ...* - ... to study human behavior.\n*Anxiety therapy ...* - ... uses VR for gradual exposure.",
+                "textField": "In psychological research, virtual reality can present a controlled simulated *environment*.\nThe feeling of being located inside a simulated scene is often called *presence*.\nKeeping everything else the same while varying one scene feature can help isolate that feature's *effect*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Pain management ...* - ... benefits from VR distraction methods.\n*PTSD patients ...* - ... confront trauma safely with VR.\n*Social interactions  ...* - ...  happen inside virtual environments.",
+                "textField": "Whether findings from a simulation also hold in an everyday setting is a question about *generalisability*.\nSome people feel nauseated or dizzy in VR; this is commonly called *cybersickness*.\nSome clinicians use virtual scenarios to present feared situations in a controlled setting as part of supervised *exposure* therapy.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "VR creates simulated digital environments.",
-                      "VR is only used for entertainment."
+                      "In psychological research, virtual reality can present a controlled simulated environment.",
+                      "In psychological research, virtual reality can present a controlled simulated diagnosis."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "VR helps treat anxiety disorders.",
-                      "VR therapy always causes pain."
+                      "Keeping everything else the same while varying one scene feature can help isolate that feature's effect.",
+                      "Keeping everything else the same while varying one scene feature can help isolate that feature's software licence."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Patients face trauma safely with VR.",
-                      "Researchers cannot control VR experiments."
+                      "Some people feel nauseated or dizzy in VR; this is commonly called cybersickness.",
+                      "Some people feel nauseated or dizzy in VR; this is commonly called immersion."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What device is used to experience virtual reality?",
+                    "question": "In psychological research, virtual reality can present a controlled simulated ___.",
                     "answers": [
-                      "VR headset",
-                      "Smartphone",
-                      "Tablet"
+                      "environment",
+                      "diagnosis",
+                      "patient outcome"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "How does VR help in anxiety therapy?",
+                    "question": "The feeling of being located inside a simulated scene is often called ___.",
                     "answers": [
-                      "By gradual exposure to anxiety situations",
-                      "By avoiding anxiety triggers",
-                      "By giving medicine"
+                      "presence",
+                      "measurement error",
+                      "random assignment"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What is a key use of VR in pain management?",
+                    "question": "Keeping everything else the same while varying one scene feature can help isolate that feature's ___.",
                     "answers": [
-                      "Distracting patients to reduce pain",
-                      "Increasing pain levels",
-                      "Measuring pain exactly"
+                      "effect",
+                      "software licence",
+                      "file extension"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "How does VR assist PTSD treatment?",
+                    "question": "Whether findings from a simulation also hold in an everyday setting is a question about ___.",
                     "answers": [
-                      "Simulates trauma safely for patients",
-                      "Erases traumatic memories",
-                      "Creates new traumas"
+                      "generalisability",
+                      "visual realism alone",
+                      "file size"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What can VR simulate in psychological research?",
+                    "question": "Some people feel nauseated or dizzy in VR; this is commonly called ___.",
                     "answers": [
-                      "Different stimuli and situations",
-                      "Only real-world events",
-                      "Only social media"
+                      "cybersickness",
+                      "immersion",
+                      "habituation"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "Why is VR useful for psychologist training?",
+                    "question": "Some clinicians use virtual scenarios to present feared situations in a controlled setting as part of supervised ___ therapy.",
                     "answers": [
-                      "Practicing realistic difficult scenarios",
-                      "Watching videos only",
-                      "Reading textbooks"
+                      "exposure",
+                      "diagnostic imaging",
+                      "speech"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

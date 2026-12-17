@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Olympia* - city in ancient Greece hosting Games\n*Chariot racing* - horse-drawn carriage race sport\n*Pankration* - mix of wrestling and boxing\n*Olympic Peace* - truce pausing wars during Games",
+                "textField": "*Olympia* - a sanctuary in ancient Greece that hosted the ancient Olympic Games\n*Chariot racing* - horse-drawn carriage race sport\n*Pankration* - mix of wrestling and boxing\n*Olympic truce* - an ancient truce intended to allow safe travel to and from the Games",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Olive wreath* - ancient winner&#039;s symbol of honor\n*International Olympic Committee* - group organizing modern Olympics\n*Paralympics* - Olympic Games for athletes with disabilities\n*Boycott* - refusal to attend event for protest",
+                "textField": "*Olive wreath* - ancient winner&#039;s symbol of honor\n*International Olympic Committee* - group organizing modern Olympics\n*Paralympics* - an international multisport competition for athletes who meet sport-specific disability eligibility criteria\n*Boycott* - refusal to attend event for protest",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*The Olympic Games ...* - ... started in ancient Greece long ago.\n*Pierre de Coubertin ...* - ... founded the International Olympic Committee.\n*Athletes today ...* - ... compete in many different Olympic sports.",
+                "textField": "Ancient tradition dates the earliest recorded Olympic Games to 776 *BCE*.\nKoroibos is remembered as an early winner of the footrace at *Olympia*.\nThe first modern Olympics included swimming and *wrestling* as distinct sporting competitions.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*The Olympic flag ...* - ... shows five rings representing continents.\n*The Games were ...* - ... canceled during World War Two twice.\n*Modern stadiums ...* - ... are built with sustainability in mind.",
+                "textField": "Women first competed at the modern Olympics in Paris in *1900*.\nVictors at the ancient Games traditionally received a wreath of *olive* branches.\nThe first modern Olympic Games were held in *Athens* in 1896.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "The Olympic Games started over two thousand years ago.",
-                      "The Olympic Games began in ancient Rome."
+                      "Ancient tradition dates the earliest recorded Olympic Games to 776 BCE.",
+                      "Ancient tradition dates the earliest recorded Olympic Games to 776 CE."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "The first event was a running race in Olympia.",
-                      "Women competed in the first Olympic Games."
+                      "The first modern Olympics included swimming and wrestling as distinct sporting competitions.",
+                      "The first modern Olympics included swimming and snowboarding as distinct sporting competitions."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Women joined Olympic competitions starting in nineteen hundred.",
-                      "The Games have always allowed all countries to participate."
+                      "Victors at the ancient Games traditionally received a wreath of olive branches.",
+                      "Victors at the ancient Games traditionally received a wreath of palm branches."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,16 +712,16 @@
                 },
                 "choices": [
                   {
-                    "question": "When did the first Olympic competition take place?",
+                    "question": "What is the traditional date of the earliest recorded ancient Olympic Games?",
                     "answers": [
-                      "Seven hundred seventy-six BC",
-                      "Four hundred AD",
-                      "Nineteen hundred"
+                      "776 BCE",
+                      "400 CE",
+                      "1900 CE"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "Who won the first Olympic race?",
+                    "question": "Who was the first recorded winner of the ancient Olympic footrace?",
                     "answers": [
                       "A cook named Koroibos",
                       "Zeus, the god",
@@ -730,11 +730,11 @@
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "Which sports were included at the first modern Olympics?",
+                    "question": "The first modern Olympics included swimming and ___ as distinct sporting competitions.",
                     "answers": [
-                      "Athletics, swimming, wrestling",
-                      "Football, tennis, golf",
-                      "Skiing, ice hockey, figure skating"
+                      "wrestling",
+                      "snowboarding",
+                      "beach volleyball"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
@@ -757,11 +757,11 @@
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What caused the Olympic Games to be banned in 393 AD?",
+                    "question": "Which city hosted the first modern Olympic Games in 1896?",
                     "answers": [
-                      "Theodosius I considered them pagan",
-                      "A huge war broke out",
-                      "No athletes wanted to compete"
+                      "Athens",
+                      "Paris",
+                      "Rome"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

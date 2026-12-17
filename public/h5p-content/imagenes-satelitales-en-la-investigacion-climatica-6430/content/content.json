@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Satélites* - aparatos que orbitan la Tierra\n*Perspectiva* - punto de vista desde un lugar\n*Monitorear* - observar y controlar continuamente\n*Parámetros* - valores que se pueden medir",
+                "textField": "*Satélites* - aparatos que orbitan la Tierra\n*Perspectiva* - punto de vista desde un lugar\n*Monitorear* - observar o medir repetidamente para identificar cambios\n*Parámetros* - valores que se pueden medir",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Glaciares* - masas grandes de hielo\n*Vegetación* - conjunto de plantas de una zona\n*Corrientes marinas* - movimientos de agua en el mar\n*Urbanización* - crecimiento de las zonas urbanas",
+                "textField": "*Glaciares* - masas grandes de hielo\n*Vegetación* - conjunto de plantas de una zona\n*Corrientes marinas* - movimientos de agua en el mar\n*Urbanización* - aumento de la proporción de población que vive en zonas urbanas",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El satélite observa la Tierra desde el espacio ...* - ... con sensores y cámaras especiales.\n*Las plantas responden al cambio climático ...* - ... modificando su distribución en el planeta.\n*El hielo de los glaciares se derrite ...* - ... y contribuye al aumento del mar.",
+                "textField": "Un satélite *geoestacionario* puede observar repetidamente la misma zona al mantenerse sobre el mismo punto del ecuador.\nLos satélites de órbita polar observan diferentes franjas de la Tierra conforme el planeta *gira* debajo de ellos.\nLa observación mediante sensores sin contacto directo se denomina *teledetección*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Las imágenes satelitales ayudan a los científicos ...* - ... a analizar datos climáticos complejos.\n*Las ciudades crecen y se expanden ...* - ... alterando el entorno natural.\n*Los océanos cambian con el clima ...* - ... afectando la vida marina.",
+                "textField": "Comparar imágenes de distintos años puede mostrar cambios en la *superficie* de un glaciar.\nCuando hay *nubes densas* entre el satélite y el terreno, una imagen de luz visible puede no mostrar la superficie.\nPara comprobar interpretaciones satelitales se pueden contrastar con observaciones realizadas en *tierra o mar*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Las imágenes satelitales muestran cambios en la vegetación.",
-                      "Las imágenes satelitales no muestran el clima."
+                      "Un satélite geoestacionario puede observar repetidamente la misma zona al mantenerse sobre el mismo punto del ecuador.",
+                      "Un satélite de órbita polar baja puede observar repetidamente la misma zona al mantenerse sobre el mismo punto del ecuador."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los glaciares pueden observarse con imágenes satelitales.",
-                      "Los satélites no pueden detectar humedad."
+                      "La observación mediante sensores sin contacto directo se denomina teledetección.",
+                      "La observación mediante sensores sin contacto directo se denomina muestreo presencial del suelo."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Las ciudades afectan el clima local.",
-                      "Los glaciares no cambian con el clima."
+                      "Cuando hay nubes densas entre el satélite y el terreno, una imagen de luz visible puede no mostrar la superficie.",
+                      "Cuando hay mapas topográficos en tierra entre el satélite y el terreno, una imagen de luz visible puede no mostrar la superficie."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Para qué sirven las imágenes satelitales?",
+                    "question": "Un satélite ___ puede observar repetidamente la misma zona al mantenerse sobre el mismo punto del ecuador.",
                     "answers": [
-                      "para observar la Tierra desde el espacio",
-                      "para crear mapas de carreteras",
-                      "para estudiar únicamente animales"
+                      "geoestacionario",
+                      "de órbita polar baja",
+                      "de órbita que cruza ambos polos"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué muestran las imágenes sobre los glaciares?",
+                    "question": "Los satélites de órbita polar observan diferentes franjas de la Tierra conforme el planeta ___ debajo de ellos.",
                     "answers": [
-                      "su formación y retroceso",
-                      "su temperatura interior",
-                      "su color exacto"
+                      "gira",
+                      "mantiene inmóvil cada punto",
+                      "deja de rotar durante los pasos"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué fenómeno ayuda a predecir el cambio climático?",
+                    "question": "La observación mediante sensores sin contacto directo se denomina ___.",
                     "answers": [
-                      "la expansión de los desiertos",
-                      "la formación de volcanes",
-                      "la desaparición de ríos"
+                      "teledetección",
+                      "muestreo presencial del suelo",
+                      "perforación"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué se puede analizar en los océanos?",
+                    "question": "Comparar imágenes de distintos años puede mostrar cambios en la ___ de un glaciar.",
                     "answers": [
-                      "las corrientes marinas",
-                      "el tipo de arena",
-                      "las aves que lo sobrevuelan"
+                      "superficie",
+                      "edad exacta de cada burbuja de aire sin otros datos",
+                      "composición detallada de cada capa profunda"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué afecta el crecimiento urbano?",
+                    "question": "Cuando hay ___ entre el satélite y el terreno, una imagen de luz visible puede no mostrar la superficie.",
                     "answers": [
-                      "el clima local",
-                      "la formación de glaciares",
-                      "la temperatura del espacio"
+                      "nubes densas",
+                      "mapas topográficos en tierra",
+                      "estaciones de medición en el suelo"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Dónde se usan las imágenes satelitales?",
+                    "question": "Para comprobar interpretaciones satelitales se pueden contrastar con observaciones realizadas en ___.",
                     "answers": [
-                      "en todo el mundo",
-                      "sólo en zonas desérticas",
-                      "exclusivamente en ciudades"
+                      "tierra o mar",
+                      "un mapa dibujado sin mediciones",
+                      "órbitas sin sensores"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

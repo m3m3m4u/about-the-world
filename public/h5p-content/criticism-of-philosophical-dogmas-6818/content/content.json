@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Dogmas* - fixed beliefs accepted without questioning\n*Philosophy* - the study of fundamental questions\n*Authority* - a person or institution with influence\n*Tradition* - established customs passed down generations",
+                "textField": "*Dogmas* - doctrines treated as authoritative and, in critical usage, insulated from questioning\n*Philosophy* - the study of fundamental questions\n*Authority* - a person or institution with influence\n*Tradition* - established customs passed down generations",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Dogmas ...* - ... are often accepted as unquestionable truths.\n*Philosophical schools ...* - ... can influence the development of dogmas.\n*Challenging dogmas ...* - ... can promote new insights in philosophy.",
+                "textField": "A position becomes dogmatic when it is treated as immune to *criticism* regardless of the reasons offered.\nIt is useful to distinguish the strength of the evidence from the *authority* of the person asserting it.\nAsking which result would count against a factual claim helps expose whether the claim can be *tested*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Tradition and authority ...* - ... often reinforce philosophical dogmas.\n*Philosophical progress ...* - ... relies on questioning fixed beliefs.\n*Dogmas in philosophy  ...* - ...  can limit intellectual freedom and growth.",
+                "textField": "A counterexample gives a specific case in which a general statement is *false*.\nConsidering other views does not require accepting each of them as equally *well supported*.\nWhen a reason for a belief fails, one rational response is to *reconsider* the belief.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Dogmas are often accepted without questioning.",
-                      "Philosophical dogmas are always accurate and true."
+                      "A position becomes dogmatic when it is treated as immune to criticism regardless of the reasons offered.",
+                      "A position becomes dogmatic when it is treated as immune to typography regardless of the reasons offered."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Criticizing dogmas broadens the scope of thinking.",
-                      "Criticizing dogmas hinders philosophical progress."
+                      "Asking which result would count against a factual claim helps expose whether the claim can be tested.",
+                      "Asking which result would count against a factual claim helps expose whether the claim can be spelled."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Philosophical dogmas limit the space for new ideas.",
-                      "Dogmas are a new development in philosophy."
+                      "Considering other views does not require accepting each of them as equally well supported.",
+                      "Considering other views does not require accepting each of them as equally widely discussed."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What are philosophical dogmas?",
+                    "question": "A position becomes dogmatic when it is treated as immune to ___ regardless of the reasons offered.",
                     "answers": [
-                      "Fixed beliefs accepted without questioning",
-                      "Beliefs that are easily proven",
-                      "Theories tested with evidence"
+                      "criticism",
+                      "typography",
+                      "translation"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What is the impact of criticizing dogmas?",
+                    "question": "It is useful to distinguish the strength of the evidence from the ___ of the person asserting it.",
                     "answers": [
-                      "It promotes open thinking and new ideas",
-                      "It blocks intellectual progress",
-                      "It keeps people stuck in old thinking"
+                      "authority",
+                      "shoe size",
+                      "birth date"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "How do philosophical dogmas arise?",
+                    "question": "Asking which result would count against a factual claim helps expose whether the claim can be ___.",
                     "answers": [
-                      "Through tradition and authority",
-                      "Through modern scientific discoveries",
-                      "Through experimental methods"
+                      "tested",
+                      "spelled",
+                      "translated"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "Why are dogmas problematic in philosophy?",
+                    "question": "A counterexample gives a specific case in which a general statement is ___.",
                     "answers": [
-                      "They limit the possibility of new insights",
-                      "They are always right",
-                      "They encourage the exploration of new ideas"
+                      "false",
+                      "popular",
+                      "well known"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What does it mean to question dogmas?",
+                    "question": "Considering other views does not require accepting each of them as equally ___.",
                     "answers": [
-                      "It means examining their foundations",
-                      "It means accepting them without doubt",
-                      "It means supporting dogmas without critique"
+                      "well supported",
+                      "widely discussed",
+                      "easy to read"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "How can dogmas be overcome?",
+                    "question": "When a reason for a belief fails, one rational response is to ___ the belief.",
                     "answers": [
-                      "By engaging with different perspectives",
-                      "By clinging to traditional views",
-                      "By avoiding new thinking"
+                      "reconsider",
+                      "protect it from examination",
+                      "declare it certain"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

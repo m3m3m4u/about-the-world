@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Red River fließt ...* - ... durch vier US-Bundesstaaten.\n*Der Prairie Dog Town Fork entsteht ...* - ... aus zwei kleineren Bächen.\n*Shreveport ist die größte Stadt ...* - ... am Red River gelegen.",
+                "textField": "Der hier behandelte Red River of the South ist nicht derselbe Fluss wie der Red River of the North, der *in Richtung Kanada* fließt.\nDer Prairie Dog Town Fork und der North Fork gehören zum *Flusssystem* des Red River of the South.\nEine Längenangabe zum Red River hängt unter anderem davon ab, *welcher Quellarm als Ausgangspunkt gezählt wird*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Red River transportiert ...* - ... täglich Tonnen von Salz.\n*Der Texoma-Stausee liegt ...* - ... nördlich von Dallas in Texas.\n*Die roten Tonpartikel kommen ...* - ... aus alten Sedimentgesteinen im Wasser.",
+                "textField": "Abschnitte des Red River bilden einen Teil der Grenze zwischen Texas und *Oklahoma*.\n*Shreveport* liegt in Louisiana am Red River.\nMitgeführte rötliche *Sedimente* können den Fluss färben.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Der Red River beginnt in Nordwest-Texas.",
-                      "Der Red River mündet in den Mississippi."
+                      "Der hier behandelte Red River of the South ist nicht derselbe Fluss wie der Red River of the North, der in Richtung Kanada fließt.",
+                      "Der hier behandelte Red River of the South ist nicht derselbe Fluss wie der Red River of the North, der nach Shreveport fließt."
                     ],
                     "subContentId": "73b97fed-e6f4-4325-b617-5e8ec3bc0482",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Prairie Dog Town Fork ist der wichtigste Quellfluss.",
-                      "Der Red River ist nur 1000 Kilometer lang."
+                      "Der Prairie Dog Town Fork und der North Fork gehören zum Flusssystem des Red River of the South.",
+                      "Der Prairie Dog Town Fork und der North Fork gehören zum Schifffahrtskanal von Shreveport des Red River of the South."
                     ],
                     "subContentId": "2b9f7de0-4c61-49e9-b687-fb2980e5c253",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Fluss bildet Grenzen zwischen Texas und Oklahoma.",
-                      "Texoma-Stausee liegt südlich von Dallas."
+                      "Eine Längenangabe zum Red River hängt unter anderem davon ab, welcher Quellarm als Ausgangspunkt gezählt wird.",
+                      "Eine Längenangabe zum Red River hängt unter anderem davon ab, wie viele Einwohner Shreveport hat."
                     ],
                     "subContentId": "2991f409-7004-4932-8f4c-a443485d4f38",
                     "tip": ""
@@ -697,20 +697,20 @@
                 },
                 "choices": [
                   {
-                    "question": "Wo beginnt der Red River?",
+                    "question": "Der hier behandelte Red River of the South ist nicht derselbe Fluss wie der Red River of the North, der ___ fließt.",
                     "answers": [
-                      "im Nordwesten von Texas",
-                      "in Oklahoma",
-                      "in Arkansas"
+                      "in Richtung Kanada",
+                      "nach Shreveport",
+                      "entlang der Grenze zwischen Texas und Oklahoma"
                     ],
                     "subContentId": "880eb018-06a4-477f-b1ca-aa59bfffca59"
                   },
                   {
-                    "question": "Welche Flüsse bilden den Red River?",
+                    "question": "Der Prairie Dog Town Fork und der North Fork gehören zum ___ des Red River of the South.",
                     "answers": [
-                      "Prairie Dog Town Fork, Elm Fork, Salt Fork, North Fork",
-                      "Mississippi, Missouri, Ohio, Colorado",
-                      "Rio Grande, Pecos, Canadian, Sabine"
+                      "Flusssystem",
+                      "Schifffahrtskanal von Shreveport",
+                      "Mündungsbecken des Red River of the North"
                     ],
                     "subContentId": "a086a2bf-a24d-435b-9c13-4c9411f2b327"
                   },
@@ -724,11 +724,11 @@
                     "subContentId": "fa815bcb-dd60-4e14-8eb0-6ac6011a1bf3"
                   },
                   {
-                    "question": "Wie lange ist der Red River ohne Quellflüsse?",
+                    "question": "Eine Längenangabe zum Red River hängt unter anderem davon ab, ___.",
                     "answers": [
-                      "1966 Kilometer",
-                      "2075 Kilometer",
-                      "2188 Kilometer"
+                      "welcher Quellarm als Ausgangspunkt gezählt wird",
+                      "wie viele Einwohner Shreveport hat",
+                      "welcher Staat zuerst einen Flussnamen zum Ortsnamen machte"
                     ],
                     "subContentId": "89d11bd1-e9eb-4cea-b427-e34f1fdd042a"
                   },
@@ -742,11 +742,11 @@
                     "subContentId": "5f9a12f2-f95e-4f5e-885d-03aed268df8a"
                   },
                   {
-                    "question": "Welches Gebiet war umstritten zwischen Texas und Oklahoma?",
+                    "question": "Der historische Streit um Greer County drehte sich unter anderem darum, ___.",
                     "answers": [
-                      "Greer County",
-                      "Palo Duro Canyon",
-                      "Texoma-Stausee"
+                      "welcher Arm des Red River als Grenze galt",
+                      "welcher Hafen von Louisiana nach Texas verlegt werden sollte",
+                      "ob der Missouri in den Red River mündet"
                     ],
                     "subContentId": "3c56efc9-1ad1-408e-bc65-ab2305b4cfe8"
                   }

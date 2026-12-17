@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Formas de asentamiento* - maneras en que vive la gente en áreas\n*Rural* - zona con baja densidad y casas individuales\n*Urbano* - zona con alta densidad y mucha infraestructura\n*Urbanización* - proceso de crecimiento de ciudades por inmigración",
+                "textField": "*Formas de asentamiento* - maneras en que vive la gente en áreas\n*Rural* - relativo a áreas de menor densidad, que pueden tener viviendas dispersas o agrupadas en aldeas\n*Urbano* - zona con alta densidad y mucha infraestructura\n*Urbanización* - aumento de la proporción de población que vive en áreas urbanas",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Centro de la ciudad* - área principal económica y cultural\n*Megaciudad* - ciudad con más de diez millones habitantes\n*Infraestructura* - conjunto de servicios y estructuras urbanas\n*Clima* - condiciones atmosféricas que afectan asentamientos",
+                "textField": "*Centro de la ciudad* - área principal económica y cultural\n*Megaciudad* - aglomeración urbana de al menos diez millones de habitantes\n*Infraestructura* - conjunto de servicios y estructuras urbanas\n*Clima* - condiciones atmosféricas habituales de un lugar a largo plazo",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Las ciudades crecen rápido ...* - ... debido a la urbanización constante.\n*El centro urbano ...* - ... concentra comercio y actividades culturales.\n*Los asentamientos rurales ...* - ... ofrecen tranquilidad y mucho espacio.",
+                "textField": "Una vivienda agrícola aislada con sus edificios auxiliares es una *granja dispersa*.\nUna aldea agrupada alrededor de una plaza o cruce suele clasificarse como *nucleada*.\nEn un asentamiento lineal, los edificios se distribuyen a lo largo de un *camino* o de un río.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La contaminación urbana ...* - ... afecta la calidad del aire diariamente.\n*La digitalización futura ...* - ... cambiará la vida en ciudades.\n*Las megaciudades grandes ...* - ... enfrentan problemas de vivienda y tráfico.",
+                "textField": "Las llanuras y zonas próximas a fuentes de agua pueden facilitar el asentamiento, pero no son los únicos lugares donde se fundan *poblaciones*.\nLa proporción de población que vive en zonas urbanas aumenta durante la *urbanización*.\nA partir de diez millones de habitantes, una aglomeración se suele clasificar como *megaciudad*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Las megaciudades tienen más de diez millones de habitantes.",
-                      "Las ciudades tienen poca infraestructura y pocos servicios."
+                      "Una vivienda agrícola aislada con sus edificios auxiliares es una granja dispersa.",
+                      "Una vivienda agrícola aislada con sus edificios auxiliares es una aglomeración metropolitana."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los asentamientos rurales tienen más espacio y tranquilidad.",
-                      "Los asentamientos rurales tienen alta densidad poblacional."
+                      "En un asentamiento lineal, los edificios se distribuyen a lo largo de un camino o de un río.",
+                      "En un asentamiento lineal, los edificios se distribuyen a lo largo de un círculo concéntrico o de un río."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La urbanización es el crecimiento de ciudades por inmigración.",
-                      "Las megaciudades no presentan problemas de tráfico."
+                      "La proporción de población que vive en zonas urbanas aumenta durante la urbanización.",
+                      "La proporción de población que vive en zonas urbanas aumenta durante la despoblación urbana relativa."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué caracteriza a un asentamiento rural?",
+                    "question": "Una vivienda agrícola aislada con sus edificios auxiliares es una ___.",
                     "answers": [
-                      "bajas densidades y casas individuales",
-                      "alta densidad y edificios altos",
-                      "centros comerciales grandes"
+                      "granja dispersa",
+                      "aglomeración metropolitana",
+                      "aldea nucleada"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué proceso explica el crecimiento urbano?",
+                    "question": "Una aldea agrupada alrededor de una plaza o cruce suele clasificarse como ___.",
                     "answers": [
-                      "urbanización",
-                      "deforestación",
-                      "industrialización"
+                      "nucleada",
+                      "lineal",
+                      "dispersa"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué problemas enfrentan las megaciudades?",
+                    "question": "En un asentamiento lineal, los edificios se distribuyen a lo largo de un ___ o de un río.",
                     "answers": [
-                      "tráfico congestionado y escasez viviendas",
-                      "falta de comida",
-                      "pocos empleos"
+                      "camino",
+                      "círculo concéntrico",
+                      "centro único sin ejes"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Dónde se suelen ubicar los asentamientos?",
+                    "question": "Las llanuras y zonas próximas a fuentes de agua pueden facilitar el asentamiento, pero no son los únicos lugares donde se fundan ___.",
                     "answers": [
-                      "valles, costas o llanuras fértiles",
-                      "en montañas muy altas",
-                      "en desiertos sin agua"
+                      "poblaciones",
+                      "océanos",
+                      "placas tectónicas"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué influencia tiene el clima en asentamientos?",
+                    "question": "La proporción de población que vive en zonas urbanas aumenta durante la ___.",
                     "answers": [
-                      "determina tipo y estructura de vivienda",
-                      "no afecta el lugar de vida",
-                      "solo afecta en zonas urbanas"
+                      "urbanización",
+                      "despoblación urbana relativa",
+                      "estabilización del reparto rural-urbano"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Cómo serán las ciudades del futuro?",
+                    "question": "A partir de diez millones de habitantes, una aglomeración se suele clasificar como ___.",
                     "answers": [
-                      "más inteligentes y sostenibles",
-                      "con menos tecnología",
-                      "sin digitalización"
+                      "megaciudad",
+                      "aldea rural",
+                      "granja aislada"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Extraversion* - tendency to seek social interaction\n*Neuroticism* - emotional instability or moodiness\n*Openness* - willingness to experience new things\n*Agreeableness* - kindness and cooperation with others",
+                "textField": "*Extraversion* - tendency to seek social interaction\n*Neuroticism* - personality dimension describing a tendency to experience negative emotions such as anxiety or irritability\n*Openness* - willingness to experience new things\n*Agreeableness* - kindness and cooperation with others",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Conscientiousness* - being organized and responsible\n*Genetic factors* - inherited traits from one’s parents\n*Environmental influences* - life experiences shaping behavior\n*Personality disorders* - extreme traits harming daily life",
+                "textField": "*Conscientiousness* - being organized and responsible\n*Genetic factors* - inherited traits from one’s parents\n*Environmental influences* - life experiences shaping behavior\n*Personality disorders* - clinical conditions involving enduring patterns that cause substantial distress or impair functioning",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Personality traits appear early in life ...* - ... and may change later.\n*Genetic and environmental factors shape personality ...* - ... through complex interactions.\n*Extraverted people enjoy social contact ...* - ... and group activities.",
+                "textField": "Personality traits describe tendencies, not exactly how a person will act in every *situation*.\nIn the Big Five model, being organised and dependable is associated with *conscientiousness*.\nEnjoying social interaction and stimulation is often associated with *extraversion*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Conscientious people stay organized ...* - ... and complete their tasks.\n*Personality psychology studies human behavior ...* - ... based on inner traits.\n*Each person’s personality is unique ...* - ... and affects their choices.",
+                "textField": "The Big Five describe dimensions, so people can occupy many positions rather than one fixed *type*.\nBoth inherited influences and the *environment* can contribute to personality differences.\nA personality questionnaire score should be interpreted in light of its intended use and quality of *measurement*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Personality traits affect behavior in different situations.",
-                      "Personality is only shaped by genetics."
+                      "Personality traits describe tendencies, not exactly how a person will act in every situation.",
+                      "Personality traits describe tendencies, not exactly how a person will act in every temperature scale."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "The Big Five includes conscientiousness and agreeableness.",
-                      "Everyone has the same personality traits."
+                      "Enjoying social interaction and stimulation is often associated with extraversion.",
+                      "Enjoying social interaction and stimulation is often associated with conscientiousness."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Personality can be shaped by life experiences.",
-                      "Personality never changes during life."
+                      "Both inherited influences and the environment can contribute to personality differences.",
+                      "Both inherited influences and the alphabet can contribute to personality differences."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What does personality psychology study?",
+                    "question": "Personality traits describe tendencies, not exactly how a person will act in every ___.",
                     "answers": [
-                      "individual traits and behaviors",
-                      "only brain activity",
-                      "just childhood experiences"
+                      "situation",
+                      "temperature scale",
+                      "census category"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "Which traits are part of the Big Five?",
+                    "question": "In the Big Five model, being organised and dependable is associated with ___.",
                     "answers": [
-                      "openness and agreeableness",
-                      "shyness and anger",
-                      "creativity and mood"
+                      "conscientiousness",
+                      "extraversion",
+                      "openness"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What influences personality development?",
+                    "question": "Enjoying social interaction and stimulation is often associated with ___.",
                     "answers": [
-                      "genetics and environment",
-                      "diet and exercise",
-                      "education and hobbies"
+                      "extraversion",
+                      "conscientiousness",
+                      "negative emotionality"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "Why are personality traits hard to measure?",
+                    "question": "The Big Five describe dimensions, so people can occupy many positions rather than one fixed ___.",
                     "answers": [
-                      "people are very different",
-                      "everyone lies on tests",
-                      "traits never change"
+                      "type",
+                      "scale",
+                      "questionnaire"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What is neuroticism?",
+                    "question": "Both inherited influences and the ___ can contribute to personality differences.",
                     "answers": [
-                      "emotional instability",
-                      "social skill",
-                      "physical strength"
+                      "environment",
+                      "alphabet",
+                      "calendar format"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What can personality disorders affect?",
+                    "question": "A personality questionnaire score should be interpreted in light of its intended use and quality of ___.",
                     "answers": [
-                      "daily life and relationships",
-                      "body weight",
-                      "sleep only"
+                      "measurement",
+                      "paper",
+                      "binding"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Psicología del aprendizaje* - estudio de los procesos cerebrales durante el aprendizaje\n*Motivación* - impulso para continuar y esforzarse\n*Repetición* - práctica constante para consolidar conocimiento\n*Conexiones neuronales* - vínculos entre neuronas para almacenar información",
+                "textField": "*Psicología del aprendizaje* - estudio de cómo la experiencia produce cambios relativamente duraderos en la conducta o el conocimiento\n*Motivación* - impulso para continuar y esforzarse\n*Repetición* - práctica que puede facilitar el aprendizaje, según cómo se distribuya y qué se haga al repetir\n*Conexiones neuronales* - vínculos funcionales entre neuronas, que pueden modificarse con la experiencia",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Atención* - capacidad para concentrarse en una tarea\n*Errores* - fallos que ayudan a mejorar habilidades\n*Emociones* - sentimientos que afectan el aprendizaje\n*Consolidación* - proceso de hacer que el aprendizaje sea duradero",
+                "textField": "*Atención* - capacidad para concentrarse en una tarea\n*Errores* - respuestas o intentos incorrectos que pueden aportar información cuando se revisan\n*Emociones* - sentimientos que afectan el aprendizaje\n*Consolidación* - proceso de hacer que el aprendizaje sea duradero",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La motivación es clave para aprender bien|y mantener el interés en nuevas tareas. ...* - ... 0\n*La repetición hace que la información se guarde|y se recuerde por más tiempo. ...* - ... 0\n*Los errores no son fracasos|sino oportunidades para aprender y mejorar. ...* - ... 0",
+                "textField": "Cuando la experiencia produce un cambio relativamente duradero en conocimientos o conducta, hablamos de *aprendizaje*.\nEstudiar por interés en el tema, y no solo para obtener una recompensa, refleja motivación *intrínseca*.\nUn error puede ayudar a aprender cuando la persona recibe *retroalimentación* que le permite corregirlo.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El cerebro necesita descanso|para consolidar lo aprendido correctamente. ...* - ... 0\n*Las emociones positivas ayudan a aprender mejor|y a mantenernos concentrados. ...* - ... 0\n*Cada persona tiene su propio método de aprendizaje|según lo que le resulte más eficaz. ...* - ... 0",
+                "textField": "Probar a responder sin mirar el material es un ejercicio de *recuperación* de la información.\nDistribuir las sesiones entre varios días, en vez de reunir todo en una sola, es práctica *espaciada*.\nDespués de aprender, dormir puede ayudar a estabilizar ciertos recuerdos mediante la *consolidación*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La motivación facilita el aprendizaje al mantenernos enfocados.",
-                      "La atención no es importante para aprender."
+                      "Cuando la experiencia produce un cambio relativamente duradero en conocimientos o conducta, hablamos de aprendizaje.",
+                      "Cuando la experiencia produce un cambio relativamente duradero en conocimientos o conducta, hablamos de fatiga."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los errores nos permiten mejorar nuestras habilidades.",
-                      "El miedo acelera el proceso de aprendizaje."
+                      "Un error puede ayudar a aprender cuando la persona recibe retroalimentación que le permite corregirlo.",
+                      "Un error puede ayudar a aprender cuando la persona recibe una etiqueta fija de incapacidad que le permite corregirlo."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El sueño ayuda a consolidar lo aprendido.",
-                      "Repetir algo poco ayuda a retener la información."
+                      "Distribuir las sesiones entre varios días, en vez de reunir todo en una sola, es práctica espaciada.",
+                      "Distribuir las sesiones entre varios días, en vez de reunir todo en una sola, es práctica masiva."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué estudia la psicología del aprendizaje?",
+                    "question": "Cuando la experiencia produce un cambio relativamente duradero en conocimientos o conducta, hablamos de ___.",
                     "answers": [
-                      "Los procesos cerebrales durante el aprendizaje (r)",
-                      "La importancia de la motivación",
-                      "Las conexiones neuronales"
+                      "aprendizaje",
+                      "fatiga",
+                      "maduración exclusivamente biológica"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué factor influye en la capacidad de aprender?",
+                    "question": "Estudiar por interés en el tema, y no solo para obtener una recompensa, refleja motivación ___.",
                     "answers": [
-                      "La motivación (r)",
-                      "El estrés",
-                      "La falta de sueño"
+                      "intrínseca",
+                      "extrínseca",
+                      "por obligación externa"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué sucede cuando cometemos un error?",
+                    "question": "Un error puede ayudar a aprender cuando la persona recibe ___ que le permite corregirlo.",
                     "answers": [
-                      "Aprendemos y mejoramos nuestras habilidades (r)",
-                      "Fracasamos y no aprendemos más",
-                      "Repetimos siempre el mismo error"
+                      "retroalimentación",
+                      "una etiqueta fija de incapacidad",
+                      "un silencio obligatorio"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué técnica ayuda a recordar mejor la información?",
+                    "question": "Probar a responder sin mirar el material es un ejercicio de ___ de la información.",
                     "answers": [
-                      "La repetición (r)",
-                      "Leer en silencio",
-                      "Escuchar música"
+                      "recuperación",
+                      "copia",
+                      "relectura"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué influye en la concentración para aprender?",
+                    "question": "Distribuir las sesiones entre varios días, en vez de reunir todo en una sola, es práctica ___.",
                     "answers": [
-                      "La atención (r)",
-                      "La memoria",
-                      "La práctica"
+                      "espaciada",
+                      "masiva",
+                      "sin pausas"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Cómo ayuda el descanso en el aprendizaje?",
+                    "question": "Después de aprender, dormir puede ayudar a estabilizar ciertos recuerdos mediante la ___.",
                     "answers": [
-                      "Consolida la información aprendida (r)",
-                      "Hace que olvidemos todo",
-                      "Desconcentra al cerebro"
+                      "consolidación",
+                      "interferencia obligatoria",
+                      "pérdida de toda la información"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

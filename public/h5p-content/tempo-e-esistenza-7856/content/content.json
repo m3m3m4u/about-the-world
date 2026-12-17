@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Sequenza* - ordine degli eventi nel tempo\n*Concetto* - idea astratta di qualcosa\n*Orologio* - strumento che misura il tempo\n*Calendario* - sistema di misurazione dei giorni",
+                "textField": "*Sequenza* - ordine degli eventi nel tempo\n*Concetto* - idea astratta di qualcosa\n*Orologio* - strumento che misura il tempo\n*Calendario* - sistema convenzionale che ordina giorni e periodi e permette di assegnare date",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Esperimento* - prova scientifica controllata\n*Percezione* - come avvertiamo il tempo\n*Cambiamento* - trasformazione di qualcosa nel tempo\n*Morte* - fine naturale di una vita",
+                "textField": "*Esperimento* - prova scientifica controllata\n*Percezione del tempo* - qui, esperienza soggettiva della durata e della successione degli eventi\n*Cambiamento* - trasformazione di qualcosa nel tempo\n*Morte* - fine della vita di un organismo",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Il tempo ci aiuta a ordinare gli eventi ...* - ... e a capire cosa accade nel passato.\n*I ricordi sono legati ai momenti importanti ...* - ... che accadono nel corso del tempo.\n*La nostra percezione del tempo può variare ...* - ... a seconda del nostro stato d&#039;animo.",
+                "textField": "Un orologio misura la durata di un intervallo, mentre la sua durata percepita può dipendere *dall’attenzione e dalla situazione*.\nIn un esempio di tempo vissuto, dieci minuti di attesa possono sembrare più lunghi di altri dieci minuti anche se l’intervallo misurato *è identico*.\nNelle Confessioni di Agostino, il passato è presente attraverso la memoria, mentre il futuro è presente attraverso *l’attesa*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Il tempo è il motore che mantiene il mondo ...* - ... in continuo movimento e cambiamento.\n*La filosofia esplora la natura del tempo ...* - ... e il nostro modo di percepirlo.\n*Le piante crescono e le persone invecchiano ...* - ... a causa del continuo passare del tempo.",
+                "textField": "Una *sequenza* ordina gli eventi distinguendo un prima e un dopo.\nUn *calendario* serve a collocare un evento in una data.\nLa *finitezza* dell’esistenza può dare rilievo alle scelte su come usare il proprio tempo.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Il tempo è un concetto che aiuta a ordinare gli eventi.",
-                      "Il tempo non ha alcuna influenza sulla nostra vita."
+                      "Un orologio misura la durata di un intervallo, mentre la sua durata percepita può dipendere dall’attenzione e dalla situazione.",
+                      "Un orologio misura la durata di un intervallo, mentre la sua durata percepita può dipendere solo dal numero inciso sul quadrante."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Il tempo influisce sulle nostre azioni e decisioni.",
-                      "I ricordi non sono legati al tempo."
+                      "In un esempio di tempo vissuto, dieci minuti di attesa possono sembrare più lunghi di altri dieci minuti anche se l’intervallo misurato è identico.",
+                      "In un esempio di tempo vissuto, dieci minuti di attesa possono sembrare più lunghi di altri dieci minuti anche se l’intervallo misurato si è dilatato fisicamente."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Misuriamo il tempo con strumenti come l’orologio e il calendario.",
-                      "Il corpo umano non cambia con il passare del tempo."
+                      "Nelle Confessioni di Agostino, il passato è presente attraverso la memoria, mentre il futuro è presente attraverso l’attesa.",
+                      "Nelle Confessioni di Agostino, il passato è presente attraverso la memoria, mentre il futuro è presente attraverso la vista diretta degli eventi futuri."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Come misuriamo il tempo?",
+                    "question": "Per misurare quanti secondi trascorrono tra due eventi si usa ___.",
                     "answers": [
-                      "con l’orologio e il calendario (r)",
-                      "con la luce del sole",
-                      "con le stagioni"
+                      "un orologio o un cronometro",
+                      "la sola impressione soggettiva",
+                      "un calendario senza riferimento all’ora"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Quanto è importante il tempo nella vita?",
+                    "question": "Un orologio misura la durata di un intervallo, mentre la sua durata percepita può dipendere ___.",
                     "answers": [
-                      "È fondamentale per le nostre azioni (r)",
-                      "Non ha alcuna importanza",
-                      "Ci rende solo più stanchi"
+                      "dall’attenzione e dalla situazione",
+                      "solo dal numero inciso sul quadrante",
+                      "dalla sostituzione delle ore con i giorni"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Cosa accade quando percepiamo il tempo diversamente?",
+                    "question": "In un esempio di tempo vissuto, dieci minuti di attesa possono sembrare più lunghi di altri dieci minuti anche se l’intervallo misurato ___.",
                     "answers": [
-                      "Sembra passare più velocemente o lentamente (r)",
-                      "Non cambia nulla",
-                      "Le ore si fermano"
+                      "è identico",
+                      "si è dilatato fisicamente",
+                      "ha cambiato unità di misura"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Come il tempo influisce sul nostro corpo?",
+                    "question": "Descrivere l’invecchiamento come un processo nel tempo non spiega ancora ___.",
                     "answers": [
-                      "Ci fa invecchiare nel corso degli anni (r)",
-                      "Rimane invariato",
-                      "Ci fa diventare più giovani"
+                      "i meccanismi biologici del cambiamento",
+                      "che avvenga nel corso della vita",
+                      "che implichi una trasformazione"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Cosa accade con la morte e il tempo?",
+                    "question": "Nel riflettere sul rapporto tra tempo e morte, parlare di finitezza significa riconoscere ___.",
                     "answers": [
-                      "La morte arriva con il passare del tempo (r)",
-                      "La morte è fuori dal tempo",
-                      "Il tempo si ferma con la morte"
+                      "che il tempo della vita è limitato",
+                      "che possiamo prevedere la data della morte",
+                      "che ogni persona vive lo stesso numero di anni"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Come il tempo è legato ai ricordi?",
+                    "question": "Nelle Confessioni di Agostino, il passato è presente attraverso la memoria, mentre il futuro è presente attraverso ___.",
                     "answers": [
-                      "I ricordi nascono dalle esperienze nel tempo (r)",
-                      "I ricordi non sono influenzati dal tempo",
-                      "I ricordi si dimenticano rapidamente nel tempo"
+                      "l’attesa",
+                      "la vista diretta degli eventi futuri",
+                      "il ricordo di eventi già avvenuti"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

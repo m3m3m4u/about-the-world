@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Großes Becken* - trockene Landschaft im Westen der USA\n*Bruchschollengebirge* - durch Erdkrustenbewegung zerbrochenes Gebirge\n*Hochplateau* - erhöhtes, flaches Land vor Bruchbildung\n*abflusslose Becken* - Gebiete ohne Wasserabfluss zum Meer",
+                "textField": "*Großes Becken* - trockene Landschaft im Westen der USA\n*Bruchschollengebirge* - Gebirge, das durch Bewegungen von Gesteinsblöcken entlang von Störungen entsteht\n*Hochplateau* - hoch gelegene, vergleichsweise ebene Landschaft\n*abflusslose Becken* - Gebiete, deren Oberflächenwasser nicht ins Meer abfließt",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Das Große Becken ...* - ... liegt im Westen der USA.\n*Der Humboldt River ...* - ... fließt in kleine Seen hinein.\n*Das Death Valley ...* - ... befindet sich in Kalifornien und Nevada.",
+                "textField": "Hydrologisch wird das Große Becken im Westen von der Sierra Nevada und im Osten von der *Wasatchkette* begrenzt.\nZu den abflusslosen Gewässern des Großen Beckens zählt der *Große Salzsee* in Utah.\nDas Oberflächenwasser in den abflusslosen Becken des Great Basin erreicht *kein Meer*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Boundary Peak ...* - ... ist der höchste Berg der Region.\n*Der Große Salzsee ...* - ... gehört zur Großen Salzwüste Utahs.\n*Salt Lake City ...* - ... ist eine bekannte Stadt im Becken.",
+                "textField": "Ein großer Teil des Großen Beckens liegt im Bundesstaat *Nevada*.\nSalz sammelt sich in manchen Seen an, wenn Wasser durch *Verdunstung* verloren geht.\nDer *Humboldt River* fließt im Inneren des Großen Beckens.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Das Große Becken liegt in Nevada und Utah.",
-                      "Das Große Becken liegt nur in Kalifornien."
+                      "Hydrologisch wird das Große Becken im Westen von der Sierra Nevada und im Osten von der Wasatchkette begrenzt.",
+                      "Hydrologisch wird das Große Becken im Westen von der Sierra Nevada und im Osten von der Kaskadenkette begrenzt."
                     ],
                     "subContentId": "d83a4b1a-b454-4793-9375-e9bef6e2c2e5",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Humboldt River fließt in abflusslose Seen.",
-                      "Der Pyramid Lake ist ein Fluss."
+                      "Zu den abflusslosen Gewässern des Großen Beckens zählt der Große Salzsee in Utah.",
+                      "Zu den abflusslosen Gewässern des Großen Beckens zählt der Michigansee in Utah."
                     ],
                     "subContentId": "3f05ebf0-6279-4a5e-a84d-c124e540c65a",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Boundary Peak ist der höchste Berg.",
-                      "Der Wheeler Peak ist kleiner als 3000 Meter."
+                      "Das Oberflächenwasser in den abflusslosen Becken des Great Basin erreicht kein Meer.",
+                      "Das Oberflächenwasser in den abflusslosen Becken des Great Basin erreicht immer den Pazifik."
                     ],
                     "subContentId": "ac252533-a61f-4553-8355-fb5ac3fbb155",
                     "tip": ""
@@ -706,47 +706,47 @@
                     "subContentId": "70a862d6-d114-4411-9f50-3097d87fbb91"
                   },
                   {
-                    "question": "Welche Gebirgszüge grenzen das Becken?",
+                    "question": "Hydrologisch wird das Große Becken im Westen von der Sierra Nevada und im Osten von der ___ begrenzt.",
                     "answers": [
-                      "Wasatchkette und Sierra Nevada",
-                      "Rocky Mountains und Sierra Nevada",
-                      "Anden und Wasatchkette"
+                      "Wasatchkette",
+                      "Kaskadenkette",
+                      "Appalachenkette"
                     ],
                     "subContentId": "60349e7c-c32d-4e4a-a6a8-c1388dccca12"
                   },
                   {
-                    "question": "Welche Seen sind bekannt im Großen Becken?",
+                    "question": "Zu den abflusslosen Gewässern des Großen Beckens zählt der ___ in Utah.",
                     "answers": [
-                      "Großer Salzsee und Pyramid Lake",
-                      "Lake Tahoe und Great Salt Lake",
-                      "Mississippi und Pyramid Lake"
+                      "Große Salzsee",
+                      "Michigansee",
+                      "Eriesee"
                     ],
                     "subContentId": "779983c3-ddfd-4c5c-9d8e-8da49c787c3d"
                   },
                   {
-                    "question": "Welcher Fluss ist der längste im Becken?",
+                    "question": "Der Humboldt River mündet innerhalb des Großen Beckens in den ___.",
                     "answers": [
-                      "Humboldt River",
-                      "Truckee River",
-                      "Mississippi River"
+                      "Humboldt Sink",
+                      "Pazifik",
+                      "Golf von Mexiko"
                     ],
                     "subContentId": "4f848c15-aee7-4f0e-8c0f-88b1337470b1"
                   },
                   {
-                    "question": "Welche Täler liegen im Großen Becken?",
+                    "question": "Gebiete ohne oberirdischen Abfluss zum Meer nennt man ___.",
                     "answers": [
-                      "Ruby Valley und Diamond Valley",
-                      "Death Valley nur in Kalifornien",
-                      "Yosemite Valley und Ruby Valley"
+                      "abflusslose Becken",
+                      "Flussdeltas",
+                      "Gezeitenzonen"
                     ],
                     "subContentId": "2a130b67-077e-4b78-9d3d-63a68f710763"
                   },
                   {
-                    "question": "Was ist besonders am Großen Becken?",
+                    "question": "Das Oberflächenwasser in den abflusslosen Becken des Great Basin erreicht ___.",
                     "answers": [
-                      "Viele abflusslose Gebiete und einzigartige Landschaften",
-                      "Es hat nur große Flüsse",
-                      "Die Berge sind alle unter 3000 Metern"
+                      "kein Meer",
+                      "immer den Pazifik",
+                      "über den Mississippi den Golf von Mexiko"
                     ],
                     "subContentId": "dded8924-55c2-4924-a2e8-c5f903c1c91d"
                   }

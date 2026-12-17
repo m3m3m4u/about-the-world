@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Socratic method* - questioning method to test knowledge\n*Criticism* - examination and evaluation of ideas\n*Deductive reasoning* - reasoning from general to specific\n*Inductive reasoning* - reasoning from specific to general",
+                "textField": "*Socratic method* - a style of questioning used to examine beliefs, assumptions and their implications\n*Criticism* - examination and evaluation of ideas\n*Deductive reasoning* - reasoning in which a valid argument makes a false conclusion impossible if its premises are true\n*Inductive reasoning* - reasoning in which evidence makes a conclusion more probable without guaranteeing it",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Philosophical methodology ...* - ... helps solve complex questions.\n*Deductive reasoning ...* - ... draws specific conclusions from principles.\n*Dialogue between philosophers ...* - ... opens new perspectives and ideas.",
+                "textField": "In an argument, the statements offered in support of a conclusion are called *premises*.\nA definition can reduce ambiguity by specifying which *sense* of a term is intended.\nAn observation of a black swan challenges the claim that all swans are white. It is a *counterexample*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Critical thinking ...* - ... strengthens and improves weak arguments.\n*Socratic method ...* - ... challenges knowledge through questioning.\n*Hypotheses in philosophy  ...* - ...  are tested for accuracy and validity.",
+                "textField": "In a deductively valid argument, the conclusion must *follow* if the premises are true.\nA philosopher who invents a hypothetical case to explore what a principle would imply is using a thought *experiment*.\nA charitable interpretation addresses a strong, plausible version of an opponent's *argument* before criticising it.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Philosophers use logic to check arguments.",
-                      "Logic is unimportant in philosophical discussions."
+                      "In an argument, the statements offered in support of a conclusion are called premises.",
+                      "In an argument, the statements offered in support of a conclusion are called counterexamples."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Dialogue helps clarify and deepen thoughts.",
-                      "Philosophers never question things they take for granted."
+                      "An observation of a black swan challenges the claim that all swans are white. It is a counterexample.",
+                      "An observation of a black swan challenges the claim that all swans are white. It is a supporting example."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Criticism improves philosophical arguments.",
-                      "Inductive reasoning only applies to scientific research."
+                      "A philosopher who invents a hypothetical case to explore what a principle would imply is using a thought experiment.",
+                      "A philosopher who invents a hypothetical case to explore what a principle would imply is using a thought observation."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What is philosophical methodology?",
+                    "question": "In an argument, the statements offered in support of a conclusion are called ___.",
                     "answers": [
-                      "A system to solve philosophical problems",
-                      "A historical approach to philosophy",
-                      "A debate between opposing viewpoints"
+                      "premises",
+                      "counterexamples",
+                      "conclusions"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What is the role of logic in philosophy?",
+                    "question": "A definition can reduce ambiguity by specifying which ___ of a term is intended.",
                     "answers": [
-                      "To clarify and check arguments",
-                      "To reject philosophical ideas",
-                      "To accept all arguments as true"
+                      "sense",
+                      "page",
+                      "price"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What is the Socratic method?",
+                    "question": "An observation of a black swan challenges the claim that all swans are white. It is a ___.",
                     "answers": [
-                      "A questioning technique to test knowledge",
-                      "A way to form philosophical hypotheses",
-                      "A method for writing essays"
+                      "counterexample",
+                      "supporting example",
+                      "restatement"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What is the purpose of criticism in philosophy?",
+                    "question": "In a deductively valid argument, the conclusion must ___ if the premises are true.",
                     "answers": [
-                      "To identify and improve weak arguments",
-                      "To accept all ideas without change",
-                      "To stop further discussion of ideas"
+                      "follow",
+                      "be popular",
+                      "be a scientific law"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What is deductive reasoning?",
+                    "question": "A philosopher who invents a hypothetical case to explore what a principle would imply is using a thought ___.",
                     "answers": [
-                      "Reasoning from general to specific conclusions",
-                      "Reasoning from specific to general conclusions",
-                      "Reasoning using only empirical evidence"
+                      "experiment",
+                      "observation",
+                      "controlled trial"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What is a hypothesis in philosophy?",
+                    "question": "A charitable interpretation addresses a strong, plausible version of an opponent's ___ before criticising it.",
                     "answers": [
-                      "A testable preliminary assumption",
-                      "A proven theory",
-                      "A statement that cannot be challenged"
+                      "argument",
+                      "handwriting",
+                      "birth date"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

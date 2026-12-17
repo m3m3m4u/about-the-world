@@ -247,7 +247,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "a7:a10\n*Fauvismo - Estilo artístico con énfasis en colores puros y vívidos* - \n*Cubismo - Tendencia artística que rompe con la perspectiva tradicional* - \n*Textura - Característica táctil y visual de una superficie en el arte* - \n*Simbolismo - Uso de símbolos para representar ideas o cualidades* -",
+                "textField": "*El diablo sobre ruedas* - ¿Qué película aparece como su primera gran oportunidad de dirección?\n*Tiburón* - ¿Cuál fue su primer gran éxito de taquilla según el texto?\n*infancia* - ¿Qué tema recurrente aparece junto a la pérdida de la inocencia?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -341,7 +341,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Abstracto - Arte que no representa objetos de la realidad de manera directa* - \n*Cerámica - Arte de crear objetos de arcilla endurecida por el calor* - \n*Constelaciones - Serie famosa de obras de Joan Miró* - \n*Folklore - Tradición y cultura popular de una comunidad* -",
+                "textField": "*Jurassic Park* - ¿En cuál de estas películas se destacan los efectos generados por computadora?\n*Amblin Entertainment* - ¿Qué compañía de producción de Spielberg menciona el texto?\n*productor* - ¿Qué otra función asumió Spielberg además de la dirección?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -435,7 +435,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Joan Miró nació en Barcelona ...* - ... el 20 de abril de 1893.\n*Estudió en la Escuela de Bellas ...* - ... Artes de Barcelona.\n*Miró fue influido por el surrealismo ...* - ... y el cubismo.",
+                "textField": "Su primera gran oportunidad como director llegó con *El diablo sobre ruedas*.\nEl primer gran éxito de taquilla de Spielberg fue *Tiburón*.\nEntre los temas recurrentes de sus películas está la *infancia*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -529,7 +529,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Sus obras incluyen texturas ...* - ... y materiales no convencionales.\n*Miró expandió los límites ...* - ... del surrealismo.\n*Recibió reconocimientos y ...* - ... exposiciones internacionales.\n*Su legado sigue inspirando ...* - ... a artistas contemporáneos.",
+                "textField": "El texto cita los efectos generados por computadora de *Jurassic Park*.\nSu compañía de producción se llama *Amblin Entertainment*.\nAdemás de dirigir películas, Spielberg ha trabajado como *productor*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -635,32 +635,32 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Miró es conocido por su estilo surrealista y abstracto.",
-                      "Joan Miró nunca experimentó con técnicas no convencionales."
+                      "Su primera gran oportunidad como director llegó con El diablo sobre ruedas.",
+                      "Su primera gran oportunidad como director llegó con Titanic."
                     ],
                     "subContentId": "00a48e2b-422e-4d83-ad52-1e5073f99d63",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Contribuyó al arte con pinturas, esculturas y cerámicas.",
-                      "Su estilo se mantuvo constante a lo largo de su carrera."
+                      "El primer gran éxito de taquilla de Spielberg fue Tiburón.",
+                      "El primer gran éxito de taquilla de Spielberg fue Jurassic Park."
                     ],
                     "subContentId": "ffdf2852-e571-48d7-93e1-183d4dc81047",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Su primera exposición individual fue en Barcelona en 1918.",
-                      "Miró no tuvo influencia en la cultura popular."
+                      "Entre los temas recurrentes de sus películas está la infancia.",
+                      "Entre los temas recurrentes de sus películas está la economía."
                     ],
                     "subContentId": "0d02e3ed-4c1c-4934-a19c-021831bbcc3d",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Incorporó elementos de la cultura catalana en su obra.",
-                      "Rechazó la abstracción y el simbolismo en su arte."
+                      "El texto cita los efectos generados por computadora de Jurassic Park.",
+                      "El texto cita los efectos generados por computadora de El diablo sobre ruedas."
                     ],
                     "subContentId": "01afa70f-0806-41e7-b99b-c287288fb249",
                     "tip": ""
@@ -756,62 +756,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿En qué ciudad nació Joan Miró?",
+                    "question": "¿Qué película aparece como su primera gran oportunidad de dirección?",
                     "answers": [
-                      "Barcelona",
-                      "Madrid",
-                      "París",
-                      "Roma"
+                      "El diablo sobre ruedas",
+                      "Titanic",
+                      "Contacto"
                     ],
                     "subContentId": "56e794c5-c4e5-4147-9c9b-ca758b2e0f97"
                   },
                   {
-                    "question": "¿Qué movimiento artístico influenció fuertemente a Miró?",
+                    "question": "¿Cuál fue su primer gran éxito de taquilla según el texto?",
                     "answers": [
-                      "Surrealismo",
-                      "Impresionismo",
-                      "Realismo",
-                      "Expresionismo"
+                      "Tiburón",
+                      "Jurassic Park",
+                      "E.T. el extraterrestre"
                     ],
                     "subContentId": "20ad242a-7525-4cef-ba7e-c346c9b39cb6"
                   },
                   {
-                    "question": "¿Cuál es una serie famosa de Miró?",
+                    "question": "¿Qué tema recurrente aparece junto a la pérdida de la inocencia?",
                     "answers": [
-                      "Constelaciones",
-                      "Naturalezas muertas",
-                      "Paisajes urbanos",
-                      "Retratos"
+                      "infancia",
+                      "economía",
+                      "arquitectura"
                     ],
                     "subContentId": "1cec4c2c-e3a1-44e5-b709-a49f134ae736"
                   },
                   {
-                    "question": "¿Qué técnica es notable en la obra de Miró?",
+                    "question": "¿En cuál de estas películas se destacan los efectos generados por computadora?",
                     "answers": [
-                      "Uso de texturas y materiales inusuales",
-                      "Pinceladas gruesas",
-                      "Dibujo detallado",
-                      "Pintura al óleo tradicional"
+                      "Jurassic Park",
+                      "El diablo sobre ruedas",
+                      "La lista de Schindler"
                     ],
                     "subContentId": "c31ee29d-bd11-4899-977d-454b3e946f97"
                   },
                   {
-                    "question": "¿Dónde se encuentra la Fundación Joan Miró?",
+                    "question": "¿Qué compañía de producción de Spielberg menciona el texto?",
                     "answers": [
-                      "Barcelona",
-                      "Madrid",
-                      "Londres",
-                      "Nueva York"
+                      "Amblin Entertainment",
+                      "Lucasfilm",
+                      "American Zoetrope"
                     ],
                     "subContentId": "64ff8358-5aac-4c52-b5bf-dc03b3c9752e"
                   },
                   {
-                    "question": "¿En qué se destacó Miró además de la pintura?",
+                    "question": "¿Qué otra función asumió Spielberg además de la dirección?",
                     "answers": [
-                      "Escultura y cerámica",
-                      "Fotografía",
-                      "Arquitectura",
-                      "Música"
+                      "productor",
+                      "montador musical",
+                      "director de vestuario"
                     ],
                     "subContentId": "027307ea-c2d8-49ee-90e9-095e73b40279"
                   }

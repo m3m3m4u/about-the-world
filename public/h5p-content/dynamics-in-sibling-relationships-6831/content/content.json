@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Sibling relationships* - connections between brothers and sisters.\n*Competition* - rivalry or contest for attention.\n*Rivalry* - competition, often leading to conflicts.\n*Support* - helping or assisting someone emotionally.",
+                "textField": "*Sibling relationships* - connections between brothers and sisters.\n*Competition* - rivalry or contest for attention.\n*Sibling rivalry* - competition between siblings, for example for attention or resources\n*Support* - helping or assisting someone emotionally.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Bond* - a strong emotional connection.\n*Parenting styles* - methods used by parents in raising children.\n*Gender differences* - distinctions based on male or female.\n*Misunderstandings* - failure to interpret correctly.",
+                "textField": "*Bond* - a strong emotional connection.\n*Parenting styles* - methods used by parents in raising children.\n*Gender expectations* - social assumptions about how people of different genders should behave\n*Misunderstandings* - failure to interpret correctly.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Siblings can compete ...* - ... for attention from parents.\n*Good communication helps ...* - ... resolve conflicts between siblings.\n*Older siblings may protect ...* - ... their younger brothers and sisters.",
+                "textField": "Sibling rivalry can involve competing for attention or other resources, but is not present in every *relationship*.\nTwo siblings can experience the same family event *differently*.\nAge gaps, household changes and parental responses can all shape sibling *dynamics*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Siblings share memories ...* - ... that connect them for life.\n*Parents&#039; different styles ...* - ... can lead to sibling rivalry.\n*Gender differences lead  ...* - ...  to unique sibling relationships.",
+                "textField": "A sibling's interests cannot be reliably predicted from their *gender* alone.\nTalking about a misunderstanding can clarify *expectations* that are otherwise left unstated.\nSibling relationships can change over *time*, for example when family roles shift.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Siblings shape our childhood and influence our lives.",
-                      "Sibling rivalry never has a positive effect."
+                      "Sibling rivalry can involve competing for attention or other resources, but is not present in every relationship.",
+                      "Sibling rivalry can involve competing for attention or other resources, but is not present in every calendar."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Siblings often help each other in difficult times.",
-                      "Gender differences don’t affect sibling relationships."
+                      "Age gaps, household changes and parental responses can all shape sibling dynamics.",
+                      "Age gaps, household changes and parental responses can all shape sibling blood types."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Older siblings can have a protective role.",
-                      "Friends never influence the relationship between siblings."
+                      "Talking about a misunderstanding can clarify expectations that are otherwise left unstated.",
+                      "Talking about a misunderstanding can clarify star positions that are otherwise left unstated."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What often causes sibling rivalry?",
+                    "question": "Sibling rivalry can involve competing for attention or other resources, but is not present in every ___.",
                     "answers": [
-                      "Competition for attention from parents",
-                      "Differences in age",
-                      "Good communication between siblings"
+                      "relationship",
+                      "calendar",
+                      "age group by definition"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "How do siblings help each other?",
+                    "question": "Two siblings can experience the same family event ___.",
                     "answers": [
-                      "By sharing memories and experiences",
-                      "By ignoring conflicts",
-                      "By avoiding difficult times"
+                      "differently",
+                      "identically in every respect",
+                      "only through someone else's account"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What role do parents play in sibling relationships?",
+                    "question": "Age gaps, household changes and parental responses can all shape sibling ___.",
                     "answers": [
-                      "They influence sibling dynamics through their parenting style",
-                      "They never cause tension between siblings",
-                      "They have no effect on sibling relationships"
+                      "dynamics",
+                      "blood types",
+                      "latitudes"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "How does gender affect sibling relationships?",
+                    "question": "A sibling's interests cannot be reliably predicted from their ___ alone.",
                     "answers": [
-                      "Boys and girls often have different interests",
-                      "Gender differences don’t influence sibling relationships",
-                      "Gender differences only cause positive effects"
+                      "gender",
+                      "actual choices",
+                      "stated preferences"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What can friends do to sibling relationships?",
+                    "question": "Talking about a misunderstanding can clarify ___ that are otherwise left unstated.",
                     "answers": [
-                      "Friends can strengthen or create problems for siblings",
-                      "Friends always create harmony between siblings",
-                      "Friends never affect sibling relationships"
+                      "expectations",
+                      "star positions",
+                      "building addresses"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What does open communication between siblings ensure?",
+                    "question": "Sibling relationships can change over ___, for example when family roles shift.",
                     "answers": [
-                      "Quick resolution of misunderstandings",
-                      "More arguments between siblings",
-                      "Less trust in the relationship"
+                      "time",
+                      "longitude",
+                      "daylight in one room"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

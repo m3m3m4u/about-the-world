@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Trinity Church* - Kirche in Lower Manhattan New York\n*Lower Manhattan* - südlichster Teil von Manhattan\n*Episkopalkirche* - protestantische Kirche in den USA\n*Neugotik* - Baustil mit Spitzbögen und Türmen",
+                "textField": "*Trinity Church* - Kirche in Lower Manhattan New York\n*Lower Manhattan* - südlichster Teil von Manhattan\n*Episkopalkirche* - protestantische Kirche in den USA\n*Neugotik* - Baustil, der Formen der mittelalterlichen Gotik wie Spitzbögen wieder aufgreift",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Trinity Church ...* - ... befindet sich in Lower Manhattan.\n*Der Turm ...* - ... war das höchste Gebäude damals.\n*Alexander Hamilton ...* - ... ist auf dem Friedhof begraben.",
+                "textField": "Die Trinity Church steht in Lower Manhattan an der Kreuzung von Broadway und *Wall Street*.\nSpitzbögen und schlanke Türme sind Merkmale der *Neugotik* der Trinity Church.\nEine Pfeifenorgel erzeugt Töne mit Luft in *Pfeifen*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Henry Erben ...* - ... baute 1846 die erste Orgel.\n*Die elektronische Orgel ...* - ... kam 2003 in die Kirche.\n*Die neue Pfeifenorgel ...* - ... hat 113 Register und Manuale.",
+                "textField": "Das heutige Gebäude der Trinity Church wurde *1846* fertiggestellt.\n*Richard Upjohn* entwarf das heutige Kirchengebäude.\nAuf dem Kirchhof der Trinity Church liegt das Grab von *Alexander Hamilton*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Trinity Church steht zwischen Broadway und Trinity Place.",
-                      "Die Trinity Church befindet sich in Brooklyn."
+                      "Die Trinity Church steht in Lower Manhattan an der Kreuzung von Broadway und Wall Street.",
+                      "Die Trinity Church steht in Lower Manhattan an der Kreuzung von Broadway und 42nd Street."
                     ],
                     "subContentId": "862d221d-626f-47bf-a9f5-c389b7b551d8",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Bau der heutigen Kirche wurde 1846 fertiggestellt.",
-                      "Die erste Kirche wurde 1800 gebaut."
+                      "Spitzbögen und schlanke Türme sind Merkmale der Neugotik der Trinity Church.",
+                      "Spitzbögen und schlanke Türme sind Merkmale der Renaissance der Trinity Church."
                     ],
                     "subContentId": "1f87a570-5886-4434-bda8-59bcc094121d",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Turm der Kirche war 86 Meter hoch.",
-                      "Die neue Orgel stammt von einer französischen Firma."
+                      "Eine Pfeifenorgel erzeugt Töne mit Luft in Pfeifen.",
+                      "Eine Pfeifenorgel erzeugt Töne mit Luft in gespannten Saiten."
                     ],
                     "subContentId": "2a6c9cc6-4383-4fc7-9d4e-a1cac5d95963",
                     "tip": ""
@@ -697,11 +697,11 @@
                 },
                 "choices": [
                   {
-                    "question": "Wo steht die Trinity Church?",
+                    "question": "Die Trinity Church steht in Lower Manhattan an der Kreuzung von Broadway und ___.",
                     "answers": [
-                      "in Lower Manhattan, New York City",
-                      "in Brooklyn, New York",
-                      "in Manhattan, Washington D.C."
+                      "Wall Street",
+                      "42nd Street",
+                      "125th Street"
                     ],
                     "subContentId": "25a8bdc6-dcc0-4eab-b538-f07f54e7c08e"
                   },
@@ -715,38 +715,38 @@
                     "subContentId": "14351374-f23d-4172-b6be-5773a04f134a"
                   },
                   {
-                    "question": "Wer baute die heutige Kirche?",
+                    "question": "Der Architekt der 1846 fertiggestellten Trinity Church war ___.",
                     "answers": [
                       "Richard Upjohn",
-                      "Henry Erben",
-                      "Glatter-Götz"
+                      "George B. Post",
+                      "Renzo Piano"
                     ],
                     "subContentId": "d5d46f4a-4ecd-447e-b913-d211b76102f4"
                   },
                   {
-                    "question": "Wie hoch war der ursprüngliche Turm der Kirche?",
+                    "question": "Spitzbögen und schlanke Türme sind Merkmale der ___ der Trinity Church.",
                     "answers": [
-                      "86 Meter",
-                      "100 Meter",
-                      "50 Meter"
+                      "Neugotik",
+                      "Renaissance",
+                      "Bauhaus-Architektur"
                     ],
                     "subContentId": "4100f90a-f20d-4a2d-89c1-01c33241a9ab"
                   },
                   {
-                    "question": "Wann erhielt die Kirche eine elektronische Orgel?",
+                    "question": "Eine Pfeifenorgel erzeugt Töne mit Luft in ___.",
                     "answers": [
-                      "2003",
-                      "1846",
-                      "1961"
+                      "Pfeifen",
+                      "gespannten Saiten",
+                      "Glocken aus Bronze"
                     ],
                     "subContentId": "a76c159b-eb9f-4b0c-aa5e-828e1d4381e7"
                   },
                   {
-                    "question": "Wer war von 1897 bis 1901 Organist?",
+                    "question": "Der Begriff „Manuale“ bezeichnet bei einer Orgel die ___.",
                     "answers": [
-                      "Hermann Hans Wetzler",
-                      "Alexander Hamilton",
-                      "Robert Fulton"
+                      "mit den Händen gespielten Tastaturen",
+                      "mit den Füßen gespielten Pedale",
+                      "Pfeifen oberhalb des Spieltischs"
                     ],
                     "subContentId": "e3d34aae-45ac-45cd-8447-644c5480c9ad"
                   }

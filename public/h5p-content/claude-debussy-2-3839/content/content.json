@@ -11,7 +11,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:3em;\"><strong>Claude Debussy</strong></span></p>\n\n<p><strong><span style=\"font-size:1.5em;\">Informationen und Übungen</span></strong></p>\n"
+                "text": "<p><span style=\"font-size:2em;\"><strong>Claude Debussy</strong></span></p>\n<p><strong>Quelle:</strong> <a href=\"https://gallica.bnf.fr/selections/fr/html/manuscrits-musicaux-de-claude-debussy\" target=\"_blank\" rel=\"noopener noreferrer\">BnF: Manuscrits musicaux de Claude Debussy</a></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Prix de Rome* - prestigeträchtiger Musikpreis für Studium in Italien\n*Impressionismus* - Kunstbewegung, charakterisiert durch ungewöhnliche Akkorde und Stimmungen\n*Prélude à l&#039;après-midi d&#039;un faune* - berühmte Orchesterkomposition von Debussy aus dem Jahr 1894\n*Suite Bergamasque* - Sammlung von Klavierstücken, enthält &quot;Clair de Lune&quot;",
+                "textField": "*Prix de Rome* – Welchen Preis gewann Debussy 1884 mit L’Enfant prodigue?\n*Maurice Maeterlinck* – Wer schrieb die Vorlage für Debussys Oper Pelléas et Mélisande?\n*Klavier* – Für welches Instrument schrieb Debussy Clair de lune?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Tonsatz* - Kunst der musikalischen Komposition, Debussy erweiterte die Grenzen\n*Kammermusik* - Musik für kleine Ensembles, ein Genre, in dem Debussy tätig war\n*Harmonielehre* - Studium der Akkorde, Debussy beeinflusste die moderne Harmonielehre\n*Orchestrierung* - Kunst der Orchesterarrangements, Debussy revolutionierte sie",
+                "textField": "*Suite bergamasque* – Zu welcher Suite gehört Clair de lune?\n*Stéphane Mallarmé* – Von wem stammt das Gedicht, das Debussy für das Prélude à l’après-midi d’un faune anregte?\n*1894* – Wann wurde das Prélude à l’après-midi d’un faune uraufgeführt?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Claude Debussy wurde ...* - ... 1862 in Frankreich geboren.  \n*Er studierte am ...* - ... Pariser Konservatorium und gewann mehrere Preise.  \n*Debussy ist bekannt für ...* - ... seinen Beitrag zum musikalischen Impressionismus.",
+                "textField": "*Für seine Kantate L’Enfant prodigue erhielt Debussy 1884 den ...* – ... Prix de Rome.\n*Das Theaterstück, das Debussy für die Oper verwendete, stammt von ...* – ... Maurice Maeterlinck.\n*Clair de lune schrieb Debussy für ...* – ... Klavier solo.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Eine seiner bekanntesten Kompositionen ...* - ... ist &quot;Prélude à l&#039;après-midi d&#039;un faune&quot;.  \n*In der &quot;Suite Bergamasque&quot; ...* - ... findet sich das Klavierstück &quot;Clair de Lune&quot;.  \n*Die Oper &quot;Pelléas et Mélisande&quot; ...* - ... war ein kritischer Erfolg für Debussy.  \n*Er starb im Jahr ...* - ... 1918 und hinterließ ein großes musikalisches Erbe.",
+                "textField": "*Clair de lune ist der dritte Satz der ...* – ... Suite bergamasque.\n*Das Gedicht, das das Prélude à l’après-midi d’un faune anregte, stammt von ...* – ... Stéphane Mallarmé.\n*Die erste Aufführung des Prélude fand im Jahr ...* – ... 1894 statt.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,32 +586,32 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Debussy wurde 1862 in Frankreich geboren.",
-                      "Debussy wurde im 20. Jahrhundert geboren."
+                      "Für seine Kantate L’Enfant prodigue erhielt Debussy 1884 den Prix de Rome.",
+                      "Für seine Kantate L’Enfant prodigue erhielt Debussy 1884 den Prix Goncourt."
                     ],
                     "subContentId": "8412f9f3-7f02-4103-afcd-d0a170311d98",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Er gewann den Prix de Rome.",
-                      "Er war ein Hauptvertreter des musikalischen Expressionismus."
+                      "Das Theaterstück, das Debussy für die Oper verwendete, stammt von Maurice Maeterlinck.",
+                      "Das Theaterstück, das Debussy für die Oper verwendete, stammt von Victor Hugo."
                     ],
                     "subContentId": "1fcd39de-3494-456f-a31c-2bb2dc1dcdc8",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Prélude à l'après-midi d'un faune wurde 1894 uraufgeführt.",
-                      "Clair de Lune ist ein Orchesterstück."
+                      "Clair de lune schrieb Debussy für Klavier solo.",
+                      "Clair de lune schrieb Debussy für Harfe solo."
                     ],
                     "subContentId": "125550e5-cd34-4ee3-a209-fae1ddbd2d25",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Debussy schrieb die Oper \"Pelléas et Mélisande\".",
-                      "Debussy war hauptsächlich für seine Kammermusik bekannt."
+                      "Clair de lune ist der dritte Satz der Suite bergamasque.",
+                      "Clair de lune ist der dritte Satz der Suite française."
                     ],
                     "subContentId": "4441330a-4c50-474a-afe5-8d043e2ef13a",
                     "tip": ""
@@ -705,62 +705,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Was gewann Debussy am Pariser Konservatorium?",
+                    "question": "Welchen Preis gewann Debussy 1884 mit L’Enfant prodigue?",
                     "answers": [
                       "Prix de Rome",
-                      "Grammy",
-                      "Oscar",
-                      "Nobel Preis"
+                      "Prix Goncourt",
+                      "Prix de Lausanne"
                     ],
                     "subContentId": "4c6309fa-60aa-4553-9975-cd1377b2e62e"
                   },
                   {
-                    "question": "In welchem Jahr wurde \"Prélude à l'après-midi d'un faune\" uraufgeführt?",
+                    "question": "Wer schrieb die Vorlage für Debussys Oper Pelléas et Mélisande?",
                     "answers": [
-                      "1894",
-                      "1900",
-                      "1889",
-                      "1912"
+                      "Maurice Maeterlinck",
+                      "Victor Hugo",
+                      "Charles Baudelaire"
                     ],
                     "subContentId": "c89fdf8a-fcfe-4937-9bfa-946cc1659031"
                   },
                   {
-                    "question": "Was ist \"Clair de Lune\"?",
+                    "question": "Für welches Instrument schrieb Debussy Clair de lune?",
                     "answers": [
-                      "Ein Klavierstück",
-                      "Eine Oper",
-                      "Ein Orchesterwerk",
-                      "Eine Sinfonie"
+                      "Klavier",
+                      "Harfe",
+                      "Violine"
                     ],
                     "subContentId": "2e92ebba-0b2d-4a34-87c9-131449bf2c30"
                   },
                   {
-                    "question": "Welches Werk etablierte Debussy als wichtigen Komponisten der Moderne?",
+                    "question": "Zu welcher Suite gehört Clair de lune?",
                     "answers": [
-                      "Prélude à l'après-midi d'un faune",
-                      "Suite Bergamasque",
-                      "Pelléas et Mélisande",
-                      "Heft für das Klavier"
+                      "Suite bergamasque",
+                      "Suite française",
+                      "Suite lyrique"
                     ],
                     "subContentId": "f0f72610-d272-4dad-ac77-00a6d875b7f2"
                   },
                   {
-                    "question": "Wann starb Debussy?",
+                    "question": "Von wem stammt das Gedicht, das Debussy für das Prélude à l’après-midi d’un faune anregte?",
                     "answers": [
-                      "1918",
-                      "1950",
-                      "1875",
-                      "2000"
+                      "Stéphane Mallarmé",
+                      "Paul Verlaine",
+                      "Arthur Rimbaud"
                     ],
                     "subContentId": "eb6cdce5-611a-4e15-bc0a-7474642fb8d4"
                   },
                   {
-                    "question": "Welcher musikalischer Stil ist Debussy zugeschrieben?",
+                    "question": "Wann wurde das Prélude à l’après-midi d’un faune uraufgeführt?",
                     "answers": [
-                      "Impressionismus",
-                      "Klassizismus",
-                      "Romantik",
-                      "Barock"
+                      "1894",
+                      "1884",
+                      "1904"
                     ],
                     "subContentId": "589438ca-06ef-4374-a56a-f741c38683c6"
                   }

@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Plenarsaal* - Raum für Senatorenversammlungen\n*Impeachment* - Amtsenthebungsverfahren eines Politikers\n*Quorum* - Mindestanzahl anwesender Senatoren\n*Filibuster* - lange Rede zur Verzögerung von Beschlüssen",
+                "textField": "*Plenarsaal* - Raum für Senatorenversammlungen\n*Impeachment* - förmliche Anklage des Repräsentantenhauses gegen einen Bundesamtsträger, über die der Senat verhandelt\n*Quorum* - Mindestanzahl anwesender Senatoren\n*Filibuster* - Verfahrensweise, mit der eine Minderheit im Senat die Behandlung einer Vorlage verzögern oder blockieren kann",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Senat tagt täglich ...* - ... im Kapitol von Washington.\n*Jeder Bundesstaat wählt ...* - ... zwei Senatoren für den Senat.\n*Der Präsident pro tempore ...* - ... leitet den Senat manchmal.",
+                "textField": "Die Amtszeit eines US-Senators beträgt sechs Jahre; etwa ein Drittel des Senats wird *alle zwei Jahre* gewählt.\nIm Amtsenthebungsverfahren entscheidet der Senat nach der Anklage des Repräsentantenhauses; eine Verurteilung erfordert eine *Zweidrittelmehrheit der anwesenden Senatoren*.\nBei einer namentlichen Abstimmung lässt sich nachvollziehen, *wie die einzelnen Senatoren gestimmt haben*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Senatoren haben Büros ...* - ... in drei verschiedenen Gebäuden.\n*Ständige Ausschüsse prüfen ...* - ... Gesetzesvorschläge vor Abstimmungen.\n*Debatten im Senat ...* - ... haben keine feste Redezeit.",
+                "textField": "Jeder der 50 Bundesstaaten *entsendet* zwei Senatoren.\nBei einem Patt kann der *Vizepräsident* die entscheidende Stimme abgeben.\nDie Prüfung vieler Kandidaten für *Bundesämter* gehört zu den Aufgaben des Senats.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Der Senat besteht aus 100 Senatoren.",
-                      "Der Senat sitzt in New York."
+                      "Die Amtszeit eines US-Senators beträgt sechs Jahre; etwa ein Drittel des Senats wird alle zwei Jahre gewählt.",
+                      "Die Amtszeit eines US-Senators beträgt sechs Jahre; etwa ein Drittel des Senats wird alle sechs Jahre gleichzeitig gewählt."
                     ],
                     "subContentId": "b94cdc31-2acb-4c95-b00a-6888600ecf5e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Jeder Bundesstaat hat zwei Senatoren.",
-                      "Alle Senatoren werden alle zwei Jahre gewählt."
+                      "Im Amtsenthebungsverfahren entscheidet der Senat nach der Anklage des Repräsentantenhauses; eine Verurteilung erfordert eine Zweidrittelmehrheit der anwesenden Senatoren.",
+                      "Im Amtsenthebungsverfahren entscheidet der Senat nach der Anklage des Repräsentantenhauses; eine Verurteilung erfordert die einfache Mehrheit der anwesenden Senatoren."
                     ],
                     "subContentId": "ec6b64fc-ab37-4369-b061-84547a2d2ffa",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die Senatoren werden alle sechs Jahre gewählt.",
-                      "Washington D.C. ist ein Bundesstaat."
+                      "Bei einer namentlichen Abstimmung lässt sich nachvollziehen, wie die einzelnen Senatoren gestimmt haben.",
+                      "Bei einer namentlichen Abstimmung lässt sich nachvollziehen, welche Entscheidungen später in Ausschüssen fallen."
                     ],
                     "subContentId": "09d17af3-45d9-40e3-bab9-f6936253a389",
                     "tip": ""
@@ -715,38 +715,38 @@
                     "subContentId": "b6fe278d-f22f-41f0-a74e-74b76cf00549"
                   },
                   {
-                    "question": "Wie oft wird etwa ein Drittel des Senats gewählt?",
+                    "question": "Die Amtszeit eines US-Senators beträgt sechs Jahre; etwa ein Drittel des Senats wird ___ gewählt.",
                     "answers": [
                       "alle zwei Jahre",
-                      "alle vier Jahre",
-                      "alle sechs Jahre"
+                      "alle sechs Jahre gleichzeitig",
+                      "jedes Jahr"
                     ],
                     "subContentId": "270c18ad-273b-4b61-b73a-0318fbe4a97f"
                   },
                   {
-                    "question": "Welche Aufgabe hat der Senat bei Impeachment?",
+                    "question": "Im Amtsenthebungsverfahren entscheidet der Senat nach der Anklage des Repräsentantenhauses; eine Verurteilung erfordert ___.",
                     "answers": [
-                      "wie ein Gericht entscheiden",
-                      "Gesetze blockieren",
-                      "Wahlen durchführen"
+                      "eine Zweidrittelmehrheit der anwesenden Senatoren",
+                      "die einfache Mehrheit der anwesenden Senatoren",
+                      "die Zustimmung des Präsidenten"
                     ],
                     "subContentId": "7c9fef9d-35d7-4dc7-9770-8f44937126b7"
                   },
                   {
-                    "question": "Wo befinden sich die Senatorenbüros?",
+                    "question": "Die Gebäude Russell, Dirksen und Hart dienen vor allem ___.",
                     "answers": [
-                      "Russell, Dirksen, Hart",
-                      "Capitol, White House, Pentagon",
-                      "Library of Congress"
+                      "als Bürogebäude des US-Senats",
+                      "als Bundesgerichte der ersten Instanz",
+                      "als Wohnsitze der Präsidenten"
                     ],
                     "subContentId": "9815ce77-6bc4-4e1c-923a-a1a5d1a31f7a"
                   },
                   {
-                    "question": "Welche Abstimmungsform ist üblich im Senat?",
+                    "question": "Bei einer namentlichen Abstimmung lässt sich nachvollziehen, ___.",
                     "answers": [
-                      "mündlich mit Ja oder Nein",
-                      "schriftlich geheim",
-                      "elektronisch"
+                      "wie die einzelnen Senatoren gestimmt haben",
+                      "welche Entscheidungen später in Ausschüssen fallen",
+                      "welche Stimme der Präsident für den Senat abgegeben hat"
                     ],
                     "subContentId": "fcba5339-3f92-4051-a51c-a28da353e557"
                   }

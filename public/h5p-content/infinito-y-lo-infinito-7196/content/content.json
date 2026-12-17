@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Infinidad* - algo que no tiene límite ni fin\n*Matemáticas* - ciencia que estudia los números y las formas\n*Concepto* - idea abstracta que se representa mentalmente\n*Conjunto* - grupo de elementos considerados como una unidad",
+                "textField": "*Infinito* - ausencia de un límite finito o de un último elemento, según el contexto\n*Matemáticas* - ciencia que estudia los números y las formas\n*Concepto* - idea abstracta que se representa mentalmente\n*Conjunto* - grupo de elementos considerados como una unidad",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Natural* - relacionado con los números naturales (1, 2, 3...)\n*Filosofía* - disciplina que estudia los principios fundamentales de la existencia\n*Abstracto* - que no tiene forma concreta\n*Paradoja* - enunciado que se contradice a sí mismo",
+                "textField": "*Número natural* - entero usado para contar, como 1, 2 o 3; algunas convenciones incluyen el cero\n*Filosofía* - disciplina que estudia los principios fundamentales de la existencia\n*Abstracto* - que no tiene forma concreta\n*Paradoja* - conclusión o problema que parece contradictorio o difícil de aceptar pese a partir de razones plausibles",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La infinidad es un concepto matemático ...* - ... que describe algo sin fin.\n*En filosofía, la infinidad plantea ...* - ... preguntas sobre el universo.\n*El tiempo infinito continúa sin cesar ...* - ... y no tiene un término fijo.",
+                "textField": "El símbolo ∞ suele representar el *infinito*.\nAl sumar uno a cualquier número natural siempre se obtiene otro número *natural*.\nUna serie puede tener infinitos términos y, aun así, converger hacia un valor *finito*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Los números infinitos no tienen un ...* - ... valor límite conocido.\n*Las series infinitas pueden alcanzar ...* - ... un valor finito en matemáticas.\n*El universo sigue expandiéndose ...* - ... sin conocer su verdadero límite.",
+                "textField": "Si una lista se puede poner en correspondencia uno a uno con los números naturales, se dice que es *numerable*.\nEl horizonte que delimita la región de la que podemos recibir luz se refiere al universo *observable*, no al tamaño total del cosmos.\nLos términos de la sucesión 1, 1/2, 1/4, 1/8 se acercan a cero sin llegar a él. El cero es su *límite*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La infinidad se utiliza en matemáticas para describir números.",
-                      "La infinidad es un número normal."
+                      "El símbolo ∞ suele representar el infinito.",
+                      "El símbolo ∞ suele representar el cero."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El concepto de infinidad también se emplea en filosofía.",
-                      "Los números infinitos forman parte del sistema numérico normal."
+                      "Una serie puede tener infinitos términos y, aun así, converger hacia un valor finito.",
+                      "Una serie puede tener infinitos términos y, aun así, converger hacia un valor siempre infinito."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "En matemáticas, los números infinitos no tienen fin.",
-                      "El tiempo en física se considera siempre finito."
+                      "El horizonte que delimita la región de la que podemos recibir luz se refiere al universo observable, no al tamaño total del cosmos.",
+                      "El horizonte que delimita la región de la que podemos recibir luz se refiere al universo infinito demostrado, no al tamaño total del cosmos."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué representa el símbolo ∞?",
+                    "question": "El símbolo ∞ suele representar el ___.",
                     "answers": [
-                      "La infinidad (r)",
-                      "Un número normal",
-                      "Un número pequeño"
+                      "infinito",
+                      "cero",
+                      "número imaginario i"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué pregunta plantea la filosofía sobre la infinidad?",
+                    "question": "Al sumar uno a cualquier número natural siempre se obtiene otro número ___.",
                     "answers": [
-                      "¿Existe algo infinito? (r)",
-                      "¿El tiempo tiene fin?",
-                      "¿Es posible medir la infinidad?"
+                      "natural",
+                      "negativo",
+                      "fraccionario no entero"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué tipo de número es la infinidad en matemáticas?",
+                    "question": "Una serie puede tener infinitos términos y, aun así, converger hacia un valor ___.",
                     "answers": [
-                      "Un concepto abstracto (r)",
-                      "Un número negativo",
-                      "Un número entero"
+                      "finito",
+                      "siempre infinito",
+                      "necesariamente negativo"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué se estudia en la teoría de series infinitas?",
+                    "question": "Si una lista se puede poner en correspondencia uno a uno con los números naturales, se dice que es ___.",
                     "answers": [
-                      "La suma infinita de fracciones (r)",
-                      "La multiplicación de números finitos",
-                      "La resta de números naturales"
+                      "numerable",
+                      "no numerable",
+                      "finita por definición"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Cómo se describe la infinidad del universo?",
+                    "question": "El horizonte que delimita la región de la que podemos recibir luz se refiere al universo ___, no al tamaño total del cosmos.",
                     "answers": [
-                      "Es infinitamente grande (r)",
-                      "Es finito y determinado",
-                      "Es igual en todos los planetas"
+                      "observable",
+                      "infinito demostrado",
+                      "completo y medido"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Cómo se considera el tiempo en varias filosofías?",
+                    "question": "Los términos de la sucesión 1, 1/2, 1/4, 1/8 se acercan a cero sin llegar a él. El cero es su ___.",
                     "answers": [
-                      "Como infinito o eterno (r)",
-                      "Como finito y limitado",
-                      "Como un ciclo que termina"
+                      "límite",
+                      "primer término",
+                      "último término"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

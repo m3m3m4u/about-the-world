@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*NCAA* - Organisation für College- und Universitäts-Sport\n*Indianapolis* - Hauptstadt des US-Bundesstaates Indiana\n*Division* - Einteilung der Hochschulen nach Größe\n*Conference* - Gruppe von Hochschulen für Wettkämpfe",
+                "textField": "*NCAA* - Organisation für College- und Universitäts-Sport\n*Indianapolis* - Hauptstadt des US-Bundesstaates Indiana\n*Division* - Wettbewerbsstufe der NCAA mit eigenen Regeln\n*Conference* - Gruppe von Hochschulen für Wettkämpfe",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Meisterschaft* - Wettkampf um den ersten Platz\n*Inklusion* - Förderung von Gleichberechtigung im Sport\n*Trophäe* - Auszeichnung für die Platzierung im Wettbewerb\n*Regelverstoß* - Verstoß gegen offizielle NCAA-Regeln",
+                "textField": "*Meisterschaft* - Wettkampf um den ersten Platz\n*Inklusion* - gleichberechtigte Teilhabe von Menschen mit unterschiedlichen Voraussetzungen\n*Trophäe* - Auszeichnung für die Platzierung im Wettbewerb\n*Regelverstoß* - Verstoß gegen offizielle NCAA-Regeln",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die NCAA organisiert Sportarten ...* - ... in vielen US-Colleges.\n*Studentische Athleten erhalten Unterstützung ...* - ... und Ausbildung durch NCAA.\n*Divisionen teilen Colleges ...* - ... nach Größe und Sportangebot ein.",
+                "textField": "Die Hochschulen der NCAA Division III vergeben keine *Stipendien aufgrund sportlicher Leistung*.\nIn der NCAA treten vor allem Mannschaften von *Hochschulen* gegeneinander an.\nEine Conference bündelt Hochschulen für *regelmäßige sportliche Begegnungen*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Conferences veranstalten Wettkämpfe ...* - ... für ihre Mitgliedshochschulen regelmäßig.\n*Goldtrophäen werden vergeben ...* - ... für die ersten drei Plätze.\n*Regelverstöße führen ...* - ... zu Strafen oder Sperren der Mitglieder.",
+                "textField": "Die NCAA entstand zu Beginn des *20.* Jahrhunderts.\nDer Sitz der NCAA liegt in *Indianapolis*.\nDie NCAA gliedert ihre Mitgliedshochschulen in drei *Divisions*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Die NCAA unterstützt studentische Athleten in den USA.",
-                      "Die NCAA hat ihren Sitz in Kanada."
+                      "Die Hochschulen der NCAA Division III vergeben keine Stipendien aufgrund sportlicher Leistung.",
+                      "Die Hochschulen der NCAA Division III vergeben keine Stipendien aufgrund finanzieller Bedürftigkeit."
                     ],
                     "subContentId": "243b8777-1bed-4a20-a2e2-612fdd3e2e83",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die NCAA wurde 1906 gegründet.",
-                      "Division I darf keine Stipendien vergeben."
+                      "In der NCAA treten vor allem Mannschaften von Hochschulen gegeneinander an.",
+                      "In der NCAA treten vor allem Mannschaften von Nationalverbänden gegeneinander an."
                     ],
                     "subContentId": "721472e9-9ea0-4fb0-8fca-7843a5a01735",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Division III bietet keine Sportstipendien an.",
-                      "Die NCAA wurde 1921 gegründet."
+                      "Eine Conference bündelt Hochschulen für regelmäßige sportliche Begegnungen.",
+                      "Eine Conference bündelt Hochschulen für ein gemeinsames Abitur."
                     ],
                     "subContentId": "d40b621e-7c89-409b-a9b6-42241ba6ae41",
                     "tip": ""
@@ -706,20 +706,20 @@
                     "subContentId": "d8724cb7-34d9-453d-8a2b-f7b1eaa589c8"
                   },
                   {
-                    "question": "Welche Division darf keine Stipendien anbieten?",
+                    "question": "Die Hochschulen der NCAA Division III vergeben keine ___.",
                     "answers": [
-                      "Division III",
-                      "Division II",
-                      "Division I"
+                      "Stipendien aufgrund sportlicher Leistung",
+                      "Stipendien aufgrund finanzieller Bedürftigkeit",
+                      "Abschlusszeugnisse an Sportlerinnen und Sportler"
                     ],
                     "subContentId": "7feda742-7f1f-42e5-8f42-f22c08034834"
                   },
                   {
-                    "question": "Wie viele nationale Meisterschaften gibt es insgesamt?",
+                    "question": "In der NCAA treten vor allem Mannschaften von ___ gegeneinander an.",
                     "answers": [
-                      "90",
-                      "46",
-                      "41"
+                      "Hochschulen",
+                      "Nationalverbänden",
+                      "Berufsvereinen"
                     ],
                     "subContentId": "73357696-5507-4a5e-b756-3cea5a12fdf1"
                   },
@@ -733,20 +733,20 @@
                     "subContentId": "c04c46a6-9f9b-4aca-a0ac-a61c1b4e80e2"
                   },
                   {
-                    "question": "Welche Sportart bekommt ab 2025 eine neue Meisterschaft?",
+                    "question": "Eine Conference bündelt Hochschulen für ___.",
                     "answers": [
-                      "Frauenringen",
-                      "Basketball",
-                      "Baseball"
+                      "regelmäßige sportliche Begegnungen",
+                      "ein gemeinsames Abitur",
+                      "eine einheitliche Studiengebühr"
                     ],
                     "subContentId": "fbbee0af-6570-49bd-87ae-ce8f8353a315"
                   },
                   {
-                    "question": "Wer entscheidet über schwere Regelverstöße?",
+                    "question": "Über schwere Verstöße in NCAA-Verfahren befindet das ___.",
                     "answers": [
-                      "NCAA Committee on Infractions",
-                      "Die US-Regierung",
-                      "Die Colleges selbst"
+                      "Committee on Infractions",
+                      "Internationale Olympische Komitee",
+                      "National Labor Relations Board"
                     ],
                     "subContentId": "22afb4e6-1abe-4ffb-aaf9-0cdf7ae318b5"
                   }

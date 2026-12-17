@@ -11,7 +11,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:3em;\"><strong>Russland</strong></span></p>\n\n<p><strong><span style=\"font-size:1.5em;\">Informationen und Übungen</span></strong></p>\n"
+                "text": "<p><span style=\"font-size:2em;\"><strong>Russland</strong></span></p>\n<p><strong>Quellen:</strong> <a href=\"https://data.un.org/legacy/en/iso/ru.html\" target=\"_blank\" rel=\"noopener noreferrer\">United Nations: Russian Federation</a> · <a href=\"https://education.nationalgeographic.org/resource/asia/?types=ENC\" target=\"_blank\" rel=\"noopener noreferrer\">National Geographic: Europe and Asia</a> · <a href=\"https://www.nasa.gov/image-article/volga-river-flows-into-caspian-sea/\" target=\"_blank\" rel=\"noopener noreferrer\">NASA: The Volga and the Caspian Sea</a> · <a href=\"https://whc.unesco.org/en/list/754/\" target=\"_blank\" rel=\"noopener noreferrer\">UNESCO: Lake Baikal</a> · <a href=\"https://whc.unesco.org/en/list/545/\" target=\"_blank\" rel=\"noopener noreferrer\">UNESCO: Kremlin and Red Square, Moscow</a></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -136,7 +136,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Kontinente* - große Landmassen, getrennt durch Ozeane\n*Klima* - durchschnittliche Wetterbedingungen in einer Region\n*Mongolische Herrschaft* - Zeit, in der Mongolen Russland kontrollierten\n*Zarenreich* - Monarchie, geleitet von einem Zaren",
+                "textField": "*Moskau* – Wie heißt die Hauptstadt Russlands?\n*Ural* – Welches Gebirge gilt als Teil der herkömmlichen Grenze zwischen Europa und Asien?\n*Kaspisches Meer* – In welches Gewässer mündet die Wolga?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -228,7 +228,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Ethnien* - verschiedene Völkergruppen in einer Region\n*Amtssprache* - offizielle Sprache eines Landes\n*natürliche Ressourcen* - Rohstoffe wie Öl, Gas\n*Föderation* - politisches System, mehrere Teilstaaten",
+                "textField": "*Baikalsee* – Wie heißt der tiefste See der Erde, der in Sibirien liegt?\n*russischer Rubel* – Wie heißt die Landeswährung Russlands?\n*der Kreml und der Rote Platz* – Welche UNESCO-Welterbestätte liegt in Moskau?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -320,7 +320,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Ural trennt ...* - ... das europäische vom asiatischen Russland.\n*Moskau ist die ...* - ... Hauptstadt von Russland.\n*Der größte Fluss ist ...* - ... die Wolga.",
+                "textField": "Die Hauptstadt Russlands heißt *Moskau*.\nZur herkömmlichen Grenze zwischen Europa und Asien gehört der Gebirgszug *Ural*.\nDie Wolga mündet in das Binnengewässer namens *Kaspisches Meer*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -412,7 +412,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Sibirien liegt im ...* - ... Osten Russlands.\n*Oimjakon erreicht Temperaturen bis ...* - ... -50 Grad Celsius.\n*Russland grenzt im Westen an ...* - ... viele europäische Länder.\n*Die Duma spielt eine ...* - ... wichtige Rolle in der Gesetzgebung.",
+                "textField": "Der tiefste See der Erde liegt in Sibirien und heißt *Baikalsee*.\nDie Landeswährung Russlands heißt *russischer Rubel*.\nIn Moskau gehört folgende Stätte zum UNESCO-Welterbe: *der Kreml und der Rote Platz*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -470,7 +470,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:1.5em;\"><strong>Wahr oder falsch?</strong></span></p>\n"
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Richtig oder falsch?</strong></span></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -515,32 +515,32 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Russland ist das größte Land der Welt.",
-                      "Russland liegt nur in Europa."
+                      "Die Hauptstadt Russlands heißt Moskau.",
+                      "Die Hauptstadt Russlands heißt Sankt Petersburg."
                     ],
                     "subContentId": "54011420-9d72-45bc-87c2-4b461a45a2f4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die Hauptstadt von Russland ist Moskau.",
-                      "Der größte Fluss Russlands ist der Amazonas."
+                      "Zur herkömmlichen Grenze zwischen Europa und Asien gehört der Gebirgszug Ural.",
+                      "Zur herkömmlichen Grenze zwischen Europa und Asien gehört der Gebirgszug Alpen."
                     ],
                     "subContentId": "2682002c-3c26-46e1-b0a1-e39cfb8108e8",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der kälteste Ort in Russland ist Oimjakon.",
-                      "Sibirien ist der wärmste Ort in Russland."
+                      "Die Wolga mündet in das Binnengewässer namens Kaspisches Meer.",
+                      "Die Wolga mündet in das Binnengewässer namens Schwarzes Meer."
                     ],
                     "subContentId": "14dc28c9-1040-41b6-8578-dbbe4e2a04c8",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Russland war Teil der Mongolischen Herrschaft.",
-                      "Die offizielle Sprache Russlands ist Englisch."
+                      "Der tiefste See der Erde liegt in Sibirien und heißt Baikalsee.",
+                      "Der tiefste See der Erde liegt in Sibirien und heißt Ladogasee."
                     ],
                     "subContentId": "3a34faa6-743d-4724-9a83-ff127a1876a1",
                     "tip": ""
@@ -634,62 +634,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Was trennt das europäische vom asiatischen Russland?",
+                    "question": "Wie heißt die Hauptstadt Russlands?",
                     "answers": [
-                      "Ural",
-                      "Wolga",
-                      "Ozean",
-                      "Grenzmauer"
+                      "Moskau",
+                      "Sankt Petersburg",
+                      "Kasan"
                     ],
                     "subContentId": "c3f5088a-e5fb-413c-a0d8-c020b1890d18"
                   },
                   {
-                    "question": "Was ist der kälteste Ort in Russland?",
+                    "question": "Welches Gebirge gilt als Teil der herkömmlichen Grenze zwischen Europa und Asien?",
                     "answers": [
-                      "Oimjakon",
-                      "Moskau",
-                      "Sibirien",
-                      "Wolga"
+                      "Ural",
+                      "Alpen",
+                      "Pyrenäen"
                     ],
                     "subContentId": "03dc4b49-76d1-45c8-93ac-cb676d08f6e7"
                   },
                   {
-                    "question": "Welches politische System hat Russland?",
+                    "question": "In welches Gewässer mündet die Wolga?",
                     "answers": [
-                      "Föderation",
-                      "Monarchie",
-                      "Diktatur",
-                      "Demokratie"
+                      "Kaspisches Meer",
+                      "Schwarzes Meer",
+                      "Weißes Meer"
                     ],
                     "subContentId": "44389221-211d-4226-82ee-bf26efef2e86"
                   },
                   {
-                    "question": "Was ist die Hauptstadt von Russland?",
+                    "question": "Wie heißt der tiefste See der Erde, der in Sibirien liegt?",
                     "answers": [
-                      "Moskau",
-                      "St. Petersburg",
-                      "Helsinki",
-                      "Kiew"
+                      "Baikalsee",
+                      "Ladogasee",
+                      "Tanganjikasee"
                     ],
                     "subContentId": "beca6464-6bb2-4573-942c-aba8b3dd7a20"
                   },
                   {
-                    "question": "Welche Ressource ist in Russland reichlich vorhanden?",
+                    "question": "Wie heißt die Landeswährung Russlands?",
                     "answers": [
-                      "Öl",
-                      "Gold",
-                      "Kohle",
-                      "Diamanten"
+                      "russischer Rubel",
+                      "Tenge",
+                      "Somoni"
                     ],
                     "subContentId": "ccbbaf46-69df-4710-a527-233186011c36"
                   },
                   {
-                    "question": "Wer spielt eine wichtige Rolle in der russischen Gesetzgebung?",
+                    "question": "Welche UNESCO-Welterbestätte liegt in Moskau?",
                     "answers": [
-                      "Duma",
-                      "Zaren",
-                      "Mongolen",
-                      "Europäische Union"
+                      "der Kreml und der Rote Platz",
+                      "die Akropolis",
+                      "die Altstadt von Tallinn"
                     ],
                     "subContentId": "76e60c65-0cd0-4eb8-a9ac-aff6344f017e"
                   }

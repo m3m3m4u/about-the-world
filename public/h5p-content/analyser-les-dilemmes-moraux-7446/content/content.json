@@ -211,7 +211,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*trouble bipolaire* - maladie psychique avec variations d&#039;humeur\n*manie* - phase d’énergie élevée et bonne humeur\n*dépression* - phase de tristesse et de déprime\n*symptômes* - signes caractéristiques d&#039;une maladie",
+                "textField": "*trouble bipolaire* - trouble de l’humeur qui comporte des épisodes maniaques ou hypomaniaques selon le type\n*manie* - épisode d’humeur élevée ou irritable avec augmentation notable de l’énergie et retentissement marqué\n*dépression* - épisode qui peut inclure une humeur dépressive ou une perte d’intérêt, avec d’autres symptômes\n*symptômes* - signes caractéristiques d&#039;une maladie",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*stabilisateurs de l’humeur* - médicaments régulant les variations d’humeur\n*psychothérapie* - traitement par le dialogue et l&#039;écoute\n*dépistage précoce* - identification précoce de la maladie\n*hérédité* - transmission de traits ou maladies génétiques",
+                "textField": "*stabilisateurs de l’humeur* - médicaments régulant les variations d’humeur\n*psychothérapie* - traitement par le dialogue et l&#039;écoute\n*dépistage précoce* - identification précoce de la maladie\n*hérédité* - transmission de caractéristiques ou de prédispositions génétiques",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*Les symptômes de la dépression sont très variés. ...* - ... Ils incluent la tristesse et la fatigue.\n*La phase maniaque peut être liée à une grande confiance. ...* - ... Les personnes peuvent prendre des décisions risquées.\n*Les personnes atteintes de trouble bipolaire ...* - ... peuvent vivre des phases longues ou courtes.",
+                "textField": "Le trouble bipolaire se caractérise par des épisodes maniaques ou hypomaniaques, *avec ou sans épisodes dépressifs selon le type*.\nLors d’un épisode maniaque, on peut observer une baisse *du besoin de sommeil avec davantage d’énergie*.\nAvoir des antécédents familiaux de trouble bipolaire peut augmenter *le risque sans déterminer le diagnostic*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*Un traitement précoce est essentiel pour limiter les effets. ...* - ... Le suivi médical est fondamental pour la gestion.\n*Les changements chimiques dans le cerveau ...* - ... peuvent jouer un rôle dans l&#039;apparition du trouble.\n*Les personnes peuvent perdre le contact avec la réalité ...* - ... pendant la phase maniaque du trouble bipolaire.",
+                "textField": "Le diagnostic tient compte de la *durée* et du retentissement des épisodes.\nLa prise en charge s’adapte à la *situation* et à l’évolution de la personne.\nUn épisode dépressif peut comporter une perte d’*intérêt* pour les activités.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Les phases d'un trouble bipolaire durent de quelques jours à plusieurs mois.",
-                      "Le trouble bipolaire touche uniquement les adultes."
+                      "Le trouble bipolaire se caractérise par des épisodes maniaques ou hypomaniaques, avec ou sans épisodes dépressifs selon le type.",
+                      "Le trouble bipolaire se caractérise par des épisodes de brèves variations présentes chez tout le monde."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Le trouble bipolaire peut apparaître dès l’adolescence.",
-                      "Le trouble bipolaire ne se traite pas avec des médicaments."
+                      "Lors d’un épisode maniaque, on peut observer une baisse du besoin de sommeil avec davantage d’énergie.",
+                      "Lors d’un épisode maniaque, on peut observer une fatigue isolée après une seule nuit courte."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Un traitement précoce aide à mieux contrôler les phases.",
-                      "Les symptômes de la manie sont la fatigue et la tristesse."
+                      "Avoir des antécédents familiaux de trouble bipolaire peut augmenter le risque sans déterminer le diagnostic.",
+                      "Avoir des antécédents familiaux de trouble bipolaire confirme à lui seul un diagnostic."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,20 +712,20 @@
                 },
                 "choices": [
                   {
-                    "question": "Qu'est-ce qu'un trouble bipolaire ?",
+                    "question": "Le trouble bipolaire se caractérise par des épisodes ___.",
                     "answers": [
-                      "Une maladie psychique avec variations d'humeur",
-                      "Une maladie des muscles",
-                      "Un trouble digestif"
+                      "maniaques ou hypomaniaques, avec ou sans épisodes dépressifs selon le type",
+                      "de brèves variations présentes chez tout le monde",
+                      "dus uniquement aux circonstances quotidiennes"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Quels sont les symptômes de la phase maniaque ?",
+                    "question": "Lors d’un épisode maniaque, on peut observer ___.",
                     "answers": [
-                      "Énergie élevée et surestimation des capacités",
-                      "Tristesse intense et épuisement",
-                      "Difficultés à accomplir des tâches simples"
+                      "une baisse du besoin de sommeil avec davantage d’énergie",
+                      "une fatigue isolée après une seule nuit courte",
+                      "une tristesse sans changement d’activité"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
@@ -748,11 +748,11 @@
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Quel est l'impact de l'hérédité sur le trouble bipolaire ?",
+                    "question": "Avoir des antécédents familiaux de trouble bipolaire ___.",
                     "answers": [
-                      "Il augmente le risque de développer la maladie",
-                      "Il n'a aucun impact",
-                      "Il permet de soigner rapidement la maladie"
+                      "peut augmenter le risque sans déterminer le diagnostic",
+                      "confirme à lui seul un diagnostic",
+                      "est indispensable pour qu’apparaisse le trouble"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },

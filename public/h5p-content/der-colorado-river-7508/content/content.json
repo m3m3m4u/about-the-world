@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Colorado River* - großer Fluss in den USA\n*Rocky-Mountain-Nationalpark* - Schutzgebiet in Colorado\n*Erosion* - Abtragung von Gestein durch Wasser\n*Canyon* - tiefe, enge Schlucht im Fels",
+                "textField": "*Colorado River* - Fluss im Westen Nordamerikas mit Einzugsgebiet in den USA und Mexiko\n*Rocky-Mountain-Nationalpark* - Schutzgebiet in Colorado\n*Erosion* - Abtragung von Gestein durch Wasser\n*Canyon* - tiefe, enge Schlucht im Fels",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Bundesstaaten* - Regionen innerhalb eines Landes\n*Stausee* - künstlicher See durch Staudamm\n*Hoover Dam* - großer Staudamm in Nevada\n*Einzugsgebiet* - Fläche, aus der Wasser stammt",
+                "textField": "*Bundesstaaten* - Regionen innerhalb eines Landes\n*Stausee* - künstlicher See durch Staudamm\n*Hoover Dam* - Staudamm am Colorado River an der Grenze zwischen Arizona und Nevada\n*Einzugsgebiet* - Landfläche, von der Wasser in ein bestimmtes Gewässer abfließt",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Fluss fließt durch Berge ...* - ... und trockene Wüsten.\n*Grand Canyon liegt in Arizona ...* - ... und ist sehr bekannt.\n*Viele Städte nutzen Wasser ...* - ... des Colorado River täglich.",
+                "textField": "Der Colorado River entspringt im Gebiet des La Poudre Pass in *den Rocky Mountains*.\nLake Powell entstand durch den Bau des *Glen Canyon Dam*.\nDas Delta des Colorado liegt am Golf von Kalifornien; wegen der Wasserentnahmen erreicht der Fluss das Meer *nicht mehr regelmäßig*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Hoover Dam staut den Lake Mead ...* - ... nahe Las Vegas.\n*Nebenflüsse bringen zusätzliches Wasser ...* - ... in den Colorado River.\n*Das Einzugsgebiet umfasst Berge ...* - ... Wüsten und Hochebenen.",
+                "textField": "Der *Green River* ist ein wichtiger Nebenfluss des Colorado.\nAus dem Colorado River wird Wasser für *Bewässerung* und Trinkwasserversorgung entnommen.\nDer Colorado hat sich tief in das Gestein des *Grand Canyon* eingeschnitten.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Der Colorado River beginnt in Colorado.",
-                      "Der Colorado River fließt nach Osten."
+                      "Der Colorado River entspringt im Gebiet des La Poudre Pass in den Rocky Mountains.",
+                      "Der Colorado River entspringt im Gebiet des La Poudre Pass in der Sierra Nevada."
                     ],
                     "subContentId": "c5a8724d-b212-46a6-b60b-e665ab825349",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Er fließt durch Utah und Arizona.",
-                      "Der Fluss endet im Atlantik."
+                      "Lake Powell entstand durch den Bau des Glen Canyon Dam.",
+                      "Lake Powell entstand durch den Bau des Hoover-Damms."
                     ],
                     "subContentId": "1fcc2593-70f9-465e-9cda-442a924acc11",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Grand Canyon liegt in Arizona.",
-                      "Lake Powell liegt in Kalifornien."
+                      "Das Delta des Colorado liegt am Golf von Kalifornien; wegen der Wasserentnahmen erreicht der Fluss das Meer nicht mehr regelmäßig.",
+                      "Das Delta des Colorado liegt am Golf von Kalifornien; wegen der Wasserentnahmen erreicht der Fluss das Meer mit gleichbleibendem Abfluss das ganze Jahr."
                     ],
                     "subContentId": "f6c224c6-ee75-4659-aad4-99fb700fb0a6",
                     "tip": ""
@@ -697,20 +697,20 @@
                 },
                 "choices": [
                   {
-                    "question": "Wo entspringt der Colorado River?",
+                    "question": "Der Colorado River entspringt im Gebiet des La Poudre Pass in ___.",
                     "answers": [
-                      "im Rocky-Mountain-Nationalpark",
-                      "in Yuma",
-                      "in Baja California"
+                      "den Rocky Mountains",
+                      "der Sierra Nevada",
+                      "den Appalachen"
                     ],
                     "subContentId": "1a8db3c4-1211-42b5-8667-9d6b7a7f27d7"
                   },
                   {
-                    "question": "Wie lang ist der Colorado River?",
+                    "question": "Vom Quellgebiet in den Rocky Mountains bis zum Golf von Kalifornien misst der Colorado River etwa ___.",
                     "answers": [
-                      "2334 Kilometer",
-                      "1500 Kilometer",
-                      "3200 Kilometer"
+                      "2.330 Kilometer",
+                      "630 Kilometer",
+                      "4.530 Kilometer"
                     ],
                     "subContentId": "26b5d3e8-ce24-45ba-8b0d-1f64a1e8cbd7"
                   },
@@ -733,20 +733,20 @@
                     "subContentId": "45efc147-79c3-41a4-bd21-917039fbfcf3"
                   },
                   {
-                    "question": "Welcher Staudamm bildet den Lake Powell?",
+                    "question": "Lake Powell entstand durch den Bau des ___.",
                     "answers": [
                       "Glen Canyon Dam",
-                      "Hoover Dam",
-                      "Boulder Dam"
+                      "Hoover-Damms",
+                      "Parker Dam"
                     ],
                     "subContentId": "b851796b-127c-43a4-9ca8-de4397b51aac"
                   },
                   {
-                    "question": "In welches Meer mündet der Colorado?",
+                    "question": "Das Delta des Colorado liegt am Golf von Kalifornien; wegen der Wasserentnahmen erreicht der Fluss das Meer ___.",
                     "answers": [
-                      "Golf von Kalifornien",
-                      "Ostsee",
-                      "Rotes Meer"
+                      "nicht mehr regelmäßig",
+                      "mit gleichbleibendem Abfluss das ganze Jahr",
+                      "seit dem Bau der Staudämme häufiger"
                     ],
                     "subContentId": "3be67487-c227-4039-8593-fa5bccf5d728"
                   }

@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Comportamiento de riesgo* - acciones asociadas con posible daño\n*Riesgo* - posibilidad de daño o pérdida\n*Consecuencias* - efectos de una acción\n*Presión de grupo* - influencia de compañeros o amigos",
+                "textField": "*Comportamiento de riesgo* - acciones asociadas con posible daño\n*Riesgo* - posibilidad de daño o pérdida, que puede evaluarse por su probabilidad y gravedad\n*Consecuencias* - efectos de una acción\n*Presión de grupo* - influencia de compañeros o amigos",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Curiosidad* - deseo de aprender o experimentar\n*Relevante* - importante o significativo\n*Gestión de riesgos* - identificación y control de peligros\n*Educación* - proceso de enseñar y aprender",
+                "textField": "*Curiosidad* - deseo de aprender o experimentar\n*Relevante* - importante o significativo\n*Gestión de riesgos* - identificación, evaluación y tratamiento de posibles daños\n*Educación* - proceso de enseñar y aprender",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El comportamiento de riesgo puede afectar nuestra|salud a largo plazo. ...* - ... 0\n*La presión de grupo suele influir en las|decisiones arriesgadas de los jóvenes. ...* - ... 0\n*La juventud es una etapa de|exploración y nuevas experiencias. ...* - ... 0",
+                "textField": "Al evaluar un riesgo conviene considerar la probabilidad del daño y su posible *gravedad*.\nUn grupo de pares puede presionar para que alguien asuma un riesgo, pero también puede *desaconsejarlo*.\nMostrar la emoción de una conducta arriesgada sin mostrar sus consecuencias ofrece una imagen *parcial*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Los medios presentan conductas arriesgadas como|emocionantes o divertidas. ...* - ... 0\n*La gestión de riesgos ayuda a|protegernos de peligros innecesarios. ...* - ... 0\n*La responsabilidad personal es clave para|evitar consecuencias peligrosas. ...* - ... 0",
+                "textField": "Evaluar un incidente sin lesiones puede revelar un *peligro* que sigue presente.\nEliminar un peligro evitable antes de que cause daño es una medida de *prevención*.\nSi una decisión puede dañar también a otras personas, la evaluación debe incluir sus posibles *consecuencias para terceros*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "El comportamiento de riesgo puede afectar muchas áreas de la vida.",
-                      "El comportamiento de riesgo no tiene consecuencias."
+                      "Al evaluar un riesgo conviene considerar la probabilidad del daño y su posible gravedad.",
+                      "Al evaluar un riesgo conviene considerar la probabilidad del daño y su posible popularidad."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La presión de grupo influye en el comportamiento de los jóvenes.",
-                      "Los medios de comunicación no influyen en el comportamiento juvenil."
+                      "Mostrar la emoción de una conducta arriesgada sin mostrar sus consecuencias ofrece una imagen parcial.",
+                      "Mostrar la emoción de una conducta arriesgada sin mostrar sus consecuencias ofrece una imagen completa."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los jóvenes a menudo buscan nuevas experiencias.",
-                      "La gestión de riesgos no es importante."
+                      "Eliminar un peligro evitable antes de que cause daño es una medida de prevención.",
+                      "Eliminar un peligro evitable antes de que cause daño es una medida de reparación posterior."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué es el comportamiento de riesgo?",
+                    "question": "Al evaluar un riesgo conviene considerar la probabilidad del daño y su posible ___.",
                     "answers": [
-                      "Acciones asociadas con un posible daño (r)",
-                      "Decisiones basadas únicamente en emociones",
-                      "Acciones seguras y sin consecuencias"
+                      "gravedad",
+                      "popularidad",
+                      "certeza"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué influye en el comportamiento de riesgo de los jóvenes?",
+                    "question": "Un grupo de pares puede presionar para que alguien asuma un riesgo, pero también puede ___.",
                     "answers": [
-                      "La presión de grupo (r)",
-                      "La ausencia de responsabilidad",
-                      "El deseo de evitar nuevas experiencias"
+                      "desaconsejarlo",
+                      "garantizar que no habrá daño",
+                      "eliminar el azar"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué se presenta como “cool” en los medios de comunicación?",
+                    "question": "Mostrar la emoción de una conducta arriesgada sin mostrar sus consecuencias ofrece una imagen ___.",
                     "answers": [
-                      "Acciones arriesgadas (r)",
-                      "Comportamientos responsables",
-                      "Mensajes de precaución"
+                      "parcial",
+                      "completa",
+                      "independiente de toda selección"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Cuál es un peligro del comportamiento de riesgo?",
+                    "question": "Evaluar un incidente sin lesiones puede revelar un ___ que sigue presente.",
                     "answers": [
-                      "Accidentes o daños a la salud (r)",
-                      "Falta de motivación para actuar",
-                      "Aumento de la curiosidad por nuevas actividades"
+                      "peligro",
+                      "diagnóstico inevitable",
+                      "daño demostrado"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué puede hacer la gestión de riesgos?",
+                    "question": "Eliminar un peligro evitable antes de que cause daño es una medida de ___.",
                     "answers": [
-                      "Identificar y controlar los peligros (r)",
-                      "Aumentar la presión de grupo",
-                      "Promover comportamientos irresponsables"
+                      "prevención",
+                      "reparación posterior",
+                      "ocultamiento"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué puede influir en cómo se evalúan los riesgos?",
+                    "question": "Si una decisión puede dañar también a otras personas, la evaluación debe incluir sus posibles ___.",
                     "answers": [
-                      "Las experiencias personales (r)",
-                      "La influencia de los medios de comunicación",
-                      "Las emociones de los amigos"
+                      "consecuencias para terceros",
+                      "ganancias para quien decide únicamente",
+                      "fechas del calendario"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

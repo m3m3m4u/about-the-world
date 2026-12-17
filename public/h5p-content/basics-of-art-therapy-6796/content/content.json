@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Therapy* - treatment to improve mental health\n*Art therapy* - therapy using art for emotional expression\n*Creative process* - steps taken to create artwork\n*Emotional blockages* - mental obstacles affecting feelings",
+                "textField": "*Therapy* - treatment to improve mental health\n*Art therapy* - therapeutic use of art-making with a qualified art therapist\n*Creative process* - steps taken to create artwork\n*Barriers to expression* - difficulties that make it hard for a person to share thoughts or feelings",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Art therapy helps ...* - ... people express their emotions creatively.\n*Children often use ...* - ... art to express difficult feelings.\n*Therapists ensure ...* - ... a safe environment for clients.",
+                "textField": "Art therapy involves art-making within a *therapeutic* relationship, not just taking an art class.\nA session may use drawing, painting or clay as a means of *expression*.\nA therapist may adapt materials to a client's sensory or physical *needs*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Imagination can help ...* - ... children cope with hard situations.\n*Art therapy allows ...* - ... people to explore their inner world.\n*The therapist guides  ...* - ...  the creative process in sessions.",
+                "textField": "A therapist can invite a client to explain what an image means rather than impose a fixed *interpretation*.\nWhether an activity is useful is assessed against goals agreed with the *client*.\nA person can take part without prior technical *skill* in drawing or painting.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Art therapy helps express emotions creatively.",
-                      "Art therapy focuses on perfecting artworks."
+                      "Art therapy involves art-making within a therapeutic relationship, not just taking an art class.",
+                      "Art therapy involves art-making within a commercial relationship, not just taking an art class."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Children find it easier to express emotions through art.",
-                      "No materials are used in art therapy sessions."
+                      "A therapist may adapt materials to a client's sensory or physical needs.",
+                      "A therapist may adapt materials to a client's sensory or physical test score in art history."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Art therapy can aid in overcoming emotional barriers.",
-                      "Art therapy is only for people with mental health issues."
+                      "Whether an activity is useful is assessed against goals agreed with the client.",
+                      "Whether an activity is useful is assessed against goals agreed with the art buyer."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What is the main focus of art therapy?",
+                    "question": "Art therapy involves art-making within a ___ relationship, not just taking an art class.",
                     "answers": [
-                      "Emotional expression through art",
-                      "Creating perfect artworks",
-                      "Only the final result"
+                      "therapeutic",
+                      "commercial",
+                      "competitive"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What materials are commonly used in art therapy?",
+                    "question": "A session may use drawing, painting or clay as a means of ___.",
                     "answers": [
-                      "Paints, clay, and paper",
-                      "Just pencils and paper",
-                      "Only digital tools"
+                      "expression",
+                      "grading artistic talent",
+                      "selling work"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "Who can benefit from art therapy?",
+                    "question": "A therapist may adapt materials to a client's sensory or physical ___.",
                     "answers": [
-                      "People of all ages",
-                      "Only children",
-                      "Only people with mental illnesses"
+                      "needs",
+                      "test score in art history",
+                      "favourite museum alone"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What is the role of the art therapist?",
+                    "question": "A therapist can invite a client to explain what an image means rather than impose a fixed ___.",
                     "answers": [
-                      "Guide the client through the process",
-                      "Evaluate the client’s artistic skills",
-                      "Teach clients to draw"
+                      "interpretation",
+                      "paper size",
+                      "paint colour"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What does art therapy help release?",
+                    "question": "Whether an activity is useful is assessed against goals agreed with the ___.",
                     "answers": [
-                      "Emotional blockages",
-                      "Creative frustration",
-                      "Physical tension"
+                      "client",
+                      "art buyer",
+                      "museum curator"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "How is art therapy often used?",
+                    "question": "A person can take part without prior technical ___ in drawing or painting.",
                     "answers": [
-                      "As a complementary treatment",
-                      "To replace all other therapies",
-                      "To create professional art pieces"
+                      "skill",
+                      "ownership",
+                      "competition"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*National Monument* - geschütztes historisches Denkmal\n*Freiheitsstatue* - Symbol für Freiheit und Demokratie\n*Liberty Island* - Insel im Hafen von New York\n*Ellis Island* - ehemalige Einwanderungsstation, jetzt Museum",
+                "textField": "*National Monument* - US-Schutzkategorie für bedeutende Natur- und Kulturstätten\n*Freiheitsstatue* - Symbol für Freiheit und Demokratie\n*Liberty Island* - Insel im Hafen von New York\n*Ellis Island* - ehemalige Einwanderungsstation, jetzt Museum",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Einwanderung* - Ankunft von Menschen in ein Land\n*Bundesregierung* - zentrale Regierung der Vereinigten Staaten\n*Exklave* - Gebiet umgeben von anderem Staat\n*Landgewinnung* - künstliche Vergrößerung von Inseln",
+                "textField": "*Einwanderung* - Zuzug von Menschen in ein anderes Land, um dort zu leben\n*Bundesregierung* - zentrale Regierung der Vereinigten Staaten\n*Exklave* - Gebiet umgeben von anderem Staat\n*Landgewinnung* - künstliche Vergrößerung von Inseln",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Freiheitsstatue steht auf ...* - ... Liberty Island im Hafen.\n*Ellis Island war ...* - ... früher eine wichtige Einwanderungsstation.\n*Präsident Coolidge machte ...* - ... Liberty Island 1924 zum National Monument.",
+                "textField": "Ellis Island kam 1965 zum National Monument hinzu. Zuvor war die Insel vor allem Standort *einer Einwanderungsstation*.\nDie Freiheitsstatue und die historische Einwanderungsstation befinden sich *auf zwei verschiedenen Inseln*.\nDer Zusammenhang zwischen Freiheitsstatue und Einwanderung wird unter anderem durch *Emma Lazarus’ Gedicht „The New Colossus“* vermittelt.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Johnson fügte 1965 ...* - ... Ellis Island zum Monument hinzu.\n*Landgewinnung erweiterte ...* - ... die Fläche von Ellis Island deutlich.\n*Der National Park Service sorgt ...* - ... für Pflege und Instandhaltung.",
+                "textField": "Die Freiheitsstatue wurde 1886 auf der heutigen *Liberty Island* eingeweiht.\nDie Einwanderungsstation auf Ellis Island nahm *1892* ihre Arbeit auf.\nBeide Inseln werden im Rahmen des National Monuments vom *National Park Service* betreut.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Die Freiheitsstatue wurde 1886 eingeweiht.",
-                      "Liberty Island liegt in Kalifornien."
+                      "Ellis Island kam 1965 zum National Monument hinzu. Zuvor war die Insel vor allem Standort einer Einwanderungsstation.",
+                      "Ellis Island kam 1965 zum National Monument hinzu. Zuvor war die Insel vor allem Standort des Sockels der Freiheitsstatue."
                     ],
                     "subContentId": "c2bd8e95-1713-4fbd-b94d-4d508851c408",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Ellis Island war von 1892 bis 1954 Einwanderungsstation.",
-                      "Ellis Island ist ein Naturpark."
+                      "Die Freiheitsstatue und die historische Einwanderungsstation befinden sich auf zwei verschiedenen Inseln.",
+                      "Die Freiheitsstatue und die historische Einwanderungsstation befinden sich beide auf Liberty Island."
                     ],
                     "subContentId": "36ac3dc7-56de-451c-bf02-fdc985d4c63b",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Liberty Island gehörte seit 1800 der Bundesregierung.",
-                      "Die Statue stammt aus Deutschland."
+                      "Der Zusammenhang zwischen Freiheitsstatue und Einwanderung wird unter anderem durch Emma Lazarus’ Gedicht „The New Colossus“ vermittelt.",
+                      "Der Zusammenhang zwischen Freiheitsstatue und Einwanderung wird unter anderem durch die Unabhängigkeitserklärung im Original auf Ellis Island vermittelt."
                     ],
                     "subContentId": "336d3d10-5a0e-4a84-9548-e744521abb15",
                     "tip": ""
@@ -697,11 +697,11 @@
                 },
                 "choices": [
                   {
-                    "question": "Wo befindet sich die Freiheitsstatue?",
+                    "question": "Die Freiheitsstatue steht auf ___.",
                     "answers": [
-                      "auf Liberty Island",
-                      "auf Ellis Island",
-                      "in New Jersey"
+                      "Liberty Island im New Yorker Hafen",
+                      "Ellis Island bei der ehemaligen Einwanderungsstation",
+                      "Governors Island südlich von Manhattan"
                     ],
                     "subContentId": "2a434863-cecf-4d7c-8e13-c6ef015b5d60"
                   },
@@ -715,38 +715,38 @@
                     "subContentId": "5a3a61bd-58eb-45c1-904a-24520aca2dbb"
                   },
                   {
-                    "question": "Welche Insel wurde 1965 Teil des Monuments?",
+                    "question": "Ellis Island kam 1965 zum National Monument hinzu. Zuvor war die Insel vor allem Standort ___.",
                     "answers": [
-                      "Ellis Island",
-                      "Liberty Island",
-                      "Bedloe’s Island"
+                      "einer Einwanderungsstation",
+                      "des Sockels der Freiheitsstatue",
+                      "des ersten US-Kongresses"
                     ],
                     "subContentId": "481a7ba9-1e3f-4476-8d70-d47d46e503aa"
                   },
                   {
-                    "question": "Wer erweiterte 1937 das National Monument?",
+                    "question": "Die Freiheitsstatue und die historische Einwanderungsstation befinden sich ___.",
                     "answers": [
-                      "Franklin D. Roosevelt",
-                      "Calvin Coolidge",
-                      "Lyndon B. Johnson"
+                      "auf zwei verschiedenen Inseln",
+                      "beide auf Liberty Island",
+                      "beide auf Ellis Island"
                     ],
                     "subContentId": "3f253a27-4c9e-4e4d-b3ed-e3055e78ab0d"
                   },
                   {
-                    "question": "Welche Behörde verwaltet das Monument?",
+                    "question": "Die US-Behörde, die das National Monument betreut, heißt ___.",
                     "answers": [
                       "National Park Service",
-                      "Bundesregierung",
-                      "New York State"
+                      "Census Bureau",
+                      "Federal Reserve"
                     ],
                     "subContentId": "7e7e02bb-d832-4eeb-9271-08d6a453b2c8"
                   },
                   {
-                    "question": "Was symbolisiert die Freiheitsstatue?",
+                    "question": "Der Zusammenhang zwischen Freiheitsstatue und Einwanderung wird unter anderem durch ___ vermittelt.",
                     "answers": [
-                      "Freiheit und Demokratie",
-                      "Krieg und Eroberung",
-                      "Handel und Wirtschaft"
+                      "Emma Lazarus’ Gedicht „The New Colossus“",
+                      "die Unabhängigkeitserklärung im Original auf Ellis Island",
+                      "den amtlichen Pass jedes Einreisenden in der Krone"
                     ],
                     "subContentId": "3743a5e8-d196-422f-95cb-50da770ec1b2"
                   }

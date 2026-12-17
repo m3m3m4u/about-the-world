@@ -34,42 +34,20 @@
       {
         "elements": [
           {
-            "x": 0,
-            "y": 0,
-            "width": 100,
-            "height": 99.99677234719216,
+            "x": 3,
+            "y": 4,
+            "width": 94,
+            "height": 92,
             "action": {
-              "library": "H5P.Video 1.6",
-              "params": {
-                "visuals": {
-                  "fit": true,
-                  "controls": true
-                },
-                "playback": {
-                  "autoplay": false,
-                  "loop": false
-                },
-                "l10n": {
-                  "name": "Video",
-                  "loading": "Videoplayer lädt...",
-                  "noPlayers": "Keine Videoplayer gefunden, die das vorliegende Videoformat unterstützen.",
-                  "noSources": "Es wurden für das Video keine Quellen angegeben.",
-                  "aborted": "Das Abspielen des Videos wurde abgebrochen.",
-                  "networkFailure": "Netzwerkfehler.",
-                  "cannotDecode": "Dekodierung des Mediums nicht möglich.",
-                  "formatNotSupported": "Videoformat wird nicht unterstützt.",
-                  "mediaEncrypted": "Medium verschlüsselt.",
-                  "unknownError": "Unbekannter Fehler.",
-                  "invalidYtId": "Ungültige YouTube-ID.",
-                  "unknownYtId": "Video mit dieser YouTube-ID konnte nicht gefunden werden.",
-                  "restrictedYt": "Der Besitzer dieses Videos erlaubt kein Einbetten."
-                }
+              "library": "H5P.AdvancedText 1.1",
+              "metadata": {
+                "contentType": "Text",
+                "license": "U",
+                "title": "Vom Aargau zur europäischen Dynastie"
               },
               "subContentId": "7578032f-80c7-44d1-b633-38578171e43c",
-              "metadata": {
-                "contentType": "Video",
-                "license": "U",
-                "title": "Unbenannt: Video"
+              "params": {
+                "text": "<p><strong>Vom Aargau zur europäischen Dynastie</strong></p>\n<p>Die Stammburg der Habsburger liegt im heutigen Schweizer Kanton Aargau. Rudolf I. wurde 1273 zum römisch-deutschen König gewählt. Er wurde nicht zum Kaiser gekrönt.</p>\n<p>In der Schlacht auf dem Marchfeld besiegte Rudolf I. 1278 Ottokar II. von Böhmen. Rudolf I. belehnte seine Söhne 1282 mit den Herzogtümern Österreich und Steiermark.</p>\n<p>Maximilian I. heiratete 1477 Maria von Burgund. So gewann das Haus Habsburg Ansprüche auf ihre Länder, nicht aber dauerhaft das gesamte burgundische Erbe. Karl V. regierte ab 1516 die spanischen Königreiche gemeinsam mit seiner Mutter Johanna; sein Herrschaftsbereich umfasste auch Besitzungen in Amerika.</p>\n<p>Auf die Königswahl von 1519 folgte 1530 die Kaiserkrönung Karls V. in Bologna. Nach Karls Abdankung trat sein Bruder Ferdinand I. die Nachfolge im Reich an. Karls Sohn Philipp II. übernahm unter anderem die spanischen Königreiche.</p>\n<p><strong>Quellen:</strong> <a href=\"https://www.museumaargau.ch/schloss-habsburg/schloss-und-geschichte\" target=\"_blank\" rel=\"noopener noreferrer\">Museum Aargau: Schloss Habsburg</a> · <a href=\"https://www.habsburger.net/de/kapitel/die-habsburger-uebernehmen-die-herrschaft-oesterreich\" target=\"_blank\" rel=\"noopener noreferrer\">Die Welt der Habsburger: Rudolf I. und Österreich</a> · <a href=\"https://www.habsburger.net/en/chapter/reuniting-habsburg-lands-maximilian-i\" target=\"_blank\" rel=\"noopener noreferrer\">Die Welt der Habsburger: Maximilian I.</a> · <a href=\"https://www.habsburger.net/de/personen/habsburger-herrscher/karl-v\" target=\"_blank\" rel=\"noopener noreferrer\">Die Welt der Habsburger: Karl V.</a></p>\n"
               }
             },
             "alwaysDisplayComments": false,
@@ -127,7 +105,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Adelsfamilie* - eine Gruppe verwandter Menschen von hohem Rang\n*Stammsitz* - Hauptwohnsitz oder -gebäude einer Familie\n*Gebiete* - Regionen oder Länder",
+                "textField": "*Aargau* – In welchem heutigen Schweizer Kanton liegt die Stammburg der Habsburger?\n*1273* – In welchem Jahr wurde Rudolf I. zum römisch-deutschen König gewählt?\n*Ottokar II. von Böhmen* – Welchen Gegner besiegte Rudolf I. 1278 auf dem Marchfeld?\n*Österreich und Steiermark* – Welche Herzogtümer übertrug Rudolf I. 1282 seinen Söhnen?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -219,7 +197,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Territorien* - Land oder Region unter der Kontrolle eines Landes oder Herrschers\n*Neuzeit* - Epoche ab 1500\n*Aufstieg* - einen höheren Rang / mehr Ansehn und Macht erreichen",
+                "textField": "*Maria von Burgund* – Wen heiratete Maximilian I. im Jahr 1477?\n*die spanischen Königreiche* – Welche Länder regierte Karl V. schon vor seiner Königswahl im Reich 1519?\n*1530* – In welchem Jahr wurde Karl V. in Bologna zum Kaiser gekrönt?\n*Ferdinand I.* – Wie hieß der Bruder Karls V., dem nach dessen Abdankung die Kaiserwürde zufiel?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -311,7 +289,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Habsburger stammen ursprünglich* - aus der Schweiz.\n*Rudolf I. wurde im 13. Jahrhundert* - zum König gewählt.\n*Sie erweiterten ihre Macht* - durch strategische Ehen.",
+                "textField": "Die Stammburg der Habsburger liegt im heutigen Schweizer Kanton *Aargau*.\nRudolf I. wurde *1273* zum römisch-deutschen König gewählt. Er wurde nicht zum Kaiser gekrönt.\nIn der Schlacht auf dem Marchfeld besiegte Rudolf I. 1278 *Ottokar II. von Böhmen*.\nRudolf I. belehnte seine Söhne 1282 mit den Herzogtümern *Österreich und Steiermark*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -403,7 +381,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Im 15. Jahrhundert erwarb Maximilian I.* - Burgund durch Heirat.\n*Ihre Macht begann im* - 18. Jahrhundert zu schwinden.\n*Im 20. Jahrhundert endete* - die Habsburger Macht endgültig.\n*Die Habsburger haben die* - europäische Geschichte nachhaltig beeinflusst.",
+                "textField": "Maximilian I. heiratete 1477 *Maria von Burgund*. So gewann das Haus Habsburg Ansprüche auf ihre Länder, nicht aber dauerhaft das gesamte burgundische Erbe.\nKarl V. regierte ab 1516 *die spanischen Königreiche* gemeinsam mit seiner Mutter Johanna; sein Herrschaftsbereich umfasste auch Besitzungen in Amerika.\nAuf die Königswahl von 1519 folgte *1530* die Kaiserkrönung Karls V. in Bologna.\nNach Karls Abdankung trat sein Bruder *Ferdinand I.* die Nachfolge im Reich an. Karls Sohn Philipp II. übernahm unter anderem die spanischen Königreiche.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -461,7 +439,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:1.5em;\"><strong>Wahr oder falsch?</strong></span></p>\n"
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Richtig oder falsch?</strong></span></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -506,48 +484,48 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Die Habsburger stammen ursprünglich aus der Schweiz.",
-                      "Die Habsburger stammen ursprünglich aus Deutschland."
+                      "Die Stammburg der Habsburger liegt im heutigen Schweizer Kanton Aargau.",
+                      "Die Stammburg der Habsburger liegt im heutigen Schweizer Kanton Bern."
                     ],
                     "subContentId": "1a85dc47-1353-4366-8123-e0f4493fcfcb",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Rudolf I. von Habsburg war römisch-deutscher König.",
-                      "Die Habsburger begannen als mächtige Adelsfamilie."
+                      "Rudolf I. wurde 1273 zum römisch-deutschen König gewählt. Er wurde nicht zum Kaiser gekrönt.",
+                      "Rudolf I. wurde 1282 zum römisch-deutschen König gewählt. Er wurde nicht zum Kaiser gekrönt."
                     ],
                     "subContentId": "1860710b-a118-4a20-8fb4-944955379633",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die Habsburger erweiterten ihre Macht durch strategische Ehen.",
-                      "Maximilian I. erwarb durch Eroberung Burgund."
+                      "In der Schlacht auf dem Marchfeld besiegte Rudolf I. 1278 Ottokar II. von Böhmen.",
+                      "In der Schlacht auf dem Marchfeld besiegte Rudolf I. 1278 Karl den Kühnen."
                     ],
                     "subContentId": "51b7baed-5667-4841-8724-a6e1dc61757a",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Maximilian I. erwarb durch Heirat Burgund.",
-                      "Die Habsburger behielten ihre Macht bis ins 21. Jahrhundert."
+                      "Rudolf I. belehnte seine Söhne 1282 mit den Herzogtümern Österreich und Steiermark.",
+                      "Rudolf I. belehnte seine Söhne 1282 mit den Herzogtümern Bayern und Sachsen."
                     ],
                     "subContentId": "a9af5b4f-a4c7-4b80-8224-80b9465fa77b",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die Habsburger verloren im 19. Jahrhundert ihre spanischen Territorien.",
-                      "Die Habsburger verloren nie ihre Kontrolle über das Heilige Römische Reich."
+                      "Maximilian I. heiratete 1477 Maria von Burgund. So gewann das Haus Habsburg Ansprüche auf ihre Länder, nicht aber dauerhaft das gesamte burgundische Erbe.",
+                      "Maximilian I. heiratete 1477 Isabella von Kastilien. So gewann das Haus Habsburg Ansprüche auf ihre Länder, nicht aber dauerhaft das gesamte burgundische Erbe."
                     ],
                     "subContentId": "ce12ff3d-5b6b-46e2-b830-7a350fd5cfea",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Das Haus Habsburg hatte im 20. Jahrhundert keine Macht mehr.",
-                      "Karl V. war nur König von Spanien."
+                      "Karl V. regierte ab 1516 die spanischen Königreiche gemeinsam mit seiner Mutter Johanna; sein Herrschaftsbereich umfasste auch Besitzungen in Amerika.",
+                      "Karl V. regierte ab 1516 die Königreiche England und Schottland gemeinsam mit seiner Mutter Johanna; sein Herrschaftsbereich umfasste auch Besitzungen in Amerika."
                     ],
                     "subContentId": "bc02636c-7973-4633-be72-776a87319761",
                     "tip": ""
@@ -641,74 +619,74 @@
                 },
                 "choices": [
                   {
-                    "question": "Woher stammen die Habsburger ursprünglich?",
+                    "question": "In welchem heutigen Schweizer Kanton liegt die Stammburg der Habsburger?",
                     "answers": [
-                      "Schweiz",
-                      "Deutschland",
-                      "Österreich"
+                      "Aargau",
+                      "Bern",
+                      "Tessin"
                     ],
                     "subContentId": "3e614274-c8fe-4d3b-b3d4-6760e51d62e3"
                   },
                   {
-                    "question": "Wer war Rudolf I.?",
+                    "question": "In welchem Jahr wurde Rudolf I. zum römisch-deutschen König gewählt?",
                     "answers": [
-                      "römisch-deutscher König",
-                      "Bischof von Wien",
-                      "Kaiser von Russland"
+                      "1273",
+                      "1282",
+                      "1477"
                     ],
                     "subContentId": "a6bd4f63-62bd-46d3-ab81-28230b776197"
                   },
                   {
-                    "question": "In welchem Jahrhundert wurde Rudolf I. König?",
+                    "question": "Welchen Gegner besiegte Rudolf I. 1278 auf dem Marchfeld?",
                     "answers": [
-                      "13. Jahrhundert",
-                      "12. Jahrhundert",
-                      "14. Jahrhundert"
+                      "Ottokar II. von Böhmen",
+                      "Karl den Kühnen",
+                      "Franz I. von Frankreich"
                     ],
                     "subContentId": "d9f1d87e-eea8-4809-963d-4d76b1c14903"
                   },
                   {
-                    "question": "Welches Gebiet erwarben die Habsburger im 13. Jahrhundert?",
+                    "question": "Welche Herzogtümer übertrug Rudolf I. 1282 seinen Söhnen?",
                     "answers": [
-                      "Österreich",
-                      "Bayern",
-                      "Burgund"
+                      "Österreich und Steiermark",
+                      "Bayern und Sachsen",
+                      "Burgund und Lothringen"
                     ],
                     "subContentId": "cd11028d-519b-4d20-8edd-59fbab9422fc"
                   },
                   {
-                    "question": "Wie haben die Habsburger ihre Macht erweitert?",
+                    "question": "Wen heiratete Maximilian I. im Jahr 1477?",
                     "answers": [
-                      "durch Ehen",
-                      "durch Kriege",
-                      "durch Handel"
+                      "Maria von Burgund",
+                      "Isabella von Kastilien",
+                      "Maria Theresia"
                     ],
                     "subContentId": "772a03a8-549c-40e4-901f-2c9899b6d8dd"
                   },
                   {
-                    "question": "Wer erwarb Burgund durch Heirat?",
+                    "question": "Welche Länder regierte Karl V. schon vor seiner Königswahl im Reich 1519?",
                     "answers": [
-                      "Maximilian I.",
-                      "Karl V.",
-                      "Ferdinand II."
+                      "die spanischen Königreiche",
+                      "die Königreiche England und Schottland",
+                      "die Königreiche Polen und Ungarn"
                     ],
                     "subContentId": "30d5ec05-ac91-438d-88c3-796c94c707ba"
                   },
                   {
-                    "question": "Welches riesige Reich beherrschte Karl V.?",
+                    "question": "In welchem Jahr wurde Karl V. in Bologna zum Kaiser gekrönt?",
                     "answers": [
-                      "Heiliges Römisches Reich",
-                      "Römisches Reich",
-                      "Byzantinisches Reich"
+                      "1530",
+                      "1519",
+                      "1556"
                     ],
                     "subContentId": "2073d8ed-d6ba-455e-8059-5bdc40840de2"
                   },
                   {
-                    "question": "Welcher Krieg schwächte die Macht der Habsburger in Europa?",
+                    "question": "Wie hieß der Bruder Karls V., dem nach dessen Abdankung die Kaiserwürde zufiel?",
                     "answers": [
-                      "Dreißigjähriger Krieg",
-                      "Hundertjähriger Krieg",
-                      "Napoleonische Kriege"
+                      "Ferdinand I.",
+                      "Philipp II.",
+                      "Maximilian I."
                     ],
                     "subContentId": "7cfd956e-9e15-4427-92fd-764b22d498a4"
                   }

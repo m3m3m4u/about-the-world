@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Metropolregion* - großes urbanes Ballungsgebiet\n*Bundesstaat* - Teil eines Landes mit eigener Verwaltung\n*County* - Verwaltungsbezirk in den USA\n*Vorort* - Stadt nahe der Großstadt",
+                "textField": "*Metropolregion* - städtischer Kernraum und umliegende Gebiete, die etwa durch Pendelströme eng verbunden sind\n*Bundesstaat* - Teil eines Landes mit eigener Verwaltung\n*County* - Verwaltungsbezirk in den USA\n*Vorort* - Stadt nahe der Großstadt",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Chicago ist die größte Stadt ...* - ... in der Metropolregion.\n*Viele Menschen pendeln täglich ...* - ... nach Chicago zum Arbeiten.\n*Cook County hat etwa ...* - ... 5,2 Millionen Einwohner insgesamt.",
+                "textField": "Eine Bevölkerungszahl für „Chicagoland“ braucht ein Bezugsjahr und eine *Angabe der zugrunde gelegten Gebietsgrenzen*.\nZur Metropolregion im Raum Chicago gehören außer Gebieten in Illinois auch Countys im Nordwesten von *Indiana*.\nGary liegt im Indiana-Teil der Metropolregion am *Michigansee*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Metropolregion umfasst Illinois ...* - ... und Indiana sowie ehemalige Counties.\n*Aurora ist eine Stadt ...* - ... mit über 100.000 Einwohnern.\n*Die Region hat sich stark ...* - ... seit 1950 vergrößert und verändert.",
+                "textField": "Chicago ist die *Kernstadt* der Metropolregion am Michigansee.\nDie Stadt Chicago liegt überwiegend in *Cook County*.\nDas Straßen-, Bahn- und Flughafennetz trägt zur Bedeutung der Region als *Verkehrsknoten* bei.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Chicagoland liegt in den USA.",
-                      "Kenosha County gehört seit 2023 dazu."
+                      "Eine Bevölkerungszahl für „Chicagoland“ braucht ein Bezugsjahr und eine Angabe der zugrunde gelegten Gebietsgrenzen.",
+                      "Eine Bevölkerungszahl für „Chicagoland“ braucht ein Bezugsjahr und das Baujahr des höchsten Gebäudes."
                     ],
                     "subContentId": "705335c0-1df0-4677-9406-445649c13df7",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Chicago ist die größte Stadt der Region.",
-                      "Chicago liegt in Wisconsin."
+                      "Zur Metropolregion im Raum Chicago gehören außer Gebieten in Illinois auch Countys im Nordwesten von Indiana.",
+                      "Zur Metropolregion im Raum Chicago gehören außer Gebieten in Illinois auch Countys im Nordwesten von Ohio."
                     ],
                     "subContentId": "569fea7b-e225-4769-b268-f45bf15f7f1b",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Cook County hat 5,2 Millionen Einwohner.",
-                      "Die Region hat 15 Millionen Einwohner."
+                      "Gary liegt im Indiana-Teil der Metropolregion am Michigansee.",
+                      "Gary liegt im Indiana-Teil der Metropolregion am Eriesee."
                     ],
                     "subContentId": "179f98da-70ee-4943-bd47-3d028092fc82",
                     "tip": ""
@@ -697,11 +697,11 @@
                 },
                 "choices": [
                   {
-                    "question": "Wie viele Menschen leben in Chicagoland 2023?",
+                    "question": "Eine Bevölkerungszahl für „Chicagoland“ braucht ein Bezugsjahr und ___.",
                     "answers": [
-                      "9,4 Millionen",
-                      "9,6 Millionen",
-                      "5,3 Millionen"
+                      "eine Angabe der zugrunde gelegten Gebietsgrenzen",
+                      "das Baujahr des höchsten Gebäudes",
+                      "die Anzahl der Flughäfen als Ersatz für die Zählung"
                     ],
                     "subContentId": "5f6c7bbc-56a0-4515-9930-9cbf494a4f33"
                   },
@@ -715,29 +715,29 @@
                     "subContentId": "f59baea5-2f75-4aaa-bb7e-1afe952af502"
                   },
                   {
-                    "question": "Welches County ist das größte?",
+                    "question": "Cook County ist das bevölkerungsreichste County der Region und umfasst ___.",
                     "answers": [
-                      "Cook County",
-                      "DeKalb County",
-                      "Lake County"
+                      "die Kernstadt Chicago zu großen Teilen sowie zahlreiche Vororte",
+                      "sämtliche Countys der Metropolregion",
+                      "ausschließlich Ortschaften im Bundesstaat Indiana"
                     ],
                     "subContentId": "7f5593c8-11ca-4611-8618-9b37c8d09f1d"
                   },
                   {
-                    "question": "Welche Bundesstaaten gehören zur Region?",
+                    "question": "Zur Metropolregion im Raum Chicago gehören außer Gebieten in Illinois auch Countys im Nordwesten von ___.",
                     "answers": [
-                      "Illinois und Indiana",
-                      "Wisconsin und Michigan",
-                      "Illinois und Wisconsin"
+                      "Indiana",
+                      "Ohio",
+                      "Iowa"
                     ],
                     "subContentId": "fbfe6636-2666-4d42-b961-abd3604e1804"
                   },
                   {
-                    "question": "Welche Städte haben über 100.000 Einwohner?",
+                    "question": "Gary liegt im Indiana-Teil der Metropolregion am ___.",
                     "answers": [
-                      "Aurora, Gary, Joliet, Naperville",
-                      "Barrington, Batavia, Elgin, Aurora",
-                      "Chicago, Naperville, Barrington, Joliet"
+                      "Michigansee",
+                      "Eriesee",
+                      "Ontariosee"
                     ],
                     "subContentId": "29e7da04-c6b2-4f3b-af4c-3236dec862b9"
                   },

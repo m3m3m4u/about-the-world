@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Gouverneursrat* - Leitungsgremium mit sieben Mitgliedern\n*Bezirke* - Regionen mit eigener Fed-Bank\n*Mitgliedsbanken* - Private Banken im Fed-System\n*Finanzkrise* - Wirtschaftliche Notlage großer Geldmengen",
+                "textField": "*Gouverneursrat* - Leitungsgremium, das nach dem vorgesehenen Aufbau sieben Sitze hat\n*Bezirke* - Regionen mit eigener Fed-Bank\n*Mitgliedsbanken* - Private Banken im Fed-System\n*Finanzkrise* - schwere Störung von Finanzmärkten oder Finanzinstituten mit möglichen Folgen für die Realwirtschaft",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Fed überwacht Banken ...* - ... in allen Bezirken der USA.\n*Der Offenmarktausschuss entscheidet ...* - ... über Zinssätze der Nation.\n*Jede regionale Bank ...* - ... kümmert sich um ihre Finanzen.",
+                "textField": "Offenmarktgeschäfte der Federal Reserve werden durch den Handelsschreibtisch bei *der Federal Reserve Bank of New York* ausgeführt.\nDer Gouverneursrat der Federal Reserve hat nach dem vorgesehenen Aufbau *sieben Sitze*.\nDie frühere einheitliche Dividendenregel für Mitgliedsbanken wurde durch eine Regelung ersetzt, die *nach Bankgröße unterscheidet*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Paul Warburg half ...* - ... die Fed zu planen 1913.\n*Mitgliedsbanken zahlen Dividende ...* - ... meist sechs Prozent jährlich.\n*Die Bank von Chicago ...* - ... liegt im Staat Illinois.",
+                "textField": "Der Federal Reserve Act wurde im Jahr *1913* verabschiedet.\nDie Federal Reserve besteht aus *zwölf* regionalen Reserve Banks und dem Gouverneursrat in Washington.\nDer Offenmarktausschuss wird kurz *FOMC* genannt.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Die Fed wurde 1913 gegründet.",
-                      "Die Fed liegt in New York City."
+                      "Offenmarktgeschäfte der Federal Reserve werden durch den Handelsschreibtisch bei der Federal Reserve Bank of New York ausgeführt.",
+                      "Offenmarktgeschäfte der Federal Reserve werden durch den Handelsschreibtisch bei der Federal Reserve Bank of Chicago ausgeführt."
                     ],
                     "subContentId": "a16d8dab-6222-437c-8c35-2586c22007de",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die Bank von New York ist besonders wichtig.",
-                      "Jede Fed-Bank ist freiwillig Mitglied."
+                      "Der Gouverneursrat der Federal Reserve hat nach dem vorgesehenen Aufbau sieben Sitze.",
+                      "Der Gouverneursrat der Federal Reserve hat nach dem vorgesehenen Aufbau zwölf Sitze."
                     ],
                     "subContentId": "8547b60c-b880-4090-9967-4078ac7f104a",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die USA haben zwölf Fed-Bezirke.",
-                      "Der Gouverneursrat hat fünf Mitglieder."
+                      "Die frühere einheitliche Dividendenregel für Mitgliedsbanken wurde durch eine Regelung ersetzt, die nach Bankgröße unterscheidet.",
+                      "Die frühere einheitliche Dividendenregel für Mitgliedsbanken wurde durch eine Regelung ersetzt, die immer denselben Betrag an alle Banken auszahlt."
                     ],
                     "subContentId": "b811a553-4d8f-48b5-901b-dea5acdaf4ed",
                     "tip": ""
@@ -706,20 +706,20 @@
                     "subContentId": "e5a9028e-4fb6-42bb-aabe-8ff0b68daa0c"
                   },
                   {
-                    "question": "Welche Bank ist am wichtigsten?",
+                    "question": "Offenmarktgeschäfte der Federal Reserve werden durch den Handelsschreibtisch bei ___ ausgeführt.",
                     "answers": [
-                      "New York",
-                      "Boston",
-                      "San Francisco"
+                      "der Federal Reserve Bank of New York",
+                      "der Federal Reserve Bank of Chicago",
+                      "dem US-Kongress"
                     ],
                     "subContentId": "6213bb25-0275-4c72-a064-694534b9ceb6"
                   },
                   {
-                    "question": "Wie viele Mitglieder hat der Gouverneursrat?",
+                    "question": "Der Gouverneursrat der Federal Reserve hat nach dem vorgesehenen Aufbau ___.",
                     "answers": [
-                      "Sieben",
-                      "Fünf",
-                      "Elf"
+                      "sieben Sitze",
+                      "zwölf Sitze",
+                      "fünfzig Sitze"
                     ],
                     "subContentId": "e0677594-1f91-4764-b196-e287e59b190f"
                   },
@@ -733,20 +733,20 @@
                     "subContentId": "a1625b45-3afb-49a7-9fc7-5365514eabcd"
                   },
                   {
-                    "question": "Wie oft trifft sich der FOMC?",
+                    "question": "Der Offenmarktausschuss tagt regulär achtmal im Jahr, kann aber ___.",
                     "answers": [
-                      "Acht Mal jährlich",
-                      "Zweimal jährlich",
-                      "Fünf Mal jährlich"
+                      "bei Bedarf weitere Sitzungen abhalten",
+                      "zusätzliche Beratungen grundsätzlich nie einberufen",
+                      "sich gesetzlich nur alle vier Jahre treffen"
                     ],
                     "subContentId": "b33a916c-425a-4cb4-b186-153dc52246c2"
                   },
                   {
-                    "question": "Welche Dividende erhalten Mitgliedsbanken?",
+                    "question": "Die frühere einheitliche Dividendenregel für Mitgliedsbanken wurde durch eine Regelung ersetzt, die ___.",
                     "answers": [
-                      "Sechs Prozent",
-                      "Drei Prozent",
-                      "Zehn Prozent"
+                      "nach Bankgröße unterscheidet",
+                      "immer denselben Betrag an alle Banken auszahlt",
+                      "von der Reihenfolge des Beitritts abhängt"
                     ],
                     "subContentId": "ea02f788-117b-4232-ab68-8cec3e520219"
                   }

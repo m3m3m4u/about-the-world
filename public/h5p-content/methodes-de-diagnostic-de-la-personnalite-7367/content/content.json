@@ -211,7 +211,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*Questionnaire* - ensemble de questions pour analyser la personnalité\n*Entretien* - conversation structurée pour comprendre la personnalité\n*Observation* - action de suivre attentivement un comportement\n*Méthode projective* - approche pour découvrir des traits inconscients",
+                "textField": "*Questionnaire* - ensemble de questions pour analyser la personnalité\n*Entretien* - conversation structurée pour comprendre la personnalité\n*Observation* - action de suivre attentivement un comportement\n*Méthode projective* - Épreuve à support ambigu utilisée pour formuler des hypothèses, sans valeur diagnostique à elle seule.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*Psychophysiologique* - étude des réactions physiques liées à la personnalité\n*Introspection* - auto-analyse des pensées et comportements\n*Longitudinal* - étude de l’évolution dans le temps\n*Test d’intelligence* - évaluation des capacités cognitives",
+                "textField": "*Psychophysiologique* - étude des réactions physiques liées à la personnalité\n*Introspection* - auto-analyse des pensées et comportements\n*Longitudinal* - étude de l’évolution dans le temps\n*Test d’intelligence* - Épreuve standardisée qui évalue des performances sur certaines tâches cognitives.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*Les questionnaires analysent la personnalité ...* - ... en fonction des comportements observés.\n*L’observation est une méthode efficace ...* - ... pour étudier les réactions émotionnelles.\n*Les tests d’intelligence mesurent la capacité cognitive ...* - ... et les compétences de raisonnement.",
+                "textField": "Pour interpréter un questionnaire de personnalité, on tient compte de l’usage *prévu, du contexte et des limites du test*.\nUn test d’intelligence se distingue d’un inventaire de personnalité parce qu’il évalue *des performances à des tâches cognitives*.\nUne interprétation tirée d’une méthode projective ne devrait pas *servir seule de base à un diagnostic*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*L’introspection aide à mieux comprendre ses ...* - ... propres pensées et comportements.\n*Les études longitudinales suivent les changements ...* - ... de la personnalité sur le long terme.\n*Les méthodes biographiques permettent d’analyser ...* - ... les décisions basées sur le passé.",
+                "textField": "Une étude *longitudinale* suit une évolution au cours du temps.\nUn *entretien* structuré pose des questions comparables sur des difficultés précises.\nUn *trait* mesuré par un questionnaire ne suffit pas à définir un trouble.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Le questionnaire aide à analyser la personnalité.",
-                      "L’observation consiste à poser des questions."
+                      "Pour interpréter un questionnaire de personnalité, on tient compte de l’usage prévu, du contexte et des limites du test.",
+                      "Pour interpréter un questionnaire de personnalité, on tient compte du seul score sans autre information."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Les entretiens structurés n’autorisent aucune liberté.",
-                      "Les études longitudinales ne suivent pas l’évolution."
+                      "Un test d’intelligence se distingue d’un inventaire de personnalité parce qu’il évalue des performances à des tâches cognitives.",
+                      "Un test d’intelligence se distingue d’un inventaire de personnalité parce qu’il évalue la manière dont on apprécie ses relations."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Les tests d’intelligence mesurent la capacité cognitive.",
-                      "Les méthodes projectives sont purement objectives."
+                      "Une interprétation tirée d’une méthode projective ne devrait pas servir seule de base à un diagnostic.",
+                      "Une interprétation tirée d’une méthode projective ne devrait pas être confrontée à d’autres données."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,20 +712,20 @@
                 },
                 "choices": [
                   {
-                    "question": "Que permet de faire un questionnaire ?",
+                    "question": "Pour interpréter un questionnaire de personnalité, on tient compte ___.",
                     "answers": [
-                      "Analyser la personnalité",
-                      "Évaluer l’intelligence",
-                      "Observer les comportements"
+                      "de l’usage prévu, du contexte et des limites du test",
+                      "du seul score sans autre information",
+                      "de l’idée qu’un résultat reste vrai dans tous les contextes"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Que mesure un test d’intelligence ?",
+                    "question": "Un test d’intelligence se distingue d’un inventaire de personnalité parce qu’il évalue ___.",
                     "answers": [
-                      "Les capacités cognitives",
-                      "Les émotions",
-                      "Les actions physiques"
+                      "des performances à des tâches cognitives",
+                      "la manière dont on apprécie ses relations",
+                      "un trouble de la personnalité à partir d’un chiffre"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
@@ -748,20 +748,20 @@
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Les méthodes projectives sont utilisées pour ?",
+                    "question": "Une interprétation tirée d’une méthode projective ne devrait pas ___.",
                     "answers": [
-                      "Explorer les traits inconscients",
-                      "Observer les comportements quotidiens",
-                      "Mesurer les réactions physiques"
+                      "servir seule de base à un diagnostic",
+                      "être confrontée à d’autres données",
+                      "être formulée avec prudence"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Quel rôle joue l’observation du comportement ?",
+                    "question": "Observer le comportement peut compléter un questionnaire en donnant des informations ___.",
                     "answers": [
-                      "Observer les réactions émotionnelles",
-                      "Analyser la performance intellectuelle",
-                      "Mesurer la capacité d’adaptation"
+                      "sur la conduite dans une situation définie",
+                      "sur des pensées qui n’ont pas été exprimées",
+                      "sur toutes les réactions possibles de la personne"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

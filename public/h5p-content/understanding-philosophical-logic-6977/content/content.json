@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Philosophical logic* - study of correct thinking principles\n*Argument* - logical reasoning leading to a conclusion\n*Inductive inference* - reasoning from specific cases to general conclusions\n*Deductive inference* - reasoning from general premises to a specific conclusion",
+                "textField": "*Philosophical logic* - inquiry into reasoning and concepts such as necessity, possibility and truth using tools of logic\n*Argument* - premises presented in support of a conclusion\n*Inductive inference* - reasoning that provides support for a conclusion without guaranteeing it\n*Deductive inference* - inference in which a valid form ensures a true conclusion whenever the premises are true",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Validity* - correctness of argument structure\n*Truth* - correspondence to reality\n*Fallacy* - mistaken belief or reasoning error\n*Premise* - statement that supports a conclusion",
+                "textField": "*Validity* - the property of a deductive argument whose premises cannot all be true with a false conclusion\n*Truth* - correspondence to reality\n*Fallacy* - a defect in reasoning, not just a conclusion that happens to be false\n*Premise* - statement that supports a conclusion",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Philosophical logic ...* - ... helps clarify complex ideas.\n*Inductive arguments ...* - ... lead to conclusions that are probably true.\n*Deductive reasoning ...* - ... guarantees true conclusions when premises are true.",
+                "textField": "If all the premises of a deductively valid argument are true, its conclusion is *necessarily* true.\nAn argument with a valid form but a false premise is not *sound*.\nTwo conditions define a sound argument: validity and the truth of its *premises*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Language and logic ...* - ... are closely connected in philosophy.\n*Recognizing fallacies ...* - ... helps improve logical thinking.\n*Valid arguments  ...* - ...  have correct structures and conclusions.",
+                "textField": "Inductive evidence can make a conclusion more probable without logically *entailing* it.\nAn argument that shifts the meaning of a term midway may commit the fallacy of *equivocation*.\nA case with true premises and a false conclusion is a *counterexample* to a proposed rule of inference.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Philosophical logic clarifies complex questions.",
-                      "An argument is valid if its conclusion is false."
+                      "If all the premises of a deductively valid argument are true, its conclusion is necessarily true.",
+                      "If all the premises of a deductively valid argument are true, its conclusion is only probably true."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Deductive arguments always lead to true conclusions.",
-                      "Philosophical logic is irrelevant in everyday life."
+                      "Two conditions define a sound argument: validity and the truth of its premises.",
+                      "Two conditions define a sound argument: validity and the truth of its objections."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Inductive arguments probably lead to true conclusions.",
-                      "Language is not connected to logical reasoning."
+                      "An argument that shifts the meaning of a term midway may commit the fallacy of equivocation.",
+                      "An argument that shifts the meaning of a term midway may commit the fallacy of affirming the consequent."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What does philosophical logic study?",
+                    "question": "If all the premises of a deductively valid argument are true, its conclusion is ___ true.",
                     "answers": [
-                      "Correct principles of thinking",
-                      "Different types of arguments",
-                      "Philosophical history of logic"
+                      "necessarily",
+                      "only probably",
+                      "never"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What type of argument always leads to a true conclusion?",
+                    "question": "An argument with a valid form but a false premise is not ___.",
                     "answers": [
-                      "Deductive argument",
-                      "Inductive argument",
-                      "Probabilistic argument"
+                      "sound",
+                      "valid",
+                      "deductive"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What does validity in logic refer to?",
+                    "question": "Two conditions define a sound argument: validity and the truth of its ___.",
                     "answers": [
-                      "The correct structure of an argument",
-                      "The truth of the premises",
-                      "The truth of the conclusion"
+                      "premises",
+                      "objections",
+                      "alternative conclusions"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What distinguishes truth from validity in logic?",
+                    "question": "Inductive evidence can make a conclusion more probable without logically ___ it.",
                     "answers": [
-                      "Truth corresponds to reality; validity to structure",
-                      "Truth is always true, validity is uncertain",
-                      "Truth is related to arguments; validity is not"
+                      "entailing",
+                      "supporting",
+                      "being relevant to"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "Which argument leads to a probably true conclusion?",
+                    "question": "An argument that shifts the meaning of a term midway may commit the fallacy of ___.",
                     "answers": [
-                      "Inductive argument",
-                      "Deductive argument",
-                      "Probabilistic argument"
+                      "equivocation",
+                      "affirming the consequent",
+                      "circularity"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What is the role of probabilistic logic?",
+                    "question": "A case with true premises and a false conclusion is a ___ to a proposed rule of inference.",
                     "answers": [
-                      "To calculate the probability of conclusions",
-                      "To guarantee true conclusions",
-                      "To assess argument validity"
+                      "counterexample",
+                      "supporting instance",
+                      "restatement"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Zeitzone* - Gebiet mit gleicher Uhrzeit\n*Eastern Standard Time* - Ostküsten-Zeit in USA\n*Central Standard Time* - mittlere US-Zeit\n*Mountain Standard Time* - Gebirgs-Zeit in USA",
+                "textField": "*Zeitzone* - Gebiet mit gleicher Uhrzeit\n*Eastern Standard Time* - Standardzeit in der östlichen US-Zeitzone, UTC−5\n*Central Standard Time* - Standardzeit in der zentralen US-Zeitzone, UTC−6\n*Mountain Standard Time* - Standardzeit in der Gebirgszeitzone, UTC−7",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Pacific Standard Time* - Westküsten-Zeit in USA\n*Hawaii-Aleutian Standard Time* - Zeit in Hawaii und Aleuten\n*Alaska Standard Time* - Zeit im Bundesstaat Alaska\n*Samoa Standard Time* - Zeit in Amerikanisch-Samoa",
+                "textField": "*Pacific Standard Time* - Standardzeit in der pazifischen US-Zeitzone, UTC−8\n*Hawaii-Aleutian Standard Time* - Zeit in Hawaii und Aleuten\n*Alaska Standard Time* - Standardzeit in großen Teilen Alaskas, UTC−9\n*Samoa Standard Time* - Zeit in Amerikanisch-Samoa",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*New York liegt ...* - ... in der Eastern Standard Time Zone.\n*Dallas befindet sich ...* - ... in der Central Standard Time Zone.\n*Denver ist eine wichtige ...* - ... Stadt in der Mountain Standard Time.",
+                "textField": "New York liegt in der *Eastern Time Zone*, deren Standardzeit fünf Stunden hinter UTC liegt.\nDie Pacific Standard Time liegt neun Stunden hinter der *Mitteleuropäischen Zeit*, wenn beide Regionen Standardzeit haben.\nDer größte Teil Alaskas verwendet im Winter *Alaska Standard Time*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Los Angeles liegt ...* - ... an der Westküste in der Pacific Time.\n*Honolulu gehört ...* - ... zur Hawaii-Aleutian Standard Time Zone.\n*Anchorage befindet sich ...* - ... in der Alaska Standard Time Zone.",
+                "textField": "Denver liegt in der *Mountain Time Zone*.\nDallas liegt in der *Central Time Zone*.\n*UTC* ist die Abkürzung für die koordinierte Weltzeit.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Eastern Standard Time liegt an der Ostküste.",
-                      "Eastern Standard Time liegt an der Westküste."
+                      "New York liegt in der Eastern Time Zone, deren Standardzeit fünf Stunden hinter UTC liegt.",
+                      "New York liegt in der Central Time Zone, deren Standardzeit fünf Stunden hinter UTC liegt."
                     ],
                     "subContentId": "8ad71c9a-6573-4c4f-98b1-7a0a9c2ca11a",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Central Standard Time umfasst die Great Plains.",
-                      "Central Standard Time gilt in Alaska."
+                      "Die Pacific Standard Time liegt neun Stunden hinter der Mitteleuropäischen Zeit, wenn beide Regionen Standardzeit haben.",
+                      "Die Pacific Standard Time liegt neun Stunden hinter der Eastern Standard Time, wenn beide Regionen Standardzeit haben."
                     ],
                     "subContentId": "1bb6b72a-825c-4f9e-a0ab-081a5b374b26",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Mountain Standard Time gilt in den Rocky Mountains.",
-                      "Mountain Standard Time umfasst New York."
+                      "Der größte Teil Alaskas verwendet im Winter Alaska Standard Time.",
+                      "Der größte Teil Alaskas verwendet im Winter Samoa Standard Time."
                     ],
                     "subContentId": "c4947c75-19b0-44a9-b4e4-79a921140b0f",
                     "tip": ""
@@ -697,38 +697,38 @@
                 },
                 "choices": [
                   {
-                    "question": "Welche Zeitzone liegt an der Ostküste der USA?",
+                    "question": "New York liegt in der ___, deren Standardzeit fünf Stunden hinter UTC liegt.",
                     "answers": [
-                      "Eastern Standard Time",
-                      "Central Standard Time",
-                      "Mountain Standard Time"
+                      "Eastern Time Zone",
+                      "Central Time Zone",
+                      "Pacific Time Zone"
                     ],
                     "subContentId": "751e5c4c-c6ab-4d5f-9850-80d9e63bbe2a"
                   },
                   {
-                    "question": "Welche Stadt gehört zur Central Standard Time?",
+                    "question": "Dallas liegt in der ___.",
                     "answers": [
-                      "Dallas",
-                      "Los Angeles",
-                      "Honolulu"
+                      "Central Time Zone",
+                      "Pacific Time Zone",
+                      "Eastern Time Zone"
                     ],
                     "subContentId": "01b6cd5d-5141-4ab2-8830-a4828a0a0e35"
                   },
                   {
-                    "question": "Wie viele Stunden liegt die Pacific Standard Time hinter MEZ?",
+                    "question": "Die Pacific Standard Time liegt neun Stunden hinter der ___, wenn beide Regionen Standardzeit haben.",
                     "answers": [
-                      "acht Stunden",
-                      "fünf Stunden",
-                      "sechs Stunden"
+                      "Mitteleuropäischen Zeit",
+                      "Eastern Standard Time",
+                      "Greenwich Mean Time"
                     ],
                     "subContentId": "d42b2cd8-8ae0-498c-ad2a-b8289f83b109"
                   },
                   {
-                    "question": "Wo gilt die Alaska Standard Time?",
+                    "question": "Der größte Teil Alaskas verwendet im Winter ___.",
                     "answers": [
-                      "fast im ganzen Bundesstaat Alaska",
-                      "nur in Hawaii",
-                      "in den Great Plains"
+                      "Alaska Standard Time",
+                      "Samoa Standard Time",
+                      "Chamorro Standard Time"
                     ],
                     "subContentId": "04bdf61b-e8d6-4eb8-a083-d77a8b36407e"
                   },
@@ -742,11 +742,11 @@
                     "subContentId": "98ad767e-f2fc-44af-abfc-10262815e185"
                   },
                   {
-                    "question": "Welche Stadt liegt in der Mountain Standard Time?",
+                    "question": "Denver liegt in der ___.",
                     "answers": [
-                      "Denver",
-                      "Chicago",
-                      "San Francisco"
+                      "Mountain Time Zone",
+                      "Eastern Time Zone",
+                      "Alaska Time Zone"
                     ],
                     "subContentId": "98b0b8c4-c398-47ca-86b3-024d1bf7cd65"
                   }

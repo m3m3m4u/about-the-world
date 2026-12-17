@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Das Comcast Building erhebt sich hoch ...* - ... über Manhattan.\n*Touristen besuchen die Plattform ...* - ... für den Blick auf die Stadt.\n*Die Eislaufbahn öffnet sich ...* - ... jedes Jahr im Winter.",
+                "textField": "Im Zentrum des Rockefeller Centers steht das Gebäude *30 Rockefeller Plaza*.\nDie weltbekannte Eislaufbahn befindet sich auf *der abgesenkten Plaza vor 30 Rockefeller Plaza*.\nTop of the Rock heißt die Aussichtsplattform *am Hauptgebäude des Rockefeller Centers*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*John D. Rockefeller II. leitete ...* - ... den Bau des Centers.\n*Die Gebäude sind gestaltet ...* - ... im eleganten Art-déco-Stil.\n*Künstler wie Diego Rivera ...* - ... verschönerten die Wände der Gebäude.",
+                "textField": "Das Rockefeller Center liegt in *Midtown Manhattan*.\nZu dem Gebäudekomplex gehört die *Radio City Music Hall*.\nGroße Teile des ursprünglichen Komplexes entstanden in den *1930er Jahren*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Das Rockefeller Center liegt in Midtown Manhattan.",
-                      "Das Rockefeller Center liegt in Brooklyn."
+                      "Im Zentrum des Rockefeller Centers steht das Gebäude 30 Rockefeller Plaza.",
+                      "Im Zentrum des Rockefeller Centers steht das Gebäude 350 Fifth Avenue."
                     ],
                     "subContentId": "1dd1c2d9-1235-46c4-a47e-873facd8750b",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Komplex hat 20 Gebäude insgesamt.",
-                      "Der Weihnachtsbaum ist immer kleiner als zehn Meter."
+                      "Die weltbekannte Eislaufbahn befindet sich auf der abgesenkten Plaza vor 30 Rockefeller Plaza.",
+                      "Die weltbekannte Eislaufbahn befindet sich auf dem Dach des Empire State Building."
                     ],
                     "subContentId": "2b11448d-7d47-44c2-86ba-f280900d32dc",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Das Comcast Building ist 259,1 Meter hoch.",
-                      "Das Comcast Building hat 100 Stockwerke."
+                      "Top of the Rock heißt die Aussichtsplattform am Hauptgebäude des Rockefeller Centers.",
+                      "Top of the Rock heißt die Eislaufbahn unterhalb der Plaza."
                     ],
                     "subContentId": "2c680096-4212-4b64-a4b9-906940fada36",
                     "tip": ""
@@ -697,11 +697,11 @@
                 },
                 "choices": [
                   {
-                    "question": "Wie viele Gebäude umfasst das Rockefeller Center?",
+                    "question": "Im Zentrum des Rockefeller Centers steht das Gebäude ___.",
                     "answers": [
-                      "20 Gebäude",
-                      "15 Gebäude",
-                      "25 Gebäude"
+                      "30 Rockefeller Plaza",
+                      "350 Fifth Avenue",
+                      "One World Trade Center"
                     ],
                     "subContentId": "0c36f0b1-4128-46c8-bc72-a945aa755004"
                   },
@@ -715,20 +715,20 @@
                     "subContentId": "e6e0b4ca-96ab-4012-bfef-087bab2926b9"
                   },
                   {
-                    "question": "Welche Höhe hat das Comcast Building?",
+                    "question": "Der Bau des ursprünglichen Rockefeller-Center-Komplexes fiel überwiegend in ___.",
                     "answers": [
-                      "259,1 Meter",
-                      "200 Meter",
-                      "300 Meter"
+                      "die 1930er Jahre",
+                      "die 1890er Jahre",
+                      "die 1970er Jahre"
                     ],
                     "subContentId": "c53d9844-1ce5-4947-adc3-198158d62c15"
                   },
                   {
-                    "question": "Welche Straße begrenzt das Rockefeller Center im Norden?",
+                    "question": "Die weltbekannte Eislaufbahn befindet sich ___.",
                     "answers": [
-                      "West 52nd Street",
-                      "West 50th Street",
-                      "West 45th Street"
+                      "auf der abgesenkten Plaza vor 30 Rockefeller Plaza",
+                      "auf dem Dach des Empire State Building",
+                      "in der Haupthalle des Grand Central Terminal"
                     ],
                     "subContentId": "237f1084-1b2c-441e-bde8-b2e7c5dc1675"
                   },
@@ -742,11 +742,11 @@
                     "subContentId": "003ec665-ff52-4181-872b-d7dc19ee2a37"
                   },
                   {
-                    "question": "Welche Plattform bietet Aussicht auf Lower Manhattan?",
+                    "question": "Top of the Rock heißt ___.",
                     "answers": [
-                      "Top of the Rock",
-                      "Empire Deck",
-                      "Sky View"
+                      "die Aussichtsplattform am Hauptgebäude des Rockefeller Centers",
+                      "die Eislaufbahn unterhalb der Plaza",
+                      "der Konzertsaal in der Radio City Music Hall"
                     ],
                     "subContentId": "35c27e81-bd6f-4b76-b7ec-83ab41bfa419"
                   }

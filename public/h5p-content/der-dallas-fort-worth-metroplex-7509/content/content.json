@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Dallas ist wirtschaftlich stark ...* - ... und kulturell bekannt in Texas.\n*Fort Worth erinnert an ...* - ... die Geschichte des Wilden Westens.\n*Arlington liegt zwischen ...* - ... Dallas und Fort Worth zentral.",
+                "textField": "Die Einwohnerzahl des Metroplex ist nur mit Jahr und *räumlicher Abgrenzung* vergleichbar.\nBeim Dallas-Fort-Worth-Metroplex ist eine Zahl von Countys abhängig von *der verwendeten Gebietsdefinition*.\nDie Stockyards in Fort Worth erinnern vor allem an *Viehhandel und Viehtriebe*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Region umfasst zwölf ...* - ... verschiedene Countys in Texas.\n*Viele Menschen ziehen dorthin ...* - ... wegen Arbeit und Lebensqualität.\n*Carrollton hat eine eigene ...* - ... Geschichte und besonderen Stadtcharakter.",
+                "textField": "Zum Metroplex gehören die Städte Dallas, Fort Worth und *Arlington*.\nDie Metropolregion liegt im Norden von *Texas*.\nZwischen Dallas und Fort Worth liegt ein großer gemeinsamer *Verkehrsflughafen*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Der Metroplex umfasst Dallas, Fort Worth und Arlington.",
-                      "Der Metroplex liegt im Süden von Texas."
+                      "Die Einwohnerzahl des Metroplex ist nur mit Jahr und räumlicher Abgrenzung vergleichbar.",
+                      "Die Einwohnerzahl des Metroplex ist nur mit Jahr und Baujahr des Flughafens vergleichbar."
                     ],
                     "subContentId": "1ee1ba07-88ad-4453-a9d4-050ffd33027a",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die Region wuchs 2020 besonders schnell.",
-                      "Arlington ist die größte Stadt der Region."
+                      "Beim Dallas-Fort-Worth-Metroplex ist eine Zahl von Countys abhängig von der verwendeten Gebietsdefinition.",
+                      "Beim Dallas-Fort-Worth-Metroplex ist eine Zahl von Countys abhängig von der Höhe der höchsten Gebäude."
                     ],
                     "subContentId": "a568cf05-0feb-41f7-a92e-9d15b7aa02a1",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Dallas ist für Wirtschaft und Kultur bekannt.",
-                      "Die Region hat nur fünf Countys."
+                      "Die Stockyards in Fort Worth erinnern vor allem an Viehhandel und Viehtriebe.",
+                      "Die Stockyards in Fort Worth erinnern vor allem an den früheren Walfang."
                     ],
                     "subContentId": "4fdbfd8b-e6a1-4221-918f-c8abae56e9e2",
                     "tip": ""
@@ -706,29 +706,29 @@
                     "subContentId": "a79d1197-c5c4-4688-89c3-b19c4a764b7c"
                   },
                   {
-                    "question": "Wie viele Menschen lebten 2020 im Metroplex?",
+                    "question": "Die Einwohnerzahl des Metroplex ist nur mit Jahr und ___ vergleichbar.",
                     "answers": [
-                      "Über 7,6 Millionen",
-                      "Über 5 Millionen",
-                      "Etwa 6 Millionen"
+                      "räumlicher Abgrenzung",
+                      "Baujahr des Flughafens",
+                      "Namen der größten Straße"
                     ],
                     "subContentId": "e5830d12-46ba-475c-9fe6-2565113bcbaa"
                   },
                   {
-                    "question": "Wie viele Countys gehören zum Metroplex?",
+                    "question": "Beim Dallas-Fort-Worth-Metroplex ist eine Zahl von Countys abhängig von ___.",
                     "answers": [
-                      "Zwölf",
-                      "Acht",
-                      "Zehn"
+                      "der verwendeten Gebietsdefinition",
+                      "der Höhe der höchsten Gebäude",
+                      "der Anzahl der Stadtbezirke von Dallas allein"
                     ],
                     "subContentId": "9b115a5a-a44c-4d11-abd7-0fa409f7a850"
                   },
                   {
-                    "question": "Wie heißt der Hauptteil mit Dallas?",
+                    "question": "Innerhalb einer Metropolregion ist eine „Metropolitan Division“ ___.",
                     "answers": [
-                      "Dallas-Plano-Irving",
-                      "Fort Worth-Arlington",
-                      "Arlington-McKinney"
+                      "eine statistische Untergliederung",
+                      "stets eine einzelne Stadt",
+                      "eine bundesstaatliche Regierung"
                     ],
                     "subContentId": "7ef33f57-511b-4ae7-83ba-49d75c83cdbe"
                   },
@@ -742,11 +742,11 @@
                     "subContentId": "740b9762-5c0c-4d0e-9cff-1b7cc70c3655"
                   },
                   {
-                    "question": "Welche Stadt ist für Wilden Westen bekannt?",
+                    "question": "Die Stockyards in Fort Worth erinnern vor allem an ___.",
                     "answers": [
-                      "Fort Worth",
-                      "Dallas",
-                      "Arlington"
+                      "Viehhandel und Viehtriebe",
+                      "den früheren Walfang",
+                      "den Bergbau im Hochgebirge"
                     ],
                     "subContentId": "8aa0ef70-ae81-49d0-bb54-c994671ff70f"
                   }

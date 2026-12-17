@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Metropolregion* - großes Gebiet rund um eine Stadt\n*Tri-State Area* - umfasst drei US-Bundesstaaten\n*County* - Verwaltungseinheit in den USA\n*Interstate* - große Autobahn zwischen Staaten",
+                "textField": "*Metropolregion* - großes Gebiet rund um eine Stadt\n*Tri-State Area* - Ballungsraum New York mit Teilen von New York, New Jersey und Connecticut\n*County* - Verwaltungseinheit in den USA\n*Interstate* - große Autobahn zwischen Staaten",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Schnellstraße* - Straße für schnellen Verkehr\n*Stadtteil* - Teil einer Stadt mit eigener Verwaltung\n*Combined Statistical Area* - größere regionale Definition\n*Belt Parkway* - wichtige Straße in New York City",
+                "textField": "*Schnellstraße* - Straße für schnellen Verkehr\n*Stadtteil* - Teil einer Stadt, nicht zwingend mit eigener Verwaltung\n*Combined Statistical Area* - US-Statistikgebiet, das Arbeitsmarktregionen mit engen Pendlerverflechtungen bündelt\n*Belt Parkway* - wichtige Straße in New York City",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*New York City ist ...* - ... das Zentrum der Metropolregion.\n*Manhattan gilt ...* - ... als bekanntester Stadtteil von New York.\n*Die Region umfasst ...* - ... viele Countys in vier Staaten.",
+                "textField": "Zur Metropolregion New York gehören neben der Kernstadt auch *eng mit ihr verbundene Orte im Umland*.\nDie Interstate 495 auf Long Island heißt auch *Long Island Expressway*.\nDie Verkehrsverbindungen zwischen Kernstadt und Umland nutzen viele *Pendlerinnen und Pendler*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Interstate 495 verbindet ...* - ... Long Island mit New York City.\n*Bridgeport und Stamford liegen ...* - ... im Bundesstaat Connecticut.\n*Etwa 23,6 Millionen Menschen ...* - ... leben in der gesamten Region.",
+                "textField": "Die Tri-State Area um New York erstreckt sich bis nach *Connecticut*.\nDas Bergen County gehört zum Bundesstaat *New Jersey*.\n*Philadelphia* bildet eine eigene Metropolregion weiter südwestlich.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "New York City ist das Zentrum der Region.",
-                      "Die Metropolregion liegt nur in New York."
+                      "Zur Metropolregion New York gehören neben der Kernstadt auch eng mit ihr verbundene Orte im Umland.",
+                      "Zur Metropolregion New York gehören neben der Kernstadt auch nur die fünf Stadtbezirke."
                     ],
                     "subContentId": "1722abfd-5af7-414d-a915-0b38eda719c9",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die Metropolregion umfasst Teile von New Jersey.",
-                      "Staten Island ist das größte County."
+                      "Die Interstate 495 auf Long Island heißt auch Long Island Expressway.",
+                      "Die Interstate 495 auf Long Island heißt auch Belt Parkway."
                     ],
                     "subContentId": "3d48e4de-4089-4447-a8a7-62b5d1a7299c",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Manhattan ist ein wichtiges Wirtschafts- und Kulturzentrum.",
-                      "Die Region erwirtschaftet weniger als 1 Billion Dollar."
+                      "Die Verkehrsverbindungen zwischen Kernstadt und Umland nutzen viele Pendlerinnen und Pendler.",
+                      "Die Verkehrsverbindungen zwischen Kernstadt und Umland nutzen viele Hochseefischerinnen und Hochseefischer."
                     ],
                     "subContentId": "babcdcb0-56a3-4e3f-85f5-177e2c406709",
                     "tip": ""
@@ -697,56 +697,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Wie viele Einwohner hat New York City ungefähr?",
+                    "question": "Zur Metropolregion New York gehören neben der Kernstadt auch ___.",
                     "answers": [
-                      "8,8 Millionen",
-                      "20 Millionen",
-                      "9 Millionen"
+                      "eng mit ihr verbundene Orte im Umland",
+                      "nur die fünf Stadtbezirke",
+                      "alle Städte des Bundesstaates New York"
                     ],
                     "subContentId": "ffafdd6f-7b95-4f2b-a6bd-136fb3b54f8b"
                   },
                   {
-                    "question": "Welche Bundesstaaten gehören zur Tri-State Area?",
+                    "question": "Zur Tri-State Area um New York werden New York, New Jersey und ___ gezählt.",
                     "answers": [
-                      "New York, New Jersey, Connecticut",
-                      "New York, Pennsylvania, Delaware",
-                      "New Jersey, Connecticut, Pennsylvania"
+                      "Connecticut",
+                      "Maryland",
+                      "Vermont"
                     ],
                     "subContentId": "88b4dbe1-0822-4243-bafa-a17ec9e2261a"
                   },
                   {
-                    "question": "Welches County gehört zu New Jersey?",
+                    "question": "Bergen County liegt in ___.",
                     "answers": [
-                      "Bergen County",
-                      "Queens County",
-                      "New York County"
+                      "New Jersey",
+                      "New York",
+                      "Connecticut"
                     ],
                     "subContentId": "5ffc030a-b2e2-4296-93d2-93d48442b92d"
                   },
                   {
-                    "question": "Welche Autobahn verbindet Long Island mit New York City?",
+                    "question": "Die Interstate 495 auf Long Island heißt auch ___.",
                     "answers": [
-                      "Interstate 495",
-                      "Interstate 95",
-                      "Interstate 287"
+                      "Long Island Expressway",
+                      "Belt Parkway",
+                      "New Jersey Turnpike"
                     ],
                     "subContentId": "5917a560-e999-4079-935b-80726996cefd"
                   },
                   {
-                    "question": "Wie viele Menschen arbeiten in der Metropolregion?",
+                    "question": "Die Verkehrsverbindungen zwischen Kernstadt und Umland nutzen viele ___.",
                     "answers": [
-                      "9 Millionen",
-                      "8,8 Millionen",
-                      "20 Millionen"
+                      "Pendlerinnen und Pendler",
+                      "Hochseefischerinnen und Hochseefischer",
+                      "Fernwanderinnen und Fernwanderer"
                     ],
                     "subContentId": "d991d06a-afad-4023-87d5-62c0dd0f5dc8"
                   },
                   {
-                    "question": "Welche Stadt gehört nicht zur Metropolregion New York?",
+                    "question": "Nicht zur Metropolregion New York gehört die Großstadt ___.",
                     "answers": [
                       "Philadelphia",
-                      "Trenton",
-                      "Stamford"
+                      "Newark",
+                      "Jersey City"
                     ],
                     "subContentId": "356b8a8f-454e-4294-9401-03725722eb1f"
                   }

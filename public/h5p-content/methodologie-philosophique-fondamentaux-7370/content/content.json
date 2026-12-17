@@ -399,7 +399,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*La logique aide à développer ...* - ... des arguments clairs et structurés.\n*Le dialogue permet d&#039;approfondir ...* - ... ses propres idées philosophiques.\n*Les hypothèses sont testées ...* - ... par la logique et les discussions.",
+                "textField": "Dans un dialogue socratique, les questions servent notamment à *faire apparaître les suppositions d’une réponse*.\nUn argument déductif valide garantit que sa conclusion *est vraie si ses prémisses sont vraies*.\nPour évaluer un argument, il faut distinguer la validité *de l’inférence et la vérité des prémisses*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*La critique favorise la compréhension ...* - ... et améliore les arguments philosophiques.\n*Les concepts doivent être clarifiés ...* - ... pour éviter les malentendus.\n*La pensée inductive commence ...* - ... par des observations particulières.",
+                "textField": "Un raisonnement *inductif* peut rendre une conclusion plausible sans la garantir.\nUne expérience de pensée explore les conséquences d’un cas *hypothétique*.\nClarifier un *concept* peut révéler que deux personnes n’emploient pas un mot au même sens.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La logique permet de développer des arguments sans erreurs.",
-                      "La critique empêche l'amélioration des idées philosophiques."
+                      "Dans un dialogue socratique, les questions servent notamment à faire apparaître les suppositions d’une réponse.",
+                      "Dans un dialogue socratique, les questions servent notamment à interdire de remettre une idée en question."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Le dialogue est une méthode qui favorise l'échange d'idées.",
-                      "La pensée inductive part toujours de principes généraux."
+                      "Un argument déductif valide garantit que sa conclusion est vraie si ses prémisses sont vraies.",
+                      "Un argument déductif valide garantit que sa conclusion est vraie quelle que soit la vérité des prémisses."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La pensée déductive commence par des principes généraux.",
-                      "Les concepts philosophiques n'ont pas besoin d'être clarifiés."
+                      "Pour évaluer un argument, il faut distinguer la validité de l’inférence et la vérité des prémisses.",
+                      "Pour évaluer un argument, il faut distinguer la longueur des mots et le nombre de phrases."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,20 +712,20 @@
                 },
                 "choices": [
                   {
-                    "question": "Quelle est la méthode socratique ?",
+                    "question": "Dans un dialogue socratique, les questions servent notamment à ___.",
                     "answers": [
-                      "poser des questions pour tester le savoir",
-                      "développer des théories complexes",
-                      "critiquer les idées sans discussion"
+                      "faire apparaître les suppositions d’une réponse",
+                      "interdire de remettre une idée en question",
+                      "remplacer les raisons par un vote"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Quels types de raisonnement existent en philosophie ?",
+                    "question": "Un argument déductif valide garantit que sa conclusion ___.",
                     "answers": [
-                      "déductif et inductif",
-                      "hypothétique et critique",
-                      "dialectique et spéculatif"
+                      "est vraie si ses prémisses sont vraies",
+                      "est vraie quelle que soit la vérité des prémisses",
+                      "est probable uniquement parce qu’elle est courante"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
@@ -748,11 +748,11 @@
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Que permet la logique en philosophie ?",
+                    "question": "Pour évaluer un argument, il faut distinguer ___.",
                     "answers": [
-                      "d'éviter les erreurs dans les arguments",
-                      "de rendre l'argumentation plus floue",
-                      "d'augmenter le nombre de concepts"
+                      "la validité de l’inférence et la vérité des prémisses",
+                      "la longueur des mots et le nombre de phrases",
+                      "la popularité de l’auteur et celle du lecteur"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },

@@ -247,7 +247,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "a7:a10\n*Fauvismo - Estilo artístico con énfasis en colores puros y vívidos* - \n*Cubismo - Tendencia artística que rompe con la perspectiva tradicional* - \n*Textura - Característica táctil y visual de una superficie en el arte* - \n*Simbolismo - Uso de símbolos para representar ideas o cualidades* -",
+                "textField": "*Gdańsk* - ¿En qué ciudad nació el sindicato Solidaridad?\n*1980* - ¿Cuándo se inició Solidaridad según la biografía?\n*ley marcial* - ¿Qué medida impuso el gobierno en diciembre de 1981?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -341,7 +341,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Abstracto - Arte que no representa objetos de la realidad de manera directa* - \n*Cerámica - Arte de crear objetos de arcilla endurecida por el calor* - \n*Constelaciones - Serie famosa de obras de Joan Miró* - \n*Folklore - Tradición y cultura popular de una comunidad* -",
+                "textField": "*1983* - ¿En qué año recibió el Nobel de la Paz?\n*elecciones parcialmente libres* - ¿A qué tipo de elecciones condujeron las negociaciones con el gobierno?\n*1990* - ¿Cuándo fue elegido presidente de Polonia?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -435,7 +435,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Joan Miró nació en Barcelona ...* - ... el 20 de abril de 1893.\n*Estudió en la Escuela de Bellas ...* - ... Artes de Barcelona.\n*Miró fue influido por el surrealismo ...* - ... y el cubismo.",
+                "textField": "Solidaridad surgió en el astillero de *Gdańsk*.\nEl sindicato Solidaridad se inició en *1980*.\nEn diciembre de 1981 se impuso la *ley marcial*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -529,7 +529,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Sus obras incluyen texturas ...* - ... y materiales no convencionales.\n*Miró expandió los límites ...* - ... del surrealismo.\n*Recibió reconocimientos y ...* - ... exposiciones internacionales.\n*Su legado sigue inspirando ...* - ... a artistas contemporáneos.",
+                "textField": "Lech Wałęsa recibió el Nobel de la Paz en *1983*.\nLas negociaciones permitieron celebrar *elecciones parcialmente libres*.\nWałęsa fue elegido presidente en *1990*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -635,32 +635,32 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Miró es conocido por su estilo surrealista y abstracto.",
-                      "Joan Miró nunca experimentó con técnicas no convencionales."
+                      "Solidaridad surgió en el astillero de Gdańsk.",
+                      "Solidaridad surgió en el astillero de Poznań."
                     ],
                     "subContentId": "1817c28a-6986-49f3-aedf-0ff8fe523b11",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Contribuyó al arte con pinturas, esculturas y cerámicas.",
-                      "Su estilo se mantuvo constante a lo largo de su carrera."
+                      "El sindicato Solidaridad se inició en 1980.",
+                      "El sindicato Solidaridad se inició en 1970."
                     ],
                     "subContentId": "d0c15a56-fb04-4da0-b2c3-1ffdfe9b6dce",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Su primera exposición individual fue en Barcelona en 1918.",
-                      "Miró no tuvo influencia en la cultura popular."
+                      "En diciembre de 1981 se impuso la ley marcial.",
+                      "En diciembre de 1981 se impuso la libertad sindical."
                     ],
                     "subContentId": "659404fd-5618-48ec-b79f-641ecf8924de",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Incorporó elementos de la cultura catalana en su obra.",
-                      "Rechazó la abstracción y el simbolismo en su arte."
+                      "Lech Wałęsa recibió el Nobel de la Paz en 1983.",
+                      "Lech Wałęsa recibió el Nobel de la Paz en 1973."
                     ],
                     "subContentId": "8f305750-22c0-43ad-8f6b-864d970452ab",
                     "tip": ""
@@ -756,62 +756,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿En qué ciudad nació Joan Miró?",
+                    "question": "¿En qué ciudad nació el sindicato Solidaridad?",
                     "answers": [
-                      "Barcelona",
-                      "Madrid",
-                      "París",
-                      "Roma"
+                      "Gdańsk",
+                      "Poznań",
+                      "Cracovia"
                     ],
                     "subContentId": "9cc890a2-4714-4c84-a1ab-76eb88914f01"
                   },
                   {
-                    "question": "¿Qué movimiento artístico influenció fuertemente a Miró?",
+                    "question": "¿Cuándo se inició Solidaridad según la biografía?",
                     "answers": [
-                      "Surrealismo",
-                      "Impresionismo",
-                      "Realismo",
-                      "Expresionismo"
+                      "1980",
+                      "1970",
+                      "1990"
                     ],
                     "subContentId": "b92e85fc-a691-4a41-bb1f-ffe78f9f367a"
                   },
                   {
-                    "question": "¿Cuál es una serie famosa de Miró?",
+                    "question": "¿Qué medida impuso el gobierno en diciembre de 1981?",
                     "answers": [
-                      "Constelaciones",
-                      "Naturalezas muertas",
-                      "Paisajes urbanos",
-                      "Retratos"
+                      "ley marcial",
+                      "libertad sindical",
+                      "reforma monetaria"
                     ],
                     "subContentId": "1282d3ac-73b8-43d0-bc11-b1479e36b87c"
                   },
                   {
-                    "question": "¿Qué técnica es notable en la obra de Miró?",
+                    "question": "¿En qué año recibió el Nobel de la Paz?",
                     "answers": [
-                      "Uso de texturas y materiales inusuales",
-                      "Pinceladas gruesas",
-                      "Dibujo detallado",
-                      "Pintura al óleo tradicional"
+                      "1983",
+                      "1973",
+                      "1993"
                     ],
                     "subContentId": "6408d261-f67c-4ffb-b993-f4707f6b51d8"
                   },
                   {
-                    "question": "¿Dónde se encuentra la Fundación Joan Miró?",
+                    "question": "¿A qué tipo de elecciones condujeron las negociaciones con el gobierno?",
                     "answers": [
-                      "Barcelona",
-                      "Madrid",
-                      "Londres",
-                      "Nueva York"
+                      "elecciones parcialmente libres",
+                      "elecciones por sorteo",
+                      "elecciones internas del sindicato"
                     ],
                     "subContentId": "659fb445-c8c8-4fc7-b9ad-cf27fff06e2a"
                   },
                   {
-                    "question": "¿En qué se destacó Miró además de la pintura?",
+                    "question": "¿Cuándo fue elegido presidente de Polonia?",
                     "answers": [
-                      "Escultura y cerámica",
-                      "Fotografía",
-                      "Arquitectura",
-                      "Música"
+                      "1990",
+                      "1985",
+                      "1995"
                     ],
                     "subContentId": "d3641ac0-a348-4986-ad1d-f1e8aae6c2e6"
                   }

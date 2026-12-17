@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Authoritarian* - strict control and high discipline\n*Laissez-faire* - freedom with few rules\n*Democratic* - respectful dialogue and involvement\n*Neglectful* - lack of concern and support",
+                "textField": "*Authoritarian* - a style combining high demands with relatively low responsiveness\n*Permissive* - a style with warmth or responsiveness but few consistently enforced limits\n*Authoritative* - a style combining responsiveness and clear limits, often with reasons and dialogue\n*Uninvolved* - a style characterised in the typology by low responsiveness and little guidance",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Authoritarian parenting ...* - ... expects children to follow strict rules.\n*Laissez-faire parenting ...* - ... lacks rules and boundaries for children.\n*Democratic parenting ...* - ... encourages children to express their opinions.",
+                "textField": "In a common parenting typology, high warmth combined with clear limits is called *authoritative* parenting.\nStrict demands with relatively little responsiveness are characteristic of *authoritarian* parenting.\nHigh responsiveness with few consistent limits is called *permissive* parenting.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Neglectful parenting ...* - ... provides little support for children’s needs.\n*Rules are essential ...* - ... for children’s healthy behavioral development.\n*Communication plays a key role  ...* - ...  in every parenting style.",
+                "textField": "Low responsiveness together with little guidance describes the *uninvolved* style in this typology.\nA statistical link between a parenting style and a developmental outcome is an *association*.\nExplaining why a limit exists differs from demanding obedience without offering *reasons*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "The authoritarian style requires obedience without much discussion.",
-                      "The neglectful parenting style encourages strong communication."
+                      "In a common parenting typology, high warmth combined with clear limits is called authoritative parenting.",
+                      "In a common parenting typology, high warmth combined with clear limits is called authoritarian parenting."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Laissez-faire parenting gives children a lot of freedom.",
-                      "Children in authoritarian families have a lot of freedom."
+                      "High responsiveness with few consistent limits is called permissive parenting.",
+                      "High responsiveness with few consistent limits is called authoritarian parenting."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "The democratic style encourages self-confidence and teamwork.",
-                      "Laissez-faire style focuses on strict rules and discipline."
+                      "A statistical link between a parenting style and a developmental outcome is an association.",
+                      "A statistical link between a parenting style and a developmental outcome is an individual guarantee."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What is characteristic of authoritarian parenting?",
+                    "question": "In a common parenting typology, high warmth combined with clear limits is called ___ parenting.",
                     "answers": [
-                      "Strict rules and control",
-                      "Freedom and little guidance",
-                      "Clear rules with communication"
+                      "authoritative",
+                      "authoritarian",
+                      "permissive"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What does laissez-faire parenting lack?",
+                    "question": "Strict demands with relatively little responsiveness are characteristic of ___ parenting.",
                     "answers": [
-                      "Important rules and boundaries",
-                      "Clear structure and discipline",
-                      "Respectful dialogue with children"
+                      "authoritarian",
+                      "authoritative",
+                      "permissive"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What does democratic parenting encourage?",
+                    "question": "High responsiveness with few consistent limits is called ___ parenting.",
                     "answers": [
-                      "Self-confidence and responsibility",
-                      "Rebellion and disobedience",
-                      "Suppressed feelings and confusion"
+                      "permissive",
+                      "authoritarian",
+                      "uninvolved"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "How does neglectful parenting affect children?",
+                    "question": "Low responsiveness together with little guidance describes the ___ style in this typology.",
                     "answers": [
-                      "It causes insecurity and dissatisfaction",
-                      "It helps children develop independence",
-                      "It encourages communication and dialogue"
+                      "uninvolved",
+                      "authoritative",
+                      "permissive"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What is the role of rules in parenting?",
+                    "question": "A statistical link between a parenting style and a developmental outcome is an ___.",
                     "answers": [
-                      "They guide and promote behavior",
-                      "They should be avoided in parenting",
-                      "They cause children to rebel"
+                      "association",
+                      "individual guarantee",
+                      "assessment of every family"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What can happen if communication is poor?",
+                    "question": "Explaining why a limit exists differs from demanding obedience without offering ___.",
                     "answers": [
-                      "Misunderstandings and problems can arise",
-                      "Trust will be built over time",
-                      "Parents will become more flexible"
+                      "reasons",
+                      "instructions",
+                      "any limit"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

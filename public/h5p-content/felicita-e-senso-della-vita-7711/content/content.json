@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Gratitudine* - riconoscenza per ciò che si ha\n*Relazioni* - legami sociali e affettivi con gli altri\n*Benessere* - stato di salute fisica e mentale\n*Orientamento* - direzione da seguire nella vita",
+                "textField": "*Gratitudine* - riconoscenza per ciò che si ha\n*Relazioni* - legami sociali e affettivi con gli altri\n*Benessere* - condizione che può comprendere aspetti fisici, mentali e sociali\n*Orientamento* - direzione da seguire nella vita",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*La felicità nasce dal nostro atteggiamento ...* - ... e dalle circostanze esterne che viviamo.\n*Il senso della vita può cambiare ...* - ... mentre cresciamo e accumuliamo esperienze.\n*Le relazioni sociali contribuiscono al benessere ...* - ... e alla felicità delle persone.",
+                "textField": "Una riflessione sulla felicità distingue il piacere momentaneo dalla *soddisfazione duratura* per la propria vita.\nCiò che dà senso alla vita può variare con i valori e le *esperienze* di una persona.\nAvere un progetto significativo non implica *sentirsi sempre felici*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Il pensiero positivo ci aiuta a migliorare ...* - ... la nostra percezione della realtà quotidiana.\n*L&#039;autorealizzazione è una chiave per il senso ...* - ... della vita e per superare le difficoltà.\n*La gratitudine ci rende più felici ...* - ... e aiuta a focalizzarci sul positivo.",
+                "textField": "Una stessa attività può avere *significati* diversi per persone diverse.\nSenso della vita e *piacere* immediato non sono necessariamente la stessa cosa.\nI *legami* con altre persone possono contribuire al benessere.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La felicità può derivare anche dal nostro atteggiamento.",
-                      "La felicità dipende solo dalle circostanze esterne."
+                      "Una riflessione sulla felicità distingue il piacere momentaneo dalla soddisfazione duratura per la propria vita.",
+                      "Una riflessione sulla felicità distingue il piacere momentaneo dalla somma delle ore di lavoro per la propria vita."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Il senso della vita è diverso per ogni persona.",
-                      "Il senso della vita è uguale per tutti."
+                      "Ciò che dà senso alla vita può variare con i valori e le esperienze di una persona.",
+                      "Ciò che dà senso alla vita può variare con i valori e le misure corporee di una persona."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Le relazioni giocano un ruolo nel nostro benessere.",
-                      "La gratitudine non ha effetti sulla felicità."
+                      "Avere un progetto significativo non implica sentirsi sempre felici.",
+                      "Avere un progetto significativo non implica attribuire valore a qualcosa."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Cosa ci porta la felicità?",
+                    "question": "Nel parlare di felicità, l’allegria di un momento va distinta da una valutazione ___ della propria vita.",
                     "answers": [
-                      "Soddisfazione e gioia (r)",
-                      "Stress e preoccupazioni",
-                      "Ansia e incertezze"
+                      "complessiva",
+                      "soltanto grammaticale",
+                      "delle sole condizioni meteorologiche"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Come si può aumentare la felicità?",
+                    "question": "Una riflessione sulla felicità distingue il piacere momentaneo dalla ___ per la propria vita.",
                     "answers": [
-                      "Concentrarsi sugli aspetti positivi (r)",
-                      "Evita ogni interazione sociale",
-                      "Pensare costantemente ai problemi"
+                      "soddisfazione duratura",
+                      "somma delle ore di lavoro",
+                      "capacità di evitare tutte le emozioni"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Cosa caratterizza il senso della vita?",
+                    "question": "Ciò che dà senso alla vita può variare con i valori e le ___ di una persona.",
                     "answers": [
-                      "È diverso per ogni persona (r)",
-                      "È uguale per tutti",
-                      "Non cambia nel corso della vita"
+                      "esperienze",
+                      "misure corporee",
+                      "sole prestazioni scolastiche"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Cosa ci aiuta a superare i momenti difficili?",
+                    "question": "In un periodo difficile, un progetto significativo può offrire ___.",
                     "answers": [
-                      "Il senso della vita (r)",
-                      "Le circostanze esterne",
-                      "I confronti con gli altri"
+                      "orientamento",
+                      "una garanzia di non soffrire",
+                      "una soluzione automatica a ogni problema"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Qual è l'importanza della felicità?",
+                    "question": "Avere un progetto significativo non implica ___.",
                     "answers": [
-                      "Ci porta salute e energia (r)",
-                      "La felicità non è rilevante",
-                      "È solo un'emozione temporanea"
+                      "sentirsi sempre felici",
+                      "attribuire valore a qualcosa",
+                      "avere un motivo per impegnarsi"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Cosa ci dà orientamento nella vita?",
+                    "question": "Chiedersi quali obiettivi siano più importanti è un modo di riflettere sulle proprie ___.",
                     "answers": [
-                      "Un senso chiaro della vita (r)",
-                      "I soldi e il successo",
-                      "La pressione sociale"
+                      "priorità",
+                      "misure",
+                      "coordinate"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

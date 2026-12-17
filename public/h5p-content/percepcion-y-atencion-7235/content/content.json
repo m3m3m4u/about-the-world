@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Percepción* - proceso de captar información del entorno\n*Sentidos* - órganos que captan estímulos del ambiente\n*Atención* - enfoque consciente en ciertos estímulos\n*Percepción selectiva* - seleccionar ciertos estímulos, ignorando otros",
+                "textField": "*Percepción* - organización e interpretación de la información sensorial\n*Sentidos* - capacidades para detectar información como la luz, el sonido o el contacto\n*Atención* - procesos que priorizan información o actividades, de manera voluntaria o automática\n*Percepción selectiva* - seleccionar ciertos estímulos, ignorando otros",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Expectativas* - creencias previas que influyen en la percepción\n*Multitarea* - realizar varias tareas al mismo tiempo\n*Trastornos de la atención* - dificultades para controlar la atención\n*TDAH* - trastorno por déficit de atención e hiperactividad",
+                "textField": "*Expectativas* - creencias previas que influyen en la percepción\n*Multitarea* - gestión de varias tareas durante un mismo periodo, a menudo mediante cambios de atención entre ellas\n*Trastornos de la atención* - dificultades para controlar la atención\n*TDAH* - trastorno del neurodesarrollo con síntomas persistentes de inatención o hiperactividad e impulsividad, o una combinación de ellos",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La percepción nos permite ...* - ... comprender el entorno de manera completa.\n*Nuestros sentidos captan ...* - ... estímulos que nos llegan constantemente.\n*La atención ayuda a ...* - ... centrarnos en lo que es esencial.",
+                "textField": "El proceso por el que organizamos e interpretamos señales sensoriales se llama *percepción*.\nSeleccionar una voz entre varias conversaciones es un ejemplo de atención *selectiva*.\nNo ver un objeto visible porque se está atendiendo a otra tarea puede ilustrar la *ceguera* por falta de atención.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Cuando aprendemos, la atención ...* - ... mejora nuestra memoria y comprensión.\n*La multitarea reduce ...* - ... la eficacia al realizar tareas complejas.\n*El TDAH dificulta ...* - ... la capacidad para completar tareas cotidianas.",
+                "textField": "Entender una palabra ambigua de modo distinto en dos frases muestra la influencia del *contexto*.\nAlternar entre dos actividades exigentes puede generar un costo por *cambio* de tarea.\nQue un detalle pase inadvertido puede explicarse por un fallo de *atención* sin que nadie pretenda ocultarlo.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La percepción se basa en los sentidos del cuerpo.",
-                      "La percepción y la atención son lo mismo."
+                      "El proceso por el que organizamos e interpretamos señales sensoriales se llama percepción.",
+                      "El proceso por el que organizamos e interpretamos señales sensoriales se llama refuerzo."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La atención nos permite concentrarnos en tareas importantes.",
-                      "La multitarea mejora la eficiencia del cerebro."
+                      "No ver un objeto visible porque se está atendiendo a otra tarea puede ilustrar la ceguera por falta de atención.",
+                      "No ver un objeto visible porque se está atendiendo a otra tarea puede ilustrar la sordera por falta de atención."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La multitarea puede disminuir la eficiencia del cerebro.",
-                      "El TDAH facilita la concentración en tareas."
+                      "Alternar entre dos actividades exigentes puede generar un costo por cambio de tarea.",
+                      "Alternar entre dos actividades exigentes puede generar un costo por dominio automático de tarea."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué nos proporciona la percepción?",
+                    "question": "El proceso por el que organizamos e interpretamos señales sensoriales se llama ___.",
                     "answers": [
-                      "Información del entorno (r)",
-                      "Solo los estímulos visuales",
-                      "La atención selectiva"
+                      "percepción",
+                      "refuerzo",
+                      "recuerdo autobiográfico"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué hace la atención?",
+                    "question": "Seleccionar una voz entre varias conversaciones es un ejemplo de atención ___.",
                     "answers": [
-                      "Nos ayuda a enfocarnos en lo importante (r)",
-                      "Percibe información de forma inconsciente",
-                      "Nos permite procesar todos los estímulos"
+                      "selectiva",
+                      "difusa sin selección",
+                      "exclusivamente involuntaria"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Cuál es la diferencia entre percepción y atención?",
+                    "question": "No ver un objeto visible porque se está atendiendo a otra tarea puede ilustrar la ___ por falta de atención.",
                     "answers": [
-                      "La atención se enfoca en información relevante (r)",
-                      "La percepción solo se basa en la vista",
-                      "La atención no depende de los sentidos"
+                      "ceguera",
+                      "sordera",
+                      "visión precisa"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué es la percepción selectiva?",
+                    "question": "Entender una palabra ambigua de modo distinto en dos frases muestra la influencia del ___.",
                     "answers": [
-                      "Seleccionar ciertos estímulos del entorno (r)",
-                      "Un proceso consciente de ignorar la información",
-                      "Recibir todos los estímulos al mismo tiempo"
+                      "contexto",
+                      "peso físico del papel",
+                      "tamaño de la mesa"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Cómo afecta la multitarea a la eficiencia?",
+                    "question": "Alternar entre dos actividades exigentes puede generar un costo por ___ de tarea.",
                     "answers": [
-                      "Disminuye la eficiencia al cambiar de tarea (r)",
-                      "Aumenta la concentración en una sola tarea",
-                      "Facilita la realización de tareas simultáneas"
+                      "cambio",
+                      "dominio automático",
+                      "ausencia de instrucciones"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué puede dificultar el aprendizaje?",
+                    "question": "Que un detalle pase inadvertido puede explicarse por un fallo de ___ sin que nadie pretenda ocultarlo.",
                     "answers": [
-                      "La falta de atención (r)",
-                      "El enfoque en una sola tarea",
-                      "La percepción selectiva"
+                      "atención",
+                      "ortografía",
+                      "honestidad necesariamente"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

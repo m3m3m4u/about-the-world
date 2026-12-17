@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Values* - principles that guide our behavior\n*Beliefs* - convictions about how the world works\n*Dialogue* - conversation for exchanging ideas\n*Impulse* - immediate reaction or response",
+                "textField": "*Values* - principles that guide our behavior\n*Beliefs* - convictions about how the world works\n*Dialogue* - conversation for exchanging ideas\n*Impulse* - a sudden urge to act, which need not lead to an action",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Philosophical reflection ...* - ... helps us think more deeply.\n*Ethics in life ...* - ... helps us make morally good decisions.\n*Self-reflection ...* - ... encourages personal development and growth.",
+                "textField": "Reflecting on a decision means examining the *reasons* for it, not just recalling what happened.\nDistinguishing an observed fact from a value judgment helps identify where a *disagreement* actually lies.\nWhen two options both matter, making the competing *values* explicit can clarify the choice.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Asking questions ...* - ... allows us to gain new insights.\n*Philosophical reflection ...* - ... helps us understand our beliefs and values.\n*Critical thinking  ...* - ...  improves our ability to think logically.",
+                "textField": "Asking whether one would make the same judgment in a similar case tests *consistency*.\nListening to someone affected by a decision can reveal a *perspective* one hadn't considered.\nDiscovering that an assumption was false can be a reason to *revise* one's original decision.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Philosophical reflection helps us make better decisions.",
-                      "Critical thinking makes us close-minded about opinions."
+                      "Reflecting on a decision means examining the reasons for it, not just recalling what happened.",
+                      "Reflecting on a decision means examining the font for it, not just recalling what happened."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Ethical questions guide us to morally good actions.",
-                      "Values are unrelated to personal behavior and decisions."
+                      "When two options both matter, making the competing values explicit can clarify the choice.",
+                      "When two options both matter, making the competing directions on a compass explicit can clarify the choice."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Self-reflection supports personal growth and development.",
-                      "Philosophical reflection avoids questioning assumptions."
+                      "Listening to someone affected by a decision can reveal a perspective one hadn't considered.",
+                      "Listening to someone affected by a decision can reveal a calendar year one hadn't considered."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What is philosophical reflection?",
+                    "question": "Reflecting on a decision means examining the ___ for it, not just recalling what happened.",
                     "answers": [
-                      "Thinking deeply about life topics",
-                      "Understanding ethical questions",
-                      "Listening to other people’s opinions"
+                      "reasons",
+                      "font",
+                      "room temperature"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What does self-reflection promote?",
+                    "question": "Distinguishing an observed fact from a value judgment helps identify where a ___ actually lies.",
                     "answers": [
-                      "Personal development and growth",
-                      "Moral decisions",
-                      "Critical thinking only"
+                      "disagreement",
+                      "page number",
+                      "measurement unit"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What does philosophical reflection help us recognize?",
+                    "question": "When two options both matter, making the competing ___ explicit can clarify the choice.",
                     "answers": [
-                      "Our values and beliefs",
-                      "Our ability to make decisions",
-                      "Our immediate impulses"
+                      "values",
+                      "directions on a compass",
+                      "piece counts"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What does ethics deal with?",
+                    "question": "Asking whether one would make the same judgment in a similar case tests ___.",
                     "answers": [
-                      "Doing what is right",
-                      "Reacting to situations quickly",
-                      "Thinking critically about life"
+                      "consistency",
+                      "novelty",
+                      "popularity"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "Why is dialogue important in philosophy?",
+                    "question": "Listening to someone affected by a decision can reveal a ___ one hadn't considered.",
                     "answers": [
-                      "It broadens our understanding",
-                      "It helps us react impulsively",
-                      "It stops us from questioning assumptions"
+                      "perspective",
+                      "calendar year",
+                      "phonetic convention"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What can philosophical reflection help us with?",
+                    "question": "Discovering that an assumption was false can be a reason to ___ one's original decision.",
                     "answers": [
-                      "Our life goals",
-                      "Our daily impulses",
-                      "Our relationships with others"
+                      "revise",
+                      "defend without examination",
+                      "treat as infallible"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

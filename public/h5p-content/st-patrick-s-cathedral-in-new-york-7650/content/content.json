@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Kathedrale* - große Kirche mit religiöser Bedeutung\n*Pfarrbezirk* - Gebiet einer Kirchengemeinde\n*Trappisten-Mönche* - katholische Mönche mit strengem Leben\n*Neugotisch* - Baustil mit Spitzbögen und Verzierungen",
+                "textField": "*Kathedrale* - Kirche mit dem Amtssitz eines Bischofs oder einer Bischöfin\n*Pfarrbezirk* - Gebiet einer Kirchengemeinde\n*Trappisten-Mönche* - katholische Mönche mit strengem Leben\n*neugotisch* - im Stil der Gotik wieder aufgegriffene Formen wie Spitzbögen",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Rosenfenster* - rundes, dekoratives Kirchenfenster\n*Pietà* - Skulptur Maria mit Jesus auf Schoß\n*Register* - Klangfarbe einer Orgel\n*Glockengießerei* - Firma, die Glocken herstellt",
+                "textField": "*Rosenfenster* - rundes, dekoratives Kirchenfenster\n*Pietà* - Darstellung Marias mit dem toten Jesus auf dem Schoß\n*Register* - Gruppe klanglich zusammengehöriger Orgelpfeifen\n*Glockengießerei* - Firma, die Glocken herstellt",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Kathedrale steht ...* - ... zwischen der 50. und 5Straße.\n*Architekt James Renwick ...* - ... entwarf die Kathedrale im neugotischen Stil.\n*Die Türme ragen ...* - ... 101 Meter über die Straße hinaus.",
+                "textField": "Der Architekt der heutigen St. Patrick’s Cathedral an der Fifth Avenue war *James Renwick Jr.*.\nEin kreisrundes, ornamentales Kirchenfenster wie das an der Westfassade nennt man *Rosenfenster*.\nDie St. Patrick’s Cathedral liegt an der Fifth Avenue zwischen der 50th Street und der *51st Street*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Das Rosenfenster stammt ...* - ... aus der Werkstatt von Charles Connick.\n*Die Krypta befindet sich ...* - ... direkt unter dem Hauptaltarbereich.\n*Die Orgeln besitzen ...* - ... insgesamt 9838 Pfeifen und 119 Register.",
+                "textField": "Der Grundstein für die heutige Kathedrale wurde *1858* gelegt.\n*Spitzbögen* gehören zum neugotischen Stil der Kathedrale.\nSt. Patrick ist der Schutzpatron *Irlands*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "St. Patrick’s Cathedral steht in Manhattan.",
-                      "Die Kathedrale ist aus rotem Backstein."
+                      "Der Architekt der heutigen St. Patrick’s Cathedral an der Fifth Avenue war James Renwick Jr..",
+                      "Der Architekt der heutigen St. Patrick’s Cathedral an der Fifth Avenue war Richard Upjohn."
                     ],
                     "subContentId": "136f8b4e-de7b-414a-97ff-3ceadded8a82",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die Kathedrale wurde 1879 geweiht.",
-                      "Die Krypta ist öffentlich für Besucher."
+                      "Ein kreisrundes, ornamentales Kirchenfenster wie das an der Westfassade nennt man Rosenfenster.",
+                      "Ein kreisrundes, ornamentales Kirchenfenster wie das an der Westfassade nennt man Querschiff."
                     ],
                     "subContentId": "b0f0aac8-c93e-4667-bf24-6d0652aa88b2",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die Türme sind 101 Meter hoch.",
-                      "Es gibt nur eine Orgel in der Kathedrale."
+                      "Die St. Patrick’s Cathedral liegt an der Fifth Avenue zwischen der 50th Street und der 51st Street.",
+                      "Die St. Patrick’s Cathedral liegt an der Fifth Avenue zwischen der 50th Street und der 59th Street."
                     ],
                     "subContentId": "8347476e-9266-4728-8b6a-9a52bf0bda05",
                     "tip": ""
@@ -706,29 +706,29 @@
                     "subContentId": "0461730e-306f-4b5e-b4bd-dfbc08f186e9"
                   },
                   {
-                    "question": "Wie viele Menschen passen in die Kathedrale?",
+                    "question": "Der Architekt der heutigen St. Patrick’s Cathedral an der Fifth Avenue war ___.",
                     "answers": [
-                      "2400",
-                      "1200",
-                      "3000"
+                      "James Renwick Jr.",
+                      "Richard Upjohn",
+                      "Frank Lloyd Wright"
                     ],
                     "subContentId": "824ac788-3e25-41bf-839b-fa6467b1a6b1"
                   },
                   {
-                    "question": "Wer entwarf das große Rosenfenster?",
+                    "question": "Die heutige Kathedrale an der Fifth Avenue ist im ___ Stil errichtet.",
                     "answers": [
-                      "Charles Connick",
-                      "Michelangelo",
-                      "James Renwick"
+                      "neugotischen",
+                      "barocken",
+                      "klassizistischen"
                     ],
                     "subContentId": "094c80d6-009b-438a-aa26-91995d805c6a"
                   },
                   {
-                    "question": "Wie schwer ist die größte Glocke St. Patrick?",
+                    "question": "Ein kreisrundes, ornamentales Kirchenfenster wie das an der Westfassade nennt man ___.",
                     "answers": [
-                      "2997 Kilogramm",
-                      "1500 Kilogramm",
-                      "4000 Kilogramm"
+                      "Rosenfenster",
+                      "Querschiff",
+                      "Krypta"
                     ],
                     "subContentId": "f31c316a-0f3f-4ed0-a11e-1e55aea2ea10"
                   },
@@ -742,11 +742,11 @@
                     "subContentId": "e0996cf2-e38a-47e0-b6bd-45f403e06c5d"
                   },
                   {
-                    "question": "Welche Straße verläuft nördlich des Pfarrbezirks?",
+                    "question": "Die St. Patrick’s Cathedral liegt an der Fifth Avenue zwischen der 50th Street und der ___.",
                     "answers": [
+                      "51st Street",
                       "59th Street",
-                      "44th Street",
-                      "50th Street"
+                      "42nd Street"
                     ],
                     "subContentId": "b00544c6-1ba2-4bfe-b063-94b2a232bbaf"
                   }

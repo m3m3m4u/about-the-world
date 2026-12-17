@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Sonno* - fase naturale di riposo del corpo\n*Rigenerazione* - processo di recupero fisico e mentale\n*Fasi del sonno* - diverse fasi che si alternano durante la notte\n*REM* - fase del sonno in cui si sogna",
+                "textField": "*Sonno* - stato fisiologico ricorrente articolato in fasi con attività cerebrale differente\n*Rigenerazione* - processo di recupero fisico e mentale\n*Fasi del sonno* - diverse fasi che si alternano durante la notte\n*REM* - fase del sonno caratterizzata, tra l’altro, da movimenti oculari rapidi",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Cervello* - organo che elabora le informazioni durante il sonno\n*Sistema immunitario* - sistema di difesa del corpo\n*Sogni* - immagini o emozioni vissute durante il sonno\n*Disturbi del sonno* - difficoltà a dormire correttamente",
+                "textField": "*Cervello* - organo del sistema nervoso che rimane attivo anche durante il sonno\n*Sistema immunitario* - sistema di difesa del corpo\n*Sogni* - esperienze che si possono avere durante il sonno REM e non-REM\n*Disturbi del sonno* - difficoltà a dormire correttamente",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Il corpo ha bisogno di rigenerarsi ...* - ... durante il sonno per stare bene.\n*Dormire bene aiuta a migliorare ...* - ... la concentrazione e l&#039;apprendimento.\n*Il cervello elabora le emozioni ...* - ... durante la fase REM del sonno.",
+                "textField": "La sigla REM indica una fase del sonno che prende il nome dai rapidi movimenti *degli occhi*.\nIl sonno profondo è lo stadio 3 del sonno non-REM ed è detto anche sonno *a onde lente*.\nI sogni sono frequenti nella fase REM, ma possono verificarsi anche *nel sonno non-REM*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*La qualità del sonno dipende dall&#039;ambiente ...* - ... tranquillo e buio in cui si dorme.\n*Fare attività fisica regolare ...* - ... favorisce il sonno e la salute.\n*Un buon riposo aiuta a recuperare ...* - ... le energie e a sentirsi meno stanchi.",
+                "textField": "Nel corso della notte si *alternano* periodi di sonno REM e non-REM.\nDurante il sonno REM molti muscoli scheletrici perdono temporaneamente *tono*.\nUna stanza tranquilla e *buia* può favorire il sonno.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Durante il sonno il cervello elabora le esperienze.",
-                      "Il sonno non è necessario per la salute."
+                      "La sigla REM indica una fase del sonno che prende il nome dai rapidi movimenti degli occhi.",
+                      "La sigla REM indica una fase del sonno che prende il nome dai rapidi movimenti delle braccia."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La fase REM è legata al sonno profondo.",
-                      "Il sonno REM non è importante per il cervello."
+                      "Il sonno profondo è lo stadio 3 del sonno non-REM ed è detto anche sonno a onde lente.",
+                      "Il sonno profondo è lo stadio 3 del sonno non-REM ed è detto anche sonno a occhi aperti."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Il sonno profondo aiuta il corpo a rigenerarsi.",
-                      "I sogni avvengono solo durante il sonno leggero."
+                      "I sogni sono frequenti nella fase REM, ma possono verificarsi anche nel sonno non-REM.",
+                      "I sogni sono frequenti nella fase REM, ma possono verificarsi anche soltanto al risveglio."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Cosa succede durante la fase REM?",
+                    "question": "La sigla REM indica una fase del sonno che prende il nome dai rapidi movimenti ___.",
                     "answers": [
-                      "Il cervello è particolarmente attivo (r)",
-                      "Il corpo è molto agitato",
-                      "Non si sogna"
+                      "degli occhi",
+                      "delle braccia",
+                      "dei piedi"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Perché dormiamo?",
+                    "question": "Il sonno sostiene più funzioni dell’organismo, tra cui la memoria e ___.",
                     "answers": [
-                      "Per recuperare energia e rafforzare il sistema immunitario (r)",
-                      "Per sognare e comprendere emozioni",
-                      "Per evitare disturbi di salute"
+                      "il funzionamento del sistema immunitario",
+                      "la sospensione di tutta l’attività cerebrale",
+                      "il blocco di ogni processo corporeo"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Cosa accade durante il sonno profondo?",
+                    "question": "Il sonno profondo è lo stadio 3 del sonno non-REM ed è detto anche sonno ___.",
                     "answers": [
-                      "Il corpo riposa intensamente (r)",
-                      "Il cervello non è attivo",
-                      "Non si dorme mai profondamente"
+                      "a onde lente",
+                      "a occhi aperti",
+                      "a movimenti oculari rapidi"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Cosa aiuta a migliorare il sonno?",
+                    "question": "Una buona abitudine per il sonno è mantenere orari di coricamento e risveglio ___.",
                     "answers": [
-                      "Un ambiente tranquillo e buio (r)",
-                      "Bere caffeina prima di dormire",
-                      "Evitare il sonno profondo"
+                      "abbastanza regolari",
+                      "sempre diversi",
+                      "determinati solo dal tempo sullo schermo"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Perché i sogni sono importanti?",
+                    "question": "I sogni sono frequenti nella fase REM, ma possono verificarsi anche ___.",
                     "answers": [
-                      "Aiutano a elaborare emozioni e informazioni (r)",
-                      "Sono semplicemente casuali senza significato",
-                      "Si formano solo durante il sonno leggero"
+                      "nel sonno non-REM",
+                      "soltanto al risveglio",
+                      "solo quando si è completamente svegli"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Quali sono le cause dei disturbi del sonno?",
+                    "question": "Se i disturbi del sonno persistono, attribuirli subito allo stress può trascurare ___.",
                     "answers": [
-                      "Stress e problemi di salute (r)",
-                      "Dormire troppo",
-                      "Mangiare cibi pesanti prima di dormire"
+                      "altre possibili cause",
+                      "la durata del giorno sul calendario",
+                      "l’esistenza delle ore notturne"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

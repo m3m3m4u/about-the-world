@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Neurofeedback* - método de entrenamiento para modificar actividad cerebral\n*Ondas cerebrales* - señales eléctricas producidas por el cerebro\n*Electrodos* - dispositivos que miden la actividad eléctrica del cerebro\n*Retroalimentación* - información que recibe el cerebro sobre su actividad",
+                "textField": "*Neurofeedback* - entrenamiento que devuelve información sobre una señal de actividad cerebral medida\n*Ondas cerebrales* - señales eléctricas producidas por el cerebro\n*Electrodos* - dispositivos que miden la actividad eléctrica del cerebro\n*Retroalimentación* - información que recibe la persona sobre una señal medida o su desempeño",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Autoregulación* - capacidad de regular el propio funcionamiento cerebral\n*TDAH* - trastorno de déficit de atención e hiperactividad\n*EEG* - electroencefalograma, técnica para medir ondas cerebrales\n*Frecuencias* - ritmos de las ondas cerebrales en el neurofeedback",
+                "textField": "*Autorregulación* - capacidad de ajustar el propio comportamiento o, en este contexto, modificar una señal medida con retroalimentación\n*TDAH* - trastorno de déficit de atención e hiperactividad\n*EEG* - registro de la actividad eléctrica cerebral mediante electrodos en el cuero cabelludo en el procedimiento habitual\n*Frecuencias* - cantidad de ciclos por unidad de tiempo; en el EEG pueden analizarse por bandas",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El neurofeedback es un método|que ayuda a entrenar el cerebro. ...* - ... 0\n*Las personas con TDAH|pueden beneficiarse del neurofeedback. ...* - ... 0\n*La retroalimentación cerebral|permite regular la actividad cerebral. ...* - ... 0",
+                "textField": "El neurofeedback muestra información sobre la actividad cerebral medida; esa información actúa como *retroalimentación*.\nEl EEG registra señales *eléctricas* asociadas a la actividad cerebral desde el cuero cabelludo.\nPara comprobar el beneficio clínico del neurofeedback se necesita medir cambios en los *síntomas*, no solo en la señal registrada.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El EEG mide las ondas cerebrales|en tiempo real durante las sesiones. ...* - ... 0\n*Las sesiones de neurofeedback|no causan sensaciones dolorosas ni molestas. ...* - ... 0\n*El neurofeedback ayuda a concentrarse|y mejorar la estabilidad emocional. ...* - ... 0",
+                "textField": "Para evaluar beneficios, una investigación debe comparar resultados con un grupo de *control* cuando sea posible.\nSi un estudio no compara el entrenamiento con otra condición, es difícil separar sus efectos de las *expectativas* de quienes participan.\nEl neurofeedback no reemplaza por sí solo una *evaluación* clínica ni los tratamientos respaldados para una condición.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "El neurofeedback ayuda a mejorar la actividad cerebral.",
-                      "El neurofeedback requiere cirugía para colocar electrodos."
+                      "El neurofeedback muestra información sobre la actividad cerebral medida; esa información actúa como retroalimentación.",
+                      "El neurofeedback muestra información sobre la actividad cerebral medida; esa información actúa como imagen de un pensamiento exacto."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El EEG supervisa las ondas cerebrales en tiempo real.",
-                      "El neurofeedback solo es útil para trastornos graves."
+                      "Para comprobar el beneficio clínico del neurofeedback se necesita medir cambios en los síntomas, no solo en la señal registrada.",
+                      "Para comprobar el beneficio clínico del neurofeedback se necesita medir cambios en los colores de la pantalla, no solo en la señal registrada."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El neurofeedback puede beneficiar a quienes sufren ansiedad.",
-                      "Una sesión de neurofeedback dura más de una hora."
+                      "Si un estudio no compara el entrenamiento con otra condición, es difícil separar sus efectos de las expectativas de quienes participan.",
+                      "Si un estudio no compara el entrenamiento con otra condición, es difícil separar sus efectos de las ondas eléctricas del cráneo en sí mismas de quienes participan."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Cuál es el objetivo del neurofeedback?",
+                    "question": "El neurofeedback muestra información sobre la actividad cerebral medida; esa información actúa como ___.",
                     "answers": [
-                      "Controlar la actividad cerebral (r)",
-                      "Mejorar la memoria",
-                      "Reducir el estrés muscular"
+                      "retroalimentación",
+                      "imagen de un pensamiento exacto",
+                      "diagnóstico completo"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué tipo de personas puede beneficiarse del neurofeedback?",
+                    "question": "El EEG registra señales ___ asociadas a la actividad cerebral desde el cuero cabelludo.",
                     "answers": [
-                      "Personas con trastornos de concentración (r)",
-                      "Solo personas con depresión severa",
-                      "Solo niños con TDAH"
+                      "eléctricas",
+                      "acústicas",
+                      "de composición química directa"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Cuánto dura una sesión de neurofeedback?",
+                    "question": "Para comprobar el beneficio clínico del neurofeedback se necesita medir cambios en los ___, no solo en la señal registrada.",
                     "answers": [
-                      "Entre 20 y 40 minutos (r)",
-                      "Más de 1 hora",
-                      "15 minutos"
+                      "síntomas",
+                      "colores de la pantalla",
+                      "horarios de la sesión"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué riesgos tiene el neurofeedback?",
+                    "question": "Para evaluar beneficios, una investigación debe comparar resultados con un grupo de ___ cuando sea posible.",
                     "answers": [
-                      "Dolores de cabeza leves (r)",
-                      "Dificultades para respirar",
-                      "Ceguera temporal"
+                      "control",
+                      "preferencia preestablecida sin comparar",
+                      "usuarios que ya conocen el desenlace esperado"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué es el neurofeedback EEG?",
+                    "question": "Si un estudio no compara el entrenamiento con otra condición, es difícil separar sus efectos de las ___ de quienes participan.",
                     "answers": [
-                      "Es un tipo de neurofeedback que supervisa las ondas cerebrales (r)",
-                      "Es un tratamiento para mejorar la vista",
-                      "Es una técnica que evalúa la frecuencia cardíaca"
+                      "expectativas",
+                      "ondas eléctricas del cráneo en sí mismas",
+                      "fechas del documento"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Quién debe realizar el tratamiento de neurofeedback?",
+                    "question": "El neurofeedback no reemplaza por sí solo una ___ clínica ni los tratamientos respaldados para una condición.",
                     "answers": [
-                      "Un terapeuta experimentado (r)",
-                      "Cualquier persona sin formación profesional",
-                      "Un médico sin especialización"
+                      "evaluación",
+                      "grabación de pantalla",
+                      "explicación publicitaria"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

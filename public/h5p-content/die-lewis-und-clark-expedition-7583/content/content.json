@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Expedition* - organisierte Entdeckungsreise mit Ziel\n*Missouri River* - großer Fluss in Nordamerika\n*Tagebuch* - schriftliche Aufzeichnungen von Erlebnissen\n*Bisons* - große nordamerikanische Wildrinder",
+                "textField": "*Expedition* - organisierte Reise mit einem festgelegten Erkundungs- oder Forschungsziel\n*Missouri River* - großer Fluss in Nordamerika\n*Tagebuch* - schriftliche Aufzeichnungen von Erlebnissen\n*Bisons* - große nordamerikanische Wildrinder",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Lewis studierte Pflanzen und Tiere ...* - ... während Clark Karten zeichnete.\n*Die Expedition überquerte die Rocky Mountains ...* - ... trotz großer Schwierigkeiten.\n*Sie transportierten Boote über Land ...* - ... an den großen Wasserfällen.",
+                "textField": "Am 14. Mai 1804 brach die Gruppe flussaufwärts von *Camp Dubois im heutigen Illinois* auf.\nDie Expedition war auf Wissen und Handel mit verschiedenen indigenen Nationen angewiesen; nahe Fort Clatsop lebten *die Clatsop*.\nClark vermerkte am 7. November 1805 die Sicht auf vermeintlich offenes Meer; die Gruppe befand sich noch *im Mündungsgebiet des Columbia River*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Gruppe lebte bei Mandan-Indianern ...* - ... im Winter 1804-1805.\n*Clark schrieb in sein Tagebuch ...* - ... „Ozean in Sicht“ begeistert.\n*Sie trafen viele Indianerstämme ...* - ... auf ihrer langen Reise westwärts.",
+                "textField": "Meriwether Lewis und *William Clark* leiteten die Expedition.\nDas Expeditionskorps überwinterte 1804 auf 1805 in *Fort Mandan*.\nAn den Great Falls des Missouri mussten Boote und *Vorräte* über Land weiterbefördert werden.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Die Expedition begann am 14. Mai 1804.",
-                      "Die Expedition startete in Fort Clatsop."
+                      "Am 14. Mai 1804 brach die Gruppe flussaufwärts von Camp Dubois im heutigen Illinois auf.",
+                      "Am 14. Mai 1804 brach die Gruppe flussaufwärts von Fort Clatsop an der Pazifikküste auf."
                     ],
                     "subContentId": "98123579-6c61-41bc-9c8e-f9a59f9b498e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Lewis und Clark führten 33 Männer an.",
-                      "Sie reisten nach Süden durch Texas."
+                      "Die Expedition war auf Wissen und Handel mit verschiedenen indigenen Nationen angewiesen; nahe Fort Clatsop lebten die Clatsop.",
+                      "Die Expedition war auf Wissen und Handel mit verschiedenen indigenen Nationen angewiesen; nahe Fort Clatsop lebten die Makah."
                     ],
                     "subContentId": "2bf2f779-0c09-4327-ae81-01278274500d",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Sie reisten auf dem Missouri River westwärts.",
-                      "Sacajawea war eine Mandan-Kriegerin."
+                      "Clark vermerkte am 7. November 1805 die Sicht auf vermeintlich offenes Meer; die Gruppe befand sich noch im Mündungsgebiet des Columbia River.",
+                      "Clark vermerkte am 7. November 1805 die Sicht auf vermeintlich offenes Meer; die Gruppe befand sich noch am Oberlauf des Mississippi."
                     ],
                     "subContentId": "83d71630-7921-4a27-8654-c86d61436565",
                     "tip": ""
@@ -697,11 +697,11 @@
                 },
                 "choices": [
                   {
-                    "question": "Wann begann die Expedition in St. Louis?",
+                    "question": "Am 14. Mai 1804 brach die Gruppe flussaufwärts von ___ auf.",
                     "answers": [
-                      "14. Mai 1804",
-                      "7. November 1805",
-                      "23. März 1806"
+                      "Camp Dubois im heutigen Illinois",
+                      "Fort Clatsop an der Pazifikküste",
+                      "Fort Mandan in der Nähe des Knife River"
                     ],
                     "subContentId": "3c76c40f-c06a-4f54-bda0-16f92502f342"
                   },
@@ -724,29 +724,29 @@
                     "subContentId": "9cbd9415-79d4-4557-beb6-0cc904b469f6"
                   },
                   {
-                    "question": "Welche Indianer halfen ihnen bei Fort Clatsop?",
+                    "question": "Die Expedition war auf Wissen und Handel mit verschiedenen indigenen Nationen angewiesen; nahe Fort Clatsop lebten ___.",
                     "answers": [
-                      "Clatsop-Indianer",
-                      "Mandan-Indianer",
-                      "Shoshone-Indianer"
+                      "die Clatsop",
+                      "die Makah",
+                      "die Seminole"
                     ],
                     "subContentId": "0c4c2253-c9f5-4432-a3b2-b4b95fe8d996"
                   },
                   {
-                    "question": "Welchen Fluss erreichten sie am 7. November 1805?",
+                    "question": "Clark vermerkte am 7. November 1805 die Sicht auf vermeintlich offenes Meer; die Gruppe befand sich noch ___.",
                     "answers": [
-                      "Columbia River",
-                      "Missouri River",
-                      "Snake River"
+                      "im Mündungsgebiet des Columbia River",
+                      "am Oberlauf des Mississippi",
+                      "in den Great Falls des Missouri"
                     ],
                     "subContentId": "8fe64ffe-f26d-4c59-8249-6c0c2a8e9052"
                   },
                   {
-                    "question": "Welche Schwierigkeit hatten sie bei den großen Wasserfällen?",
+                    "question": "Die Great Falls des Missouri mussten umgangen werden; die Portage umfasste laut National Park Service etwa ___.",
                     "answers": [
-                      "Boote über 40 Kilometer transportieren",
-                      "Flussaufwärts paddeln ohne Pause",
-                      "Gebirge überqueren ohne Pferde"
+                      "18 Meilen, also rund 29 Kilometer",
+                      "40 Meilen, also rund 64 Kilometer",
+                      "5 Kilometer"
                     ],
                     "subContentId": "10b73bdc-c8aa-466d-9837-2f84192f53ba"
                   }

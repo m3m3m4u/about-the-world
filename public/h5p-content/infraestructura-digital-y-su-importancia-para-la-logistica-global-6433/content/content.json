@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Infraestructura digital* - instalaciones y sistemas para intercambio información\n*Logística* - gestión de transporte y distribución de mercancías\n*Automatización* - uso de tecnología para procesos automáticos\n*Inteligencia artificial* - software que simula decisiones humanas",
+                "textField": "*Infraestructura digital* - instalaciones y sistemas para intercambio información\n*Logística* - gestión de transporte y distribución de mercancías\n*Automatización* - uso de tecnología para procesos automáticos\n*Inteligencia artificial* - sistemas informáticos que generan resultados, como predicciones o recomendaciones, a partir de datos",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Blockchain* - tecnología para almacenar datos seguros\n*Internet de las cosas* - conexión de dispositivos físicos a internet\n*Computación en la nube* - almacenamiento y uso de datos en internet\n*Plataformas digitales* - espacios en línea para comercio",
+                "textField": "*Cadena de bloques* - registro distribuido que enlaza bloques de datos y facilita detectar alteraciones del historial\n*Internet de las cosas* - conexión de dispositivos físicos a internet\n*Computación en la nube* - almacenamiento y uso de datos en internet\n*Plataformas digitales* - espacios en línea para comercio",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La infraestructura digital ...* - ... conecta todo el comercio mundial.\n*La automatización en logística ...* - ... mejora la eficiencia operativa.\n*La IA en logística ...* - ... analiza datos rápidamente.",
+                "textField": "Redes, servidores y bases de datos permiten a proveedores y transportistas compartir *información* sobre los envíos.\nEscanear un código de barras deja constancia de un evento; no equivale por sí solo a seguir la ubicación en *tiempo* real.\nPara que organizaciones distintas intercambien datos, ayuda usar formatos y *estándares* comunes.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Blockchain asegura ...* - ... transparencia en la cadena de suministro.\n*El Internet de las cosas ...* - ... monitorea mercancías continuamente.\n*La computación en la nube ...* - ... facilita acceso a datos.",
+                "textField": "Un sensor conectado puede medir la *temperatura* de un envío refrigerado.\nIntroducir un dato falso en una cadena de bloques no lo convierte en un dato *correcto*.\nLas copias de respaldo y los procedimientos fuera de línea ayudan durante una *interrupción* del sistema.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La infraestructura digital permite intercambio seguro de información.",
-                      "La infraestructura digital no afecta el comercio mundial."
+                      "Redes, servidores y bases de datos permiten a proveedores y transportistas compartir información sobre los envíos.",
+                      "Redes, servidores y bases de datos permiten a proveedores y transportistas compartir las mercancías físicas sin transporte sobre los envíos."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La automatización reduce errores en procesos logísticos.",
-                      "La automatización elimina completamente la intervención humana."
+                      "Para que organizaciones distintas intercambien datos, ayuda usar formatos y estándares comunes.",
+                      "Para que organizaciones distintas intercambien datos, ayuda usar formatos y colores de uniformes comunes."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La IA optimiza rutas de transporte de mercancías.",
-                      "La IA crea retrasos en la logística."
+                      "Introducir un dato falso en una cadena de bloques no lo convierte en un dato correcto.",
+                      "Introducir un dato falso en una cadena de bloques no lo convierte en un dato almacenado."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué permite la infraestructura digital?",
+                    "question": "Redes, servidores y bases de datos permiten a proveedores y transportistas compartir ___ sobre los envíos.",
                     "answers": [
-                      "Intercambio rápido y seguro de información",
-                      "Producción manual de mercancías",
-                      "Almacenamiento físico de productos"
+                      "información",
+                      "las mercancías físicas sin transporte",
+                      "la capacidad de todos los puertos"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Cuál es una función de la automatización en logística?",
+                    "question": "Escanear un código de barras deja constancia de un evento; no equivale por sí solo a seguir la ubicación en ___ real.",
                     "answers": [
-                      "Reducir errores y aumentar eficiencia",
-                      "Incrementar tiempos de espera",
-                      "Eliminar datos digitales"
+                      "tiempo",
+                      "espacio",
+                      "tráfico"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Cómo ayuda la IA en la logística?",
+                    "question": "Para que organizaciones distintas intercambien datos, ayuda usar formatos y ___ comunes.",
                     "answers": [
-                      "Optimiza rutas y tiempos de entrega",
-                      "Hace las rutas más largas",
-                      "Ignora datos importantes"
+                      "estándares",
+                      "colores de uniformes",
+                      "edificios del mismo tamaño"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué ofrece la tecnología Blockchain?",
+                    "question": "Un sensor conectado puede medir la ___ de un envío refrigerado.",
                     "answers": [
-                      "Seguridad y transparencia en datos",
-                      "Almacenamiento físico de mercancías",
-                      "Eliminación de inventarios"
+                      "temperatura",
+                      "probabilidad de futuras ventas",
+                      "tarifa de otro transportista"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Para qué sirve el Internet de las cosas en logística?",
+                    "question": "Introducir un dato falso en una cadena de bloques no lo convierte en un dato ___.",
                     "answers": [
-                      "Monitorear ubicación y condiciones",
-                      "Vender productos en línea",
-                      "Fabricar mercancías"
+                      "correcto",
+                      "almacenado",
+                      "registrado"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué ventaja tiene la computación en la nube?",
+                    "question": "Las copias de respaldo y los procedimientos fuera de línea ayudan durante una ___ del sistema.",
                     "answers": [
-                      "Acceso actualizado a información",
-                      "Solo almacena datos locales",
-                      "Elimina la necesidad de internet"
+                      "interrupción",
+                      "demostración funcional",
+                      "sesión informativa"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

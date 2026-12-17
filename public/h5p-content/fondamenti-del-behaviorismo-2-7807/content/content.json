@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Behaviorismo* - studio del comportamento osservabile\n*Condizionamento classico* - associazione di stimoli per apprendimento\n*Condizionamento operante* - apprendimento tramite conseguenze di comportamento\n*Rafforzamento* - incremento di un comportamento tramite stimolo",
+                "textField": "*Behaviorismo* - studio del comportamento osservabile\n*Condizionamento classico* - associazione di stimoli per apprendimento\n*Condizionamento operante* - apprendimento tramite conseguenze di comportamento\n*Rinforzo* - conseguenza che aumenta la probabilità futura di un comportamento",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Punizione* - diminuzione di un comportamento tramite stimolo\n*Apprendimento stimolo-risposta* - collegamento tra stimolo e risposta\n*Scatola nera* - metafora per la mente non osservabile\n*Stimolo* - qualsiasi cosa che agisce sull&#039;organismo",
+                "textField": "*Punizione* - nel condizionamento operante, conseguenza che riduce la probabilità futura di una risposta\n*Apprendimento stimolo-risposta* - collegamento tra stimolo e risposta\n*Scatola nera* - metafora per un sistema i cui processi interni non vengono osservati direttamente\n*Stimolo* - qualsiasi cosa che agisce sull&#039;organismo",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Il comportamento può essere appreso tramite il condizionamento operante. ...* - ... Le conseguenze negative indeboliscono un comportamento appreso.\n*Pavlov scoprì il condizionamento classico durante esperimenti sui cani. ...* - ... I cani producono saliva alla vista del cibo.\n*Il rafforzamento negativo rimuove stimoli spiacevoli per rafforzare il comportamento. ...* - ... I comportamenti possono essere influenzati da ricompense o punizioni.",
+                "textField": "Nel condizionamento classico uno stimolo inizialmente neutro può diventare capace di evocare una risposta dopo *un’associazione con un altro stimolo*.\nNel rinforzo positivo si aggiunge una conseguenza e la frequenza del comportamento *aumenta*.\nIl condizionamento operante studia come un comportamento varia in funzione *delle conseguenze che lo seguono*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Lo stimolo è qualcosa che agisce sull’organismo per produrre una risposta. ...* - ... Il behaviorismo è importante per comprendere l’apprendimento umano.\n*L’apprendimento stimolo-risposta avviene tramite ripetizione di associazioni. ...* - ... La mente umana non è direttamente osservabile.\n*La punizione positiva aumenta la probabilità di un comportamento. ...* - ... La punizione negativa rimuove stimoli piacevoli per indebolire un comportamento.",
+                "textField": "Nel rinforzo negativo una risposta diventa più probabile perché *rimuove* una condizione avversiva.\nIn senso tecnico, la punizione è una conseguenza che *riduce* la probabilità futura di una risposta.\nIl behaviorismo attribuisce particolare importanza al comportamento *osservabile*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Il behaviorismo si concentra sul comportamento osservabile.",
-                      "Il behaviorismo considera i pensieri come essenziali per l'apprendimento."
+                      "Nel condizionamento classico uno stimolo inizialmente neutro può diventare capace di evocare una risposta dopo un’associazione con un altro stimolo.",
+                      "Nel condizionamento classico uno stimolo inizialmente neutro può diventare capace di evocare una risposta dopo la rimozione di ogni stimolo."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Il condizionamento classico è stato scoperto da Pavlov.",
-                      "La punizione positiva rimuove uno stimolo spiacevole."
+                      "Nel rinforzo positivo si aggiunge una conseguenza e la frequenza del comportamento aumenta.",
+                      "Nel rinforzo positivo si aggiunge una conseguenza e la frequenza del comportamento diminuisce per definizione."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Il comportamento può essere modellato da influenze esterne.",
-                      "Lo stimolo è il comportamento che segue la risposta."
+                      "Il condizionamento operante studia come un comportamento varia in funzione delle conseguenze che lo seguono.",
+                      "Il condizionamento operante studia come un comportamento varia in funzione della sola data in cui è comparso."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -714,54 +714,54 @@
                   {
                     "question": "Che cosa studia il behaviorismo?",
                     "answers": [
-                      "Il comportamento osservabile (r)",
+                      "Il comportamento osservabile",
                       "I sentimenti umani",
                       "La mente inconscia"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Cosa succede nel condizionamento classico?",
+                    "question": "Nel condizionamento classico uno stimolo inizialmente neutro può diventare capace di evocare una risposta dopo ___.",
                     "answers": [
-                      "Uno stimolo neutro diventa significativo (r)",
-                      "Un comportamento viene punito",
-                      "Un comportamento viene ignorato"
+                      "un’associazione con un altro stimolo",
+                      "la rimozione di ogni stimolo",
+                      "la sola decisione di chi osserva"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Che cosa fa il rafforzamento positivo?",
+                    "question": "Nel rinforzo positivo si aggiunge una conseguenza e la frequenza del comportamento ___.",
                     "answers": [
-                      "Aggiunge uno stimolo piacevole (r)",
-                      "Rimuove uno stimolo spiacevole",
-                      "Punisce un comportamento indesiderato"
+                      "aumenta",
+                      "diminuisce per definizione",
+                      "resta sempre invariata"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Che cosa è il condizionamento operante?",
+                    "question": "Il condizionamento operante studia come un comportamento varia in funzione ___.",
                     "answers": [
-                      "Comportamenti modificati da conseguenze (r)",
-                      "Associazione tra stimoli e risposte",
-                      "Un processo involontario"
+                      "delle conseguenze che lo seguono",
+                      "della sola data in cui è comparso",
+                      "del nome di chi lo osserva"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Cos’è la scatola nera?",
+                    "question": "La metafora della scatola nera indica il fatto che i processi interni non sono ___.",
                     "answers": [
-                      "Una metafora per la mente (r)",
-                      "Un’esperimentazione su animali",
-                      "Un processo di punizione"
+                      "osservati direttamente",
+                      "mai ipotizzati in psicologia",
+                      "sinonimo di stimoli esterni"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Che cosa succede quando un comportamento è punito?",
+                    "question": "Se una conseguenza diminuisce la probabilità futura di una risposta, si parla di ___.",
                     "answers": [
-                      "Si riduce la probabilità che accada (r)",
-                      "Viene rafforzato e ripetuto",
-                      "Aumenta il desiderio di ripetere il comportamento"
+                      "punizione",
+                      "rinforzo positivo",
+                      "rinforzo negativo"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

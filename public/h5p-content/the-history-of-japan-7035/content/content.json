@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Daimyō* - Powerful samurai landowners\n*Bushido* - Samurai code of honor\n*Sakoku* - Policy of national isolation\n*Meiji Restoration* - Return of imperial power",
+                "textField": "*Daimyō* - Powerful samurai landowners\n*Bushidō* - a term for changing ideals of warrior conduct, later codified and interpreted in different ways\n*Sakoku* - a shorthand for Tokugawa restrictions on foreign contact, which still allowed some trade and diplomacy\n*Meiji Restoration* - the political changes beginning in 1868 that ended the Tokugawa shogunate and restored imperial rule",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*The samurai defended Japan from Mongol fleets ...* - ... during the Kamakura period.\n*Tokugawa Ieyasu gained full power ...* - ... after the Battle of Sekigahara.\n*Oda Nobunaga started Japan’s unification ...* - ... in the year fifteen sixty.",
+                "textField": "The Yayoi period followed the *Jōmon* period, although exact dates vary by region and source.\nThe term bushidō refers to ideals of warrior conduct that developed over *time*, not one code adopted everywhere at once.\nThe Seventeen-Article Constitution is traditionally attributed to Prince *Shōtoku*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Japan built many temples and castles ...* - ... during times of peace and war.\n*The Meiji leaders abolished the samurai ...* - ... to modernize the army.\n*Nara was Japan’s capital ...* - ... before it moved to Kyōto.",
+                "textField": "The Meiji Restoration began in *1868*.\nIn 794 the imperial capital moved to Heian-kyō, now *Kyōto*.\nThe Minamoto defeated the Taira in the Genpei War, which ended in *1185*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Samurai followed a strict code called Bushido.",
-                      "Christianity spread widely during the Tokugawa era."
+                      "The Yayoi period followed the Jōmon period, although exact dates vary by region and source.",
+                      "The Yayoi period followed the Heian period, although exact dates vary by region and source."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Nara became the capital in year seven hundred ten.",
-                      "The Jōmon used bronze and iron tools."
+                      "The Seventeen-Article Constitution is traditionally attributed to Prince Shōtoku.",
+                      "The Seventeen-Article Constitution is traditionally attributed to Prince Genji."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "The Tale of Genji was written in Heian period.",
-                      "Korea defeated Japan in the war of 1894."
+                      "In 794 the imperial capital moved to Heian-kyō, now Kyōto.",
+                      "In 794 the imperial capital moved to Heian-kyō, now Nara."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,29 +712,29 @@
                 },
                 "choices": [
                   {
-                    "question": "When did the Yayoi period begin?",
+                    "question": "The Yayoi period followed the ___ period, although exact dates vary by region and source.",
                     "answers": [
-                      "around three hundred BCE",
-                      "around one thousand BCE",
-                      "around one thousand CE"
+                      "Jōmon",
+                      "Heian",
+                      "Edo"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What code did samurai follow?",
+                    "question": "The term bushidō refers to ideals of warrior conduct that developed over ___, not one code adopted everywhere at once.",
                     "answers": [
-                      "Bushido",
-                      "Shinto",
-                      "Sakoku"
+                      "time",
+                      "a single day",
+                      "the rule of one emperor alone"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "Who wrote a constitution in Japan?",
+                    "question": "The Seventeen-Article Constitution is traditionally attributed to Prince ___.",
                     "answers": [
-                      "Prince Shōtoku",
-                      "Oda Nobunaga",
-                      "Tokugawa Ieyasu"
+                      "Shōtoku",
+                      "Genji",
+                      "Ieyasu"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
@@ -757,11 +757,11 @@
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "Who defeated the Taira clan?",
+                    "question": "The Minamoto defeated the Taira in the Genpei War, which ended in ___.",
                     "answers": [
-                      "Minamoto clan",
-                      "Tokugawa clan",
-                      "Fujiwara clan"
+                      "1185",
+                      "794",
+                      "1868"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

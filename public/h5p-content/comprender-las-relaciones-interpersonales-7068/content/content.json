@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Vínculos* - conexiones entre personas\n*Comunicación* - intercambio de información y emociones\n*Interacción* - acción recíproca entre personas\n*Bienestar* - estado de satisfacción y salud",
+                "textField": "*Vínculos* - conexiones entre personas\n*Comunicación* - intercambio de información o significado mediante palabras, gestos u otros medios\n*Interacción* - acción recíproca entre personas\n*Bienestar* - estado de satisfacción y salud",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Malentendidos* - interpretaciones incorrectas de situaciones\n*Conflictos* - desacuerdos o diferencias de opiniones\n*Colaboración* - trabajo conjunto para un objetivo\n*Compromisos* - acuerdos entre partes para resolver algo",
+                "textField": "*Malentendidos* - interpretaciones incorrectas de situaciones\n*Conflictos* - tensiones o desacuerdos entre necesidades, expectativas u objetivos\n*Colaboración* - trabajo conjunto para un objetivo\n*Compromisos* - acuerdos entre partes para resolver algo",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Las relaciones interpersonales ...* - ... afectan nuestra vida cotidiana.\n*Una buena comunicación ...* - ... promueve la comprensión mutua.\n*Las amistades fortalecen ...* - ... el bienestar emocional de las personas.",
+                "textField": "Repetir con tus propias palabras lo que la otra persona dijo, para comprobar que la entendiste, es una forma de escucha *activa*.\nCumplir los compromisos de manera coherente puede ayudar a construir *confianza*.\nExpresar con qué tipo de contacto te sientes cómodo ayuda a establecer un *límite* personal.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El apoyo emocional ...* - ... es esencial en momentos difíciles.\n*El trabajo en equipo ...* - ... mejora la productividad de todos.\n*Las relaciones familiares ...* - ... nos proporcionan un gran apoyo.",
+                "textField": "Un desacuerdo puede resolverse sin atacar a la otra persona mediante un *diálogo* respetuoso.\nUn mensaje escrito puede dar lugar a malentendidos porque ofrece menos indicios sobre el *tono* de voz.\nEscuchar a alguien y ofrecer ayuda sin decidir por esa persona son formas de darle *apoyo*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La comunicación fortalece el vínculo entre personas.",
-                      "Las relaciones interpersonales no afectan nuestro bienestar."
+                      "Repetir con tus propias palabras lo que la otra persona dijo, para comprobar que la entendiste, es una forma de escucha activa.",
+                      "Repetir con tus propias palabras lo que la otra persona dijo, para comprobar que la entendiste, es una forma de escucha selectiva para ignorarla."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Las amistades son relaciones interpersonales basadas en confianza.",
-                      "La comunicación no ayuda a resolver conflictos."
+                      "Expresar con qué tipo de contacto te sientes cómodo ayuda a establecer un límite personal.",
+                      "Expresar con qué tipo de contacto te sientes cómodo ayuda a establecer un diagnóstico personal."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Las relaciones familiares influencian nuestra personalidad.",
-                      "Los conflictos en el trabajo siempre son negativos."
+                      "Un mensaje escrito puede dar lugar a malentendidos porque ofrece menos indicios sobre el tono de voz.",
+                      "Un mensaje escrito puede dar lugar a malentendidos porque ofrece menos indicios sobre el volumen real grabado de voz."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué son las relaciones interpersonales?",
+                    "question": "Repetir con tus propias palabras lo que la otra persona dijo, para comprobar que la entendiste, es una forma de escucha ___.",
                     "answers": [
-                      "Los vínculos entre personas (r)",
-                      "Las relaciones solo en el trabajo",
-                      "Las relaciones solo en la familia"
+                      "activa",
+                      "selectiva para ignorarla",
+                      "pasiva"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué es esencial en las relaciones?",
+                    "question": "Cumplir los compromisos de manera coherente puede ayudar a construir ___.",
                     "answers": [
-                      "La comunicación clara (r)",
-                      "Los intereses comunes",
-                      "La distancia entre personas"
+                      "confianza",
+                      "desinterés",
+                      "aislamiento"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Dónde ocurren los conflictos?",
+                    "question": "Expresar con qué tipo de contacto te sientes cómodo ayuda a establecer un ___ personal.",
                     "answers": [
-                      "En todas las relaciones (r)",
-                      "Solo en el trabajo",
-                      "Solo en las amistades"
+                      "límite",
+                      "diagnóstico",
+                      "castigo"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué ayuda a resolver los conflictos?",
+                    "question": "Un desacuerdo puede resolverse sin atacar a la otra persona mediante un ___ respetuoso.",
                     "answers": [
-                      "La paciencia y la comprensión (r)",
-                      "La confrontación agresiva",
-                      "Evitar el diálogo"
+                      "diálogo",
+                      "silencio impuesto",
+                      "reproche sin explicación"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué es la confianza en las relaciones?",
+                    "question": "Un mensaje escrito puede dar lugar a malentendidos porque ofrece menos indicios sobre el ___ de voz.",
                     "answers": [
-                      "La base para relaciones fuertes (r)",
-                      "El respeto por los desacuerdos",
-                      "La preocupación constante"
+                      "tono",
+                      "volumen real grabado",
+                      "archivo adjunto"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué aspecto es esencial en muchas relaciones?",
+                    "question": "Escuchar a alguien y ofrecer ayuda sin decidir por esa persona son formas de darle ___.",
                     "answers": [
-                      "El apoyo emocional (r)",
-                      "El espacio personal",
-                      "La independencia"
+                      "apoyo",
+                      "órdenes",
+                      "una sanción"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Scientific ethics* - moral principles in research and science\n*Trust* - confidence in the accuracy and honesty of research\n*Morality* - the distinction between right and wrong actions\n*Informed consent* - voluntary agreement by participants in research",
+                "textField": "*Scientific ethics* - moral principles in research and science\n*Trust* - confidence in the accuracy and honesty of research\n*Morality* - the distinction between right and wrong actions\n*Informed consent* - a voluntary decision to participate after receiving and understanding relevant information",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Transparency* - clear, open presentation of scientific results\n*Manipulation* - altering results to influence outcomes\n*Responsibility* - accountability for the consequences of research\n*Ethical guidelines* - rules ensuring responsible conduct in research",
+                "textField": "*Transparency* - clear communication of research methods, findings and limitations\n*Falsification* - intentional distortion or misrepresentation of research data or findings\n*Responsibility* - accountability for the consequences of research\n*Ethical guidelines* - principles and standards that guide responsible conduct and protection of participants",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Ethical guidelines ensure that researchers follow rules. ...* - ... The role of society is crucial in ethics.\n*Scientists must handle data accurately and securely. ...* - ... Informed consent respects participants’ rights in research.\n*Morality in science is about doing what is right. ...* - ... Research must be transparent and without deception.",
+                "textField": "Informed consent requires participants to understand what participation involves and decide *voluntarily*.\nIn the Belmont Report, weighing benefits against harms is chiefly an application of *beneficence*.\nReporting unwelcome findings as well as expected ones supports research *integrity*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Ethical issues in research should be examined thoroughly. ...* - ... Trust in science is maintained by ethics and honesty.\n*The responsibility of scientists is to benefit society. ...* - ... Manipulation of results can compromise research integrity.\n*Animals are sometimes involved in ethical issues in research.  ...* - ...  Scientists must present their findings with honesty.",
+                "textField": "Deciding who should bear the burdens and receive the benefits of research raises a question of *justice*.\nInventing data that were never collected is *fabrication*.\nControlling who can see identifiable participant records protects their *confidentiality*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Scientific ethics helps maintain trust in research.",
-                      "Scientists are not responsible for the consequences of their work."
+                      "Informed consent requires participants to understand what participation involves and decide voluntarily.",
+                      "Informed consent requires participants to understand what participation involves and decide under pressure."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Scientists must ensure their work does not harm.",
-                      "Ethical guidelines are unnecessary for trustworthy science."
+                      "Reporting unwelcome findings as well as expected ones supports research integrity.",
+                      "Reporting unwelcome findings as well as expected ones supports research selective reporting."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Informed consent means participants agree voluntarily.",
-                      "Transparency in research is not important."
+                      "Inventing data that were never collected is fabrication.",
+                      "Inventing data that were never collected is replication."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What does scientific ethics ensure?",
+                    "question": "Informed consent requires participants to understand what participation involves and decide ___.",
                     "answers": [
-                      "It ensures trust in research",
-                      "It allows falsification of data",
-                      "It eliminates responsibility of researchers"
+                      "voluntarily",
+                      "under pressure",
+                      "after being enrolled without permission"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "Why is informed consent important in research?",
+                    "question": "In the Belmont Report, weighing benefits against harms is chiefly an application of ___.",
                     "answers": [
-                      "It respects participants' rights",
-                      "It pressures participants into agreeing",
-                      "It hides risks from participants"
+                      "beneficence",
+                      "justice in participant selection",
+                      "respect for autonomy"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What must scientists do with their research results?",
+                    "question": "Reporting unwelcome findings as well as expected ones supports research ___.",
                     "answers": [
-                      "They must present them transparently",
-                      "They can hide negative results",
-                      "They may falsify data if necessary"
+                      "integrity",
+                      "selective reporting",
+                      "fabrication"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What is the role of society in scientific ethics?",
+                    "question": "Deciding who should bear the burdens and receive the benefits of research raises a question of ___.",
                     "answers": [
-                      "It provides moral and legal frameworks",
-                      "It decides what research can be done",
-                      "It funds all research projects"
+                      "justice",
+                      "statistical power",
+                      "measurement precision"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What does manipulation of results lead to?",
+                    "question": "Inventing data that were never collected is ___.",
                     "answers": [
-                      "It compromises the integrity of research",
-                      "It ensures accurate findings",
-                      "It helps prove a researcher’s hypothesis"
+                      "fabrication",
+                      "replication",
+                      "data cleaning"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "Why must data in research be handled securely?",
+                    "question": "Controlling who can see identifiable participant records protects their ___.",
                     "answers": [
-                      "To protect sensitive information",
-                      "To manipulate results for publication",
-                      "To avoid transparency in results"
+                      "confidentiality",
+                      "public visibility",
+                      "authorship"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

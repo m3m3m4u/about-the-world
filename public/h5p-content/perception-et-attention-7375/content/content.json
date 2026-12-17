@@ -399,7 +399,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*Les sens captent les stimuli ...* - ... et les transmettent au cerveau.\n*L&#039;attention nous aide à nous concentrer ...* - ... sur les éléments importants de l&#039;environnement.\n*Le cerveau interprète les informations ...* - ... reçues par les organes sensoriels.",
+                "textField": "La perception intègre des informations venues de plusieurs sens, par exemple *la vue, l’ouïe et l’odorat*.\nDans un endroit bruyant, suivre une voix parmi plusieurs illustre *l’attention sélective*.\nLe TDAH peut entraîner des difficultés de concentration qui *varient selon la personne et la tâche*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*Lorsque nous percevons plusieurs choses ...* - ... notre attention se concentre sur l&#039;essentiel.\n*Les attentes influencent la perception ...* - ... en modifiant la façon dont nous voyons les choses.\n*Le multitâche rend difficile ...* - ... la gestion de plusieurs tâches complexes.",
+                "textField": "La perception donne un sens aux informations *sensorielles*.\nPasser rapidement d’une tâche à l’autre peut avoir un *coût* en temps et en erreurs.\nL’attention peut privilégier un signal *pertinent* au détriment d’autres signaux.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Nos sens captent les informations de notre environnement.",
-                      "L'attention concerne la réception des informations."
+                      "La perception intègre des informations venues de plusieurs sens, par exemple la vue, l’ouïe et l’odorat.",
+                      "La perception intègre des informations venues de plusieurs sens, par exemple uniquement la vue."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "L'attention permet de se concentrer sur des éléments importants.",
-                      "Le multitâche augmente l'efficacité du cerveau."
+                      "Dans un endroit bruyant, suivre une voix parmi plusieurs illustre l’attention sélective.",
+                      "Dans un endroit bruyant, suivre une voix parmi plusieurs illustre l’absence de stimulation sonore."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Le cerveau interprète les impressions sensorielles reçues.",
-                      "Le TDAH améliore la concentration."
+                      "Le TDAH peut entraîner des difficultés de concentration qui varient selon la personne et la tâche.",
+                      "Le TDAH peut entraîner des difficultés de concentration qui sont identiques chez tout le monde."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,20 +712,20 @@
                 },
                 "choices": [
                   {
-                    "question": "Quels sens sont principalement impliqués dans la perception ?",
+                    "question": "La perception intègre des informations venues de plusieurs sens, par exemple ___.",
                     "answers": [
-                      "la vue, l'ouïe et le toucher",
-                      "la vue et l'odorat",
-                      "l'ouïe et le goût"
+                      "la vue, l’ouïe et l’odorat",
+                      "uniquement la vue",
+                      "uniquement le toucher et aucun autre sens"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Comment l'attention aide-t-elle la perception ?",
+                    "question": "Chercher un ami dans la foule oriente l’attention vers ___.",
                     "answers": [
-                      "Elle nous permet de concentrer notre esprit",
-                      "Elle reçoit les informations sensorielles.",
-                      "Elle capte les stimuli de l'environnement."
+                      "des indices pertinents comme son visage",
+                      "toutes les personnes à la fois avec la même précision",
+                      "la disparition de tout stimulus visuel"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
@@ -739,11 +739,11 @@
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Qu'est-ce que la perception sélective ?",
+                    "question": "Dans un endroit bruyant, suivre une voix parmi plusieurs illustre ___.",
                     "answers": [
-                      "C'est la sélection inconsciente de certains stimuli",
-                      "C'est la capacité à percevoir tous les stimuli.",
-                      "C'est un processus conscient de la perception."
+                      "l’attention sélective",
+                      "l’absence de stimulation sonore",
+                      "le traitement identique de toutes les conversations"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
@@ -757,11 +757,11 @@
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Comment le TDAH affecte-t-il l'attention ?",
+                    "question": "Le TDAH peut entraîner des difficultés de concentration qui ___.",
                     "answers": [
-                      "Il rend difficile la concentration",
-                      "Il améliore la capacité de concentration.",
-                      "Il augmente l'efficacité des tâches."
+                      "varient selon la personne et la tâche",
+                      "sont identiques chez tout le monde",
+                      "suffisent à poser le diagnostic après une seule observation"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

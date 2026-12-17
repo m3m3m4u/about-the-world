@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Psicometría* - ciencia que mide características psicológicas\n*Tests psicométricos* - herramientas para medir rasgos psicológicos\n*Fiabilidad* - precisión y consistencia de un test\n*Validez* - medida de lo que un test evalúa",
+                "textField": "*Psicometría* - ciencia que mide características psicológicas\n*Tests psicométricos* - herramientas para medir rasgos psicológicos\n*Fiabilidad* - consistencia o precisión de las puntuaciones obtenidas en condiciones comparables\n*Validez* - grado en que la evidencia respalda una interpretación de las puntuaciones para un uso concreto",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Normalización* - proceso de crear un grupo de referencia\n*Rendimiento* - habilidades evaluadas en tests psicométricos\n*Personalidad* - rasgos evaluados en tests psicométricos\n*Cultura* - influye en los resultados de los tests",
+                "textField": "*Baremación* - establecimiento de normas de referencia que permiten comparar puntuaciones de una población pertinente\n*Rendimiento* - desempeño de una persona en una tarea o actividad evaluada\n*Personalidad* - rasgos evaluados en tests psicométricos\n*Cultura* - influye en los resultados de los tests",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La psicometría es la ciencia que mide ...* - ... las características psicológicas de una persona.\n*Los psicólogos desarrollan tests para evaluar ...* - ... el comportamiento y los procesos de pensamiento.\n*La fiabilidad de un test indica su ...* - ... consistencia y precisión en los resultados.",
+                "textField": "La psicometría desarrolla métodos para medir características *psicológicas*.\nAplicar y puntuar una prueba con procedimientos comparables se denomina *estandarización*.\nLa consistencia o precisión de las puntuaciones en condiciones comparables se refiere a la *fiabilidad*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La validez de un test asegura que ...* - ... mide correctamente la característica deseada.\n*Los tests de personalidad miden rasgos como ...* - ... la extraversión o el neuroticismo.\n*Las diferencias culturales afectan los resultados ...* - ... de los tests psicométricos en diversas culturas.",
+                "textField": "La evidencia que respalda la interpretación de una puntuación para un uso particular se refiere a su *validez*.\nUn percentil sitúa una puntuación respecto de un grupo de *referencia*.\nAntes de usar una prueba en una población distinta de la original, conviene comprobar que la evidencia respalde ese *uso*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La psicometría mide características psicológicas como la inteligencia.",
-                      "Los tests psicométricos miden solo habilidades cognitivas."
+                      "La psicometría desarrolla métodos para medir características psicológicas.",
+                      "La psicometría desarrolla métodos para medir características meteorológicas."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los tests psicométricos se usan en psicología clínica.",
-                      "La fiabilidad de un test indica su validez."
+                      "La consistencia o precisión de las puntuaciones en condiciones comparables se refiere a la fiabilidad.",
+                      "La consistencia o precisión de las puntuaciones en condiciones comparables se refiere a la validez para todo uso."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los tests psicométricos evalúan rasgos como el neuroticismo.",
-                      "Los tests psicométricos no influyen en la psicología organizacional."
+                      "Un percentil sitúa una puntuación respecto de un grupo de referencia.",
+                      "Un percentil sitúa una puntuación respecto de un grupo de tratamiento obligatorio."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué evalúa la psicometría?",
+                    "question": "La psicometría desarrolla métodos para medir características ___.",
                     "answers": [
-                      "Características psicológicas (r)",
-                      "Capacidades físicas",
-                      "Comportamientos sociales"
+                      "psicológicas",
+                      "meteorológicas",
+                      "geológicas"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué mide un test psicométrico de rendimiento?",
+                    "question": "Aplicar y puntuar una prueba con procedimientos comparables se denomina ___.",
                     "answers": [
-                      "Habilidades cognitivas (r)",
-                      "Nivel de extraversión",
-                      "Experiencias culturales"
+                      "estandarización",
+                      "diagnóstico",
+                      "asignación aleatoria"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué indica la fiabilidad de un test?",
+                    "question": "La consistencia o precisión de las puntuaciones en condiciones comparables se refiere a la ___.",
                     "answers": [
-                      "Consistencia de los resultados (r)",
-                      "Diversidad cultural",
-                      "Sistemas estadísticos"
+                      "fiabilidad",
+                      "validez para todo uso",
+                      "confidencialidad"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué mide la validez de un test?",
+                    "question": "La evidencia que respalda la interpretación de una puntuación para un uso particular se refiere a su ___.",
                     "answers": [
-                      "Si mide lo que debe medir (r)",
-                      "La cantidad de participantes",
-                      "La dificultad del test"
+                      "validez",
+                      "longitud",
+                      "velocidad"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué busca la normalización en los tests psicométricos?",
+                    "question": "Un percentil sitúa una puntuación respecto de un grupo de ___.",
                     "answers": [
-                      "Crear un grupo de referencia (r)",
-                      "Evaluar rasgos de personalidad",
-                      "Medir inteligencia exclusivamente"
+                      "referencia",
+                      "tratamiento obligatorio",
+                      "evaluadores sin datos"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué aspecto ético es crucial en psicometría?",
+                    "question": "Antes de usar una prueba en una población distinta de la original, conviene comprobar que la evidencia respalde ese ___.",
                     "answers": [
-                      "La confidencialidad de los resultados (r)",
-                      "La rapidez en la aplicación del test",
-                      "La cantidad de preguntas en el test"
+                      "uso",
+                      "nombre de marca",
+                      "formato de impresión"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

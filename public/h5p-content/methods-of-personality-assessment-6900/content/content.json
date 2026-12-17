@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Questionnaire* - set of personality-related questions\n*Interview* - structured or unstructured question session\n*Behavior Observation* - watching behavior in various situations\n*Projective Techniques* - ambiguous tasks revealing unconscious traits",
+                "textField": "*Questionnaire* - a set of written or digital questions used to collect self-reports\n*Interview* - structured or unstructured question session\n*Behavior Observation* - watching behavior in various situations\n*Projective Techniques* - assessment methods that interpret responses to ambiguous prompts; evidence for particular interpretations varies",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Psychophysiological Measurements* - bodily responses indicating emotions\n*Introspection* - self-reflection on thoughts and feelings\n*Longitudinal Studies* - personality observed over long time\n*Intelligence Tests* - measuring cognitive abilities",
+                "textField": "*Psychophysiological Measurements* - measures of bodily activity, such as heart rate, used to study psychological processes\n*Introspection* - self-reflection on thoughts and feelings\n*Longitudinal Studies* - personality observed over long time\n*Intelligence Tests* - measuring cognitive abilities",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*People fill out questionnaires ...* - ... to show personality.\n*Interviews ask questions ...* - ... to learn personal thoughts.\n*Behavior observation records ...* - ... actions in social settings.",
+                "textField": "A self-report inventory asks people to answer questions about their own *behaviour* and tendencies.\nChecking how consistently two observers score the same response is a measure of inter-rater *reliability*.\nA test score should be used only for purposes supported by evidence of *validity*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Projective techniques use ...* - ... ambiguous tasks for insights.\n*Psychophysiological measurements track ...* - ... heart rate and brain activity.\n*Introspection helps  ...* - ...  individuals understand their feelings.",
+                "textField": "A single answer to an ambiguous picture cannot establish the person's *unconscious* motive as a fact.\nInterview and observation data can provide information that an inventory might *miss*.\nA personality score describes tendencies and should not be treated as a complete picture of a *person*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Questionnaires reveal personality patterns effectively.",
-                      "Projective techniques measure physical reactions directly."
+                      "A self-report inventory asks people to answer questions about their own behaviour and tendencies.",
+                      "A self-report inventory asks people to answer questions about their own blood type only and tendencies."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Interviews can be structured or unstructured.",
-                      "Longitudinal studies last only one day."
+                      "A test score should be used only for purposes supported by evidence of validity.",
+                      "A test score should be used only for purposes supported by evidence of appearance."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Behavior observation shows behavior in social contexts.",
-                      "Biographical methods ignore past experiences."
+                      "Interview and observation data can provide information that an inventory might miss.",
+                      "Interview and observation data can provide information that an inventory might guarantee."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What do questionnaires measure?",
+                    "question": "A self-report inventory asks people to answer questions about their own ___ and tendencies.",
                     "answers": [
-                      "Personality traits",
-                      "Physical health",
-                      "Social status"
+                      "behaviour",
+                      "blood type only",
+                      "latitude"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What is the purpose of projective techniques?",
+                    "question": "Checking how consistently two observers score the same response is a measure of inter-rater ___.",
                     "answers": [
-                      "Reveal unconscious traits",
-                      "Measure intelligence",
-                      "Track physical movement"
+                      "reliability",
+                      "validity",
+                      "generalisability across settings"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "How are psychophysiological measurements used?",
+                    "question": "A test score should be used only for purposes supported by evidence of ___.",
                     "answers": [
-                      "To track bodily responses",
-                      "To write interviews",
-                      "To assess intelligence"
+                      "validity",
+                      "appearance",
+                      "popularity"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What is introspection?",
+                    "question": "A single answer to an ambiguous picture cannot establish the person's ___ motive as a fact.",
                     "answers": [
-                      "Self-reflection on thoughts",
-                      "Physical exercise",
-                      "Interviewing others"
+                      "unconscious",
+                      "explicitly stated",
+                      "publicly reported"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What do longitudinal studies observe?",
+                    "question": "Interview and observation data can provide information that an inventory might ___.",
                     "answers": [
-                      "Personality changes over time",
-                      "One-time behavior",
-                      "Past experiences only"
+                      "miss",
+                      "guarantee",
+                      "diagnose by itself"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What do intelligence tests measure?",
+                    "question": "A personality score describes tendencies and should not be treated as a complete picture of a ___.",
                     "answers": [
-                      "Cognitive abilities",
-                      "Emotional responses",
-                      "Life history"
+                      "person",
+                      "question number",
+                      "rating scale"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

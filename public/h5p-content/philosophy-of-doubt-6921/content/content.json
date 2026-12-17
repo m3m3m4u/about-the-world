@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Doubt* - questioning truth of knowledge\n*Certainty* - absolute assurance or conviction\n*Skepticism* - belief in questioning truth claims\n*Philosophy* - study of fundamental nature of knowledge",
+                "textField": "*Doubt* - questioning truth of knowledge\n*Certainty* - absolute assurance or conviction\n*Skepticism* - an approach that questions whether knowledge claims are justified\n*Philosophy* - systematic inquiry into fundamental questions, including what counts as knowledge",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Ethics* - moral principles that govern behavior\n*Hypotheses* - testable explanations for phenomena\n*Assertions* - claims made without evidence\n*Reflection* - serious thought about something",
+                "textField": "*Ethics* - moral principles that govern behavior\n*Hypotheses* - testable explanations for phenomena\n*Assertions* - statements presented as true, with or without supporting reasons\n*Reflection* - serious thought about something",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*The philosophy of doubt ...* - ... helps to question knowledge foundations.\n*René Descartes ...* - ... placed doubt at the center of his philosophy.\n*Skeptics believe ...* - ... nothing can be absolutely known as true.",
+                "textField": "Descartes used methodical doubt to look for a belief that could withstand radical *scepticism*.\nFor Descartes, the act of doubting shows that he is at least *thinking* while he doubts.\nA finding can be supported by present evidence and remain *revisable*, meaning new evidence could change it.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*The search for certainty ...* - ... is important in the philosophy of doubt.\n*Scientists constantly test hypotheses ...* - ... to challenge existing theories.\n*Healthy doubt  ...* - ...  encourages critical thinking and deeper insights.",
+                "textField": "It is rational to proportion confidence to the strength of the *evidence*.\nComparing two explanations that both fit the available evidence can clarify what new evidence would let us *distinguish* them.\nWithholding judgment when evidence is insufficient is different from claiming that every belief is *unknowable*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "René Descartes emphasized doubt as a path to knowledge.",
-                      "Doubt only causes confusion and uncertainty in science."
+                      "Descartes used methodical doubt to look for a belief that could withstand radical scepticism.",
+                      "Descartes used methodical doubt to look for a belief that could withstand radical applause."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Skepticism encourages constant questioning of truth claims.",
-                      "Skepticism believes that nothing can ever be true."
+                      "A finding can be supported by present evidence and remain revisable, meaning new evidence could change it.",
+                      "A finding can be supported by present evidence and remain conclusively proved, meaning new evidence could change it."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Science relies on testing hypotheses to find truth.",
-                      "Unhealthy doubt helps expand knowledge in everyday life."
+                      "Comparing two explanations that both fit the available evidence can clarify what new evidence would let us distinguish them.",
+                      "Comparing two explanations that both fit the available evidence can clarify what new evidence would let us confirm both conclusively them."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What did René Descartes say?",
+                    "question": "Descartes used methodical doubt to look for a belief that could withstand radical ___.",
                     "answers": [
-                      "“I think, therefore I am.”",
-                      "“I doubt, therefore I am.”",
-                      "“I know, therefore I think.”"
+                      "scepticism",
+                      "applause",
+                      "custom alone"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What is skepticism?",
+                    "question": "For Descartes, the act of doubting shows that he is at least ___ while he doubts.",
                     "answers": [
-                      "A philosophy of questioning everything.",
-                      "An attitude of accepting all knowledge.",
-                      "A method of proving everything is true."
+                      "thinking",
+                      "unconscious",
+                      "asleep by definition"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What is the goal of the philosophy of doubt?",
+                    "question": "A finding can be supported by present evidence and remain ___, meaning new evidence could change it.",
                     "answers": [
-                      "To seek certainty through doubt.",
-                      "To doubt everything forever.",
-                      "To prove that truth is unattainable."
+                      "revisable",
+                      "conclusively proved",
+                      "immune to criticism"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "How does doubt help in science?",
+                    "question": "It is rational to proportion confidence to the strength of the ___.",
                     "answers": [
-                      "By testing hypotheses to find better explanations.",
-                      "By accepting all theories as true.",
-                      "By stopping further research into theories."
+                      "evidence",
+                      "book cover",
+                      "speaker's age"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What role does doubt play in ethics?",
+                    "question": "Comparing two explanations that both fit the available evidence can clarify what new evidence would let us ___ them.",
                     "answers": [
-                      "It helps us reflect on moral decisions.",
-                      "It eliminates all ethical considerations.",
-                      "It forces us to ignore moral values."
+                      "distinguish",
+                      "confirm both conclusively",
+                      "reject both automatically"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "Why is balance important in doubt?",
+                    "question": "Withholding judgment when evidence is insufficient is different from claiming that every belief is ___.",
                     "answers": [
-                      "To avoid losing trust in knowledge.",
-                      "To question everything without trust.",
-                      "To never make any decisions."
+                      "unknowable",
+                      "pending",
+                      "worthy of examination"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

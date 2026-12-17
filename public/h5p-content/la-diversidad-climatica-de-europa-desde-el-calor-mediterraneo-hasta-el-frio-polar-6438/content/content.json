@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*altitud* - altura sobre el nivel del mar\n*estepa* - región seca con poca lluvia\n*subártico* - clima frío del norte europeo\n*polar* - clima frío con nieve e hielo",
+                "textField": "*altitud* - altura sobre el nivel del mar\n*estepa* - paisaje de hierbas con pocos árboles, propio de zonas relativamente secas\n*subártico* - clima con inviernos largos y fríos y veranos cortos\n*polar* - clima en el que incluso el mes más cálido tiene una media inferior a 10 °C",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El clima mediterráneo ...* - ... favorece el crecimiento de olivos.\n*En Europa septentrional ...* - ... llueve con mucha frecuencia.\n*El clima polar ...* - ... tiene días muy cortos en invierno.",
+                "textField": "En un clima mediterráneo son típicos los veranos secos y los inviernos más *lluviosos*.\nEl Atlántico suaviza las temperaturas de muchas zonas del oeste europeo, donde predomina el clima *oceánico*.\nEn el interior de Europa suele haber mayor diferencia entre verano e invierno, rasgo de un clima *continental*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Las montañas altas ...* - ... tienen nieve durante todo el año.\n*Los veranos en Polonia ...* - ... son muy calurosos y secos.\n*El suelo en Escandinavia ...* - ... está congelado la mayor parte.",
+                "textField": "La escasa luz del invierno en el extremo norte se relaciona con su alta *latitud*.\nEn la clasificación de Köppen, un mes más cálido con una media de 5 °C es compatible con un clima de *tundra*.\nLa altitud de los Alpes ayuda a explicar por qué su clima varía respecto a las *tierras bajas* próximas.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "El clima mediterráneo tiene veranos calurosos y secos.",
-                      "El clima alpino es cálido durante todo el año."
+                      "En un clima mediterráneo son típicos los veranos secos y los inviernos más lluviosos.",
+                      "En un clima mediterráneo son típicos los veranos secos y los inviernos más secos que el verano."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El clima oceánico presenta temperaturas constantes todo el año.",
-                      "El clima subártico tiene inviernos cortos y cálidos."
+                      "En el interior de Europa suele haber mayor diferencia entre verano e invierno, rasgo de un clima continental.",
+                      "En el interior de Europa suele haber mayor diferencia entre verano e invierno, rasgo de un clima ecuatorial."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El clima polar tiene temperaturas bajo cero casi siempre.",
-                      "El clima continental no tiene cambios térmicos."
+                      "En la clasificación de Köppen, un mes más cálido con una media de 5 °C es compatible con un clima de tundra.",
+                      "En la clasificación de Köppen, un mes más cálido con una media de 5 °C es compatible con un clima de sabana tropical."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué caracteriza al clima mediterráneo?",
+                    "question": "En un clima mediterráneo son típicos los veranos secos y los inviernos más ___.",
                     "answers": [
-                      "veranos calurosos y secos",
-                      "invierno muy frío",
-                      "lluvias constantes todo el año"
+                      "lluviosos",
+                      "secos que el verano",
+                      "cálidos que el verano"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Dónde se encuentra principalmente el clima oceánico?",
+                    "question": "El Atlántico suaviza las temperaturas de muchas zonas del oeste europeo, donde predomina el clima ___.",
                     "answers": [
-                      "en Europa occidental y septentrional",
-                      "en el sur de Europa",
-                      "en el centro de Europa"
+                      "oceánico",
+                      "continental extremo",
+                      "polar"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Cómo son los inviernos en el clima continental?",
+                    "question": "En el interior de Europa suele haber mayor diferencia entre verano e invierno, rasgo de un clima ___.",
                     "answers": [
-                      "muy fríos y secos",
-                      "suaves y húmedos",
-                      "muy cálidos"
+                      "continental",
+                      "ecuatorial",
+                      "marítimo con poca amplitud"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué sucede en el clima subártico durante el invierno?",
+                    "question": "La escasa luz del invierno en el extremo norte se relaciona con su alta ___.",
                     "answers": [
-                      "poca luz solar y nieve frecuente",
-                      "veranos largos y calurosos",
-                      "no hay nieve"
+                      "latitud",
+                      "densidad poblacional",
+                      "humedad"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Cuál es la característica principal del clima polar?",
+                    "question": "En la clasificación de Köppen, un mes más cálido con una media de 5 °C es compatible con un clima de ___.",
                     "answers": [
-                      "temperaturas siempre bajo cero",
-                      "veranos largos y cálidos",
-                      "invierno corto y cálido"
+                      "tundra",
+                      "sabana tropical",
+                      "desierto cálido"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Dónde se encuentra el clima de estepa?",
+                    "question": "La altitud de los Alpes ayuda a explicar por qué su clima varía respecto a las ___ próximas.",
                     "answers": [
-                      "principalmente en Europa oriental",
-                      "en las montañas más altas",
-                      "en Europa occidental"
+                      "tierras bajas",
+                      "estaciones de esquí a la misma altura",
+                      "zonas alpinas con la misma exposición"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

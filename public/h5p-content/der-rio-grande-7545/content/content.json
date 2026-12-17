@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Rio Grande fließt ruhig ...* - ... durch das San Luis Valley.\n*In Albuquerque fließt der Fluss ...* - ... wild und reißend.\n*Stauseen am Fluss ...* - ... speichern Wasser für Strom und Landwirtschaft.",
+                "textField": "Der Rio Grande bildet nicht die gesamte Grenze zwischen den USA und Mexiko, sondern deren Flussabschnitt zwischen *dem Raum El Paso und dem Golf von Mexiko*.\nDer Elephant-Butte-Stausee liegt am Rio Grande im US-Bundesstaat *New Mexico*.\nIn Mexiko ist der Rio Grande auch unter dem Namen *Río Bravo del Norte* bekannt.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*El Paso liegt am Fluss ...* - ... und bildet die Grenze zu Mexiko.\n*Der Rio Grande mündet ...* - ... bei Brownsville in den Golf von Mexiko.\n*Der Pecos River fließt ...* - ... als Nebenfluss in den Rio Grande.",
+                "textField": "Die Quellregion des Rio Grande liegt in den Rocky Mountains in *Colorado*.\nDer Rio Grande fließt durch *Albuquerque*.\nDer Rio Grande mündet in den *Golf von Mexiko*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Der Rio Grande beginnt in Colorado.",
-                      "Der Rio Grande entspringt in Texas."
+                      "Der Rio Grande bildet nicht die gesamte Grenze zwischen den USA und Mexiko, sondern deren Flussabschnitt zwischen dem Raum El Paso und dem Golf von Mexiko.",
+                      "Der Rio Grande bildet nicht die gesamte Grenze zwischen den USA und Mexiko, sondern deren Flussabschnitt von San Diego bis El Paso."
                     ],
                     "subContentId": "02c1cde6-e264-47fb-aa73-49183399b9a6",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Er fließt durch das San Luis Valley.",
-                      "Er fließt durch die Rocky Mountains in Mexiko."
+                      "Der Elephant-Butte-Stausee liegt am Rio Grande im US-Bundesstaat New Mexico.",
+                      "Der Elephant-Butte-Stausee liegt am Rio Grande im US-Bundesstaat Colorado."
                     ],
                     "subContentId": "68d1de09-5d8b-4d36-8f7e-354dd367055f",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Ab El Paso bildet er die Grenze.",
-                      "Die Mündung liegt im Pazifik."
+                      "In Mexiko ist der Rio Grande auch unter dem Namen Río Bravo del Norte bekannt.",
+                      "In Mexiko ist der Rio Grande auch unter dem Namen Río Colorado bekannt."
                     ],
                     "subContentId": "6827345b-1d59-47b1-af18-1aa3a1660d26",
                     "tip": ""
@@ -697,56 +697,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Wo entspringt der Rio Grande?",
+                    "question": "Das Quellgebiet des Rio Grande liegt in den San Juan Mountains, einem Teil ___.",
                     "answers": [
-                      "In den Rocky Mountains",
-                      "Im San Luis Valley",
-                      "In Texas"
+                      "der Rocky Mountains",
+                      "der Appalachen",
+                      "der kalifornischen Küstengebirge"
                     ],
                     "subContentId": "c5f0c27a-7068-4714-9595-f0647d0f593a"
                   },
                   {
-                    "question": "Wie lang ist die Grenze zwischen USA und Mexiko?",
+                    "question": "Der Rio Grande bildet nicht die gesamte Grenze zwischen den USA und Mexiko, sondern deren Flussabschnitt ___.",
                     "answers": [
-                      "Etwa 2000 Kilometer",
-                      "Rund 1000 Kilometer",
-                      "500 Kilometer"
+                      "zwischen dem Raum El Paso und dem Golf von Mexiko",
+                      "von San Diego bis El Paso",
+                      "vom Pazifik bis zur Quelle in Colorado"
                     ],
                     "subContentId": "1dd0daa3-949c-4667-a93a-29673ae83d27"
                   },
                   {
-                    "question": "Welche Stadt durchquert der Rio Grande in New Mexico?",
+                    "question": "In New Mexico fließt der Rio Grande durch die Stadt ___.",
                     "answers": [
                       "Albuquerque",
-                      "Las Cruces",
-                      "El Paso"
+                      "Roswell",
+                      "Farmington"
                     ],
                     "subContentId": "e925110f-dca3-4d08-81fa-9c5022e00573"
                   },
                   {
-                    "question": "Welcher Stausee ist der größte?",
+                    "question": "Der Elephant-Butte-Stausee liegt am Rio Grande im US-Bundesstaat ___.",
                     "answers": [
-                      "Elephant-Butte-Stausee",
-                      "Amistad-Stausee",
-                      "Falcon-Stausee"
+                      "New Mexico",
+                      "Colorado",
+                      "Kalifornien"
                     ],
                     "subContentId": "4cd05812-2192-4af6-9838-643a29e30894"
                   },
                   {
-                    "question": "Wo mündet der Rio Grande?",
+                    "question": "Der Rio Grande mündet zwischen Texas und dem mexikanischen Bundesstaat Tamaulipas in ___.",
                     "answers": [
-                      "Im Golf von Mexiko",
-                      "Im Pazifik",
-                      "Im Atlantik"
+                      "den Golf von Mexiko",
+                      "den Golf von Kalifornien",
+                      "die Chesapeake Bay"
                     ],
                     "subContentId": "7675eb1a-3f00-4bc6-acc8-1619cf44d395"
                   },
                   {
-                    "question": "Wie heißt der Rio Grande in Mexiko?",
+                    "question": "In Mexiko ist der Rio Grande auch unter dem Namen ___ bekannt.",
                     "answers": [
-                      "Río Bravo",
-                      "Río Conchos",
-                      "Río de las Palmas"
+                      "Río Bravo del Norte",
+                      "Río Colorado",
+                      "Río de la Plata"
                     ],
                     "subContentId": "114f9c29-f846-4566-8b23-9006f9474e80"
                   }

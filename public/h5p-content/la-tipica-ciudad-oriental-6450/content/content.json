@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Arquitectura* - diseño y construcción de edificios\n*Minarete* - torre alta en mezquitas\n*Bazares* - mercados tradicionales al aire libre\n*Pozos* - lugares para extraer agua subterránea",
+                "textField": "*Arquitectura* - diseño y construcción de edificios\n*Minarete* - torre alta en mezquitas\n*Bazares* - mercados tradicionales abiertos o cubiertos, con puestos o tiendas\n*Pozos* - lugares para extraer agua subterránea",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Murallas* - muros defensivos alrededor de la ciudad\n*Patios* - espacios abiertos dentro de casas\n*Mezquitas* - templos musulmanes para oración\n*Ajetreo* - movimiento y actividad intensa",
+                "textField": "*Murallas* - muros defensivos alrededor de la ciudad\n*Patios* - espacios abiertos dentro de casas\n*Mezquitas* - lugares de culto y oración de las comunidades musulmanas\n*Ajetreo* - movimiento y actividad intensa",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Las calles estrechas ...* - ... protegen del sol caliente.\n*Los palacios lujosos ...* - ... reflejan el poder.\n*Las mezquitas grandes ...* - ... reúnen a los fieles.",
+                "textField": "El término «ciudad oriental» reúne bajo una sola etiqueta ciudades con historias distintas. Para estudiar una ciudad concreta es mejor observar su *trazado* real.\nEn algunos cascos históricos, el zoco o bazar era un lugar dedicado al *comercio*.\nEn una casa con patio, varias habitaciones dan a un espacio abierto *interior*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Los mercados son ...* - ... lugares de gran ajetreo.\n*Los patios interiores ...* - ... ofrecen sombra fresca.\n*Las murallas antiguas ...* - ... protegen la ciudad.",
+                "textField": "Un callejón que termina sin conexión por el otro extremo se llama calle *sin salida*.\nUna torre asociada históricamente a la llamada a la oración es un *minarete*.\nLos barrios modernos de una ciudad pueden coexistir con su casco *histórico* sin copiar su trazado.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Las calles son estrechas y sinuosas.",
-                      "Las casas son de madera."
+                      "El término «ciudad oriental» reúne bajo una sola etiqueta ciudades con historias distintas. Para estudiar una ciudad concreta es mejor observar su trazado real.",
+                      "El término «ciudad oriental» reúne bajo una sola etiqueta ciudades con historias distintas. Para estudiar una ciudad concreta es mejor observar su latitud como único dato real."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los techos planos se usan para descansar.",
-                      "Los mercados venden solo alimentos."
+                      "En una casa con patio, varias habitaciones dan a un espacio abierto interior.",
+                      "En una casa con patio, varias habitaciones dan a un espacio abierto fuera del edificio."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los minaretes sobresalen sobre la ciudad.",
-                      "Las mezquitas son solo lugares de oración."
+                      "Una torre asociada históricamente a la llamada a la oración es un minarete.",
+                      "Una torre asociada históricamente a la llamada a la oración es un mineral."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué tipo de calles predominan en las ciudades orientales?",
+                    "question": "El término «ciudad oriental» reúne bajo una sola etiqueta ciudades con historias distintas. Para estudiar una ciudad concreta es mejor observar su ___ real.",
                     "answers": [
-                      "Estrechas y sinuosas",
-                      "Anchas y rectas",
-                      "De adoquines lisos"
+                      "trazado",
+                      "latitud como único dato",
+                      "semejanza supuesta con todas las demás"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué función tienen los minaretes?",
+                    "question": "En algunos cascos históricos, el zoco o bazar era un lugar dedicado al ___.",
                     "answers": [
-                      "Ser visibles desde lejos",
-                      "Servir como viviendas",
-                      "Almacenar agua"
+                      "comercio",
+                      "tránsito ferroviario",
+                      "almacenamiento de agua exclusivamente"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué se vende en los bazares?",
+                    "question": "En una casa con patio, varias habitaciones dan a un espacio abierto ___.",
                     "answers": [
-                      "Especias, telas y joyas",
-                      "Solo comida fresca",
-                      "Solo muebles"
+                      "interior",
+                      "fuera del edificio",
+                      "a lo largo de toda la avenida"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Por qué son importantes los pozos?",
+                    "question": "Un callejón que termina sin conexión por el otro extremo se llama calle ___.",
                     "answers": [
-                      "El agua es escasa",
-                      "Para construir mezquitas",
-                      "Para iluminación nocturna"
+                      "sin salida",
+                      "de paso",
+                      "de circunvalación"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué características tienen los palacios?",
+                    "question": "Una torre asociada históricamente a la llamada a la oración es un ___.",
                     "answers": [
-                      "Lujosos y rodeados de jardines",
-                      "Pequeños y sin decoración",
-                      "Hechos de barro"
+                      "minarete",
+                      "mineral",
+                      "acueducto"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Para qué servían las murallas?",
+                    "question": "Los barrios modernos de una ciudad pueden coexistir con su casco ___ sin copiar su trazado.",
                     "answers": [
-                      "Proteger de enemigos",
-                      "Para decorar la ciudad",
-                      "Para almacenar armas"
+                      "histórico",
+                      "exclusivamente industrial moderno",
+                      "suburbano de los últimos años"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

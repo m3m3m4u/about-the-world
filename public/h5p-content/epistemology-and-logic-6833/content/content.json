@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Deduction* - drawing conclusions from general principles\n*Induction* - drawing conclusions from specific cases\n*Formal logic* - logic with clear, fixed rules\n*Informal logic* - logic for everyday reasoning",
+                "textField": "*Deduction* - reasoning in which a valid conclusion must follow if all the premises are true\n*Induction* - reasoning in which evidence supports a conclusion without guaranteeing it\n*Formal logic* - logic with clear, fixed rules\n*Informal logic* - logic for everyday reasoning",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Epistemology ...* - ... investigates the origin of knowledge.\n*Logic ...* - ... helps us form valid conclusions.\n*Empiricism ...* - ... relies on sensory experience to know.",
+                "textField": "Epistemology asks what knowledge is and how beliefs are *justified*.\nA deductively valid argument cannot have true premises and a false *conclusion*.\nA sound deductive argument is valid and has true *premises*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Rationalism ...* - ... trusts reasoning over experience for knowledge.\n*Deduction ...* - ... guarantees valid conclusions from true premises.\n*Induction  ...* - ...  deals with probabilities, not certainties.",
+                "textField": "Generalising from a sample to a larger population is usually an *inductive* inference.\nSeeing or hearing something provides *perceptual* evidence, though it can be mistaken.\nAn *argument* is a set of reasons offered in support of a conclusion.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Epistemology studies how we acquire knowledge.",
-                      "Induction always leads to absolute certainty."
+                      "Epistemology asks what knowledge is and how beliefs are justified.",
+                      "Epistemology asks what knowledge is and how beliefs are typeset."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Logic ensures that reasoning is error-free.",
-                      "Formal logic is not used in mathematics."
+                      "A sound deductive argument is valid and has true premises.",
+                      "A sound deductive argument is valid and has true footnotes."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Empiricists believe knowledge comes from direct experience.",
-                      "Deduction is not important in logic."
+                      "Seeing or hearing something provides perceptual evidence, though it can be mistaken.",
+                      "Seeing or hearing something provides mathematical proof only evidence, though it can be mistaken."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What is the main focus of epistemology?",
+                    "question": "Epistemology asks what knowledge is and how beliefs are ___.",
                     "answers": [
-                      "How we acquire knowledge",
-                      "How we think logically",
-                      "How we draw conclusions"
+                      "justified",
+                      "typeset",
+                      "sold"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What does logic study?",
+                    "question": "A deductively valid argument cannot have true premises and a false ___.",
                     "answers": [
-                      "Correct thinking",
-                      "The origin of knowledge",
-                      "The limits of understanding"
+                      "conclusion",
+                      "title",
+                      "date"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What is empiricism based on?",
+                    "question": "A sound deductive argument is valid and has true ___.",
                     "answers": [
-                      "Sensory experiences",
-                      "Reasoning and thinking",
-                      "The mind's capabilities"
+                      "premises",
+                      "footnotes",
+                      "page numbers"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What do rationalists believe about knowledge?",
+                    "question": "Generalising from a sample to a larger population is usually an ___ inference.",
                     "answers": [
-                      "It comes from reasoning",
-                      "It comes from experiences",
-                      "It cannot be understood"
+                      "inductive",
+                      "deductive guarantee",
+                      "alphabetical"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "Which logic form deals with everyday arguments?",
+                    "question": "Seeing or hearing something provides ___ evidence, though it can be mistaken.",
                     "answers": [
-                      "Informal logic",
-                      "Formal logic",
-                      "Mathematical logic"
+                      "perceptual",
+                      "mathematical proof only",
+                      "a legal ruling"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What is deduction used for?",
+                    "question": "An ___ is a set of reasons offered in support of a conclusion.",
                     "answers": [
-                      "Drawing conclusions from general principles",
-                      "Drawing conclusions from specific examples",
-                      "Measuring the validity of experiences"
+                      "argument",
+                      "insult",
+                      "assertion without reasons"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

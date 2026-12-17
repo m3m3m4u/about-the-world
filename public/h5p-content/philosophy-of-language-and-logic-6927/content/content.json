@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Philosophy of language* - study of meaning in language\n*Language* - system of communication using words\n*Concepts* - mental representations of ideas or things\n*Logic* - science of valid reasoning",
+                "textField": "*Philosophy of language* - study of meaning, reference and what people do with language\n*Language* - a system of signs and rules for expressing and communicating meanings\n*Concepts* - general ideas or categories used in thinking and reasoning\n*Logic* - science of valid reasoning",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Sentence* - group of words expressing a thought\n*Truth* - conformity with facts or reality\n*Reference* - connection between words and objects\n*Context* - surrounding information affecting meaning",
+                "textField": "*Sentence* - group of words expressing a thought\n*Truth* - conformity with facts or reality\n*Reference* - the relation between an expression and what it picks out\n*Context* - surrounding information affecting meaning",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Language ...* - ... is the system of communication we use.\n*Logic ...* - ... helps us avoid contradictory statements.\n*Philosophers ...* - ... investigate how language shapes thought.",
+                "textField": "Semantics studies linguistic meaning; pragmatics examines how *context* helps determine what a speaker conveys.\nIn the expression “the morning star”, Venus is its *referent*.\nIf someone says “It's cold in here” to get a window closed, the request is *implied* rather than explicitly stated.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Concepts ...* - ... help us name and categorize things.\n*Semantics ...* - ... is concerned with word and sentence meaning.\n*Truth  ...* - ...  depends on the facts described in sentences.",
+                "textField": "An ambiguous expression permits more than one *interpretation*.\nAn argument is deductively valid when true premises cannot lead to a false *conclusion*.\nA term that shifts meaning midway through an argument can produce the fallacy of *equivocation*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Language shapes our understanding of the world.",
-                      "A sentence cannot be true or false."
+                      "Semantics studies linguistic meaning; pragmatics examines how context helps determine what a speaker conveys.",
+                      "Semantics studies linguistic meaning; pragmatics examines how a word's physical weight helps determine what a speaker conveys."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Words acquire meaning through our use of them.",
-                      "Meaning and reference are identical concepts."
+                      "If someone says “It's cold in here” to get a window closed, the request is implied rather than explicitly stated.",
+                      "If someone says “It's cold in here” to get a window closed, the request is literal rather than explicitly stated."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Philosophers question if we can think without language.",
-                      "Semantics focuses on language use in context."
+                      "An argument is deductively valid when true premises cannot lead to a false conclusion.",
+                      "An argument is deductively valid when true premises cannot lead to a false title."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What is the philosophy of language concerned with?",
+                    "question": "Semantics studies linguistic meaning; pragmatics examines how ___ helps determine what a speaker conveys.",
                     "answers": [
-                      "the meaning of words and sentences",
-                      "the study of grammar",
-                      "the history of languages"
+                      "context",
+                      "a word's physical weight",
+                      "alphabet length"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "How does language affect thought?",
+                    "question": "In the expression “the morning star”, Venus is its ___.",
                     "answers": [
-                      "language can influence our thinking",
-                      "it has no effect on thought",
-                      "language makes thinking harder"
+                      "referent",
+                      "speaker",
+                      "definition"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What role do concepts play in language?",
+                    "question": "If someone says “It's cold in here” to get a window closed, the request is ___ rather than explicitly stated.",
                     "answers": [
-                      "they help categorize and name things",
-                      "they confuse the meaning of words",
-                      "they are not necessary for communication"
+                      "implied",
+                      "literal",
+                      "quoted"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What is the main focus of logic?",
+                    "question": "An ambiguous expression permits more than one ___.",
                     "answers": [
-                      "correct reasoning and valid arguments",
-                      "the meaning of words",
-                      "understanding emotions through language"
+                      "interpretation",
+                      "phonetic recording of a single speech",
+                      "printed occurrence by definition"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What distinguishes meaning from reference?",
+                    "question": "An argument is deductively valid when true premises cannot lead to a false ___.",
                     "answers": [
-                      "meaning is the idea; reference is the object",
-                      "meaning is the object; reference is the idea",
-                      "both mean the same thing"
+                      "conclusion",
+                      "title",
+                      "date"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What is the difference between semantics and pragmatics?",
+                    "question": "A term that shifts meaning midway through an argument can produce the fallacy of ___.",
                     "answers": [
-                      "semantics is about fixed meanings, pragmatics is use",
-                      "pragmatics is about sentence structure, semantics is use",
-                      "semantics is used in fiction, pragmatics in reality"
+                      "equivocation",
+                      "induction",
+                      "measurement error"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

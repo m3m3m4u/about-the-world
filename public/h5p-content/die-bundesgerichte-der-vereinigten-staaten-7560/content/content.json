@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*District Courts* - unterste Bundesgerichte der USA\n*Courts of Appeals* - Gerichte der zweiten Instanz\n*Sondergerichte* - Gerichte für spezielle Themen\n*Artikel III Gerichte* - lebenszeitberufene Bundesrichter",
+                "textField": "*District Courts* - Bundesgerichte der ersten Instanz\n*Courts of Appeals* - Gerichte der zweiten Instanz\n*Sondergerichte* - Gerichte für spezielle Themen\n*Artikel-III-Gerichte* - durch Artikel III der US-Verfassung vorgesehene Gerichte, deren Richter grundsätzlich bei guter Amtsführung im Amt bleiben",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Oberste Gerichtshof ...* - ... prüft wichtige Bundesrechtsfälle in Washington.\n*District Courts ...* - ... verhandeln Streitigkeiten zwischen Bürgern und Firmen.\n*Courts of Appeals ...* - ... kontrollieren Entscheidungen der unteren Gerichte.",
+                "textField": "US-Bundesgerichte entscheiden nicht jeden Streit, sondern benötigen eine vom Bundesrecht *oder der Verfassung begründete Zuständigkeit*.\nDie 94 Bundesgerichtsbezirke haben jeweils ein zuständiges Gericht der ersten Instanz, den *District Court*.\nDas Verfassungsgebot eines konkreten Streitfalls schließt normalerweise *bloße Gutachten zu hypothetischen Fragen* aus.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Sondergerichte ...* - ... behandeln Steuern oder internationalen Handel speziell.\n*Artikel III Gerichte ...* - ... haben Richter auf Lebenszeit ernannt.\n*Artikel I Gerichte ...* - ... kümmern sich um spezielle Steuerfälle.",
+                "textField": "Berufungsgerichte prüfen unter anderem *Rechtsfehler* von Gerichten der ersten Instanz.\nRichter an Bundesgerichten nach Artikel III behalten ihr Amt grundsätzlich bei guter *Amtsführung*.\nDer Supreme Court steht an der Spitze der *Bundesgerichtsbarkeit*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Bundesgerichte entscheiden über Bundesgesetze.",
-                      "Bundesgerichte sind die niedrigsten Gerichte der USA."
+                      "US-Bundesgerichte entscheiden nicht jeden Streit, sondern benötigen eine vom Bundesrecht oder der Verfassung begründete Zuständigkeit.",
+                      "US-Bundesgerichte entscheiden nicht jeden Streit, sondern benötigen die Einwilligung des Gouverneurs in jedem Verfahren."
                     ],
                     "subContentId": "9d4d737e-741d-4b45-b187-2e77ab526f80",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Oberste Gerichtshof sitzt in Washington, D.C.",
-                      "Der Oberste Gerichtshof prüft keine wichtigen Rechtsfälle."
+                      "Die 94 Bundesgerichtsbezirke haben jeweils ein zuständiges Gericht der ersten Instanz, den District Court.",
+                      "Die 94 Bundesgerichtsbezirke haben jeweils ein zuständiges Gericht der ersten Instanz, den Court of Appeals."
                     ],
                     "subContentId": "e8ef36a5-a718-4b57-bc99-21a92d6201ac",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "District Courts befinden sich in jedem Bundesstaat.",
-                      "Sondergerichte befassen sich mit allen Fällen."
+                      "Das Verfassungsgebot eines konkreten Streitfalls schließt normalerweise bloße Gutachten zu hypothetischen Fragen aus.",
+                      "Das Verfassungsgebot eines konkreten Streitfalls schließt normalerweise Klagen von Personen mit einem konkreten, gerichtlich behebbaren Nachteil aus."
                     ],
                     "subContentId": "948a0133-2a49-4c82-8a09-b9444fa0bfc1",
                     "tip": ""
@@ -697,20 +697,20 @@
                 },
                 "choices": [
                   {
-                    "question": "Welche Gerichte entscheiden über Bundesgesetze?",
+                    "question": "US-Bundesgerichte entscheiden nicht jeden Streit, sondern benötigen ___.",
                     "answers": [
-                      "Bundesgerichte",
-                      "Staatsgerichte",
-                      "Kommunalgerichte"
+                      "eine vom Bundesrecht oder der Verfassung begründete Zuständigkeit",
+                      "die Einwilligung des Gouverneurs in jedem Verfahren",
+                      "ein politisches Mandat des Kongresses für jeden Einzelfall"
                     ],
                     "subContentId": "8c335dba-c14d-428e-b9a7-5cc09319c91b"
                   },
                   {
-                    "question": "Wie viele District Courts gibt es in den USA?",
+                    "question": "Die 94 Bundesgerichtsbezirke haben jeweils ein zuständiges Gericht der ersten Instanz, den ___.",
                     "answers": [
-                      "94",
-                      "50",
-                      "13"
+                      "District Court",
+                      "Court of Appeals",
+                      "Supreme Court"
                     ],
                     "subContentId": "35fae291-479a-4fa9-a955-b6c67e70264f"
                   },
@@ -733,20 +733,20 @@
                     "subContentId": "764a55cd-a50d-4970-b463-1958a15a4a3a"
                   },
                   {
-                    "question": "Welche Gerichte haben Richter auf Lebenszeit?",
+                    "question": "Die Amtsführung auf Lebenszeit unter der Bedingung guter Amtsführung gilt für ___.",
                     "answers": [
-                      "Artikel III Gerichte",
-                      "Artikel I Gerichte",
-                      "District Courts"
+                      "Richterinnen und Richter an Gerichten nach Artikel III",
+                      "alle Angestellten der Bundesgerichte",
+                      "alle Richter an Territorialgerichten ohne Ausnahme"
                     ],
                     "subContentId": "1cac660b-5e5c-49fa-9ce5-a470eea8fa6c"
                   },
                   {
-                    "question": "Welche Fälle dürfen Bundesgerichte nicht behandeln?",
+                    "question": "Das Verfassungsgebot eines konkreten Streitfalls schließt normalerweise ___ aus.",
                     "answers": [
-                      "Abstrakte Fälle ohne echten Schaden",
-                      "Streitigkeiten zwischen Bürgern",
-                      "Handelsstreitigkeiten"
+                      "bloße Gutachten zu hypothetischen Fragen",
+                      "Klagen von Personen mit einem konkreten, gerichtlich behebbaren Nachteil",
+                      "Berufungen gegen ein bereits ergangenes Urteil"
                     ],
                     "subContentId": "52f2387c-0873-4ba2-b70f-3cd47c924b70"
                   }

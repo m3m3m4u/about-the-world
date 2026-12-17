@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Conciencia* - estado activo de percepción y pensamiento.\n*Inconsciente* - parte oculta de la mente.\n*Psicoanálisis* - terapia para explorar el inconsciente.\n*Reacciones espontáneas* - respuestas automáticas no conscientes.",
+                "textField": "*Conciencia* - experiencia de percibir, sentir o pensar, que no exige reflexionar explícitamente sobre uno mismo\n*Inconsciente* - término para procesos fuera de la conciencia; en el psicoanálisis tiene un sentido teórico específico\n*Psicoanálisis* - tradición clínica y teórica que atribuye importancia a procesos inconscientes\n*Reacciones espontáneas* - respuestas automáticas no conscientes.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Reflexión* - análisis profundo de pensamientos y emociones.\n*Terapia* - tratamiento psicológico para explorar la mente.\n*Instintivo* - relacionado con impulsos naturales.\n*Atención plena* - práctica para estar en el presente.",
+                "textField": "*Reflexión* - análisis profundo de pensamientos y emociones.\n*Terapia* - intervención orientada a tratar una dificultad o condición de salud\n*Instintivo* - relacionado con impulsos naturales.\n*Atención plena* - práctica para estar en el presente.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La conciencia nos permite actuar de manera ...* - ... más efectiva en nuestra vida cotidiana.\n*El inconsciente guarda recuerdos que no ...* - ... estamos dispuestos a recordar conscientemente.\n*El psicoanálisis es una técnica para ...* - ... explorar los pensamientos ocultos en nuestra mente.",
+                "textField": "Sentir un dolor o escuchar un sonido son ejemplos de experiencias *conscientes*.\nReconocer que soy yo quien siente el dolor añade un grado de *autoconciencia* a la experiencia.\nSi un estímulo influye en el rendimiento sin que se advierta, intervienen procesos *no conscientes*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*A través de la meditación, podemos ...* - ... conectar mejor con nuestros procesos inconscientes.\n*La conciencia nos ayuda a enfrentar desafíos ...* - ... al tomar decisiones conscientes y reflexivas.\n*El inconsciente puede influir en nuestro comportamiento ...* - ... a través de recuerdos y emociones reprimidas.",
+                "textField": "En el enfoque clínico de Freud, el inconsciente tiene un papel central en el *psicoanálisis*.\nEjecutar de forma automática una tarea muy practicada no significa que la persona esté inconsciente, sino que requiere menos *atención* deliberada.\nUn experimento puede medir el rendimiento en una tarea y preguntar por separado qué notó la *persona* que la realizó.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La conciencia nos permite tomar decisiones y reaccionar.",
-                      "La conciencia no nos ayuda a resolver problemas."
+                      "Sentir un dolor o escuchar un sonido son ejemplos de experiencias conscientes.",
+                      "Sentir un dolor o escuchar un sonido son ejemplos de experiencias ajenas a toda experiencia."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El inconsciente afecta nuestro comportamiento sin ser conscientes.",
-                      "El inconsciente se puede percibir de forma activa."
+                      "Si un estímulo influye en el rendimiento sin que se advierta, intervienen procesos no conscientes.",
+                      "Si un estímulo influye en el rendimiento sin que se advierta, intervienen procesos siempre deliberados."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El inconsciente está oculto y no es directamente accesible.",
-                      "El inconsciente no influye en nuestras decisiones."
+                      "Ejecutar de forma automática una tarea muy practicada no significa que la persona esté inconsciente, sino que requiere menos atención deliberada.",
+                      "Ejecutar de forma automática una tarea muy practicada no significa que la persona esté inconsciente, sino que requiere menos masa corporal deliberada."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué es la conciencia?",
+                    "question": "Sentir un dolor o escuchar un sonido son ejemplos de experiencias ___.",
                     "answers": [
-                      "Es el estado de ser consciente de | nuestros pensamientos y emociones. (r)",
-                      "Es la parte oculta de nuestra mente.",
-                      "Es un estado de total desconexión."
+                      "conscientes",
+                      "ajenas a toda experiencia",
+                      "puramente imaginarias por definición"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué método se utiliza para explorar el inconsciente?",
+                    "question": "Reconocer que soy yo quien siente el dolor añade un grado de ___ a la experiencia.",
                     "answers": [
-                      "El psicoanálisis (r)",
-                      "La meditación",
-                      "El yoga"
+                      "autoconciencia",
+                      "automatismo",
+                      "insensibilidad"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Cuál es la principal diferencia entre conciencia e inconsciente?",
+                    "question": "Si un estímulo influye en el rendimiento sin que se advierta, intervienen procesos ___.",
                     "answers": [
-                      "La conciencia es perceptible, el inconsciente no lo es. (r)",
-                      "La conciencia se relaciona con lo instintivo.",
-                      "El inconsciente es totalmente consciente."
+                      "no conscientes",
+                      "siempre deliberados",
+                      "percibidos con claridad"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué influye en el comportamiento según el texto?",
+                    "question": "En el enfoque clínico de Freud, el inconsciente tiene un papel central en el ___.",
                     "answers": [
-                      "El inconsciente influye en nuestras decisiones. (r)",
-                      "La conciencia controla completamente las decisiones.",
-                      "Las decisiones son solo influenciadas por el instinto."
+                      "psicoanálisis",
+                      "conductismo clásico",
+                      "estudio de reflejos por sí solo"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué es necesario para realizar tareas de forma activa?",
+                    "question": "Ejecutar de forma automática una tarea muy practicada no significa que la persona esté inconsciente, sino que requiere menos ___ deliberada.",
                     "answers": [
-                      "Usar la conciencia para procesar información. (r)",
-                      "Dejarse llevar por el inconsciente.",
-                      "Ignorar los pensamientos y emociones."
+                      "atención",
+                      "masa corporal",
+                      "memoria en todo sentido"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué nos ayuda a comprender mejor el inconsciente?",
+                    "question": "Un experimento puede medir el rendimiento en una tarea y preguntar por separado qué notó la ___ que la realizó.",
                     "answers": [
-                      "El psicoanálisis y la meditación. (r)",
-                      "Solo la reflexión consciente.",
-                      "Actuar sin pensar en el inconsciente."
+                      "persona",
+                      "pantalla",
+                      "respuesta"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

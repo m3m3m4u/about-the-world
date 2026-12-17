@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Generational psychology* - study of different generations’ attitudes and behaviors\n*Social environment* - the surroundings that influence people&#039;s behaviors\n*Cultural environment* - societal norms and values shaping behavior\n*Technological developments* - advancements in technology affecting behavior",
+                "textField": "*Generational psychology* - study of similarities and differences among birth cohorts, distinguishing them from ageing and period effects where possible\n*Social environment* - the surroundings that influence people&#039;s behaviors\n*Cultural environment* - societal norms and values shaping behavior\n*Technological developments* - advancements in technology affecting behavior",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Pragmatism* - practical approach to problem-solving and decision-making\n*Self-fulfillment* - achieving personal goals and satisfaction\n*Digital natives* - individuals who grew up with digital technology\n*Identity formation* - the process of developing one’s personal identity",
+                "textField": "*Pragmatism* - practical approach to problem-solving and decision-making\n*Self-fulfillment* - achieving personal goals and satisfaction\n*Digital natives* - informal label for people who grew up around digital technology; it does not imply equal access or skill\n*Identity formation* - the process of developing one’s personal identity",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*The Baby Boomers ...* - ... experienced economic growth and social change.\n*Generation X ...* - ... values independence and pragmatism.\n*Millennials ...* - ... are deeply connected to social media.",
+                "textField": "People born in roughly the same period are a birth *cohort*.\nEvents that affect everyone at a given moment, such as a recession, are called *period* effects.\nWhen people change because they get older, that is an *age* effect rather than an effect of belonging to a named generation.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Generation Z ...* - ... has a high level of technological understanding.\n*The internet ...* - ... shaped the world for Millennials.\n*Social media  ...* - ...  influences how we communicate today.",
+                "textField": "To examine how the same people change as they age, a researcher can follow individuals *over time* rather than compare them just once.\nTerms like Generation X describe a broad group, not a way to predict an individual's *personality*.\nComparing technology use across cohorts should consider differences in access and *experience*, not just year of birth.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Generational psychology studies generational differences in attitudes.",
-                      "Baby Boomers grew up during a digital revolution."
+                      "People born in roughly the same period are a birth cohort.",
+                      "People born in roughly the same period are a birth experiment."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Generation X grew up during economic upheaval and change.",
-                      "Millennials were born before the internet era."
+                      "When people change because they get older, that is an age effect rather than an effect of belonging to a named generation.",
+                      "When people change because they get older, that is an internet effect rather than an effect of belonging to a named generation."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Millennials value flexibility and a balanced life.",
-                      "Older generations easily adapt to rapid technological changes."
+                      "Terms like Generation X describe a broad group, not a way to predict an individual's personality.",
+                      "Terms like Generation X describe a broad group, not a way to predict an individual's year range under a chosen definition."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What does generational psychology study?",
+                    "question": "People born in roughly the same period are a birth ___.",
                     "answers": [
-                      "The attitudes and behaviors of different generations",
-                      "Technological advancements across generations",
-                      "Economic trends of various age groups"
+                      "cohort",
+                      "experiment",
+                      "personality type"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What generation is known for independence?",
+                    "question": "Events that affect everyone at a given moment, such as a recession, are called ___ effects.",
                     "answers": [
-                      "Generation X",
-                      "Baby Boomers",
-                      "Millennials"
+                      "period",
+                      "birth-cohort only",
+                      "random assignment"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "Which generation values stability and family connection?",
+                    "question": "When people change because they get older, that is an ___ effect rather than an effect of belonging to a named generation.",
                     "answers": [
-                      "The Baby Boomers",
-                      "Millennials",
-                      "Generation Z"
+                      "age",
+                      "internet",
+                      "alphabet"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What is true about Generation Z?",
+                    "question": "To examine how the same people change as they age, a researcher can follow individuals ___ rather than compare them just once.",
                     "answers": [
-                      "They are digital natives",
-                      "They prefer traditional work ethics",
-                      "They struggle with technology"
+                      "over time",
+                      "once in each unrelated group",
+                      "using only year-of-birth labels"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "When did Millennials grow up with social media?",
+                    "question": "Terms like Generation X describe a broad group, not a way to predict an individual's ___.",
                     "answers": [
-                      "During the internet boom",
-                      "During the industrial revolution",
-                      "Before computers existed"
+                      "personality",
+                      "year range under a chosen definition",
+                      "group label"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What role does social media play for younger generations?",
+                    "question": "Comparing technology use across cohorts should consider differences in access and ___, not just year of birth.",
                     "answers": [
-                      "It shapes identity formation",
-                      "It has no influence on communication",
-                      "It only affects the Baby Boomers"
+                      "experience",
+                      "longitude of the Sun",
+                      "initials"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

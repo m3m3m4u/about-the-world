@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Testing methods* - standardized procedures measuring mental abilities\n*Objective results* - unbiased, comparable test outcomes\n*Intelligence tests* - measure cognitive potential and skills\n*Personality tests* - assess psychological traits and characteristics",
+                "textField": "*Testing methods* - procedures for measuring selected skills, behaviours or psychological characteristics\n*Objective results* - test outcomes based on explicit scoring rules rather than personal impressions\n*Intelligence tests* - tests of selected cognitive abilities, such as reasoning and problem-solving\n*Personality tests* - assess psychological traits and characteristics",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Performance tests* - evaluate task or activity completion\n*Standardized tests* - conducted under same conditions\n*Projective tests* - use ambiguous stimuli for insight\n*Questionnaires* - series of questions for data collection",
+                "textField": "*Performance tests* - evaluate task or activity completion\n*Standardized tests* - tests administered and scored using consistent procedures\n*Projective tests* - tasks that interpret responses to ambiguous prompts; evidence for particular interpretations varies\n*Questionnaires* - series of questions for data collection",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Psychologists use tests ...* - ... to understand human behavior.\n*Intelligence tests measure ...* - ... logical thinking and memory.\n*Personality tests reveal ...* - ... inner traits and characteristics.",
+                "textField": "Administering a test under consistent conditions is an example of *standardisation*.\nA task that asks people to interpret an ambiguous picture is an example of a *projective* technique.\nConsistency of scores across comparable measurements concerns *reliability*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Performance tests assess ...* - ... abilities in specific tasks.\n*Standardized tests have ...* - ... fixed instructions and scoring.\n*Projective tests use  ...* - ...  ambiguous images for insight.",
+                "textField": "Evidence that a test score supports its proposed interpretation concerns *validity*.\nA score's percentile is calculated relative to a reference *group*.\nAn adult test is not automatically suitable for use with children; it needs evidence supporting use with that *age group*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Testing methods measure mental abilities or behaviors.",
-                      "Projective tests are completely objective in results."
+                      "Administering a test under consistent conditions is an example of standardisation.",
+                      "Administering a test under consistent conditions is an example of random assignment."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Intelligence tests assess logical thinking and memory.",
-                      "Questionnaires only provide subjective information."
+                      "Consistency of scores across comparable measurements concerns reliability.",
+                      "Consistency of scores across comparable measurements concerns validity for every purpose."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Personality tests measure traits like self-confidence.",
-                      "Standardized tests vary in conditions and timing."
+                      "A score's percentile is calculated relative to a reference group.",
+                      "A score's percentile is calculated relative to a reference answer key alone."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What do intelligence tests measure?",
+                    "question": "Administering a test under consistent conditions is an example of ___.",
                     "answers": [
-                      "Cognitive potential and skills",
-                      "Physical strength and endurance",
-                      "Social behavior and interaction"
+                      "standardisation",
+                      "random assignment",
+                      "diagnosis"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "Which method uses ambiguous stimuli?",
+                    "question": "A task that asks people to interpret an ambiguous picture is an example of a ___ technique.",
                     "answers": [
-                      "Projective tests",
-                      "Personality tests",
-                      "Performance tests"
+                      "projective",
+                      "timed recall",
+                      "direct self-rating"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "Why are standardized tests important?",
+                    "question": "Consistency of scores across comparable measurements concerns ___.",
                     "answers": [
-                      "For reliable and comparable results",
-                      "Because they have no time limits",
-                      "They are always subjective"
+                      "reliability",
+                      "validity for every purpose",
+                      "participant consent"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What do personality tests assess?",
+                    "question": "Evidence that a test score supports its proposed interpretation concerns ___.",
                     "answers": [
-                      "Psychological traits like stress resilience",
-                      "Academic knowledge only",
-                      "Physical performance"
+                      "validity",
+                      "item count",
+                      "administration time"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "Where are performance tests commonly used?",
+                    "question": "A score's percentile is calculated relative to a reference ___.",
                     "answers": [
-                      "Educational institutions and companies",
-                      "Only in hospitals",
-                      "In sports competitions only"
+                      "group",
+                      "answer key alone",
+                      "participant on a different test"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What does test validity ensure?",
+                    "question": "An adult test is not automatically suitable for use with children; it needs evidence supporting use with that ___.",
                     "answers": [
-                      "Test measures intended traits accurately",
-                      "Tests are always easy",
-                      "Tests take less time"
+                      "age group",
+                      "version of the answer sheet",
+                      "test room"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

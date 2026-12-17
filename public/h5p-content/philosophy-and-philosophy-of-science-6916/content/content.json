@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Philosophy* - reflection on life’s fundamental questions\n*Philosophy of science* - study of science&#039;s methods\n*Hypothesis* - a preliminary explanation needing testing\n*Theory* - a well-supported explanation from experiments",
+                "textField": "*Philosophy* - reflection on life’s fundamental questions\n*Philosophy of science* - study of science&#039;s methods\n*Hypothesis* - a proposed explanation or claim that can be examined against evidence\n*Theory* - an organised framework for explaining phenomena",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Ethics* - moral principles in scientific research\n*Critical thinking* - questioning and examining information carefully\n*Scientific progress* - growth of knowledge through discoveries\n*Scientific theory* - explanation based on experiments and observations",
+                "textField": "*Ethics* - moral principles in scientific research\n*Critical thinking* - questioning and examining information carefully\n*Scientific progress* - growth of knowledge through discoveries\n*Scientific theory* - an explanatory framework supported by observations and other evidence, open to revision",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Philosophers ask questions ...* - ... and try to find answers.\n*Science helps us understand ...* - ... the world better.\n*Critical thinking in science ...* - ... is necessary for better results.",
+                "textField": "Philosophy of science studies scientific reasoning, methods and *assumptions*.\nA scientific hypothesis should have implications that can be compared with *evidence*.\nRepeated observations can support a general claim without *proving* it deductively.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Ethics in science ensures ...* - ... research benefits people.\n*Scientific progress leads to ...* - ... changes that influence society.\n*Theories are supported by  ...* - ...  many tests and observations.",
+                "textField": "If two models fit the same observations, a useful test should target something they predict *differently*.\nDeciding whether the risks to participants are acceptable is a question of research *ethics*.\nA scientific explanation goes beyond stating an observation when it identifies a *mechanism* that could produce it.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Philosophy helps us question our beliefs.",
-                      "A theory is a preliminary explanation."
+                      "Philosophy of science studies scientific reasoning, methods and assumptions.",
+                      "Philosophy of science studies scientific reasoning, methods and font families."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Science begins with philosophical considerations.",
-                      "Critical thinking is not important in science."
+                      "Repeated observations can support a general claim without proving it deductively.",
+                      "Repeated observations can support a general claim without relating to it deductively."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Philosophy of science examines how science works.",
-                      "Philosophy of science ignores scientific methods."
+                      "Deciding whether the risks to participants are acceptable is a question of research ethics.",
+                      "Deciding whether the risks to participants are acceptable is a question of research statistics."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What is the main focus of philosophy of science?",
+                    "question": "Philosophy of science studies scientific reasoning, methods and ___.",
                     "answers": [
-                      "It examines how science works and its methods",
-                      "It questions the meaning of life",
-                      "It studies scientific progress"
+                      "assumptions",
+                      "font families",
+                      "laboratory budgets only"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What does scientific progress involve?",
+                    "question": "A scientific hypothesis should have implications that can be compared with ___.",
                     "answers": [
-                      "The continual growth of knowledge",
-                      "New theories without experiments",
-                      "Rejecting previous findings"
+                      "evidence",
+                      "only the researcher's hopes",
+                      "unrelated anecdotes"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What is critical thinking in science?",
+                    "question": "Repeated observations can support a general claim without ___ it deductively.",
                     "answers": [
-                      "Questioning and examining information carefully",
-                      "Believing everything you are told",
-                      "Ignoring evidence"
+                      "proving",
+                      "relating to",
+                      "being consistent with"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "How do scientific theories develop?",
+                    "question": "If two models fit the same observations, a useful test should target something they predict ___.",
                     "answers": [
-                      "Through observations and experiments",
-                      "Through philosophical debates",
-                      "Through intuition without testing"
+                      "differently",
+                      "identically",
+                      "only after seeing the result"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What is a hypothesis?",
+                    "question": "Deciding whether the risks to participants are acceptable is a question of research ___.",
                     "answers": [
-                      "A preliminary explanation needing testing",
-                      "A well-supported explanation backed by experiments",
-                      "A proven theory"
+                      "ethics",
+                      "statistics",
+                      "terminology"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What does ethics in science ensure?",
+                    "question": "A scientific explanation goes beyond stating an observation when it identifies a ___ that could produce it.",
                     "answers": [
-                      "That research serves people’s well-being",
-                      "That theories are always correct",
-                      "That scientists never make mistakes"
+                      "mechanism",
+                      "page number",
+                      "label without a proposed cause"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

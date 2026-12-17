@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Inteligencia emocional* - capacidad de reconocer y entender emociones\n*Autopercepción* - reconocimiento de los propios sentimientos\n*Autorregulación* - control de las propias emociones\n*Empatía* - ponerse en el lugar de los demás",
+                "textField": "*Inteligencia emocional* - conjunto de habilidades para reconocer, comprender y regular emociones propias o ajenas\n*Autopercepción* - reconocimiento de los propios sentimientos\n*Autorregulación* - ajuste de la respuesta emocional o de la conducta sin que ello exija suprimir toda emoción\n*Empatía* - capacidad de comprender la perspectiva o los sentimientos de otra persona",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La inteligencia emocional ayuda a tomar decisiones|y resolver conflictos fácilmente. ...* - ... 0\n*Las personas con alta inteligencia emocional|pueden manejar mejor sus emociones. ...* - ... 0\n*El control de las emociones aumenta nuestra|capacidad para aprender y concentrarnos. ...* - ... 0",
+                "textField": "Distinguir si sentimos enfado o decepción es un ejemplo de reconocimiento *emocional*.\nPercibir los propios sentimientos sin asumir que todos sienten lo mismo desarrolla la *autoconciencia*.\nPreguntar a otra persona si entendimos bien lo que siente es una forma de mostrar *empatía*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La autopercepción es el primer paso|hacia el desarrollo de la inteligencia emocional. ...* - ... 0\n*La empatía facilita la comprensión de|los sentimientos ajenos y mejora relaciones. ...* - ... 0\n*La autorregulación permite mantener la calma|en situaciones estresantes o difíciles. ...* - ... 0",
+                "textField": "Hacer una pausa antes de responder con ira es un ejemplo de *autorregulación* emocional.\nExpresar una necesidad sin atacar a la otra persona es una habilidad *social*.\nReconocer el enfado de alguien no obliga a *darle la razón*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La inteligencia emocional ayuda a tomar decisiones.",
-                      "La autopercepción no tiene relación con las emociones."
+                      "Distinguir si sentimos enfado o decepción es un ejemplo de reconocimiento emocional.",
+                      "Distinguir si sentimos enfado o decepción es un ejemplo de reconocimiento jurídico."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Las personas con alta inteligencia emocional mantienen la calma.",
-                      "La empatía solo se usa para entender nuestros propios sentimientos."
+                      "Preguntar a otra persona si entendimos bien lo que siente es una forma de mostrar empatía.",
+                      "Preguntar a otra persona si entendimos bien lo que siente es una forma de mostrar proyección sin comprobar."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La autopercepción ayuda a entender los propios sentimientos.",
-                      "Las habilidades sociales no influyen en el trabajo en equipo."
+                      "Expresar una necesidad sin atacar a la otra persona es una habilidad social.",
+                      "Expresar una necesidad sin atacar a la otra persona es una habilidad aritmética."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué significa la inteligencia emocional?",
+                    "question": "Distinguir si sentimos enfado o decepción es un ejemplo de reconocimiento ___.",
                     "answers": [
-                      "Es reconocer y entender las emociones propias y ajenas (r)",
-                      "Es solo controlar las emociones propias",
-                      "Es solo la capacidad de empatizar"
+                      "emocional",
+                      "jurídico",
+                      "académico"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué ayuda a la autopercepción?",
+                    "question": "Percibir los propios sentimientos sin asumir que todos sienten lo mismo desarrolla la ___.",
                     "answers": [
-                      "Reconocer los propios sentimientos (r)",
-                      "Ignorar las emociones propias",
-                      "Actuar impulsivamente ante los sentimientos"
+                      "autoconciencia",
+                      "imitación automática",
+                      "indiferencia"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué promueve la empatía?",
+                    "question": "Preguntar a otra persona si entendimos bien lo que siente es una forma de mostrar ___.",
                     "answers": [
-                      "El trato respetuoso y relaciones más fuertes (r)",
-                      "El aislamiento de los demás",
-                      "El egoísmo y la indiferencia"
+                      "empatía",
+                      "proyección sin comprobar",
+                      "desinterés"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué facilita la autorregulación?",
+                    "question": "Hacer una pausa antes de responder con ira es un ejemplo de ___ emocional.",
                     "answers": [
-                      "El control de las emociones propias (r)",
-                      "La impulsividad y la falta de reflexión",
-                      "La desatención de las emociones ajenas"
+                      "autorregulación",
+                      "represión de toda emoción",
+                      "contagio"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué son las habilidades sociales?",
+                    "question": "Expresar una necesidad sin atacar a la otra persona es una habilidad ___.",
                     "answers": [
-                      "Son destrezas para comunicarse con éxito (r)",
-                      "Son capacidades para actuar de forma aislada",
-                      "Son habilidades para no interactuar con otros"
+                      "social",
+                      "aritmética",
+                      "puramente motora"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Cómo se puede entrenar la inteligencia emocional?",
+                    "question": "Reconocer el enfado de alguien no obliga a ___.",
                     "answers": [
-                      "Mediante la práctica de la empatía y el autocontrol (r)",
-                      "Solo observando las emociones ajenas",
-                      "Ignorando las emociones difíciles"
+                      "darle la razón",
+                      "entender que está enfadado",
+                      "comprender su estado"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

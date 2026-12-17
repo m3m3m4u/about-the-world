@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Resilienza* - capacità di superare le difficoltà\n*Stress* - reazione psicofisica a situazioni difficili\n*Autoreflessione* - riflessione su sé stessi e azioni\n*Consapevolezza* - attenzione al momento presente",
+                "textField": "*Resilienza* - processo di adattamento o recupero di fronte a difficoltà significative\n*Stress* - reazione psicofisica a situazioni difficili\n*Autoriflessione* - esame delle proprie esperienze e decisioni\n*Consapevolezza* - attenzione al momento presente",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Supporto* - aiuto emotivo da altri individui\n*Motivazione* - spinta interiore a raggiungere obiettivi\n*Obiettivi* - traguardi da raggiungere nella vita\n*Positività* - atteggiamento ottimista di fronte alle difficoltà",
+                "textField": "*Supporto* - aiuto emotivo, pratico o informativo proveniente da altre persone o servizi\n*Motivazione* - spinta interiore a raggiungere obiettivi\n*Obiettivi* - traguardi da raggiungere nella vita\n*Positività* - atteggiamento ottimista di fronte alle difficoltà",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*La resilienza aiuta a superare le difficoltà ...* - ... senza arrendersi facilmente.\n*Il pensiero positivo è fondamentale ...* - ... per diventare più resilienti.\n*Le persone resilienti imparano ...* - ... dalle difficoltà della vita.",
+                "textField": "La resilienza è un processo di adattamento alle difficoltà, non l’assenza di *sofferenza*.\nLo stress intenso o persistente può ostacolare l’adattamento. Per questo contano le risorse e *il sostegno disponibile*.\nUn aiuto pratico da parte di altre persone può ridurre il carico di una situazione e favorire *l’adattamento*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Il supporto degli altri è importante ...* - ... per rafforzare la resilienza.\n*La consapevolezza ti aiuta a ridurre lo stress ...* - ... e aumentare la resilienza.\n*Obiettivi chiari ti motivano ...* - ... nei momenti difficili della vita.",
+                "textField": "*Chiedere* sostegno non è il contrario di essere resilienti.\nCondizioni *materiali* e relazioni possono influenzare le possibilità di recupero.\nLa resilienza può variare secondo il momento e il *contesto*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Le persone resilienti imparano dalle esperienze difficili.",
-                      "La resilienza fa crescere il livello di stress."
+                      "La resilienza è un processo di adattamento alle difficoltà, non l’assenza di sofferenza.",
+                      "La resilienza è un processo di adattamento alle difficoltà, non l’assenza di esperienze."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La resilienza aiuta a gestire lo stress.",
-                      "Lo stress non ha alcun impatto sulla resilienza."
+                      "Lo stress intenso o persistente può ostacolare l’adattamento. Per questo contano le risorse e il sostegno disponibile.",
+                      "Lo stress intenso o persistente può ostacolare l’adattamento. Per questo contano le risorse e la sola volontà individuale."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Lo stress può rafforzare la resilienza se gestito bene.",
-                      "Un atteggiamento negativo aiuta a rafforzare la resilienza."
+                      "Un aiuto pratico da parte di altre persone può ridurre il carico di una situazione e favorire l’adattamento.",
+                      "Un aiuto pratico da parte di altre persone può ridurre il carico di una situazione e favorire la certezza di non provare tristezza."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Cosa significa resilienza?",
+                    "question": "La resilienza è un processo di adattamento alle difficoltà, non l’assenza di ___.",
                     "answers": [
-                      "Superare le difficoltà senza arrendersi (r)",
-                      "Gestire le sfide senza riflettere",
-                      "Affrontare le difficoltà con pensieri negativi"
+                      "sofferenza",
+                      "esperienze",
+                      "apprendimento"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Come si rafforza la resilienza?",
+                    "question": "Riflettere su un’esperienza difficile può aiutare a riconoscere ___.",
                     "answers": [
-                      "Imparando dalle esperienze difficili (r)",
-                      "Affrontando le sfide senza aiuto",
-                      "Rifiutando il supporto degli altri"
+                      "quali risorse sono state utili",
+                      "perché la difficoltà era necessariamente benefica",
+                      "perché chiedere aiuto è sempre sbagliato"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Come influisce lo stress sulla resilienza?",
+                    "question": "Lo stress intenso o persistente può ostacolare l’adattamento. Per questo contano le risorse e ___.",
                     "answers": [
-                      "Lo stress può rafforzare la resilienza (r)",
-                      "Lo stress distrugge la resilienza",
-                      "Lo stress non ha effetti sulla resilienza"
+                      "il sostegno disponibile",
+                      "la sola volontà individuale",
+                      "la capacità di non provare alcuna emozione"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Perché è importante sviluppare modelli di pensiero positivi?",
+                    "question": "Un modo costruttivo di affrontare un insuccesso è riconoscerlo e valutare ___.",
                     "answers": [
-                      "Aiuta a gestire meglio i fallimenti (r)",
-                      "Rende più facili i problemi fisici",
-                      "Aumenta il livello di stress"
+                      "quali azioni siano ancora possibili",
+                      "come fingere che non sia accaduto",
+                      "perché si deve reagire con ottimismo in ogni caso"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Che ruolo ha il supporto degli altri nella resilienza?",
+                    "question": "Un aiuto pratico da parte di altre persone può ridurre il carico di una situazione e favorire ___.",
                     "answers": [
-                      "Rende la persona meno sola nei momenti difficili (r)",
-                      "Distrugge la capacità di affrontare le difficoltà",
-                      "Rende la persona più debole emotivamente"
+                      "l’adattamento",
+                      "la certezza di non provare tristezza",
+                      "la rinuncia a ogni forma di autonomia"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Come aiuta la consapevolezza a sviluppare la resilienza?",
+                    "question": "La consapevolezza può aiutare a riconoscere la tensione, ma non rende superflui ___.",
                     "answers": [
-                      "Riduce lo stress e aumenta la concentrazione (r)",
-                      "Aumenta lo stress e l'ansia",
-                      "Non ha alcun effetto sulla resilienza"
+                      "riposo e sostegno quando servono",
+                      "il riconoscimento delle emozioni",
+                      "tutti i pensieri"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

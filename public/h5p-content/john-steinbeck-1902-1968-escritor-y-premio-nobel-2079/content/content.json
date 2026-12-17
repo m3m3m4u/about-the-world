@@ -247,7 +247,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "a7:a10\n*Fauvismo - Estilo artístico con énfasis en colores puros y vívidos* - \n*Cubismo - Tendencia artística que rompe con la perspectiva tradicional* - \n*Textura - Característica táctil y visual de una superficie en el arte* - \n*Simbolismo - Uso de símbolos para representar ideas o cualidades* -",
+                "textField": "*Salinas* - ¿En qué ciudad de California nació Steinbeck?\n*Stanford* - ¿A qué universidad asistió sin graduarse?\n*Las uvas de la ira* - ¿Qué novela sigue a una familia de granjeros desplazados?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -341,7 +341,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Abstracto - Arte que no representa objetos de la realidad de manera directa* - \n*Cerámica - Arte de crear objetos de arcilla endurecida por el calor* - \n*Constelaciones - Serie famosa de obras de Joan Miró* - \n*Folklore - Tradición y cultura popular de una comunidad* -",
+                "textField": "*1940* - ¿En qué año obtuvo el Pulitzer por esa novela?\n*1962* - ¿Cuándo recibió el Premio Nobel de Literatura?\n*New York Herald Tribune* - ¿Para qué diario trabajó como corresponsal de guerra?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -435,7 +435,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Joan Miró nació en Barcelona ...* - ... el 20 de abril de 1893.\n*Estudió en la Escuela de Bellas ...* - ... Artes de Barcelona.\n*Miró fue influido por el surrealismo ...* - ... y el cubismo.",
+                "textField": "John Steinbeck nació en *Salinas*.\nSteinbeck asistió a la Universidad de *Stanford* sin obtener un título.\nLa novela sobre la familia desplazada es *Las uvas de la ira*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -529,7 +529,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Sus obras incluyen texturas ...* - ... y materiales no convencionales.\n*Miró expandió los límites ...* - ... del surrealismo.\n*Recibió reconocimientos y ...* - ... exposiciones internacionales.\n*Su legado sigue inspirando ...* - ... a artistas contemporáneos.",
+                "textField": "Las uvas de la ira obtuvo el Pulitzer en *1940*.\nSteinbeck recibió el Nobel de Literatura en *1962*.\nDurante la Segunda Guerra Mundial fue corresponsal para el *New York Herald Tribune*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -635,32 +635,32 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Miró es conocido por su estilo surrealista y abstracto.",
-                      "Joan Miró nunca experimentó con técnicas no convencionales."
+                      "John Steinbeck nació en Salinas.",
+                      "John Steinbeck nació en San Diego."
                     ],
                     "subContentId": "8a10a9cb-6c1c-453c-8551-05c956970cd2",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Contribuyó al arte con pinturas, esculturas y cerámicas.",
-                      "Su estilo se mantuvo constante a lo largo de su carrera."
+                      "Steinbeck asistió a la Universidad de Stanford sin obtener un título.",
+                      "Steinbeck asistió a la Universidad de Princeton sin obtener un título."
                     ],
                     "subContentId": "4e0f5299-4985-40ad-8722-9798a0e9de80",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Su primera exposición individual fue en Barcelona en 1918.",
-                      "Miró no tuvo influencia en la cultura popular."
+                      "La novela sobre la familia desplazada es Las uvas de la ira.",
+                      "La novela sobre la familia desplazada es Al este del Edén."
                     ],
                     "subContentId": "cc4ebb37-5b91-4164-9c38-d10baa631b86",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Incorporó elementos de la cultura catalana en su obra.",
-                      "Rechazó la abstracción y el simbolismo en su arte."
+                      "Las uvas de la ira obtuvo el Pulitzer en 1940.",
+                      "Las uvas de la ira obtuvo el Pulitzer en 1930."
                     ],
                     "subContentId": "e5db0185-1f2f-4314-a9d8-32e9961e9619",
                     "tip": ""
@@ -756,62 +756,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿En qué ciudad nació Joan Miró?",
+                    "question": "¿En qué ciudad de California nació Steinbeck?",
                     "answers": [
-                      "Barcelona",
-                      "Madrid",
-                      "París",
-                      "Roma"
+                      "Salinas",
+                      "San Diego",
+                      "Los Ángeles"
                     ],
                     "subContentId": "b59679bc-596a-450e-abb7-5807e04f0eee"
                   },
                   {
-                    "question": "¿Qué movimiento artístico influenció fuertemente a Miró?",
+                    "question": "¿A qué universidad asistió sin graduarse?",
                     "answers": [
-                      "Surrealismo",
-                      "Impresionismo",
-                      "Realismo",
-                      "Expresionismo"
+                      "Stanford",
+                      "Princeton",
+                      "Columbia"
                     ],
                     "subContentId": "a9dfef6e-d8cd-48a9-941e-c4e653a75e6c"
                   },
                   {
-                    "question": "¿Cuál es una serie famosa de Miró?",
+                    "question": "¿Qué novela sigue a una familia de granjeros desplazados?",
                     "answers": [
-                      "Constelaciones",
-                      "Naturalezas muertas",
-                      "Paisajes urbanos",
-                      "Retratos"
+                      "Las uvas de la ira",
+                      "Al este del Edén",
+                      "De ratones y hombres"
                     ],
                     "subContentId": "18ed49b8-9d0a-4dff-a7b6-073d50bf028c"
                   },
                   {
-                    "question": "¿Qué técnica es notable en la obra de Miró?",
+                    "question": "¿En qué año obtuvo el Pulitzer por esa novela?",
                     "answers": [
-                      "Uso de texturas y materiales inusuales",
-                      "Pinceladas gruesas",
-                      "Dibujo detallado",
-                      "Pintura al óleo tradicional"
+                      "1940",
+                      "1930",
+                      "1950"
                     ],
                     "subContentId": "c72c93fc-664f-4c79-a11e-6d65e3b329e4"
                   },
                   {
-                    "question": "¿Dónde se encuentra la Fundación Joan Miró?",
+                    "question": "¿Cuándo recibió el Premio Nobel de Literatura?",
                     "answers": [
-                      "Barcelona",
-                      "Madrid",
-                      "Londres",
-                      "Nueva York"
+                      "1962",
+                      "1952",
+                      "1972"
                     ],
                     "subContentId": "a849a52b-5ff4-4647-b40f-e935cfc2247d"
                   },
                   {
-                    "question": "¿En qué se destacó Miró además de la pintura?",
+                    "question": "¿Para qué diario trabajó como corresponsal de guerra?",
                     "answers": [
-                      "Escultura y cerámica",
-                      "Fotografía",
-                      "Arquitectura",
-                      "Música"
+                      "New York Herald Tribune",
+                      "Washington Post",
+                      "Chicago Tribune"
                     ],
                     "subContentId": "b64d0db5-94ed-4240-a986-d906e462124d"
                   }

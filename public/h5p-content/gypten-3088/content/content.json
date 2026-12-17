@@ -11,7 +11,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:3em;\"><strong>Ägypten</strong></span></p>\n\n<p><strong><span style=\"font-size:1.5em;\">Informationen und Übungen</span></strong></p>\n"
+                "text": "<p><span style=\"font-size:2em;\"><strong>Ägypten</strong></span></p>\n<p><strong>Quellen:</strong> <a href=\"https://data.un.org/legacy/en/iso/eg.html\" target=\"_blank\" rel=\"noopener noreferrer\">United Nations: Egypt</a> · <a href=\"https://media.mof.gov.eg/mof-prd/The_Egyptian_constitution_e071492e20.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Egypt: Constitution, Articles 2 and 222</a> · <a href=\"https://www.suezcanal.gov.eg/English/About/SuezCanal/Pages/AboutSuezCanal.aspx\" target=\"_blank\" rel=\"noopener noreferrer\">Suez Canal Authority: The Suez Canal</a> · <a href=\"https://whc.unesco.org/en/list/86/\" target=\"_blank\" rel=\"noopener noreferrer\">UNESCO: Memphis and its Necropolis – the Pyramid Fields from Giza to Dahshur</a></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -136,7 +136,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Mittelmeer* - großes Gewässer, nördliche Grenze Ägyptens\n*wüstenhaft* - Klima, sehr heiß, wenig Regen\n*Pharaonen* - alte ägyptische Herrscher\n*Araber* - Hauptbevölkerungsgruppe in Ägypten",
+                "textField": "*Kairo* – Welche Stadt ist nach der ägyptischen Verfassung die Hauptstadt?\n*Arabisch* – Welche Sprache hat amtlichen Status?\n*ägyptisches Pfund* – Welche Währung wird verwendet?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -228,7 +228,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Suezkanal* - künstliche Wasserstraße, wirtschaftlich wichtig\n*Gizeh* - Ort, bekannt für Pyramiden\n*Nil* - längster Fluss der Welt, wichtig für Ägypten\n*Falafel* - beliebtes ägyptisches Gericht",
+                "textField": "*Nil* – Welcher Fluss fließt durch Kairo?\n*das Mittelmeer und das Rote Meer* – Welche beiden Meere verbindet der Suezkanal?\n*die Pyramiden von Cheops, Chephren und Mykerinos* – Welche Bauwerke stehen auf dem Plateau von Gizeh?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -320,7 +320,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Ägypten ist für seine ...* - ... Landwirtschaft am Nil bekannt.\n*Das Klima in Ägypten ...* - ... ist überwiegend wüstenhaft.\n*Kairo ist die ...* - ... Hauptstadt von Ägypten.",
+                "textField": "Die ägyptische Verfassung nennt *Kairo* als Hauptstadt.\nAmtssprache ist *Arabisch*.\nDie Währung heißt *ägyptisches Pfund*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -412,7 +412,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Pharaonen herrschten ...* - ... vor über 4000 Jahren.\n*Der Suezkanal ist ...* - ... strategisch und wirtschaftlich wichtig.\n*Der Tahrir-Platz ist ein ...* - ... Ort für politische Versammlungen.\n*Der Nil bringt jährlich ...* - ... fruchtbaren Schlamm für die Felder.",
+                "textField": "Durch Kairo fließt der Fluss *Nil*.\nDer Suezkanal verbindet *das Mittelmeer und das Rote Meer*.\nAuf dem Plateau von Gizeh stehen *die Pyramiden von Cheops, Chephren und Mykerinos*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -470,7 +470,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:1.5em;\"><strong>Wahr oder falsch?</strong></span></p>\n"
+                "text": "<p><span style=\"font-size:1.5em;\"><strong>Richtig oder falsch?</strong></span></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -515,32 +515,32 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Ägypten grenzt im Norden an das Mittelmeer.",
-                      "Ägypten hat keine Nachbarn."
+                      "Die ägyptische Verfassung nennt Kairo als Hauptstadt.",
+                      "Die ägyptische Verfassung nennt Alexandria als Hauptstadt."
                     ],
                     "subContentId": "d932bf75-da60-4486-a758-fa4cb60df07e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die Pyramiden von Gizeh sind eines der Sieben Weltwunder.",
-                      "Der Nil fließt von Westen nach Osten durch das Land."
+                      "Amtssprache ist Arabisch.",
+                      "Amtssprache ist Englisch."
                     ],
                     "subContentId": "16f33c95-2b29-4fef-8146-3124c2ee669c",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die meisten Einwohner Ägyptens sind Muslime.",
-                      "Kairo ist die kleinste Stadt in Afrika."
+                      "Die Währung heißt ägyptisches Pfund.",
+                      "Die Währung heißt US-Dollar."
                     ],
                     "subContentId": "f2446a5f-26af-4232-91b0-393287523d49",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Regen ist in Ägypten selten.",
-                      "Regen ist in Ägypten häufig."
+                      "Durch Kairo fließt der Fluss Nil.",
+                      "Durch Kairo fließt der Fluss Niger."
                     ],
                     "subContentId": "efbea34c-74ff-43ff-9e36-7ebc02d746af",
                     "tip": ""
@@ -634,62 +634,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Wo liegt Ägypten?",
+                    "question": "Welche Stadt ist nach der ägyptischen Verfassung die Hauptstadt?",
                     "answers": [
-                      "Nordostafrika",
-                      "Südostasien",
-                      "Südamerika",
-                      "Osteuropa"
+                      "Kairo",
+                      "Alexandria",
+                      "Luxor"
                     ],
                     "subContentId": "557990d4-7a13-4bc5-a196-1d35bb2cb6f8"
                   },
                   {
-                    "question": "Was ist die Hauptstadt Ägyptens?",
+                    "question": "Welche Sprache hat amtlichen Status?",
                     "answers": [
-                      "Kairo",
-                      "Alexandria",
-                      "Gizeh",
-                      "Luxor"
+                      "Arabisch",
+                      "Englisch",
+                      "Französisch"
                     ],
                     "subContentId": "f65c919c-e564-4229-844b-332460d43c29"
                   },
                   {
-                    "question": "Wer waren die Pharaonen?",
+                    "question": "Welche Währung wird verwendet?",
                     "answers": [
-                      "alte ägyptische Herrscher",
-                      "moderne Politiker",
-                      "Erfinder",
-                      "römische Kaiser"
+                      "ägyptisches Pfund",
+                      "US-Dollar",
+                      "mexikanischer Peso"
                     ],
                     "subContentId": "865d7a23-e87e-47d6-a44d-edfaf926c3df"
                   },
                   {
-                    "question": "Was ist am Nil besonders?",
+                    "question": "Welcher Fluss fließt durch Kairo?",
                     "answers": [
-                      "bringt fruchtbaren Schlamm",
-                      "trocknet jährlich aus",
-                      "ist der kürzeste Fluss der Welt",
-                      "fließt von Osten nach Westen"
+                      "Nil",
+                      "Niger",
+                      "Kongo"
                     ],
                     "subContentId": "f96d236f-94b8-43cd-9024-8b063730f564"
                   },
                   {
-                    "question": "Was ist der Suezkanal?",
+                    "question": "Welche beiden Meere verbindet der Suezkanal?",
                     "answers": [
-                      "wichtige Wasserstraße",
-                      "ein Berg",
-                      "ein See",
-                      "ein Waldgebiet"
+                      "das Mittelmeer und das Rote Meer",
+                      "das Mittelmeer und das Schwarze Meer",
+                      "das Rote Meer und die Ostsee"
                     ],
                     "subContentId": "882d76bf-5c1f-4c93-9f21-3b414039e11e"
                   },
                   {
-                    "question": "Was ist in Ägypten selten?",
+                    "question": "Welche Bauwerke stehen auf dem Plateau von Gizeh?",
                     "answers": [
-                      "Regen",
-                      "Sonne",
-                      "Wüste",
-                      "Pyramiden"
+                      "die Pyramiden von Cheops, Chephren und Mykerinos",
+                      "die Tempel von Abu Simbel",
+                      "die Tempel von Karnak"
                     ],
                     "subContentId": "4b362e51-f96c-4cc7-99b0-1088acba509c"
                   }

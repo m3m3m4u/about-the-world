@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*NBA* - bekannteste Basketball-Liga der Welt\n*Basketball Association of America* - ursprünglicher Name der NBA\n*Fusion* - Zusammenschluss von Organisationen\n*Conference* - Unterteilung der Liga in zwei Gruppen",
+                "textField": "*NBA* - professionelle Basketballliga mit Teams aus den USA und Kanada\n*Basketball Association of America* - 1946 gegründete Vorläuferliga der NBA\n*Fusion* - Zusammenschluss von Organisationen\n*Conference* - Unterteilung der Liga in zwei Gruppen",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Division* - Untergruppe einer Conference mit fünf Teams\n*Hauptrunde* - regelmäßige Saison mit festgelegten Spielen\n*Play-offs* - K.o.-Runde nach der Hauptrunde\n*Best-of-Seven-Modus* - Serie bis vier Siege erreicht sind",
+                "textField": "*Division* - Gruppe von Teams innerhalb einer Conference\n*Hauptrunde* - regelmäßige Saison mit festgelegten Spielen\n*Play-offs* - K.o.-Runde nach der Hauptrunde\n*Best-of-Seven-Modus* - Serie bis vier Siege erreicht sind",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Boston Celtics ...* - ... sind aktuelle Meister mit achtzehn Titeln.\n*Kalifornien hat ...* - ... die meisten Teams in der NBA.\n*Die Hauptrunde dauert ...* - ... achtzig zwei Spiele pro Team.",
+                "textField": "Die Wurzeln der NBA liegen in der 1946 gegründeten *Basketball Association of America*.\nDie New York Knicks und die Brooklyn Nets spielen beide in *New York City*.\nEin NBA-Spiel besteht in der regulären Spielzeit aus *vier Vierteln zu je zwölf Minuten*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Toronto Raptors ...* - ... sind das einzige Team aus Kanada.\n*Die Wurfuhr ...* - ... gibt jedem Team vierundzwanzig Sekunden.\n*NBA All-Star Game ...* - ... findet jedes Jahr im Februar statt.",
+                "textField": "Die Ausscheidungsrunden nach der Hauptrunde heißen *Play-offs*.\n*Vier* Siege entscheiden eine Serie im Best-of-Seven-Modus.\nEin Unentschieden nach der regulären Spielzeit führt in der NBA zu einer *Verlängerung*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Die NBA wurde 1946 gegründet.",
-                      "Die NBA wurde 1950 gegründet."
+                      "Die Wurzeln der NBA liegen in der 1946 gegründeten Basketball Association of America.",
+                      "Die Wurzeln der NBA liegen in der 1946 gegründeten American Basketball Association."
                     ],
                     "subContentId": "d1082c10-f8c9-432e-84f0-83a1dac77f09",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Es gibt 30 NBA-Teams insgesamt.",
-                      "Kalifornien hat nur ein Team."
+                      "Die New York Knicks und die Brooklyn Nets spielen beide in New York City.",
+                      "Die New York Knicks und die Brooklyn Nets spielen beide in Chicago."
                     ],
                     "subContentId": "1b749be4-9435-420c-a26d-e520b67cde41",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Toronto Raptors sind das einzige kanadische Team.",
-                      "Jedes Team spielt 100 Spiele."
+                      "Ein NBA-Spiel besteht in der regulären Spielzeit aus vier Vierteln zu je zwölf Minuten.",
+                      "Ein NBA-Spiel besteht in der regulären Spielzeit aus zwei Halbzeiten zu je zwanzig Minuten."
                     ],
                     "subContentId": "3b286583-e542-414d-87aa-ba7f49b73706",
                     "tip": ""
@@ -697,56 +697,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Wann wurde die NBA gegründet?",
+                    "question": "Die Wurzeln der NBA liegen in der 1946 gegründeten ___.",
                     "answers": [
-                      "1946",
-                      "1950",
-                      "1949"
+                      "Basketball Association of America",
+                      "American Basketball Association",
+                      "National Hockey League"
                     ],
                     "subContentId": "12673255-cf78-4205-8e5b-671d25165261"
                   },
                   {
-                    "question": "Wie viele Teams gibt es in der NBA?",
+                    "question": "Die NBA teilt ihre Teams in die Eastern und die ___ Conference ein.",
                     "answers": [
-                      "30",
-                      "28",
-                      "32"
+                      "Western",
+                      "Northern",
+                      "Southern"
                     ],
                     "subContentId": "e05f0436-b5b9-4bf0-8555-f65a0e3fe8be"
                   },
                   {
-                    "question": "Wie viele Spiele hat jedes Team in der Hauptrunde?",
+                    "question": "In der regulären NBA-Hauptrunde sind pro Team gewöhnlich ___ angesetzt.",
                     "answers": [
-                      "82",
-                      "90",
-                      "75"
+                      "82 Spiele",
+                      "48 Spiele",
+                      "108 Spiele"
                     ],
                     "subContentId": "a2ecd6b8-4981-4fdc-a462-0c56d1509935"
                   },
                   {
-                    "question": "Welche Stadt hat zwei NBA-Teams?",
+                    "question": "Die New York Knicks und die Brooklyn Nets spielen beide in ___.",
                     "answers": [
                       "New York City",
-                      "Los Angeles",
-                      "Miami"
+                      "Chicago",
+                      "Boston"
                     ],
                     "subContentId": "18eacaa2-8b33-40b2-9f4e-a4326ac5ee35"
                   },
                   {
-                    "question": "Wie lange dauert ein NBA-Spiel?",
+                    "question": "Ein NBA-Spiel besteht in der regulären Spielzeit aus ___.",
                     "answers": [
-                      "48 Minuten",
-                      "40 Minuten",
-                      "60 Minuten"
+                      "vier Vierteln zu je zwölf Minuten",
+                      "zwei Halbzeiten zu je zwanzig Minuten",
+                      "drei Dritteln zu je zwanzig Minuten"
                     ],
                     "subContentId": "59770a7d-8e01-4d21-a502-286ce4420afd"
                   },
                   {
-                    "question": "Wer wurde im NBA All-Star Game 2020 geehrt?",
+                    "question": "Beim NBA All-Star Game 2020 wurde der kurz zuvor verstorbene ___ geehrt.",
                     "answers": [
                       "Kobe Bryant",
-                      "LeBron James",
-                      "Dirk Nowitzki"
+                      "Michael Jordan",
+                      "LeBron James"
                     ],
                     "subContentId": "6750ead0-672a-4079-b335-a29000a25227"
                   }

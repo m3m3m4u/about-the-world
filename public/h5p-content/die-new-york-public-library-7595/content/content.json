@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Bibliothek* - Ort für Bücher und Medien\n*Medien* - Materialien wie Bücher oder Karten\n*Stiftung* - private Organisation mit Vermögen\n*Architekten* - Personen, die Gebäude planen",
+                "textField": "*Bibliothek* - Ort für Bücher und Medien\n*Medien* - Materialien wie Bücher oder Karten\n*Stiftung* - Einrichtung, die Vermögen für einen festgelegten Zweck verwendet\n*Architekten* - Personen, die Gebäude planen",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Zweigstellen* - kleinere Filialen einer Bibliothek\n*Plaketten* - kleine Metalltafeln mit Texten\n*copyrightfrei* - ohne Urheberrechtsbeschränkungen\n*National Historic Landmark* - historisch wichtiges Gebäude",
+                "textField": "*Zweigstellen* - kleinere Filialen einer Bibliothek\n*Plaketten* - kleine Metalltafeln mit Texten\n*copyrightfrei* - ohne Urheberrechtsbeschränkungen\n*National Historic Landmark* - offiziell ausgewiesener Ort von nationaler historischer Bedeutung in den USA",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Bibliothek bietet digitale Dokumente ...* - ... seit 2012 online an.\n*Samuel J. Tilden vermachte Geld ...* - ... für die Bibliotheksgründung.\n*Die Löwenstatuen stehen ...* - ... vor dem Hauptgebäude Manhattan.",
+                "textField": "Neben ihren Forschungsbibliotheken betreibt die New York Public Library *ein Netz von Stadtteilbibliotheken*.\nDie beiden Löwen vor dem Hauptgebäude heißen *Patience und Fortitude*.\nDie Digital Collections machen zum Beispiel historische *Fotografien und Karten* online zugänglich.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Carrère und Hastings planten ...* - ... das Hauptgebäude der Bibliothek.\n*Die Plaketten zeigen ...* - ... Zitate vieler berühmter Schriftsteller.\n*Die Bibliothek erscheint oft ...* - ... in bekannten Hollywoodfilmen.",
+                "textField": "Das Hauptgebäude der Bibliothek wurde *1911* eingeweiht.\nDie Löwen am Eingang sind aus *Marmor* gefertigt.\nDie Bibliothek stellt in ihren *Lesesälen* Bücher zur Verfügung.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Die Bibliothek hat über 55 Millionen Medien.",
-                      "Die Bibliothek hat nur fünf Zweigstellen."
+                      "Neben ihren Forschungsbibliotheken betreibt die New York Public Library ein Netz von Stadtteilbibliotheken.",
+                      "Neben ihren Forschungsbibliotheken betreibt die New York Public Library das städtische U-Bahn-Netz."
                     ],
                     "subContentId": "d8062ee9-8a85-4ab7-9546-03403c00f81b",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Das Hauptgebäude liegt an der Fifth Avenue.",
-                      "Das Hauptgebäude steht in Brooklyn."
+                      "Die beiden Löwen vor dem Hauptgebäude heißen Patience und Fortitude.",
+                      "Die beiden Löwen vor dem Hauptgebäude heißen Liberty und Justice."
                     ],
                     "subContentId": "befa38d8-ebd3-4430-92fe-958c8ea0a328",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die Bibliothek wurde 1895 gegründet.",
-                      "Die Bibliothek wurde 1950 eröffnet."
+                      "Die Digital Collections machen zum Beispiel historische Fotografien und Karten online zugänglich.",
+                      "Die Digital Collections machen zum Beispiel historische U-Bahn-Züge online zugänglich."
                     ],
                     "subContentId": "32b7160d-1514-4584-90cf-08ac6171375c",
                     "tip": ""
@@ -706,47 +706,47 @@
                     "subContentId": "c874be6c-8428-4ef1-8968-4665e0690bd9"
                   },
                   {
-                    "question": "Wer eröffnete das Hauptgebäude?",
+                    "question": "Bei der Einweihung des New Yorker Bibliothekshauptgebäudes 1911 war US-Präsident ___ anwesend.",
                     "answers": [
-                      "Präsident William Howard Taft",
-                      "Samuel J. Tilden",
-                      "Fiorello LaGuardia"
+                      "William Howard Taft",
+                      "Woodrow Wilson",
+                      "Franklin D. Roosevelt"
                     ],
                     "subContentId": "11ca3081-3998-45ef-9fc4-1596ec31a1d5"
                   },
                   {
-                    "question": "Wie viele Zweigstellen hat die Bibliothek?",
+                    "question": "Neben ihren Forschungsbibliotheken betreibt die New York Public Library ___.",
                     "answers": [
-                      "89",
-                      "55",
-                      "42"
+                      "ein Netz von Stadtteilbibliotheken",
+                      "das städtische U-Bahn-Netz",
+                      "eine Kette kommerzieller Buchhandlungen"
                     ],
                     "subContentId": "4d375930-c7be-4a58-855e-86cd4bbb5297"
                   },
                   {
-                    "question": "Wie heißen die Löwen vor dem Gebäude?",
+                    "question": "Die beiden Löwen vor dem Hauptgebäude heißen ___.",
                     "answers": [
-                      "Geduld und Tapferkeit",
-                      "Lord Astor und Lady Lenox",
-                      "Stärke und Mut"
+                      "Patience und Fortitude",
+                      "Liberty und Justice",
+                      "Hope und Victory"
                     ],
                     "subContentId": "07daefe5-1f1f-4f74-bf3e-7024428dd002"
                   },
                   {
-                    "question": "Wie viele digitale Dokumente wurden 2012 angeboten?",
+                    "question": "Die Digital Collections machen zum Beispiel historische ___ online zugänglich.",
                     "answers": [
-                      "800.000",
-                      "180",
-                      "20"
+                      "Fotografien und Karten",
+                      "U-Bahn-Züge",
+                      "Gebäudefassaden im Original"
                     ],
                     "subContentId": "2cad95e5-a91c-4667-aec1-371a25547dd7"
                   },
                   {
-                    "question": "Welche Straße führt zur Bibliothek?",
+                    "question": "Das berühmte Hauptgebäude der NYPL steht an der Fifth Avenue und der ___.",
                     "answers": [
-                      "East 41st Street",
-                      "Fifth Avenue",
-                      "42nd Street"
+                      "42nd Street",
+                      "Wall Street",
+                      "Mulberry Street"
                     ],
                     "subContentId": "b1d98cc6-2576-4f0f-8a28-f7e68813ebc6"
                   }

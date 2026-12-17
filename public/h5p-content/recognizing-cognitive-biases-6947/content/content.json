@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Cognitive biases* - thinking errors affecting judgment\n*Confirmation bias* - favoring info that supports beliefs\n*Anchoring effect* - influence by first given information\n*Halo effect* - judging positively from one trait",
+                "textField": "*Cognitive biases* - systematic tendencies in how people interpret information and make judgements\n*Confirmation bias* - giving more weight or attention to information that supports an existing belief\n*Anchoring effect* - influence by first given information\n*Halo effect* - allowing a favourable overall impression or trait to influence judgements of other traits",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Hindsight bias* - seeing past events as predictable\n*Availability bias* - judging based on easily recalled info\n*Attribution error* - blaming personality, ignoring situation\n*Optimism bias* - overestimating success, underestimating risks",
+                "textField": "*Hindsight bias* - seeing past events as predictable\n*Availability bias* - judging based on easily recalled info\n*Attribution error* - an error in explaining behaviour; a common example is overemphasising personality and overlooking context\n*Optimism bias* - overestimating success, underestimating risks",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Cognitive biases ...* - ... often cause errors in thinking.\n*We usually ...* - ... ignore facts that contradict beliefs.\n*Anchoring effect ...* - ... relies on first information given.",
+                "textField": "Seeking evidence that agrees with a current belief while neglecting contrary evidence illustrates *confirmation* bias.\nAn initial price that influences what seems reasonable later acts as an *anchor*.\nAssuming a good speaker must also be a trustworthy manager illustrates the *halo* effect.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*The halo effect ...* - ... distorts judgment of people.\n*Hindsight bias ...* - ... makes events seem more predictable.\n*Availability bias ...* - ... depends on recent memories easily.",
+                "textField": "After learning the result, believing that it had been obvious all along illustrates *hindsight* bias.\nJudging another person's lateness by their character while overlooking a train cancellation neglects the *situational* explanation.\nActively looking for credible evidence against a belief helps *test* it, rather than merely defending it.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Cognitive biases influence our judgment unconsciously.",
-                      "Cognitive biases always improve decision-making."
+                      "Seeking evidence that agrees with a current belief while neglecting contrary evidence illustrates confirmation bias.",
+                      "Seeking evidence that agrees with a current belief while neglecting contrary evidence illustrates hindsight bias."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Confirmation bias fits info to existing opinions.",
-                      "Anchoring effect ignores initial information influence."
+                      "Assuming a good speaker must also be a trustworthy manager illustrates the halo effect.",
+                      "Assuming a good speaker must also be a trustworthy manager illustrates the anchoring effect."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Anchoring effect depends on initial information.",
-                      "Hindsight bias prevents blaming ourselves."
+                      "Judging another person's lateness by their character while overlooking a train cancellation neglects the situational explanation.",
+                      "Judging another person's lateness by their character while overlooking a train cancellation neglects the dispositional explanation."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What are cognitive biases?",
+                    "question": "Seeking evidence that agrees with a current belief while neglecting contrary evidence illustrates ___ bias.",
                     "answers": [
-                      "Thinking errors affecting judgment",
-                      "Accurate logical conclusions",
-                      "Intentional decision-making"
+                      "confirmation",
+                      "hindsight",
+                      "survivorship"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What does confirmation bias do?",
+                    "question": "An initial price that influences what seems reasonable later acts as an ___.",
                     "answers": [
-                      "Confirms existing beliefs only",
-                      "Ignores all information",
-                      "Focuses on future events"
+                      "anchor",
+                      "outcome",
+                      "independent estimate"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What is the anchoring effect?",
+                    "question": "Assuming a good speaker must also be a trustworthy manager illustrates the ___ effect.",
                     "answers": [
-                      "Influenced by first information",
-                      "Ignoring initial numbers",
-                      "Random guessing"
+                      "halo",
+                      "anchoring",
+                      "recency"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What causes the halo effect?",
+                    "question": "After learning the result, believing that it had been obvious all along illustrates ___ bias.",
                     "answers": [
-                      "One positive trait influences view",
-                      "All traits are negative",
-                      "Ignoring positive traits"
+                      "hindsight",
+                      "availability",
+                      "confirmation"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What is hindsight bias?",
+                    "question": "Judging another person's lateness by their character while overlooking a train cancellation neglects the ___ explanation.",
                     "answers": [
-                      "Viewing past as predictable",
-                      "Ignoring past events",
-                      "Forgetting mistakes made"
+                      "situational",
+                      "dispositional",
+                      "personality-based"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What leads to attribution error?",
+                    "question": "Actively looking for credible evidence against a belief helps ___ it, rather than merely defending it.",
                     "answers": [
-                      "Blaming personality, ignoring context",
-                      "Considering external factors",
-                      "Accurate behavior analysis"
+                      "test",
+                      "assume",
+                      "repeat"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*American Broadcasting Company* - US-amerikanisches Fernseh- und Radiounternehmen\n*National Broadcasting Company* - Muttergesellschaft vor der Aufteilung\n*Times Square* - bekannter Platz in New York\n*Walt Disney Company* - Konzern mit Filmen und Freizeitparks",
+                "textField": "*American Broadcasting Company* - US-amerikanisches Fernseh- und Radiounternehmen\n*National Broadcasting Company* - US-Sendernetz NBC, dem das Blue Network ursprünglich angehörte\n*Times Square* - bekannter Platz in New York\n*Walt Disney Company* - Konzern mit Filmen und Freizeitparks",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*WABC-TV* - wichtigster Fernsehsender von ABC\n*Affiliates* - angeschlossene kleinere Radiosender\n*Blue Network* - Vorgänger von ABC bei NBC\n*Primetime* - wichtigste Sendezeit am Abend",
+                "textField": "*WABC-TV* - ABC-Fernsehstation im Raum New York\n*Affiliates* - lokale Partnersender, die Programme eines überregionalen Netzes ausstrahlen\n*Blue Network* - Vorgänger von ABC bei NBC\n*Primetime* - Hauptsendezeit mit besonders vielen erreichten Zuschauern",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*ABC hat seinen Sitz ...* - ... im berühmten New Yorker Times Square.\n*Edward Noble kaufte ...* - ... 1943 das Blue Network von NBC.\n*WABC-TV gilt heute ...* - ... als das Flaggschaft des Senders.",
+                "textField": "Die Wurzeln von ABC liegen im Blue Network, das 1943 von *NBC* getrennt verkauft wurde.\nWABC-TV ist *die ABC-Fernsehstation für den Raum New York*.\nDas Blue Network war zunächst ein Radionetz; das Fernsehnetz von ABC nahm den Betrieb *1948* auf.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Disney übernahm ABC ...* - ... und gründete eine neue Gruppe.\n*Viele Radiosender halfen ...* - ... ABC bekannt zu werden im Land.\n*Hollywood produziert Filme ...* - ... und Serien für Sender und Kino.",
+                "textField": "Die *Walt Disney Company* übernahm 1996 den Konzern, zu dem ABC gehörte.\nABC steht für American *Broadcasting* Company.\nEin Sendernetz kann Programme über lokale *Stationen* verbreiten.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "ABC wurde 1943 gegründet.",
-                      "ABC wurde von CBS gegründet."
+                      "Die Wurzeln von ABC liegen im Blue Network, das 1943 von NBC getrennt verkauft wurde.",
+                      "Die Wurzeln von ABC liegen im Blue Network, das 1943 von CBS getrennt verkauft wurde."
                     ],
                     "subContentId": "7ce4e8e4-48ba-4df0-ab86-417af12d8667",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Hauptsitz liegt am Times Square.",
-                      "Der erste Sender von ABC war in Detroit."
+                      "WABC-TV ist die ABC-Fernsehstation für den Raum New York.",
+                      "WABC-TV ist der nationale Name aller ABC-Sender weltweit."
                     ],
                     "subContentId": "771320c3-5957-460f-bde6-9d0a517cbe3d",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "1996 übernahm Disney die ABC-Gruppe.",
-                      "Good Morning America ist eine Abendsendung."
+                      "Das Blue Network war zunächst ein Radionetz; das Fernsehnetz von ABC nahm den Betrieb 1948 auf.",
+                      "Das Blue Network war zunächst ein Radionetz; das Fernsehnetz von ABC nahm den Betrieb 1930 auf."
                     ],
                     "subContentId": "8f890f24-3fcc-4f88-bfef-64069a855bce",
                     "tip": ""
@@ -697,20 +697,20 @@
                 },
                 "choices": [
                   {
-                    "question": "Wann wurde ABC gegründet?",
+                    "question": "Die Wurzeln von ABC liegen im Blue Network, das 1943 von ___ getrennt verkauft wurde.",
                     "answers": [
-                      "1943",
-                      "1930",
-                      "1996"
+                      "NBC",
+                      "CBS",
+                      "CNN"
                     ],
                     "subContentId": "31e3ed5b-790f-41c7-b185-f7eb77af3764"
                   },
                   {
-                    "question": "Wo liegt der Hauptsitz von ABC?",
+                    "question": "Aus einem Radionetz wurde auch ein Fernsehnetz; lokale ABC-Stationen ___.",
                     "answers": [
-                      "In New York City",
-                      "In Los Angeles",
-                      "In San Francisco"
+                      "strahlen Programme des Netzes und eigene Inhalte aus",
+                      "haben alle dieselbe lokale Redaktion",
+                      "sind alle in New York ansässig"
                     ],
                     "subContentId": "20c05e0f-2608-4451-b48c-bc344598428f"
                   },
@@ -724,29 +724,29 @@
                     "subContentId": "16d4c8fe-4275-493a-976a-4ccd25561e2a"
                   },
                   {
-                    "question": "Wie heißt der wichtigste Sender von ABC?",
+                    "question": "WABC-TV ist ___.",
                     "answers": [
-                      "WABC-TV",
-                      "KABC",
-                      "NBC-TV"
+                      "die ABC-Fernsehstation für den Raum New York",
+                      "der nationale Name aller ABC-Sender weltweit",
+                      "ein Fernsehsender aus Kanada"
                     ],
                     "subContentId": "207b0aff-8f20-4a31-b718-ca9222c5c43c"
                   },
                   {
-                    "question": "Wie begann ABC in den 1930er Jahren?",
+                    "question": "Das Blue Network war zunächst ein Radionetz; das Fernsehnetz von ABC nahm den Betrieb ___ auf.",
                     "answers": [
-                      "Als Radiosender",
-                      "Als Fernsehsender",
-                      "Als Filmstudio"
+                      "1948",
+                      "1930",
+                      "1996"
                     ],
                     "subContentId": "d57ff0cd-01c1-4821-939b-4a7229a0043d"
                   },
                   {
-                    "question": "Welcher Stadtteil ist für Filmproduktionen bekannt?",
+                    "question": "Die Bezeichnung „Affiliates“ meint bei einem US-Sendernetz ___.",
                     "answers": [
-                      "Hollywood",
-                      "Brooklyn",
-                      "Queens"
+                      "lokale Partnersender",
+                      "die Zuschauer des Abendprogramms",
+                      "eine ausschließlich staatliche Redaktion"
                     ],
                     "subContentId": "732d8398-b61c-405b-80cb-c797cd62bf77"
                   }

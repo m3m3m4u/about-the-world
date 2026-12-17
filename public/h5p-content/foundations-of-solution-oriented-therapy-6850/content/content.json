@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Solution-oriented therapy* - therapy focusing on solutions, not problems\n*Abilities* - the skills or talents to overcome challenges\n*Feasible* - achievable or practical in real life\n*Competent* - capable of handling a task effectively",
+                "textField": "*Solution-focused brief therapy* - approach that explores a person's goals, existing resources and signs of change they would like to see\n*Abilities* - the skills or talents to overcome challenges\n*Feasible* - achievable or practical in real life\n*Competent* - capable of handling a task effectively",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Resource* - something useful for achieving a goal\n*Reflection* - careful thought or consideration of a situation\n*Empowered* - given the authority or power to act\n*Self-confidence* - belief in one’s own abilities",
+                "textField": "*Resource* - something useful for achieving a goal\n*Reflection* - careful thought or consideration of a situation\n*Empowered* - having greater ability to make choices and take action in one's situation\n*Self-confidence* - belief in one’s own abilities",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Solution-oriented therapy ...* - ... emphasizes strengths and resources.\n*Therapists help find ...* - ... practical solutions to life challenges.\n*Patients are encouraged ...* - ... to recognize their own abilities.",
+                "textField": "In solution-focused brief therapy, goals are often expressed as concrete signs of a preferred *future*.\nAsking when a problem was less severe looks for *exceptions*.\nA question using a scale can help a person describe where things stand and what a small next step might *look like*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Quick solutions are sought ...* - ... to improve everyday life.\n*Therapists guide patients ...* - ... through reflecting on positive changes.\n*Solution-oriented therapy  ...* - ...  is generally shorter than other therapies.",
+                "textField": "The therapist and person receiving care can agree on goals *collaboratively*.\nThe term brief describes the approach's orientation, not a fixed number of *sessions* for everyone.\nIf a person reports an immediate threat to their safety, assessing that *risk* takes priority over an ordinary goal-setting conversation.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Solution-oriented therapy focuses on solutions rather than problems.",
-                      "Solution-oriented therapy takes a long time to complete."
+                      "In solution-focused brief therapy, goals are often expressed as concrete signs of a preferred future.",
+                      "In solution-focused brief therapy, goals are often expressed as concrete signs of a preferred diagnosis."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "It is suitable for people in difficult life situations.",
-                      "Therapists focus on the past in therapy."
+                      "A question using a scale can help a person describe where things stand and what a small next step might look like.",
+                      "A question using a scale can help a person describe where things stand and what a small next step might cost in every case."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Therapists ask questions to guide the patient.",
-                      "Solution-oriented therapy is only for people with depression."
+                      "The term brief describes the approach's orientation, not a fixed number of sessions for everyone.",
+                      "The term brief describes the approach's orientation, not a fixed number of people speaking at once for everyone."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What is the focus of solution-oriented therapy?",
+                    "question": "In solution-focused brief therapy, goals are often expressed as concrete signs of a preferred ___.",
                     "answers": [
-                      "solutions rather than problems",
-                      "past trauma",
-                      "relationships"
+                      "future",
+                      "diagnosis",
+                      "calendar"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What is a common method used in therapy?",
+                    "question": "Asking when a problem was less severe looks for ___.",
                     "answers": [
-                      "setting goals",
-                      "diagnosing conditions",
-                      "long-term planning"
+                      "exceptions",
+                      "guarantees",
+                      "causes in every case"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "Who benefits from solution-oriented therapy?",
+                    "question": "A question using a scale can help a person describe where things stand and what a small next step might ___.",
                     "answers": [
-                      "people in difficult life situations",
-                      "only those with anxiety",
-                      "only people in chronic pain"
+                      "look like",
+                      "cost in every case",
+                      "prevent forever"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What is the therapist's role in solution-oriented therapy?",
+                    "question": "The therapist and person receiving care can agree on goals ___.",
                     "answers": [
-                      "a supportive companion",
-                      "an advisor",
-                      "a judge"
+                      "collaboratively",
+                      "without the person's input",
+                      "by imposing identical goals"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "How long does solution-oriented therapy last?",
+                    "question": "The term brief describes the approach's orientation, not a fixed number of ___ for everyone.",
                     "answers": [
-                      "it is generally shorter",
-                      "it lasts for years",
-                      "it is determined by the patient’s desires"
+                      "sessions",
+                      "people speaking at once",
+                      "exam questions"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What types of questions are asked in therapy?",
+                    "question": "If a person reports an immediate threat to their safety, assessing that ___ takes priority over an ordinary goal-setting conversation.",
                     "answers": [
-                      "questions that promote reflection",
-                      "questions about the past",
-                      "questions that diagnose problems"
+                      "risk",
+                      "learning preference",
+                      "session length"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

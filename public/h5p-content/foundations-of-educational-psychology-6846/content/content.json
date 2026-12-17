@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Educational psychology* - study of learning and teaching processes\n*Intrinsic motivation* - motivation from personal interest\n*Extrinsic motivation* - motivation from external rewards\n*Cognitive development* - changes in thinking over life",
+                "textField": "*Educational psychology* - study of learning and teaching processes\n*Intrinsic motivation* - motivation from personal interest\n*Extrinsic motivation* - motivation to act for a result separate from the activity itself\n*Cognitive development* - changes in thinking over life",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Learning style* - preferred way to learn information\n*Emotional climate* - emotional atmosphere influencing learning\n*Socialization* - learning social skills in groups\n*Learning strategies* - techniques to improve learning efficiency",
+                "textField": "*Learning preference* - a preferred way to study, not proof that matching instruction to it improves learning\n*Emotional climate* - emotional atmosphere influencing learning\n*Socialization* - learning social skills in groups\n*Learning strategies* - methods learners deliberately use to understand, remember or apply information",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Educational psychology ...* - ... studies learning and teaching.\n*Teachers ...* - ... can influence\n*Different learning styles ...* - ... require adapted teaching methods.",
+                "textField": "Educational psychology studies learners, teaching and how *learning* takes place.\nTrying to recall an answer before checking notes is an example of *retrieval* practice.\nDistributing practice across several sessions is known as *spacing*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Positive emotions ...* - ... improve\n*Group work ...* - ... enhances\n*Digital media ...* - ... must be",
+                "textField": "Feedback that points out a specific error and how to fix it gives the learner an actionable next *step*.\nA preference for pictures does not establish that instruction must match a fixed learning *style* to work.\nComparing student performance before and after instruction helps assess *progress*, while other factors may also affect the result.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Educational psychology improves learning processes.",
-                      "All learners prefer the same learning style."
+                      "Educational psychology studies learners, teaching and how learning takes place.",
+                      "Educational psychology studies learners, teaching and how weather takes place."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Motivation affects how well someone learns.",
-                      "Emotions have no effect on learning."
+                      "Distributing practice across several sessions is known as spacing.",
+                      "Distributing practice across several sessions is known as cramming."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Group work promotes social skills.",
-                      "Teachers do not influence student motivation."
+                      "A preference for pictures does not establish that instruction must match a fixed learning style to work.",
+                      "A preference for pictures does not establish that instruction must match a fixed learning objective to work."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What does educational psychology study?",
+                    "question": "Educational psychology studies learners, teaching and how ___ takes place.",
                     "answers": [
-                      "Learning and teaching processes",
-                      "History of education",
-                      "School administration"
+                      "learning",
+                      "weather",
+                      "industrial assembly"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What influences learning success strongly?",
+                    "question": "Trying to recall an answer before checking notes is an example of ___ practice.",
                     "answers": [
-                      "Motivation of students",
-                      "School size",
-                      "Homework quantity"
+                      "retrieval",
+                      "copying",
+                      "passive rereading"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What does cognitive development describe?",
+                    "question": "Distributing practice across several sessions is known as ___.",
                     "answers": [
-                      "Changes in thinking over life",
-                      "Physical growth",
-                      "Social behavior"
+                      "spacing",
+                      "cramming",
+                      "mass practice"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "Which learning style involves seeing?",
+                    "question": "Feedback that points out a specific error and how to fix it gives the learner an actionable next ___.",
                     "answers": [
-                      "Visual learning",
-                      "Auditory learning",
-                      "Kinesthetic learning"
+                      "step",
+                      "grade without explanation",
+                      "deadline"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "How can emotions affect learning?",
+                    "question": "A preference for pictures does not establish that instruction must match a fixed learning ___ to work.",
                     "answers": [
-                      "Positive emotions improve learning",
-                      "Emotions have no effect",
-                      "Negative emotions improve learning"
+                      "style",
+                      "objective",
+                      "task"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What is a learning strategy example?",
+                    "question": "Comparing student performance before and after instruction helps assess ___, while other factors may also affect the result.",
                     "answers": [
-                      "Repetition",
-                      "Ignoring tasks",
-                      "Procrastination"
+                      "progress",
+                      "postcodes",
+                      "the teacher's birth date"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

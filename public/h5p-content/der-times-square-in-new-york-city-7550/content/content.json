@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Times Square ist berühmt ...* - ... für bunte Leuchtreklamen.\n*Viele Theater und Restaurants ...* - ... befinden sich rund um den Platz.\n*Der Name Times Square ...* - ... stammt von der New York Times.",
+                "textField": "Rund um den Times Square liegt das Broadway-Theaterviertel; der Ausdruck „Broadway-Theater“ bedeutet aber nicht, dass jedes dieser *Häuser direkt an der Straße Broadway liegt*.\nDie erste Feier mit dem Absenken einer beleuchteten Kugel, dem „Ball Drop“, fand an Silvester *1907* statt.\nEin Nachrichtenticker unterscheidet sich von einer Werbeanzeige unter anderem dadurch, dass er *kurze aktuelle Meldungen anzeigt*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Früher gab es Pferdestallungen ...* - ... am heutigen Times Square.\n*Die Times Square Business Improvement ...* - ... begann die Sanierung in den 1980ern.\n*Jedes Jahr feiern Menschen ...* - ... Silvester am Times Square.",
+                "textField": "Der Platz hieß früher *Longacre Square*.\nDer Name Times Square geht auf die *New York Times* zurück.\nDie *Leuchtreklamen* sind ein Merkmal des heutigen Platzes.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Der Times Square liegt in New York City.",
-                      "Der Times Square liegt in Los Angeles."
+                      "Rund um den Times Square liegt das Broadway-Theaterviertel; der Ausdruck „Broadway-Theater“ bedeutet aber nicht, dass jedes dieser Häuser direkt an der Straße Broadway liegt.",
+                      "Rund um den Times Square liegt das Broadway-Theaterviertel; der Ausdruck „Broadway-Theater“ bedeutet aber nicht, dass Theateraufführungen zu dem Viertel gehören."
                     ],
                     "subContentId": "1ad2ef04-8532-4975-b3a5-dbd655c8792f",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Platz ist das Zentrum des Theaterviertels.",
-                      "Die Leuchtreklamen bestehen nur aus Glühbirnen."
+                      "Die erste Feier mit dem Absenken einer beleuchteten Kugel, dem „Ball Drop“, fand an Silvester 1907 statt.",
+                      "Die erste Feier mit dem Absenken einer beleuchteten Kugel, dem „Ball Drop“, fand an Silvester 1904 statt."
                     ],
                     "subContentId": "ebf3fc4f-7362-4afd-9e66-bef402aa0c49",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Times Square Ball wird Silvester herabgelassen.",
-                      "Der Platz hieß immer Times Square."
+                      "Ein Nachrichtenticker unterscheidet sich von einer Werbeanzeige unter anderem dadurch, dass er kurze aktuelle Meldungen anzeigt.",
+                      "Ein Nachrichtenticker unterscheidet sich von einer Werbeanzeige unter anderem dadurch, dass er immer das Theaterprogramm des ganzen Jahres zeigt."
                     ],
                     "subContentId": "824c8de4-4542-4367-b650-e8a58305d2f2",
                     "tip": ""
@@ -706,11 +706,11 @@
                     "subContentId": "d8a4103f-e5f9-4b41-806d-cedfc85777e6"
                   },
                   {
-                    "question": "Wie viele Theater gibt es rund um den Times Square?",
+                    "question": "Rund um den Times Square liegt das Broadway-Theaterviertel; der Ausdruck „Broadway-Theater“ bedeutet aber nicht, dass ___.",
                     "answers": [
-                      "Etwa 40",
-                      "Etwa 10",
-                      "Etwa 100"
+                      "jedes dieser Häuser direkt an der Straße Broadway liegt",
+                      "Theateraufführungen zu dem Viertel gehören",
+                      "der Times Square in Midtown liegt"
                     ],
                     "subContentId": "22c4f614-eadb-4950-890b-397164ccbf33"
                   },
@@ -724,29 +724,29 @@
                     "subContentId": "d8ac4f9b-2b6c-4ece-91bb-764dda8c267c"
                   },
                   {
-                    "question": "Was zeigt der Times Square Ticker?",
+                    "question": "Beim Ball Drop wird eine beleuchtete Kugel ___.",
                     "answers": [
-                      "Schlagzeilen",
-                      "Werbeangebote",
-                      "Musikvideos"
+                      "kurz vor Mitternacht abgesenkt",
+                      "zum Sonnenaufgang hinaufgezogen",
+                      "beim ersten Bühnenvorhang ins Publikum geworfen"
                     ],
                     "subContentId": "26e65a06-9bbc-4702-b13f-d2419c22ed63"
                   },
                   {
-                    "question": "Seit wann gibt es die Silvesterfeier am Times Square?",
+                    "question": "Die erste Feier mit dem Absenken einer beleuchteten Kugel, dem „Ball Drop“, fand an Silvester ___ statt.",
                     "answers": [
                       "1907",
-                      "1928",
-                      "1950"
+                      "1904",
+                      "1929"
                     ],
                     "subContentId": "bdfb10b3-5feb-432d-a3fe-0edf9d3088f4"
                   },
                   {
-                    "question": "Welche Firma finanzierte den Times Square Ticker?",
+                    "question": "Ein Nachrichtenticker unterscheidet sich von einer Werbeanzeige unter anderem dadurch, dass er ___.",
                     "answers": [
-                      "Dow Jones",
-                      "Sony",
-                      "MTV"
+                      "kurze aktuelle Meldungen anzeigt",
+                      "immer das Theaterprogramm des ganzen Jahres zeigt",
+                      "ausschließlich Buchstaben ohne Text abbildet"
                     ],
                     "subContentId": "837f533b-1002-421c-bc99-3b4f23fc39b4"
                   }

@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Avenue* - große diagonale Straße\n*Niederschlag* - jährliche Regen- oder Schneemenge\n*Smithsonian Institution* - größter Museumskomplex der Welt\n*Metro Washington* - öffentliches Verkehrssystem",
+                "textField": "*Avenue* - Bezeichnung für eine Straße, die in Washington oft diagonal zum Straßengitter verläuft\n*Niederschlag* - Wasser, das etwa als Regen, Schnee oder Hagel aus der Atmosphäre auf die Erde fällt\n*Smithsonian Institution* - US-Forschungs- und Bildungseinrichtung mit einem Verbund zahlreicher Museen\n*Bundesdistrikt* - Hauptstadtgebiet Washington, D.C., das kein Bundesstaat ist",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Washington liegt an der Ostküste ...* - ... der Vereinigten Staaten.\n*Das Kapitol befindet sich ...* - ... im Zentrum der Quadranten.\n*Die Straßen verlaufen gerade ...* - ... und sind durchnummeriert.",
+                "textField": "Die US-Hauptstadt wurde nach *George Washington* benannt.\nDie vier Adressquadranten von Washington, D.C. sind NW, NE, SW und *SE*.\nDer offizielle Wohn- und Amtssitz des US-Präsidenten ist das *Weiße Haus*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die National Mall erstreckt sich ...* - ... zwischen Kapitol und Lincoln Memorial.\n*Die Washington National Cathedral beeindruckt ...* - ... durch ihre große Architektur.\n*Der District of Columbia wurde ...* - ... aus Maryland Land gebildet.",
+                "textField": "Washington, D.C. ist ein *Bundesdistrikt* und kein Bundesstaat.\nDer US-Kongress tagt im *Kapitol*.\nDer Anacostia River mündet in den *Potomac River*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Washington, D.C. liegt an der Ostküste der USA.",
-                      "Washington, D.C. liegt an der Westküste der USA."
+                      "Die US-Hauptstadt wurde nach George Washington benannt.",
+                      "Die US-Hauptstadt wurde nach Thomas Jefferson benannt."
                     ],
                     "subContentId": "6cd9d9f9-600b-478d-866b-b6226744ee40",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Das Weiße Haus ist Wohnsitz des Präsidenten.",
-                      "Die Fläche des Distrikts beträgt 500 Quadratkilometer."
+                      "Die vier Adressquadranten von Washington, D.C. sind NW, NE, SW und SE.",
+                      "Die vier Adressquadranten von Washington, D.C. sind NW, NE, SW und NN."
                     ],
                     "subContentId": "8d6e2a7c-3091-4bc8-acdd-9491c5c7e663",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die National Mall liegt zwischen Kapitol und Lincoln Memorial.",
-                      "Das Kapitol ist der Wohnsitz des Präsidenten."
+                      "Der offizielle Wohn- und Amtssitz des US-Präsidenten ist das Weiße Haus.",
+                      "Der offizielle Wohn- und Amtssitz des US-Präsidenten ist das Kapitol."
                     ],
                     "subContentId": "6191cfdd-372f-4838-ad4c-6269b8fef42d",
                     "tip": ""
@@ -697,7 +697,7 @@
                 },
                 "choices": [
                   {
-                    "question": "Wer ist Namensgeber von Washington, D.C.?",
+                    "question": "Die US-Hauptstadt wurde nach ___ benannt.",
                     "answers": [
                       "George Washington",
                       "Thomas Jefferson",
@@ -706,43 +706,43 @@
                     "subContentId": "73dcccf5-8a43-4a4b-bb95-4f7a7a6d8d6c"
                   },
                   {
-                    "question": "Welche Quadranten gibt es in Washington, D.C.?",
+                    "question": "Die vier Adressquadranten von Washington, D.C. sind NW, NE, SW und ___.",
                     "answers": [
-                      "Northwest, Southwest, Northeast, Southeast",
-                      "Nord, Süd, Ost, West",
-                      "Alpha, Beta, Gamma, Delta"
+                      "SE",
+                      "NN",
+                      "SS"
                     ],
                     "subContentId": "09c9d044-a706-43b3-ad9b-4c8d73fab967"
                   },
                   {
-                    "question": "Welcher Fluss mündet in den Potomac River?",
+                    "question": "Bei Washington, D.C. mündet der Anacostia River in den ___.",
                     "answers": [
-                      "Anacostia River",
+                      "Potomac River",
                       "Mississippi River",
                       "Hudson River"
                     ],
                     "subContentId": "fc5913ed-9332-442a-b05e-398bf549d880"
                   },
                   {
-                    "question": "Was ist das Weiße Haus?",
+                    "question": "Der offizielle Wohn- und Amtssitz des US-Präsidenten ist das ___.",
                     "answers": [
-                      "Wohnsitz des US-Präsidenten",
-                      "Hauptbahnhof der Stadt",
-                      "Museum der Smithsonian Institution"
+                      "Weiße Haus",
+                      "Kapitol",
+                      "Washington Monument"
                     ],
                     "subContentId": "88da03ac-5ce4-46b2-8271-ee966a4544ee"
                   },
                   {
-                    "question": "Wie wird die Metro in Washington genannt?",
+                    "question": "Welchen politischen Status hat Washington, D.C.?",
                     "answers": [
-                      "Metro Washington",
-                      "Washington Train",
-                      "Capital Subway"
+                      "Es ist ein Bundesdistrikt.",
+                      "Es ist ein Bundesstaat.",
+                      "Es ist ein US-Außengebiet."
                     ],
                     "subContentId": "cd51ba69-ce39-43d7-8ec1-a6a4bc1cdad6"
                   },
                   {
-                    "question": "Wann zog die Regierung endgültig nach Washington um?",
+                    "question": "In welchem Jahr trat der US-Kongress erstmals in Washington, D.C., zusammen?",
                     "answers": [
                       "1800",
                       "1790",

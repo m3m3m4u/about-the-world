@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Ohio River fließt ...* - ... durch mehrere Bundesstaaten.\n*Pittsburgh liegt am Fluss ...* - ... und ist sehr wichtig.\n*Staudämme regulieren ...* - ... die Wassertiefe des Ohio River.",
+                "textField": "Einer der wasserreichsten Nebenflüsse des Ohio River ist der *Tennessee River*.\nDie Wassertiefe des Ohio River lässt sich nur sinnvoll angeben, wenn man die *Messstelle und den Wasserstand berücksichtigt*.\nDer Ohio River mündet bei Cairo im Bundesstaat Illinois in den *Mississippi River*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Fluss mündet ...* - ... in den Mississippi bei Cairo.\n*Viele Städte nutzen ...* - ... den Ohio für Handel und Verkehr.\n*Das Einzugsgebiet umfasst ...* - ... 14 Bundesstaaten in den USA.",
+                "textField": "Bei *Pittsburgh* fließen der Allegheny River und der Monongahela River zusammen.\n*Louisville* liegt am Ohio River.\nEin *Einzugsgebiet* umfasst die Fläche, von der Wasser in ein Gewässer abfließt.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Der Ohio River beginnt in Pittsburgh.",
-                      "Der Ohio River fließt nach Osten."
+                      "Einer der wasserreichsten Nebenflüsse des Ohio River ist der Tennessee River.",
+                      "Einer der wasserreichsten Nebenflüsse des Ohio River ist der Mohawk River."
                     ],
                     "subContentId": "006f295e-b556-44f9-8e7b-b50593167246",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Ohio River ist 1579 Kilometer lang.",
-                      "Er hat keine Nebenflüsse."
+                      "Die Wassertiefe des Ohio River lässt sich nur sinnvoll angeben, wenn man die Messstelle und den Wasserstand berücksichtigt.",
+                      "Die Wassertiefe des Ohio River lässt sich nur sinnvoll angeben, wenn man nur den Namen der nächsten Stadt angibt."
                     ],
                     "subContentId": "c1049023-60a0-4915-9b22-40eeb78ae44c",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Tennessee River ist sein größter Nebenfluss.",
-                      "Der Ohio River beginnt in Illinois."
+                      "Der Ohio River mündet bei Cairo im Bundesstaat Illinois in den Mississippi River.",
+                      "Der Ohio River mündet bei Cairo im Bundesstaat Illinois in den Missouri River."
                     ],
                     "subContentId": "7443a9a7-d497-4934-83e2-b792d3a2f27c",
                     "tip": ""
@@ -706,47 +706,47 @@
                     "subContentId": "9300dc47-7f61-434d-aba3-8e9e5959328a"
                   },
                   {
-                    "question": "Welche Länge hat der Ohio River?",
+                    "question": "Die rund 1.580 Kilometer des Ohio River bezeichnen seine Länge vom Zusammenfluss in Pittsburgh bis ___.",
                     "answers": [
-                      "1579 Kilometer",
-                      "1200 Kilometer",
-                      "2000 Kilometer"
+                      "zu seiner Mündung in den Mississippi",
+                      "zu seiner Quelle in den Rocky Mountains",
+                      "zu seiner Mündung in den Eriesee"
                     ],
                     "subContentId": "7a8821ef-8358-41a9-a155-86ed3b79ce65"
                   },
                   {
-                    "question": "Welcher Fluss ist der größte Nebenfluss?",
+                    "question": "Einer der wasserreichsten Nebenflüsse des Ohio River ist der ___.",
                     "answers": [
                       "Tennessee River",
-                      "Monongahela",
-                      "Kanawha"
+                      "Mohawk River",
+                      "Colorado River"
                     ],
                     "subContentId": "51e5fefd-e869-4f37-8dc1-4db00a68f4d9"
                   },
                   {
-                    "question": "Wie tief ist der Ohio River bei Louisville?",
+                    "question": "Die Wassertiefe des Ohio River lässt sich nur sinnvoll angeben, wenn man ___.",
                     "answers": [
-                      "51 Meter",
-                      "8 Meter",
-                      "30 Meter"
+                      "die Messstelle und den Wasserstand berücksichtigt",
+                      "nur den Namen der nächsten Stadt angibt",
+                      "vom tiefsten Abschnitt auf den gesamten Fluss schließt"
                     ],
                     "subContentId": "4eaa4761-e10e-4240-9189-de1b0329c258"
                   },
                   {
-                    "question": "Welche Stadt liegt nicht am Ohio River?",
+                    "question": "Der Ohio River mündet bei Cairo im Bundesstaat Illinois in den ___.",
                     "answers": [
-                      "New York",
-                      "Pittsburgh",
-                      "Cincinnati"
+                      "Mississippi River",
+                      "Missouri River",
+                      "Tennessee River"
                     ],
                     "subContentId": "7705f3e1-33ab-49eb-b446-4b5543a1f59a"
                   },
                   {
-                    "question": "In wie vielen Bundesstaaten erstreckt sich das Einzugsgebiet?",
+                    "question": "Ein Teil des Einzugsgebiets des Ohio River kann weit von seinem Hauptlauf entfernt liegen, weil ___.",
                     "answers": [
-                      "14 Bundesstaaten",
-                      "6 Bundesstaaten",
-                      "10 Bundesstaaten"
+                      "auch die Einzugsgebiete der Nebenflüsse dazugehören",
+                      "nur die Flächen direkt am Hauptlauf zählen",
+                      "jeder US-Bundesstaat ganz zu einem einzigen Fluss gehört"
                     ],
                     "subContentId": "ef0e8b44-e284-481a-a17b-40191dc73b26"
                   }

@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Musicoterapia* - terapia che utilizza la musica per aiutare\n*Terapia* - trattamento per curare malattie o disturbi\n*Benessere* - stato di salute mentale e fisica positivo\n*Blocchi emotivi* - difficoltà nell&#039;esprimere emozioni",
+                "textField": "*Musicoterapia* - uso professionale di attività musicali per obiettivi clinici o di benessere individualizzati\n*Terapia* - trattamento per curare malattie o disturbi\n*Benessere* - stato di salute mentale e fisica positivo\n*Blocchi emotivi* - difficoltà nell&#039;esprimere emozioni",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Psicoterapia* - trattamento psicologico per disturbi mentali\n*Improvvisazione* - creare musica senza preparazione\n*Comunicazione* - scambio di informazioni e emozioni\n*Conoscenze psicologiche* - competenze relative alla psicologia",
+                "textField": "*Psicoterapia* - trattamento psicologico per disturbi mentali\n*Improvvisazione* - creazione musicale spontanea, anche entro indicazioni concordate\n*Comunicazione* - scambio di informazioni e emozioni\n*Conoscenze psicologiche* - competenze relative alla psicologia",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*La musicoterapia è utile per supportare la salute mentale. ...* - ... Può essere utilizzata per trattare la depressione.\n*I bambini beneficiano della musicoterapia in modo creativo. ...* - ... Aiuta i piccoli a gestire emozioni difficili.\n*La musicoterapia per anziani migliora la memoria. ...* - ... Stimola anche la comunicazione e riduce la solitudine.",
+                "textField": "La musicoterapia impiega attività musicali per obiettivi concordati nel contesto di *una relazione terapeutica*.\nUn musicoterapeuta sceglie e adatta le attività in base a *obiettivi e bisogni individuali*.\nCon una persona anziana, una canzone familiare può essere usata per facilitare *il richiamo di ricordi o la comunicazione*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Un musicoterapeuta deve essere competente in psicologia. ...* - ... Le sue scelte musicali sono fondamentali per il successo.\n*Improvvisare con strumenti è una tecnica comune. ...* - ... La creatività è un obiettivo importante della terapia.\n*La musicoterapia aiuta a sciogliere blocchi emotivi. ...* - ... Rende le persone più consapevoli di se stesse.",
+                "textField": "*Improvvisare* con uno strumento è una possibile attività musicoterapeutica.\nAscoltare musica in *autonomia* non equivale a ricevere musicoterapia.\nGli *obiettivi* di un percorso possono essere riveduti in base alle risposte della persona.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La musicoterapia può ridurre lo stress.",
-                      "La musicoterapia viene usata solo per bambini."
+                      "La musicoterapia impiega attività musicali per obiettivi concordati nel contesto di una relazione terapeutica.",
+                      "La musicoterapia impiega attività musicali per obiettivi concordati nel contesto di un’audizione per un’orchestra."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "In psicoterapia, la musica supporta l'espressione dei sentimenti.",
-                      "Non è possibile improvvisare durante la musicoterapia."
+                      "Un musicoterapeuta sceglie e adatta le attività in base a obiettivi e bisogni individuali.",
+                      "Un musicoterapeuta sceglie e adatta le attività in base a soltanto ai gusti del terapeuta."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Il musicoterapeuta guida i pazienti nella riflessione personale.",
-                      "La musicoterapia non aiuta a migliorare la comunicazione."
+                      "Con una persona anziana, una canzone familiare può essere usata per facilitare il richiamo di ricordi o la comunicazione.",
+                      "Con una persona anziana, una canzone familiare può essere usata per facilitare la guarigione certa da una malattia."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,54 +712,54 @@
                 },
                 "choices": [
                   {
-                    "question": "Qual è l'obiettivo principale della musicoterapia?",
+                    "question": "La musicoterapia impiega attività musicali per obiettivi concordati nel contesto di ___.",
                     "answers": [
-                      "aumentare il benessere dei pazienti (r)",
-                      "curare malattie fisiche",
-                      "divertire i pazienti"
+                      "una relazione terapeutica",
+                      "un’audizione per un’orchestra",
+                      "una lezione di storia della musica"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Quali sono gli ambiti di applicazione della musicoterapia?",
+                    "question": "La musicoterapia può essere svolta in un centro di riabilitazione o in un altro contesto adatto agli ___.",
                     "answers": [
-                      "ospedali e centri di riabilitazione (r)",
-                      "solo nelle scuole",
-                      "nelle discoteche"
+                      "obiettivi terapeutici",
+                      "interessi commerciali della musica",
+                      "ascolti in classifica"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Cosa può fare la musicoterapia per i bambini?",
+                    "question": "Per un bambino, cantare o suonare insieme può offrire un modo di comunicare che non dipende solo ___.",
                     "answers": [
-                      "aiuta a esprimere emozioni difficili (r)",
-                      "promuove solo l'apprendimento scolastico",
-                      "rende i bambini più educati"
+                      "dalle parole",
+                      "dalla relazione",
+                      "dall’interazione"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Cosa fa un musicoterapeuta?",
+                    "question": "Un musicoterapeuta sceglie e adatta le attività in base a ___.",
                     "answers": [
-                      "sceglie la musica adatta per ogni paziente (r)",
-                      "improvvisa musica senza preparazione",
-                      "suona strumenti con i pazienti"
+                      "obiettivi e bisogni individuali",
+                      "soltanto ai gusti del terapeuta",
+                      "un repertorio identico per tutti"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "In che modo la musicoterapia aiuta gli anziani?",
+                    "question": "Con una persona anziana, una canzone familiare può essere usata per facilitare ___.",
                     "answers": [
-                      "stimola la memoria e riduce la solitudine (r)",
-                      "favorisce l'apprendimento di nuove lingue",
-                      "migliora la capacità di leggere"
+                      "il richiamo di ricordi o la comunicazione",
+                      "la guarigione certa da una malattia",
+                      "la diagnosi mediante il solo ascolto"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
                     "question": "Quale tecnica è utilizzata in musicoterapia?",
                     "answers": [
-                      "improvvisare con strumenti (r)",
+                      "improvvisare con strumenti",
                       "suonare in gruppo senza guida",
                       "solo ascoltare musica registrata"
                     ],

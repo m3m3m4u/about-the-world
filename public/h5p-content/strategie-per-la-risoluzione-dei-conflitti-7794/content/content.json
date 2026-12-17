@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Conflitto* - situazione in cui ci sono opinioni diverse\n*Strategia* - piano per risolvere situazioni difficili\n*Compromesso* - soluzione in cui entrambe le parti rinunciano\n*Vantaggioso* - che porta benefici a tutte le parti",
+                "textField": "*Conflitto* - contrasto tra bisogni, interessi, obiettivi o posizioni\n*Strategia* - piano per risolvere situazioni difficili\n*Compromesso* - accordo che prevede concessioni reciproche\n*Vantaggioso* - che porta benefici a tutte le parti",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Neutralità* - non prendere parte a una discussione\n*Mediazione* - intervento di una persona neutrale\n*Consapevolezza* - prestare attenzione ai sentimenti altrui\n*Empatia* - capacità di mettersi nei panni degli altri",
+                "textField": "*Neutralità* - non prendere parte a una discussione\n*Mediazione* - processo in cui una terza parte facilita il confronto senza decidere al posto delle parti\n*Consapevolezza* - attenzione a ciò che si percepisce, si prova o si sta facendo\n*Empatia* - capacità di mettersi nei panni degli altri",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Il conflitto nasce quando le persone hanno ...* - ... opinioni o interessi diversi tra loro.\n*Una strategia importante è una comunicazione ...* - ... aperta e rispettosa per risolvere conflitti.\n*Il compromesso aiuta a trovare una soluzione ...* - ... accettabile per tutte le parti coinvolte.",
+                "textField": "In un compromesso ciascuna parte può rinunciare a qualcosa per raggiungere *un accordo accettabile*.\nNella mediazione, la decisione di accettare o meno un accordo spetta *alle parti coinvolte*.\nUna soluzione vantaggiosa per entrambe le parti cerca di soddisfare *interessi rilevanti di ciascuna*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Una situazione vantaggiosa significa che ...* - ... entrambe le parti ottengono un beneficio.\n*La neutralità aiuta a risolvere un conflitto ...* - ... senza favorire nessuna delle parti.\n*A volte evitare il conflitto è la soluzione ...* - ... migliore per evitare liti inutili.",
+                "textField": "*Riformulare* la posizione dell’altra parte aiuta a verificare se si è compresa.\nDistinguere le richieste espresse dagli *interessi* sottostanti può aprire nuove possibilità.\nIn caso di minacce o violenza, la *sicurezza* viene prima del tentativo di trovare un accordo.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "I conflitti possono sorgere tra amici.",
-                      "Un conflitto è sempre negativo per tutti."
+                      "In un compromesso ciascuna parte può rinunciare a qualcosa per raggiungere un accordo accettabile.",
+                      "In un compromesso ciascuna parte può rinunciare a qualcosa per raggiungere una vittoria completa."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La mediazione aiuta a trovare soluzioni.",
-                      "L’evitamento dei conflitti non è mai utile."
+                      "Nella mediazione, la decisione di accettare o meno un accordo spetta alle parti coinvolte.",
+                      "Nella mediazione, la decisione di accettare o meno un accordo spetta al mediatore con voto decisivo."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La neutralità aiuta a non peggiorare un conflitto.",
-                      "La comunicazione aperta complica la risoluzione."
+                      "Una soluzione vantaggiosa per entrambe le parti cerca di soddisfare interessi rilevanti di ciascuna.",
+                      "Una soluzione vantaggiosa per entrambe le parti cerca di soddisfare soltanto le richieste della parte più forte."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "Cos’è un compromesso?",
+                    "question": "In un compromesso ciascuna parte può rinunciare a qualcosa per raggiungere ___.",
                     "answers": [
-                      "una soluzione accettabile per entrambe le parti (r)",
-                      "una soluzione in cui una parte vince",
-                      "una soluzione che soddisfa solo una parte"
+                      "un accordo accettabile",
+                      "una vittoria completa",
+                      "una decisione unilaterale"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Cosa significa neutralità in un conflitto?",
+                    "question": "L’imparzialità del mediatore richiede di ascoltare ciascuna parte senza ___.",
                     "answers": [
-                      "non prendere parte e capire entrambe le parti (r)",
-                      "prendere parte a favore di una parte",
-                      "rimanere indifferenti senza cercare soluzioni"
+                      "favorirne una",
+                      "chiedere chiarimenti",
+                      "osservare le differenze"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Come si risolvono i conflitti con la mediazione?",
+                    "question": "Nella mediazione, la decisione di accettare o meno un accordo spetta ___.",
                     "answers": [
-                      "una persona neutrale aiuta a risolverli (r)",
-                      "ognuno cerca di risolvere il conflitto da solo",
-                      "si risolvono solo con la violenza"
+                      "alle parti coinvolte",
+                      "al mediatore con voto decisivo",
+                      "alla persona che parla per prima"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Cosa aiuta a evitare i conflitti?",
+                    "question": "Affrontare presto un disaccordo può ridurne l’escalation se si riesce a parlare ___.",
                     "answers": [
-                      "comunicare in modo amichevole e precoce (r)",
-                      "ignorare i problemi fino a che non esplodono",
-                      "rimanere silenziosi durante le discussioni"
+                      "del problema senza attaccare le persone",
+                      "solo della colpa dell’altra parte",
+                      "senza ascoltare alcuna risposta"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Cosa significa empatia?",
+                    "question": "L’empatia in un conflitto aiuta a capire il punto di vista altrui senza necessariamente ___.",
                     "answers": [
-                      "mettersi nei panni dell’altra persona (r)",
-                      "rispondere solo alle proprie emozioni",
-                      "ignorare i sentimenti degli altri"
+                      "condividerlo",
+                      "ascoltarlo",
+                      "riconoscerlo"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Che cos’è una situazione vantaggiosa per tutti?",
+                    "question": "Una soluzione vantaggiosa per entrambe le parti cerca di soddisfare ___.",
                     "answers": [
-                      "una soluzione che favorisce entrambe le parti (r)",
-                      "una soluzione che favorisce solo una parte",
-                      "una soluzione che non soddisfa nessuno"
+                      "interessi rilevanti di ciascuna",
+                      "soltanto le richieste della parte più forte",
+                      "necessariamente ogni richiesta iniziale"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

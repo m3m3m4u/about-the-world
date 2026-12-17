@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Macizo montañoso* - sistema montañoso grande y conectado\n*Placas tectónicas* - fragmentos rígidos de la corteza terrestre\n*Plegamiento* - proceso de doblar capas de roca\n*Erosión* - desgaste de la superficie terrestre",
+                "textField": "*Macizo montañoso* - sistema montañoso grande y conectado\n*Placas tectónicas* - bloques rígidos de la litosfera que se mueven unos respecto de otros\n*Plegamiento* - proceso de doblar capas de roca\n*Erosión* - desgaste de la superficie terrestre",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Glaciares* - grandes masas de hielo en movimiento\n*Vulcanismo* - actividad de magma y formación de lava\n*Montañas plegadas* - montañas con formas curvas y suaves\n*Montañas de falla* - montañas formadas por fracturas rocosas",
+                "textField": "*Glaciares* - grandes masas de hielo en movimiento\n*Vulcanismo* - procesos por los que magma, gases o material volcánico llegan a la superficie\n*Montañas plegadas* - montañas cuyo relieve está relacionado con la deformación de capas de roca bajo compresión\n*Montañas de falla* - montañas formadas por el movimiento de bloques de roca a lo largo de fallas",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Los macizos montañosos ...* - ... cambian con el tiempo.\n*El viento y agua ...* - ... erosionan las montañas.\n*Las placas tectónicas ...* - ... chocan y forman montañas.",
+                "textField": "Un macizo montañoso es un conjunto relativamente compacto de *montañas*, no el nombre de cualquier forma de relieve.\nLa compresión tectónica puede doblar capas de roca y formar *pliegues*.\nUna falla es una fractura a lo largo de la cual se ha producido *desplazamiento* de los bloques.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Los glaciares lentos ...* - ... moldean los valles profundos.\n*El magma asciende ...* - ... y crea nueva roca.\n*Las montañas plegadas ...* - ... tienen curvas suaves.",
+                "textField": "Agua, hielo y viento pueden retirar materiales del relieve mediante la *erosión*.\nEl ascenso de aire húmedo sobre una ladera puede aumentar las precipitaciones en el lado de *barlovento*.\nLa lava que se enfría tras una erupción se convierte en roca *ígnea*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Los macizos son sistemas montañosos grandes.",
-                      "Las montañas plegadas tienen formas angulares."
+                      "Un macizo montañoso es un conjunto relativamente compacto de montañas, no el nombre de cualquier forma de relieve.",
+                      "Un macizo montañoso es un conjunto relativamente compacto de deltas fluviales, no el nombre de cualquier forma de relieve."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El plegamiento forma montañas por presión.",
-                      "La erosión no afecta la forma montañosa."
+                      "Una falla es una fractura a lo largo de la cual se ha producido desplazamiento de los bloques.",
+                      "Una falla es una fractura a lo largo de la cual se ha producido condensación de los bloques."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Glaciares desgastan la roca lentamente.",
-                      "El magma se enfría en el interior."
+                      "El ascenso de aire húmedo sobre una ladera puede aumentar las precipitaciones en el lado de barlovento.",
+                      "El ascenso de aire húmedo sobre una ladera puede aumentar las precipitaciones en el lado de sotavento más seco."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué son los macizos montañosos?",
+                    "question": "Un macizo montañoso es un conjunto relativamente compacto de ___, no el nombre de cualquier forma de relieve.",
                     "answers": [
-                      "sistemas montañosos grandes y conectados",
-                      "pequeñas colinas aisladas",
-                      "volcanes activos solamente"
+                      "montañas",
+                      "deltas fluviales",
+                      "llanuras costeras"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Cómo se forman las montañas plegadas?",
+                    "question": "La compresión tectónica puede doblar capas de roca y formar ___.",
                     "answers": [
-                      "por compresión y pliegues de roca",
-                      "por fracturas y fallas",
-                      "por erupciones volcánicas"
+                      "pliegues",
+                      "dunas",
+                      "depósitos de marea"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué causa la erosión en montañas?",
+                    "question": "Una falla es una fractura a lo largo de la cual se ha producido ___ de los bloques.",
                     "answers": [
-                      "viento, agua y hielo",
-                      "solo actividad volcánica",
-                      "movimiento rápido de glaciares"
+                      "desplazamiento",
+                      "condensación",
+                      "formación de suelo sin movimiento"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué forma las montañas de falla?",
+                    "question": "Agua, hielo y viento pueden retirar materiales del relieve mediante la ___.",
                     "answers": [
-                      "fracturas en la corteza terrestre",
-                      "actividad de magma volcánico",
-                      "ondas sísmicas superficiales"
+                      "erosión",
+                      "sedimentación",
+                      "cristalización"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Cómo influye el vulcanismo en macizos?",
+                    "question": "El ascenso de aire húmedo sobre una ladera puede aumentar las precipitaciones en el lado de ___.",
                     "answers": [
-                      "crea lava que forma roca nueva",
-                      "disminuye la altura montañosa",
-                      "disuelve las rocas existentes"
+                      "barlovento",
+                      "sotavento más seco",
+                      "la cuenca offshore"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Por qué son importantes los macizos?",
+                    "question": "La lava que se enfría tras una erupción se convierte en roca ___.",
                     "answers": [
-                      "afectan clima y albergan vida",
-                      "no influyen en el clima",
-                      "solo son depósitos minerales"
+                      "ígnea",
+                      "sedimentaria",
+                      "metamórfica por compresión"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

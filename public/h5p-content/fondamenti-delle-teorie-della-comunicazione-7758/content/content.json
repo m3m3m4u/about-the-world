@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Malintesi* - incomprensioni nei messaggi ricevuti\n*Disturbi* - ostacoli che alterano il messaggio\n*Ascolto attivo* - attenzione concentrata durante la comunicazione\n*Comunicazione verbale* - utilizzo di parole per comunicare",
+                "textField": "*Malintesi* - incomprensioni nei messaggi ricevuti\n*Rumore comunicativo* - interferenze fisiche o di significato che possono rendere difficile la comunicazione\n*Ascolto attivo* - ascolto che usa attenzione, domande e riformulazioni per verificare la comprensione\n*Comunicazione verbale* - utilizzo di parole per comunicare",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Il mittente trasmette un messaggio ...* - ... che può essere compreso dal destinatario.\n*La comunicazione non verbale include il linguaggio del corpo ...* - ... e le espressioni facciali.\n*Ogni cultura ha stili comunicativi diversi ...* - ... che influenzano la comunicazione interpersonale.",
+                "textField": "Nell’ascolto attivo si può riformulare il messaggio per *verificare di averlo compreso*.\nIn un modello della comunicazione il rumore è ciò che interferisce *con la trasmissione o la comprensione*.\nIn un gruppo, la comunicazione può seguire più direzioni perché i partecipanti si alternano nei ruoli di *mittente e destinatario*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Il ruolo del destinatario è interpretare ...* - ... il messaggio ricevuto dal mittente.\n*I disturbi nella comunicazione possono derivare ...* - ... da rumori o malintesi culturali.\n*La comunicazione nei gruppi è più complessa ...* - ... perché molte persone parlano contemporaneamente.",
+                "textField": "Il *canale* è il mezzo attraverso cui passa il messaggio.\nLe espressioni del *viso* possono contribuire alla comunicazione non verbale.\nIl *feedback* permette a chi parla di ricevere una risposta.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Il mittente decide cosa comunicare e come.",
-                      "Il destinatario non interpreta mai il messaggio."
+                      "Nell’ascolto attivo si può riformulare il messaggio per verificare di averlo compreso.",
+                      "Nell’ascolto attivo si può riformulare il messaggio per cambiare deliberatamente il senso."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La comunicazione è sempre tra due persone.",
-                      "La comunicazione nei gruppi è sempre semplice."
+                      "In un modello della comunicazione il rumore è ciò che interferisce con la trasmissione o la comprensione.",
+                      "In un modello della comunicazione il rumore è ciò che garantisce il significato corretto."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La comunicazione non verbale riguarda solo parole.",
-                      "I disturbi non alterano mai i messaggi."
+                      "In un gruppo, la comunicazione può seguire più direzioni perché i partecipanti si alternano nei ruoli di mittente e destinatario.",
+                      "In un gruppo, la comunicazione può seguire più direzioni perché i partecipanti si alternano nei ruoli di soli destinatari passivi."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -714,54 +714,54 @@
                   {
                     "question": "Qual è il ruolo del mittente nella comunicazione?",
                     "answers": [
-                      "trasmettere un messaggio (r)",
+                      "trasmettere un messaggio",
                       "ricevere il messaggio",
                       "interpretare il messaggio"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Che cos’è l’ascolto attivo?",
+                    "question": "Nell’ascolto attivo si può riformulare il messaggio per ___.",
                     "answers": [
-                      "concentrarsi sul messaggio ricevuto (r)",
-                      "parlare con molta attenzione",
-                      "ascoltare senza dare risposte"
+                      "verificare di averlo compreso",
+                      "cambiare deliberatamente il senso",
+                      "concludere senza ascoltare"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
                     "question": "Cosa riguarda la comunicazione non verbale?",
                     "answers": [
-                      "gesti, espressioni facciali, linguaggio del corpo (r)",
+                      "gesti, espressioni facciali, linguaggio del corpo",
                       "parole parlate",
                       "scrittura e lettere"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Quali sono i disturbi comuni nella comunicazione?",
+                    "question": "In un modello della comunicazione il rumore è ciò che ___.",
                     "answers": [
-                      "rumori forti, malintesi culturali (r)",
-                      "voce troppo bassa",
-                      "messaggi molto chiari"
+                      "interferisce con la trasmissione o la comprensione",
+                      "garantisce il significato corretto",
+                      "sostituisce sempre il mittente"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Come influisce la cultura sulla comunicazione?",
+                    "question": "Le convenzioni culturali possono cambiare il significato attribuito a un gesto o a ___.",
                     "answers": [
-                      "modifica gli stili e i valori comunicativi (r)",
-                      "non ha alcun effetto",
-                      "sempre aiuta a capire meglio"
+                      "una pausa nel dialogo",
+                      "una formula aritmetica",
+                      "un’unità di massa"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Cosa comporta la comunicazione nei gruppi?",
+                    "question": "In un gruppo, la comunicazione può seguire più direzioni perché i partecipanti si alternano nei ruoli di ___.",
                     "answers": [
-                      "interazione tra molti partecipanti (r)",
-                      "comunicazione unilaterale",
-                      "assenza di conflitti"
+                      "mittente e destinatario",
+                      "soli destinatari passivi",
+                      "unico destinatario fisso"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

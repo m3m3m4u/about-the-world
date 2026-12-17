@@ -82,7 +82,7 @@
             "action": {
               "library": "H5P.AdvancedText 1.1",
               "params": {
-                "text": "<p><span style=\"font-size:3em;\"><strong>Brazil</strong></span></p>\n\n<p><strong><span style=\"font-size:1.5em;\">Information and exercises</span></strong></p>\n"
+                "text": "<p><span style=\"font-size:3em;\"><strong>Brazil</strong></span></p>\n\n<p><strong><span style=\"font-size:1.5em;\">Information and exercises</span></strong></p>\n<p><strong>Sources:</strong> <a href=\"https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/sirene/publicacoes/relatorios-bienais-de-transparencia-btrs/BRA_BTR1_2024_ENG.pdf#page=17\" target=\"_blank\" rel=\"noopener noreferrer\">Brazil: geography</a> · <a href=\"https://whc.unesco.org/en/list/445/\" target=\"_blank\" rel=\"noopener noreferrer\">UNESCO: Brasília</a> · <a href=\"https://download.inep.gov.br/educacao_basica/encceja/material_estudo/livro_estudante/historia_e_geografia.pdf#page=19\" target=\"_blank\" rel=\"noopener noreferrer\">Brazil: Portuguese arrival</a></p>\n"
               },
               "metadata": {
                 "contentType": "Text",
@@ -208,7 +208,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Tropical climate* - Warm, humid weather in most areas\n*Pedro Álvares Cabral* - Discovered Brazil in 1500\n*Brasília* - Capital city of Brazil, founded in 1960\n*Samba* - Popular Brazilian dance and music style",
+                "textField": "*Tropical climate* - Broad climate type found across much of Brazil\n*Pedro Álvares Cabral* - Commander of the Portuguese expedition that reached the Brazilian coast in 1500\n*Brasília* - Planned city inaugurated as Brazil’s capital in 1960\n*Samba* - Brazilian tradition of music and dance",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -302,7 +302,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Deforestation* - Destruction of forests, a threat to Amazon\n*Bossa Nova* - Brazilian music genre, globally known\n*Subtropical climate* - Cooler climate zone in Brazil\n*Futuristic architecture* - Modern design style of Brasília",
+                "textField": "*Deforestation* - Removal of forest cover\n*Bossa nova* - Music genre that developed in Brazil\n*Subtropical climate* - Climate found in parts of southern Brazil\n*Modernist architecture* - Design approach associated with Brasília",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -396,7 +396,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "Sätze\n*Brazil shares borders ...* - ... with many South American countries.",
+                "textField": "*Brazil shares borders with ...* - ... most South American countries.\n*Its eastern coast faces ...* - ... the Atlantic Ocean.\n*Two South American countries without a land border with Brazil are ...* - ... Chile and Ecuador.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -490,7 +490,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Brazilian Carnival attracts ...* - ... millions of tourists annually.\n*In Brazil, football is ...* - ... an integral cultural element.\n*Brasília&#039;s design is ...* - ... known for futuristic architecture.\n*Pedro Álvares Cabral ...* - ... discovered Brazil in 1500.",
+                "textField": "*Brazilian Carnival is ...* - ... a major cultural festival.\n*Football is ...* - ... a prominent sport in Brazilian culture.\n*Brasília is known for ...* - ... its modernist urban planning.\n*Cabral’s expedition reached a coast ...* - ... already inhabited by Indigenous peoples.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -596,8 +596,8 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Brazil is the largest country in South America.",
-                      "The Amazon is the longest river in the world."
+                      "Brazil is the largest country in South America by area.",
+                      "Brazil is smaller than Uruguay by area."
                     ],
                     "subContentId": "c17deccb-29d1-4be9-8ca5-47df56dfda4a",
                     "tip": ""
@@ -605,23 +605,23 @@
                   {
                     "summary": [
                       "Brasília is the capital of Brazil.",
-                      "Chile and Ecuador border Brazil."
+                      "Rio de Janeiro is still the capital of Brazil."
                     ],
                     "subContentId": "38359df5-c907-4c43-93fc-de31f4ad5e0d",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "The Amazon Rainforest is located in Brazil.",
-                      "Brazil has a solely tropical climate."
+                      "The Amazon rainforest extends across northern Brazil.",
+                      "The Amazon rainforest lies entirely outside Brazil."
                     ],
                     "subContentId": "c570c1e4-b6ff-44f5-80a7-f53973e04966",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Brazil was a Portuguese colony until 1822.",
-                      "Rio de Janeiro's average temperature is about 15 degrees Celsius."
+                      "Indigenous peoples lived in what is now Brazil before Cabral arrived.",
+                      "There were no inhabitants on the coast before Cabral arrived."
                     ],
                     "subContentId": "84512234-ea09-423c-b4f4-802eab528a4b",
                     "tip": ""
@@ -727,7 +727,7 @@
                     "subContentId": "9a9463bd-33fc-4dc3-8d89-2132fc99f37d"
                   },
                   {
-                    "question": "Who discovered Brazil?",
+                    "question": "Who commanded the Portuguese expedition that reached the coast of what is now Brazil in 1500?",
                     "answers": [
                       "Pedro Álvares Cabral",
                       "Christopher Columbus",
@@ -767,12 +767,12 @@
                     "subContentId": "eb2e8cba-ba9a-47f3-8ce7-ee7eca75c3c9"
                   },
                   {
-                    "question": "What is Brazil's largest export?",
+                    "question": "Which ocean lies off Brazil’s eastern coast?",
                     "answers": [
-                      "coffee",
-                      "tea",
-                      "cotton",
-                      "wheat"
+                      "Atlantic Ocean",
+                      "Pacific Ocean",
+                      "Indian Ocean",
+                      "Arctic Ocean"
                     ],
                     "subContentId": "c7a21ff0-c04a-4eb2-86cf-be79c4dfa607"
                   }

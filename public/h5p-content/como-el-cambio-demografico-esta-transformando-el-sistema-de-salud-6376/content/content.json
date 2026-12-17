@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Cuidados domiciliarios* - atención médica en casa\n*Escasez* - falta o insuficiencia de algo\n*Profesionales* - trabajadores especializados en salud\n*Prevención* - acciones para evitar enfermedades",
+                "textField": "*Cuidados domiciliarios* - atención sanitaria o apoyo cotidiano en la propia vivienda\n*Escasez* - falta o insuficiencia de algo\n*Profesionales* - trabajadores especializados en salud\n*Prevención* - acciones para evitar enfermedades",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El sistema de salud ...* - ... debe adaptarse pronto.\n*Personas mayores ...* - ... necesitan cuidados especiales diarios.\n*La prevención en salud ...* - ... es cada vez vital.",
+                "textField": "El cambio demográfico altera el tamaño o la *estructura* de la población.\nQue aumente el número de personas mayores puede elevar la demanda de atención, pero las necesidades no son *iguales* para todas.\nAtender de forma continuada una enfermedad de larga duración implica seguimiento de una afección *crónica*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Faltan profesionales ...* - ... para cuidar a los ancianos.\n*La tecnología médica ...* - ... ayuda, pero no sustituye humanos.\n*El cambio demográfico ...* - ... afecta varios aspectos sociales.",
+                "textField": "Los cuidados domiciliarios permiten recibir apoyo en la propia *vivienda*.\nUna medida de *prevención* busca reducir riesgos y detectar problemas antes de que requieran atención más compleja.\nLa distancia y la accesibilidad de los centros afectan a la posibilidad de *acceder* a los servicios de salud.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "El cambio demográfico aumenta personas mayores.",
-                      "Las personas jóvenes necesitan más medicamentos."
+                      "El cambio demográfico altera el tamaño o la estructura de la población.",
+                      "El cambio demográfico altera el tamaño o la geología de la población."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Personas mayores requieren más atención médica.",
-                      "El sistema de salud tiene muchos profesionales."
+                      "Atender de forma continuada una enfermedad de larga duración implica seguimiento de una afección crónica.",
+                      "Atender de forma continuada una enfermedad de larga duración implica seguimiento de una afección instantánea."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Hay menos jóvenes en el sector salud.",
-                      "La tecnología reemplaza completamente la ayuda humana."
+                      "Una medida de prevención busca reducir riesgos y detectar problemas antes de que requieran atención más compleja.",
+                      "Una medida de traslado sin evaluación busca reducir riesgos y detectar problemas antes de que requieran atención más compleja."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué describe el cambio demográfico?",
+                    "question": "El cambio demográfico altera el tamaño o la ___ de la población.",
                     "answers": [
-                      "variaciones en la población",
-                      "crecimiento económico",
-                      "avances tecnológicos"
+                      "estructura",
+                      "geología",
+                      "red de carreteras"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Por qué aumenta la demanda médica?",
+                    "question": "Que aumente el número de personas mayores puede elevar la demanda de atención, pero las necesidades no son ___ para todas.",
                     "answers": [
-                      "porque hay más personas mayores",
-                      "porque nacen más niños",
-                      "porque hay menos enfermedades"
+                      "iguales",
+                      "evaluables de forma individual",
+                      "diferentes entre personas"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué problema hay en el sector salud?",
+                    "question": "Atender de forma continuada una enfermedad de larga duración implica seguimiento de una afección ___.",
                     "answers": [
-                      "falta de profesionales",
-                      "exceso de médicos",
-                      "menos enfermedades"
+                      "crónica",
+                      "instantánea",
+                      "exclusivamente administrativa"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué ayuda la tecnología médica?",
+                    "question": "Los cuidados domiciliarios permiten recibir apoyo en la propia ___.",
                     "answers": [
-                      "facilitar el trabajo",
-                      "reemplazar doctores",
-                      "disminuir enfermedades"
+                      "vivienda",
+                      "zona de tránsito de un aeropuerto",
+                      "consulta hospitalaria exclusivamente"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Por qué es importante la prevención?",
+                    "question": "Una medida de ___ busca reducir riesgos y detectar problemas antes de que requieran atención más compleja.",
                     "answers": [
-                      "para evitar tratamientos costosos",
-                      "para aumentar medicamentos",
-                      "para reducir nacimientos"
+                      "prevención",
+                      "traslado sin evaluación",
+                      "intervención después del alta únicamente"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué debe hacer el sistema de salud?",
+                    "question": "La distancia y la accesibilidad de los centros afectan a la posibilidad de ___ a los servicios de salud.",
                     "answers": [
-                      "adaptarse a la edad",
-                      "aumentar costos",
-                      "cerrar hospitales"
+                      "acceder",
+                      "sustituir por completo",
+                      "renunciar necesariamente"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Relaciones* - vínculos entre personas a lo largo del tiempo\n*Competencia* - lucha por obtener algo deseado\n*Rivalidad* - conflicto o disputa constante entre personas\n*Cohesión* - unión o solidaridad entre individuos",
+                "textField": "*Relaciones* - vínculos entre personas a lo largo del tiempo\n*Competencia* - lucha por obtener algo deseado\n*Rivalidad* - competencia entre personas que puede generar tensión o desacuerdos\n*Cohesión* - unión o solidaridad entre individuos",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Crianza* - métodos utilizados por los padres para educar\n*Género* - conjunto de características masculinas o femeninas\n*Comunicarse* - intercambiar información entre personas\n*Conflictos* - desacuerdos o disputas entre personas",
+                "textField": "*Crianza* - cuidados, orientación y apoyo que se dan durante el desarrollo de niñas y niños\n*Género* - conjunto de roles, expectativas o identidades asociado a categorías sociales de género\n*Comunicarse* - intercambiar información entre personas\n*Conflictos* - desacuerdos o disputas entre personas",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Las relaciones entre hermanos son muy importantes|y pueden durar toda la vida. ...* - ... 0\n*La competencia surge por la atención de los padres|y puede generar conflictos entre hermanos. ...* - ... 0\n*Los hermanos comparten experiencias y recuerdos|lo que fortalece su relación. ...* - ... 0",
+                "textField": "La diferencia de edad puede influir en las actividades que comparten los hermanos, pero no determina por sí sola la calidad del *vínculo*.\nEscuchar a ambos hermanos y aplicar criterios claros puede ayudar a que el reparto de tareas se perciba como *justo*.\nAsignar una tarea según la capacidad y no según el género ayuda a cuestionar un *estereotipo*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La diferencia de edad influye en el rol de cada hermano|especialmente en los más mayores. ...* - ... 0\n*El estilo de crianza de los padres afecta|la convivencia entre los hermanos. ...* - ... 0\n*El género de los hermanos puede causar|malentendidos o diferencias de intereses. ...* - ... 0",
+                "textField": "Repartir el uso de algo compartido mediante turnos es una forma de llegar a un *acuerdo*.\nPreguntar qué quiso decir la otra persona antes de reaccionar puede aclarar un *malentendido*.\nLa cercanía entre hermanos puede cambiar con la edad y con las *experiencias* que viven juntos o por separado.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Los hermanos pueden compartir recuerdos y experiencias.",
-                      "Los hermanos siempre tienen los mismos intereses."
+                      "La diferencia de edad puede influir en las actividades que comparten los hermanos, pero no determina por sí sola la calidad del vínculo.",
+                      "La diferencia de edad puede influir en las actividades que comparten los hermanos, pero no determina por sí sola la calidad del calendario."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La competencia entre hermanos es bastante común.",
-                      "La comunicación entre hermanos no influye en su relación."
+                      "Asignar una tarea según la capacidad y no según el género ayuda a cuestionar un estereotipo.",
+                      "Asignar una tarea según la capacidad y no según el género ayuda a cuestionar un turno acordado."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La diferencia de edad influye en la relación.",
-                      "Los hermanos nunca sienten rivalidad entre ellos."
+                      "Preguntar qué quiso decir la otra persona antes de reaccionar puede aclarar un malentendido.",
+                      "Preguntar qué quiso decir la otra persona antes de reaccionar puede aclarar un reparto ya acordado."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Cómo influye la diferencia de edad entre hermanos?",
+                    "question": "La diferencia de edad puede influir en las actividades que comparten los hermanos, pero no determina por sí sola la calidad del ___.",
                     "answers": [
-                      "Los hermanos mayores suelen ser protectores (r)",
-                      "Los hermanos menores tienen más poder",
-                      "Los hermanos siempre comparten los mismos intereses"
+                      "vínculo",
+                      "calendario",
+                      "árbol genealógico"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué puede causar la competencia entre hermanos?",
+                    "question": "Escuchar a ambos hermanos y aplicar criterios claros puede ayudar a que el reparto de tareas se perciba como ___.",
                     "answers": [
-                      "La atención de los padres (r)",
-                      "Los pasatiempos en común",
-                      "La edad similar de los hermanos"
+                      "justo",
+                      "arbitrario",
+                      "excluyente"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué afecta la relación entre hermanos?",
+                    "question": "Asignar una tarea según la capacidad y no según el género ayuda a cuestionar un ___.",
                     "answers": [
-                      "El género de los hermanos (r)",
-                      "La cantidad de amigos de cada uno",
-                      "La diferencia de altura entre los hermanos"
+                      "estereotipo",
+                      "turno acordado",
+                      "recordatorio"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Cómo se describe la relación entre los hermanos?",
+                    "question": "Repartir el uso de algo compartido mediante turnos es una forma de llegar a un ___.",
                     "answers": [
-                      "Suelen estar el uno para el otro (r)",
-                      "Siempre compiten entre sí",
-                      "Nunca tienen conflictos"
+                      "acuerdo",
+                      "diagnóstico",
+                      "castigo inevitable"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué puede causar malentendidos entre los hermanos?",
+                    "question": "Preguntar qué quiso decir la otra persona antes de reaccionar puede aclarar un ___.",
                     "answers": [
-                      "La falta de comunicación (r)",
-                      "Compartir los mismos pasatiempos",
-                      "Una diferencia de edad pequeña"
+                      "malentendido",
+                      "reparto ya acordado",
+                      "dato que nadie discute"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué impacta la relación de los hermanos?",
+                    "question": "La cercanía entre hermanos puede cambiar con la edad y con las ___ que viven juntos o por separado.",
                     "answers": [
-                      "Las experiencias personales compartidas (r)",
-                      "El dinero de los padres",
-                      "La edad de los padres"
+                      "experiencias",
+                      "estaturas por sí solas",
+                      "fechas impresas"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

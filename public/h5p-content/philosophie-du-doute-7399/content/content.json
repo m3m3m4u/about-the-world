@@ -399,7 +399,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*Le doute aide à questionner ...* - ... la vérité de nos savoirs.\n*Les sceptiques favorisent le doute ...* - ... pour éviter la pensée non critique.\n*Descartes pensait que le doute ...* - ... mène à la certitude de l&#039;existence.",
+                "textField": "Chez Descartes, tenter de douter de tout montre au moins qu’au moment du doute il est en *train de penser et existe comme sujet pensant*.\nUne démarche sceptique demande à quelles conditions *une croyance est suffisamment justifiée*.\nLa suspension du jugement consiste à ne pas *trancher lorsque les raisons ne suffisent pas*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Vérifiez les réponses. Les réponses seront marquées comme correctes, incorrectes ou non répondues.",
                 "a11yShowSolution": "Affichez la solution. Le travail sera noté avec sa solution correcte.",
                 "a11yRetry": "Réessayez la tâche. Effacez toutes vos réponses et recommencez.",
-                "textField": "*La philosophie du doute est une ...* - ... recherche de ce qui est vraiment vrai.\n*Les scientifiques utilisent le doute ...* - ... pour tester et vérifier des théories.\n*Le doute sain nous pousse à ...* - ... élargir notre compréhension du monde.",
+                "textField": "Le *doute* méthodique chez Descartes est un moyen de chercher une certitude.\nUn *contre-exemple* peut suffire à réfuter une affirmation universelle.\nInterroger nos *raisons* ne revient pas à refuser systématiquement toute réponse.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "René Descartes a dit : « Je pense, donc je suis ».",
-                      "Le doute est inutile dans la philosophie."
+                      "Chez Descartes, tenter de douter de tout montre au moins qu’au moment du doute il est en train de penser et existe comme sujet pensant.",
+                      "Chez Descartes, tenter de douter de tout montre au moins qu’au moment du doute le monde extérieur est connu sans examen."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Les sceptiques croient que la vérité est incertaine.",
-                      "Le doute ne joue aucun rôle en science."
+                      "Une démarche sceptique demande à quelles conditions une croyance est suffisamment justifiée.",
+                      "Une démarche sceptique demande à quelles conditions une opinion devient vraie par répétition."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Le doute est un outil pour découvrir la vérité.",
-                      "Le doute est seulement une fin, pas un moyen."
+                      "La suspension du jugement consiste à ne pas trancher lorsque les raisons ne suffisent pas.",
+                      "La suspension du jugement consiste à affirmer que toutes les thèses sont fausses."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,29 +712,29 @@
                 },
                 "choices": [
                   {
-                    "question": "Pourquoi René Descartes a-t-il souligné l'importance du doute ?",
+                    "question": "Chez Descartes, tenter de douter de tout montre au moins qu’au moment du doute ___.",
                     "answers": [
-                      "Parce que le doute est une preuve de l'existence",
-                      "Parce qu'il ne croyait pas à la vérité",
-                      "Parce qu'il voulait éviter la science"
+                      "il est en train de penser et existe comme sujet pensant",
+                      "le monde extérieur est connu sans examen",
+                      "ses sens ne le trompent jamais"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Quel est le rôle du scepticisme en philosophie ?",
+                    "question": "Une démarche sceptique demande à quelles conditions ___.",
                     "answers": [
-                      "Remettre tout en question pour trouver la vérité",
-                      "Accepter sans réfléchir les théories existantes",
-                      "Éviter de douter pour ne pas se perdre"
+                      "une croyance est suffisamment justifiée",
+                      "une opinion devient vraie par répétition",
+                      "une conclusion peut ignorer toutes les objections"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Quel est l'objectif du doute en philosophie ?",
+                    "question": "La suspension du jugement consiste à ___.",
                     "answers": [
-                      "Chercher la certitude dans ce qui est vrai",
-                      "Mettre fin à toutes les croyances",
-                      "Réduire les connaissances à l'incertitude"
+                      "ne pas trancher lorsque les raisons ne suffisent pas",
+                      "affirmer que toutes les thèses sont fausses",
+                      "adopter l’avis le plus répandu"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
@@ -757,11 +757,11 @@
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "Quel est le rôle du doute en éthique ?",
+                    "question": "En éthique, formuler un doute à propos d’une décision aide à examiner ___.",
                     "answers": [
-                      "Remettre en question les décisions morales",
-                      "Renforcer la certitude dans les valeurs humaines",
-                      "Éviter d'examiner les choix moraux"
+                      "les raisons et les conséquences qu’on aurait négligées",
+                      "la seule longueur du débat",
+                      "la vitesse à laquelle une réponse a été annoncée"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Health psychology* - studies mind-body health connections\n*Stress* - physical and mental pressure response\n*Perception* - how we interpret the world\n*Prevention* - avoiding diseases early",
+                "textField": "*Health psychology* - studies mind-body health connections\n*Stress* - physical and mental pressure response\n*Perception* - how we interpret the world\n*Prevention* - action to reduce the risk, development or impact of health problems",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Health behavior* - actions affecting health\n*Social factors* - influences from relationships\n*Psychological interventions* - mental health treatments\n*Chronic illnesses* - long-lasting health conditions",
+                "textField": "*Health behavior* - actions affecting health\n*Social factors* - influences such as relationships, work, housing and access to services\n*Psychological interventions* - mental health treatments\n*Chronic illnesses* - long-lasting health conditions",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Stress affects health ...* - ... causing both physical and mental problems.\n*Health psychology studies ...* - ... how thoughts influence illness development.\n*Social factors like family ...* - ... greatly impact a person’s health.",
+                "textField": "Health psychology examines how behaviour and social conditions relate to health alongside *biological* factors.\nShort-term stress can sometimes increase alertness, but its effects depend on the person and the *situation*.\nA patient may struggle to follow a plan because of cost, transport or other practical *barriers*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Prevention involves education ...* - ... and changing nutrition and exercise habits.\n*Positive health perception ...* - ... encourages more health-promoting behaviors overall.\n*Psychological interventions ...* - ... help improve quality of patients’ lives.",
+                "textField": "A reminder can be an example of help with following an agreed care *plan*, not a substitute for clinical assessment.\nPreventive interventions aim to reduce *risk* before a health problem occurs or worsens.\nA trial should measure outcomes over time rather than infer benefit from a person's immediate *reaction*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Health psychology studies mind and body connections.",
-                      "Stress only affects physical health negatively."
+                      "Health psychology examines how behaviour and social conditions relate to health alongside biological factors.",
+                      "Health psychology examines how behaviour and social conditions relate to health alongside typographical factors."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Stress can boost performance in the short term.",
-                      "Illness is seen as purely physical in psychology."
+                      "A patient may struggle to follow a plan because of cost, transport or other practical barriers.",
+                      "A patient may struggle to follow a plan because of cost, transport or other practical moral failings by definition."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Social support promotes recovery and well-being.",
-                      "Isolation improves health and recovery rates."
+                      "Preventive interventions aim to reduce risk before a health problem occurs or worsens.",
+                      "Preventive interventions aim to reduce latitude before a health problem occurs or worsens."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What does health psychology study?",
+                    "question": "Health psychology examines how behaviour and social conditions relate to health alongside ___ factors.",
                     "answers": [
-                      "Connections between mind and body",
-                      "Only physical diseases",
-                      "Purely medical treatments"
+                      "biological",
+                      "typographical",
+                      "alphabetical"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "How does stress affect health short term?",
+                    "question": "Short-term stress can sometimes increase alertness, but its effects depend on the person and the ___.",
                     "answers": [
-                      "Improves performance temporarily",
-                      "Causes heart disease immediately",
-                      "Leads to depression only"
+                      "situation",
+                      "postcode",
+                      "number of letters in the task"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What role do social factors have?",
+                    "question": "A patient may struggle to follow a plan because of cost, transport or other practical ___.",
                     "answers": [
-                      "Influence recovery and well-being",
-                      "Cause diseases directly",
-                      "Have no effect on health"
+                      "barriers",
+                      "moral failings by definition",
+                      "measurements of latitude"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What is the goal of psychological interventions?",
+                    "question": "A reminder can be an example of help with following an agreed care ___, not a substitute for clinical assessment.",
                     "answers": [
-                      "Improve patients’ quality of life",
-                      "Cure all illnesses fast",
-                      "Remove social isolation completely"
+                      "plan",
+                      "diagnosis by itself",
+                      "court verdict"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What does prevention in health psychology include?",
+                    "question": "Preventive interventions aim to reduce ___ before a health problem occurs or worsens.",
                     "answers": [
-                      "Avoiding risks early",
-                      "Ignoring health behaviors",
-                      "Focusing only on medication"
+                      "risk",
+                      "latitude",
+                      "every possible uncertainty"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What influences health behavior?",
+                    "question": "A trial should measure outcomes over time rather than infer benefit from a person's immediate ___.",
                     "answers": [
-                      "Thoughts, feelings, and social context",
-                      "Only genetics",
-                      "Purely physical exercise"
+                      "reaction",
+                      "blood group alone",
+                      "name"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

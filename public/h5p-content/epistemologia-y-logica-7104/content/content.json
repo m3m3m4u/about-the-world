@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Epistemología* - estudio del conocimiento y su adquisición\n*Lógica* - enseñanza del pensamiento correcto\n*Empirismo* - corriente que defiende el conocimiento por experiencia\n*Racionalismo* - corriente que defiende el conocimiento por razón",
+                "textField": "*Epistemología* - estudio del conocimiento y su adquisición\n*Lógica* - estudio de las inferencias y de lo que se sigue de las premisas\n*Empirismo* - corriente que defiende el conocimiento por experiencia\n*Racionalismo* - enfoque que reconoce a la razón como fuente de algunos conocimientos que no dependen enteramente de la experiencia",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Dedución* - llegar a conclusiones a partir de principios generales\n*Inducción* - derivar reglas generales a partir de casos particulares\n*Lógica formal* - lógica basada en reglas claras\n*Lógica informal* - lógica aplicada en argumentos cotidianos",
+                "textField": "*Deducción* - inferencia cuya validez exige que la conclusión sea verdadera si todas las premisas lo son\n*Inducción* - inferencia en la que la evidencia apoya la conclusión sin garantizarla necesariamente\n*Lógica formal* - estudio de la estructura de inferencias mediante lenguajes y reglas explícitos\n*Lógica informal* - lógica aplicada en argumentos cotidianos",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La epistemología ...* - ... investiga cómo adquirimos conocimiento.\n*El empirismo sostiene ...* - ... que el conocimiento viene de los sentidos.\n*El racionalismo afirma ...* - ... que la razón es la fuente principal del conocimiento.",
+                "textField": "La disciplina que estudia la justificación y los límites del conocimiento se llama *epistemología*.\nLa lógica estudia, entre otras cosas, qué conclusiones se siguen de ciertas *premisas*.\nDar un papel central a la experiencia como fuente de conocimiento es característico del *empirismo*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La lógica formal establece ...* - ... reglas claras para el pensamiento correcto.\n*La deducción permite ...* - ... llegar a conclusiones válidas con premisas verdaderas.\n*La inducción se basa ...* - ... en casos particulares para generar reglas generales.",
+                "textField": "Una inferencia *inductiva* da apoyo a la conclusión sin garantizarla.\nSi un argumento deductivo es válido, no puede tener todas sus premisas verdaderas y una conclusión *falsa*.\nUn argumento válido solo es *sólido* si además sus premisas son verdaderas.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La epistemología se ocupa de cómo adquirimos conocimiento.",
-                      "La inducción siempre lleva a conclusiones exactas."
+                      "La disciplina que estudia la justificación y los límites del conocimiento se llama epistemología.",
+                      "La disciplina que estudia la justificación y los límites del conocimiento se llama estética."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El empirismo sostiene que el conocimiento proviene de los sentidos.",
-                      "La lógica informal trabaja con reglas claras."
+                      "Dar un papel central a la experiencia como fuente de conocimiento es característico del empirismo.",
+                      "Dar un papel central a la experiencia como fuente de conocimiento es característico del innatismo."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El racionalismo defiende el conocimiento sin experiencia.",
-                      "El empirismo rechaza la experiencia como fuente de conocimiento."
+                      "Si un argumento deductivo es válido, no puede tener todas sus premisas verdaderas y una conclusión falsa.",
+                      "Si un argumento deductivo es válido, no puede tener todas sus premisas verdaderas y una conclusión verdadera."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué estudia la epistemología?",
+                    "question": "La disciplina que estudia la justificación y los límites del conocimiento se llama ___.",
                     "answers": [
-                      "La adquisición y naturaleza del conocimiento (r)",
-                      "La correcta aplicación de la lógica",
-                      "Las reglas matemáticas y filosóficas"
+                      "epistemología",
+                      "estética",
+                      "fonética"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué define la lógica?",
+                    "question": "La lógica estudia, entre otras cosas, qué conclusiones se siguen de ciertas ___.",
                     "answers": [
-                      "El pensamiento correcto y razonado (r)",
-                      "La interpretación de los sentimientos humanos",
-                      "El uso exclusivo de reglas matemáticas"
+                      "premisas",
+                      "firmas",
+                      "fechas"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué cree el empirismo sobre el conocimiento?",
+                    "question": "Dar un papel central a la experiencia como fuente de conocimiento es característico del ___.",
                     "answers": [
-                      "Proviene de las experiencias sensoriales (r)",
-                      "Es obtenido solo por la razón pura",
-                      "Se puede conocer sin experiencia"
+                      "empirismo",
+                      "innatismo",
+                      "escepticismo radical"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué distingue a la inducción de la deducción?",
+                    "question": "Una inferencia ___ da apoyo a la conclusión sin garantizarla.",
                     "answers": [
-                      "La inducción generaliza a partir de casos particulares (r)",
-                      "La deducción se basa en experiencias sensoriales",
-                      "La inducción siempre ofrece respuestas exactas"
+                      "inductiva",
+                      "deductiva válida",
+                      "puramente definitoria"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Cuál es el principal método de la deducción?",
+                    "question": "Si un argumento deductivo es válido, no puede tener todas sus premisas verdaderas y una conclusión ___.",
                     "answers": [
-                      "A partir de principios generales se llega a conclusiones (r)",
-                      "De la experiencia se derivan reglas generales",
-                      "Se aplican reglas claras en debates cotidianos"
+                      "falsa",
+                      "verdadera",
+                      "explícita"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué asegura la lógica en la epistemología?",
+                    "question": "Un argumento válido solo es ___ si además sus premisas son verdaderas.",
                     "answers": [
-                      "Que las conclusiones sean coherentes y claras (r)",
-                      "Que todas las ideas sean posibles",
-                      "Que se logren resultados exactos"
+                      "sólido",
+                      "inductivo",
+                      "ambiguo"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

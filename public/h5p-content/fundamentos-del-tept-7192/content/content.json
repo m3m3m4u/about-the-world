@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*TEPT* - Trastorno de Estrés Postraumático\n*Flashbacks* - Revivir de manera involuntaria experiencias pasadas\n*Pesadillas* - Sueños angustiantes relacionados con el trauma\n*Irritabilidad* - Respuesta emocional excesiva ante estímulos",
+                "textField": "*TEPT* - trastorno por estrés postraumático, asociado a un patrón persistente de síntomas tras una experiencia traumática\n*Flashbacks* - experiencias intrusivas en las que se siente o actúa como si el acontecimiento volviera a ocurrir\n*Pesadillas* - Sueños angustiantes relacionados con el trauma\n*Irritabilidad* - Respuesta emocional excesiva ante estímulos",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Psicólogo* - Profesional que trata trastornos mentales\n*Psiquiatra* - Médico especializado en trastornos mentales\n*Terapia cognitivo-conductual* - Terapia que cambia pensamientos negativos\n*Apoyo social* - Ayuda de amigos y familia",
+                "textField": "*Psicólogo* - Profesional que trata trastornos mentales\n*Psiquiatra* - Médico especializado en trastornos mentales\n*Terapia cognitivo-conductual* - familia de tratamientos psicológicos que trabajan con patrones de pensamiento, emoción y conducta\n*Apoyo social* - ayuda emocional, informativa o práctica de personas, grupos o instituciones",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El TEPT es un trastorno mental grave ...* - ... que afecta la vida diaria.\n*Las personas con TEPT pueden tener pesadillas ...* - ... relacionadas con el trauma sufrido.\n*El diagnóstico del TEPT se realiza mediante pruebas psicológicas ...* - ... realizadas por un psicólogo o psiquiatra.",
+                "textField": "La sigla TEPT significa trastorno por estrés *postraumático*.\nTras un hecho traumático, algunas personas desarrollan TEPT y otras no; el riesgo depende de varios *factores*.\nAdemás de la clase de síntomas, una evaluación del TEPT considera cuánto duran y cómo afectan la vida *diaria*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El apoyo social es esencial ...* - ... para la recuperación de los afectados por TEPT.\n*La terapia cognitivo-conductual enseña ...* - ... a cambiar los pensamientos negativos.\n*Las experiencias traumáticas repetidas aumentan ...* - ... el riesgo de desarrollar el TEPT.",
+                "textField": "Recordar el hecho de manera involuntaria y recurrente puede ser un síntoma de *intrusión*.\nEvitar lugares o conversaciones que recuerdan el acontecimiento puede formar parte de los síntomas de *evitación*.\nLa elección de la atención para el TEPT se ajusta a las circunstancias, preferencias y *necesidades* de la persona.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "El TEPT puede ser causado por un accidente.",
-                      "El TEPT se diagnostica con una radiografía."
+                      "La sigla TEPT significa trastorno por estrés postraumático.",
+                      "La sigla TEPT significa trastorno por estrés preoperatorio."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El diagnóstico del TEPT incluye pruebas psicológicas.",
-                      "Las personas con TEPT suelen olvidar el trauma."
+                      "Además de la clase de síntomas, una evaluación del TEPT considera cuánto duran y cómo afectan la vida diaria.",
+                      "Además de la clase de síntomas, una evaluación del TEPT considera cuánto duran y cómo afectan la vida del profesional que evalúa."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La terapia cognitivo-conductual ayuda a tratar el TEPT.",
-                      "El TEPT no afecta la vida diaria de las personas."
+                      "Evitar lugares o conversaciones que recuerdan el acontecimiento puede formar parte de los síntomas de evitación.",
+                      "Evitar lugares o conversaciones que recuerdan el acontecimiento puede formar parte de los síntomas de intrusión."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué significa TEPT?",
+                    "question": "La sigla TEPT significa trastorno por estrés ___.",
                     "answers": [
-                      "Trastorno de Estrés Postraumático (r)",
-                      "Trastorno de Estrés Temporal",
-                      "Trastorno Emocional Permanente"
+                      "postraumático",
+                      "preoperatorio",
+                      "laboral"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué causa el TEPT?",
+                    "question": "Tras un hecho traumático, algunas personas desarrollan TEPT y otras no; el riesgo depende de varios ___.",
                     "answers": [
-                      "Experiencias traumáticas difíciles de procesar (r)",
-                      "Problemas familiares cotidianos",
-                      "Dificultades laborales a largo plazo"
+                      "factores",
+                      "diagnósticos ya confirmados",
+                      "nombres del mismo síntoma"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Cómo se diagnostica el TEPT?",
+                    "question": "Además de la clase de síntomas, una evaluación del TEPT considera cuánto duran y cómo afectan la vida ___.",
                     "answers": [
-                      "A través de conversaciones y pruebas psicológicas (r)",
-                      "Con análisis de sangre",
-                      "Por medio de exámenes físicos"
+                      "diaria",
+                      "del profesional que evalúa",
+                      "de una persona ajena al caso"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué terapia se recomienda para tratar el TEPT?",
+                    "question": "Recordar el hecho de manera involuntaria y recurrente puede ser un síntoma de ___.",
                     "answers": [
-                      "Terapia cognitivo-conductual (r)",
-                      "Terapia de grupo",
-                      "Terapia con medicamentos exclusivamente"
+                      "intrusión",
+                      "desinterés",
+                      "amnesia completa"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué factor ayuda a prevenir el TEPT?",
+                    "question": "Evitar lugares o conversaciones que recuerdan el acontecimiento puede formar parte de los síntomas de ___.",
                     "answers": [
-                      "Un buen apoyo emocional (r)",
-                      "Vivir en un lugar tranquilo",
-                      "No pensar en lo sucedido"
+                      "evitación",
+                      "intrusión",
+                      "hipervigilancia por sí sola"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué efectos puede tener el TEPT a largo plazo?",
+                    "question": "La elección de la atención para el TEPT se ajusta a las circunstancias, preferencias y ___ de la persona.",
                     "answers": [
-                      "Depresión y problemas de adicción (r)",
-                      "Mejora la capacidad de socializar",
-                      "Reduce el estrés de manera permanente"
+                      "necesidades",
+                      "fechas del calendario",
+                      "costumbres tipográficas"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

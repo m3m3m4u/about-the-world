@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Psychosomatics* - study of mind-body interaction\n*Anxiety* - emotional state causing worry or fear\n*Depression* - mood disorder with physical symptoms\n*Stress* - physical response to mental pressure",
+                "textField": "*Psychosomatics* - study of mind-body interaction\n*Anxiety* - emotional state causing worry or fear\n*Depression* - mood disorder with physical symptoms\n*Stress* - mental and bodily response to pressures or perceived demands",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Exhaustion* - extreme tiredness due to stress\n*Symptoms* - signs indicating illness or discomfort\n*Holistic* - treatment focusing on the whole body\n*Support* - assistance from others in times of need",
+                "textField": "*Exhaustion* - extreme tiredness due to stress\n*Symptoms* - experiences reported by a person, which can have several possible causes\n*Holistic assessment* - assessment that considers physical, psychological and social factors\n*Support* - assistance from others in times of need",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Psychosomatic illnesses ...* - ... show the link between mind and body.\n*Anxiety can ...* - ... cause physical symptoms like a racing heart.\n*Stress causes ...* - ... the body to release hormones like adrenaline.",
+                "textField": "Psychosomatics examines how psychological and physical processes can *interact*.\nPhysical symptoms influenced by distress are *real* experiences, not necessarily invented.\nStress may affect sleep or muscle tension, but persistent new physical symptoms can have multiple *causes*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Depression can ...* - ... lead to fatigue and loss of appetite.\n*Psychosomatic symptoms ...* - ... often have no physical cause.\n*Exercise and diet  ...* - ...  help prevent psychosomatic illnesses.",
+                "textField": "Appropriate assessment can consider physical health and psychological or social factors at the same *time*.\nHelping someone identify when a symptom occurs can reveal a *pattern* worth discussing, rather than establish a diagnosis on its own.\nWhen someone reports unexplained pain, dismissing it can undermine *trust* in the healthcare relationship.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Stress can lead to physical complaints.",
-                      "Anxiety only affects the physical body."
+                      "Psychosomatics examines how psychological and physical processes can interact.",
+                      "Psychosomatics examines how psychological and physical processes can be unrelated by definition."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Depression affects both mind and body.",
-                      "Physical problems never cause emotional reactions."
+                      "Stress may affect sleep or muscle tension, but persistent new physical symptoms can have multiple causes.",
+                      "Stress may affect sleep or muscle tension, but persistent new physical symptoms can have multiple prescribed treatments for everyone."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Psychosomatic treatment combines psychotherapy and medical care.",
-                      "People with psychosomatic complaints rarely visit doctors."
+                      "Helping someone identify when a symptom occurs can reveal a pattern worth discussing, rather than establish a diagnosis on its own.",
+                      "Helping someone identify when a symptom occurs can reveal a guaranteed cure worth discussing, rather than establish a diagnosis on its own."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What is the main focus of psychosomatics?",
+                    "question": "Psychosomatics examines how psychological and physical processes can ___.",
                     "answers": [
-                      "The interaction between body and mind",
-                      "Only physical health",
-                      "Only mental health"
+                      "interact",
+                      "be unrelated by definition",
+                      "be measured with one test"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What can stress cause in the body?",
+                    "question": "Physical symptoms influenced by distress are ___ experiences, not necessarily invented.",
                     "answers": [
-                      "Physical complaints like headaches",
-                      "Only emotional problems",
-                      "Social isolation"
+                      "real",
+                      "deliberately fabricated",
+                      "unnoticeable"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What is a common symptom of depression?",
+                    "question": "Stress may affect sleep or muscle tension, but persistent new physical symptoms can have multiple ___.",
                     "answers": [
-                      "Fatigue and loss of appetite",
-                      "Only physical pain",
-                      "Physical energy boost"
+                      "causes",
+                      "prescribed treatments for everyone",
+                      "calendar dates alone"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What happens when someone is socially isolated?",
+                    "question": "Appropriate assessment can consider physical health and psychological or social factors at the same ___.",
                     "answers": [
-                      "It can worsen physical health",
-                      "It improves mental health",
-                      "It has no effect on health"
+                      "time",
+                      "longitude",
+                      "price"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What is required to treat psychosomatic illnesses?",
+                    "question": "Helping someone identify when a symptom occurs can reveal a ___ worth discussing, rather than establish a diagnosis on its own.",
                     "answers": [
-                      "A holistic approach",
-                      "Only medication",
-                      "Only therapy"
+                      "pattern",
+                      "guaranteed cure",
+                      "single cause"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What is the role of relationships in psychosomatics?",
+                    "question": "When someone reports unexplained pain, dismissing it can undermine ___ in the healthcare relationship.",
                     "answers": [
-                      "Support reduces psychological stress",
-                      "Relationships increase physical health problems",
-                      "Relationships have no effect"
+                      "trust",
+                      "body temperature",
+                      "age"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

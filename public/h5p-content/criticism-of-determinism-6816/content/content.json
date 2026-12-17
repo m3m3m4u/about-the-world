@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Determinism* - belief that events are caused by prior events\n*Free will* - ability to make independent choices\n*Predetermined* - fixed or decided beforehand\n*Morality* - principles distinguishing right from wrong",
+                "textField": "*Causal determinism* - view that the past together with the laws of nature fixes how events unfold\n*Free will* - ability to make independent choices\n*Predetermined* - fixed or decided beforehand\n*Morality* - principles distinguishing right from wrong",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Chance* - random occurrence without a set cause\n*Unpredictability* - inability to foresee outcomes\n*Responsibility* - obligation to account for one&#039;s actions\n*Quantum mechanics* - study of subatomic particles and energy",
+                "textField": "*Chance* - element of randomness or contingency, not by itself evidence that a person controls an outcome\n*Unpredictability* - inability to foresee outcomes\n*Responsibility* - obligation to account for one&#039;s actions\n*Quantum mechanics* - study of subatomic particles and energy",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Humans believe in free will ...* - ... despite the deterministic arguments.\n*Critics argue we are capable of independent decisions ...* - ... contrary to determinism.\n*Some scientists support determinism ...* - ... as a fundamental principle of life.",
+                "textField": "Causal determinism holds that the past and the laws of nature fix what *happens* next.\nNot being able to predict an event does not establish that it was *undetermined*.\nRandomness alone does not give a person *control* over what happens.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Quantum mechanics challenges determinism ...* - ... due to its unpredictable nature.\n*For many people, responsibility is important ...* - ... for a moral life.\n*Determinism affects our daily lives  ...* - ...  by influencing our choices.",
+                "textField": "A compatibilist argues that freedom and determinism are *consistent* in principle.\nBeing forced by someone differs from acting according to one's own *reasons*, even if both actions have causes.\nCritics of determinism may ask whether someone could have acted *otherwise* under the same conditions.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Determinists believe human actions are predetermined.",
-                      "Critics believe actions are always determined by natural laws."
+                      "Causal determinism holds that the past and the laws of nature fix what happens next.",
+                      "Causal determinism holds that the past and the laws of nature fix what is morally right next."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Critics of determinism argue humans have free choice.",
-                      "Determinism supports the idea of free choice."
+                      "Randomness alone does not give a person control over what happens.",
+                      "Randomness alone does not give a person uncertainty over what happens."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "The concept of free will counters determinism.",
-                      "All events are predictable in a deterministic world."
+                      "Being forced by someone differs from acting according to one's own reasons, even if both actions have causes.",
+                      "Being forced by someone differs from acting according to one's own postcode, even if both actions have causes."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What do determinists believe?",
+                    "question": "Causal determinism holds that the past and the laws of nature fix what ___ next.",
                     "answers": [
-                      "Human actions are predetermined",
-                      "Humans have free choice",
-                      "Actions are random and unpredictable"
+                      "happens",
+                      "is morally right",
+                      "is remembered by each observer"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What is a criticism of determinism?",
+                    "question": "Not being able to predict an event does not establish that it was ___.",
                     "answers": [
-                      "Humans can make independent decisions",
-                      "Everything is predetermined",
-                      "Free will is an illusion"
+                      "undetermined",
+                      "difficult to predict",
+                      "unknown beforehand"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "What role does chance play in determinism?",
+                    "question": "Randomness alone does not give a person ___ over what happens.",
                     "answers": [
-                      "Chance leads to unpredictability",
-                      "Chance fixes outcomes in advance",
-                      "Chance has no effect on life"
+                      "control",
+                      "uncertainty",
+                      "variation"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What is quantum mechanics related to?",
+                    "question": "A compatibilist argues that freedom and determinism are ___ in principle.",
                     "answers": [
-                      "The unpredictability of events",
-                      "The fixed nature of reality",
-                      "Predictability of human actions"
+                      "consistent",
+                      "always contradictory",
+                      "the same concept"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "What do critics say about responsibility?",
+                    "question": "Being forced by someone differs from acting according to one's own ___, even if both actions have causes.",
                     "answers": [
-                      "It is essential for a moral life",
-                      "It is irrelevant in a deterministic world",
-                      "It is determined by natural laws"
+                      "reasons",
+                      "postcode",
+                      "body temperature"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What do critics question about the future?",
+                    "question": "Critics of determinism may ask whether someone could have acted ___ under the same conditions.",
                     "answers": [
-                      "If it is truly predetermined",
-                      "If it is fully under human control",
-                      "If it follows natural laws"
+                      "otherwise",
+                      "at some time in the past",
+                      "at a named longitude"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

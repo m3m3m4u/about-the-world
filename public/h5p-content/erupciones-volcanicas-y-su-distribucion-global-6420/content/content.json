@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Erupción volcánica* - magma llega a la superficie terrestre\n*Magma* - roca fundida bajo la tierra\n*Lava* - magma al salir del volcán\n*Placas tectónicas* - fragmentos de la corteza terrestre",
+                "textField": "*Erupción volcánica* - magma llega a la superficie terrestre\n*Magma* - roca fundida bajo la tierra\n*Lava* - magma al salir del volcán\n*Placas tectónicas* - fragmentos móviles de la litosfera",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Cinturón de Fuego* - zona volcánica alrededor del Pacífico\n*Estratovolcanes* - volcanes con erupciones explosivas\n*Conos de escoria* - volcanes pequeños de escombros\n*Sismógrafos* - instrumentos que miden terremotos",
+                "textField": "*Cinturón de Fuego* - zona volcánica alrededor del Pacífico\n*Estratovolcanes* - volcanes que suelen formar conos empinados con capas de lava y material fragmentado\n*Conos de escoria* - volcanes pequeños de escombros\n*Sismógrafos* - instrumentos que registran el movimiento del suelo",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La lava fluye lentamente ...* - ... y cambia el paisaje.\n*Los volcanes explotan violentamente ...* - ... y expulsan gases.\n*La ceniza cubre la tierra ...* - ... tras una erupción.",
+                "textField": "Muchos volcanes activos se encuentran cerca de los *límites* de placas tectónicas.\nEn la subducción, una placa *desciende* por debajo de otra.\nEl Cinturón de Fuego rodea gran parte del océano *Pacífico*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El Cinturón de Fuego ...* - ... tiene alta actividad volcánica.\n*Los estratovolcanes tienen laderas ...* - ... empinadas y peligrosas.\n*Los científicos usan sismógrafos ...* - ... para medir terremotos.",
+                "textField": "El vulcanismo de Hawái se asocia a un *punto caliente* situado dentro de una placa.\nJunto a los sismos, los observatorios estudian emisiones de gases y la *deformación* del terreno.\nCuando aumentan los sismos pequeños cerca de un volcán, un paso razonable es *compararlos con datos de gases y deformación* antes de concluir que habrá una erupción.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Los volcanes se forman en bordes de placas tectónicas.",
-                      "Los volcanes están solo en zonas montañosas."
+                      "Muchos volcanes activos se encuentran cerca de los límites de placas tectónicas.",
+                      "Muchos volcanes activos se encuentran cerca de los centros geográficos en todos los casos de placas tectónicas."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El Cinturón de Fuego rodea el Océano Pacífico.",
-                      "Los conos de escoria son los más grandes."
+                      "El Cinturón de Fuego rodea gran parte del océano Pacífico.",
+                      "El Cinturón de Fuego rodea gran parte del océano Atlántico."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Las erupciones expulsan lava, cenizas y gases.",
-                      "Las erupciones no afectan la salud humana."
+                      "Junto a los sismos, los observatorios estudian emisiones de gases y la deformación del terreno.",
+                      "Junto a los sismos, los observatorios estudian emisiones de gases y la denominación del terreno."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Dónde se encuentran la mayoría de volcanes?",
+                    "question": "Muchos volcanes activos se encuentran cerca de los ___ de placas tectónicas.",
                     "answers": [
-                      "en los bordes de placas tectónicas",
-                      "en el centro de continentes",
-                      "en el fondo de océanos"
+                      "límites",
+                      "centros geográficos en todos los casos",
+                      "bordes de los estados políticos"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué es el magma?",
+                    "question": "En la subducción, una placa ___ por debajo de otra.",
                     "answers": [
-                      "roca fundida bajo la tierra",
-                      "ceniza volcánica en suspensión",
-                      "gas tóxico expulsado por volcanes"
+                      "desciende",
+                      "se aleja sin hundirse",
+                      "permanece inmóvil"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué tipo de volcán tiene erupciones explosivas?",
+                    "question": "El Cinturón de Fuego rodea gran parte del océano ___.",
                     "answers": [
-                      "estratovolcanes",
-                      "volcanes escudo",
-                      "conos de escoria"
+                      "Pacífico",
+                      "Atlántico",
+                      "Ártico"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué es el Cinturón de Fuego?",
+                    "question": "El vulcanismo de Hawái se asocia a un ___ situado dentro de una placa.",
                     "answers": [
-                      "zona volcánica del Pacífico",
-                      "una cadena montañosa",
-                      "un tipo de lava"
+                      "punto caliente",
+                      "límite transformante",
+                      "fosa de subducción"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Cómo afectan las erupciones al clima?",
+                    "question": "Junto a los sismos, los observatorios estudian emisiones de gases y la ___ del terreno.",
                     "answers": [
-                      "causan enfriamiento global",
-                      "provocan calentamiento constante",
-                      "no alteran el clima"
+                      "deformación",
+                      "denominación",
+                      "clasificación censal"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué usan los científicos para monitorear volcanes?",
+                    "question": "Cuando aumentan los sismos pequeños cerca de un volcán, un paso razonable es ___ antes de concluir que habrá una erupción.",
                     "answers": [
-                      "sismógrafos",
-                      "termómetros normales",
-                      "barómetros"
+                      "compararlos con datos de gases y deformación",
+                      "dar por segura la fecha de la erupción",
+                      "ignorar cualquier cambio en el terreno"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

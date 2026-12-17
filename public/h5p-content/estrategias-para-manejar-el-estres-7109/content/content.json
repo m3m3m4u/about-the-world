@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Estrés* - reacción física y mental a desafíos\n*Hormonas* - sustancias químicas que regulan funciones del cuerpo\n*Cortisol* - hormona que aumenta el estrés\n*Endorfinas* - hormonas que mejoran el estado de ánimo",
+                "textField": "*Estrés* - reacción física y mental a desafíos\n*Hormonas* - sustancias químicas que regulan funciones del cuerpo\n*Cortisol* - hormona que participa en la respuesta al estrés y en otras funciones, como el metabolismo\n*Endorfinas* - sustancias producidas por el organismo que pueden participar en la regulación del dolor y el bienestar",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Relajación* - proceso de calmar cuerpo y mente\n*Meditación* - técnica de concentración y calma mental\n*Yoga* - disciplina física y mental para reducir estrés\n*Concentración* - capacidad de enfoque mental",
+                "textField": "*Relajación* - proceso de calmar cuerpo y mente\n*Meditación* - conjunto de prácticas de atención o conciencia; algunas se usan para manejar el estrés\n*Yoga* - conjunto de prácticas que puede incluir posturas, respiración y atención\n*Concentración* - capacidad de enfoque mental",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El estrés puede ser perjudicial para tu salud ...* - ... Si no se maneja correctamente, aumenta el riesgo de problemas.\n*La relajación puede ser eficaz para reducir el estrés ...* - ... Incluir respiración profunda y meditación ayuda mucho.\n*El deporte es una excelente forma de liberar estrés ...* - ... Las endorfinas generadas mejoran el estado de ánimo.",
+                "textField": "Una exigencia o situación que desencadena una respuesta de estrés se llama factor *estresante*.\nLas dificultades persistentes para dormir pueden acompañar al estrés y conviene considerarlas junto con otros *síntomas*, no como prueba de una sola causa.\nDividir una tarea abrumadora en partes ayuda a identificar un primer paso *manejable*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Tomar pausas regulares es muy importante ...* - ... Ayuda a recargar energía y despejar la mente.\n*Las hormonas del estrés son esenciales para reaccionar rápidamente ...* - ... Sin ellas, estaríamos menos preparados para enfrentar problemas.\n*La atención plena mejora nuestra forma de vivir ...* - ... Nos permite estar más conscientes de nuestras emociones y necesidades.",
+                "textField": "Notar las sensaciones del momento sin juzgarlas de inmediato es un ejemplo de atención *plena*.\nHablar con alguien de confianza puede proporcionar *apoyo* emocional o ayuda práctica.\nPlanificar puede reducir algunas fuentes de estrés, aunque no permite *evitar* toda situación difícil.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "El estrés puede afectar la concentración y el rendimiento.",
-                      "El estrés siempre es beneficioso para la salud."
+                      "Una exigencia o situación que desencadena una respuesta de estrés se llama factor estresante.",
+                      "Una exigencia o situación que desencadena una respuesta de estrés se llama factor protector siempre."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El deporte reduce el estrés y mejora el ánimo.",
-                      "El yoga no ayuda a reducir el estrés."
+                      "Dividir una tarea abrumadora en partes ayuda a identificar un primer paso manejable.",
+                      "Dividir una tarea abrumadora en partes ayuda a identificar un primer paso inevitablemente inútil."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Las pausas ayudan a recargar energía.",
-                      "Tomar pausas puede empeorar el estrés."
+                      "Hablar con alguien de confianza puede proporcionar apoyo emocional o ayuda práctica.",
+                      "Hablar con alguien de confianza puede proporcionar aislamiento emocional o ayuda práctica."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué es el estrés?",
+                    "question": "Una exigencia o situación que desencadena una respuesta de estrés se llama factor ___.",
                     "answers": [
-                      "Reacción física y mental a desafíos (r)",
-                      "Un tipo de ejercicio físico",
-                      "Una comida que mejora el ánimo"
+                      "estresante",
+                      "protector siempre",
+                      "hereditario por definición"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué puede causar el estrés a largo plazo?",
+                    "question": "Las dificultades persistentes para dormir pueden acompañar al estrés y conviene considerarlas junto con otros ___, no como prueba de una sola causa.",
                     "answers": [
-                      "Trastornos del sueño y dolores de cabeza (r)",
-                      "Mejora del rendimiento y concentración",
-                      "Pérdida de peso y energía"
+                      "síntomas",
+                      "calendarios",
+                      "tratamientos por sí solos"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué puede ayudarte a reducir el estrés?",
+                    "question": "Dividir una tarea abrumadora en partes ayuda a identificar un primer paso ___.",
                     "answers": [
-                      "Ejercicios de relajación como la meditación (r)",
-                      "Comer demasiado azúcar",
-                      "Trabajar muchas horas sin pausas"
+                      "manejable",
+                      "inevitablemente inútil",
+                      "que no pueda precisarse"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué es la atención plena?",
+                    "question": "Notar las sensaciones del momento sin juzgarlas de inmediato es un ejemplo de atención ___.",
                     "answers": [
-                      "Vivir el momento y ser consciente (r)",
-                      "Estar constantemente estresado",
-                      "Ignorar tus pensamientos y emociones"
+                      "plena",
+                      "dispersa por definición",
+                      "exclusiva al pasado"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué papel juega el deporte en el manejo del estrés?",
+                    "question": "Hablar con alguien de confianza puede proporcionar ___ emocional o ayuda práctica.",
                     "answers": [
-                      "Reduce el estrés y mejora el ánimo (r)",
-                      "Aumenta la hormona del estrés",
-                      "No tiene impacto en la mente"
+                      "apoyo",
+                      "aislamiento",
+                      "diagnóstico automático"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué recomienda hacer para evitar el estrés?",
+                    "question": "Planificar puede reducir algunas fuentes de estrés, aunque no permite ___ toda situación difícil.",
                     "answers": [
-                      "Tener una buena planificación (r)",
-                      "Evitar hablar con otras personas",
-                      "Comer solo alimentos con cafeína"
+                      "evitar",
+                      "identificar",
+                      "recordar"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

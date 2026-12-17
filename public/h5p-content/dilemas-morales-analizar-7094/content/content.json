@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Dilema moral* - situación con opciones de acción conflictivas\n*Consecuencias* - efectos positivos o negativos de una acción\n*Empatía* - capacidad de entender los sentimientos ajenos\n*Perspectiva* - punto de vista sobre una situación",
+                "textField": "*Dilema moral* - situación en la que distintas obligaciones o razones morales apuntan a opciones incompatibles\n*Consecuencias* - efectos positivos o negativos de una acción\n*Empatía* - capacidad de entender los sentimientos ajenos\n*Perspectiva* - punto de vista sobre una situación",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Responsabilidad* - obligación de asumir consecuencias de acciones\n*Normas sociales* - reglas compartidas que guían el comportamiento\n*Prejuicios* - juicios preconcebidos que afectan decisiones\n*Intuición* - capacidad de tomar decisiones sin razonamiento lógico",
+                "textField": "*Responsabilidad* - obligación de asumir consecuencias de acciones\n*Normas sociales* - reglas compartidas que guían el comportamiento\n*Prejuicios* - actitudes preconcebidas hacia alguien por su pertenencia real o percibida a un grupo\n*Intuición* - juicio o impresión inmediata que no surge de un razonamiento deliberado y explícito",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Un dilema moral puede tener consecuencias|tanto positivas como negativas. ...* - ... 0\n*La empatía nos permite entender mejor|las necesidades de los demás. ...* - ... 0\n*Las decisiones morales deben considerar|valores y sus impactos. ...* - ... 0",
+                "textField": "Un dilema moral aparece cuando dos razones u obligaciones morales apuntan a acciones que no pueden *realizarse a la vez*.\nAntes de elegir, conviene comprobar los hechos y buscar una *alternativa* que permita atender ambas preocupaciones.\nSi una opción evita un perjuicio a una persona pero lo traslada a otra, se debe considerar el reparto del *daño*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Las leyes ofrecen una guía|sobre lo correcto e incorrecto. ...* - ... 0\n*El análisis lógico ayuda a equilibrar|intuición y razón en decisiones. ...* - ... 0\n*Las expectativas sociales pueden influir|en nuestras decisiones morales. ...* - ... 0",
+                "textField": "Si divulgar información afecta la privacidad de alguien, un análisis de derechos pregunta si se obtuvo su *consentimiento*.\nComparar la decisión con un caso similar en aspectos relevantes sirve para comprobar su *coherencia*.\nLa presión del grupo puede influir en la decisión, pero no reemplaza las *razones* que la justifican.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Un dilema moral implica elegir entre opciones conflictivas.",
-                      "Las consecuencias no importan en los dilemas morales."
+                      "Un dilema moral aparece cuando dos razones u obligaciones morales apuntan a acciones que no pueden realizarse a la vez.",
+                      "Un dilema moral aparece cuando dos razones u obligaciones morales apuntan a acciones que no pueden explicarse con palabras."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los valores personales son importantes en un dilema moral.",
-                      "La lógica siempre es más importante que la intuición."
+                      "Si una opción evita un perjuicio a una persona pero lo traslada a otra, se debe considerar el reparto del daño.",
+                      "Si una opción evita un perjuicio a una persona pero lo traslada a otra, se debe considerar el reparto del consentimiento."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La empatía ayuda a resolver dilemas morales.",
-                      "Las normas sociales no influyen en los dilemas morales."
+                      "Comparar la decisión con un caso similar en aspectos relevantes sirve para comprobar su coherencia.",
+                      "Comparar la decisión con un caso similar en aspectos relevantes sirve para comprobar su popularidad."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué es un dilema moral?",
+                    "question": "Un dilema moral aparece cuando dos razones u obligaciones morales apuntan a acciones que no pueden ___.",
                     "answers": [
-                      "Es una situación con opciones de acción conflictivas (r)",
-                      "Es una simple decisión entre dos opciones",
-                      "Es un tipo de decisión que no tiene consecuencias"
+                      "realizarse a la vez",
+                      "explicarse con palabras",
+                      "imaginarse"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Cómo influye la empatía en los dilemas morales?",
+                    "question": "Antes de elegir, conviene comprobar los hechos y buscar una ___ que permita atender ambas preocupaciones.",
                     "answers": [
-                      "Nos ayuda a entender mejor a los demás (r)",
-                      "Nos hace seguir nuestras propias creencias",
-                      "Hace que siempre elijamos la opción correcta"
+                      "alternativa",
+                      "certeza absoluta sin examinar nada",
+                      "excusa automática"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué papel juegan las normas sociales en un dilema moral?",
+                    "question": "Si una opción evita un perjuicio a una persona pero lo traslada a otra, se debe considerar el reparto del ___.",
                     "answers": [
-                      "Brindan orientación sobre lo correcto (r)",
-                      "Nos dicen qué hacer sin dudar",
-                      "Nos permiten ignorar nuestras creencias"
+                      "daño",
+                      "consentimiento",
+                      "tiempo de lectura"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué es necesario equilibrar en un dilema moral?",
+                    "question": "Si divulgar información afecta la privacidad de alguien, un análisis de derechos pregunta si se obtuvo su ___.",
                     "answers": [
-                      "Intuición y lógica (r)",
-                      "La moralidad y las leyes",
-                      "El ego y la compasión"
+                      "consentimiento",
+                      "fecha de nacimiento",
+                      "dirección postal"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué efecto tiene la presión de grupo en la toma de decisiones?",
+                    "question": "Comparar la decisión con un caso similar en aspectos relevantes sirve para comprobar su ___.",
                     "answers": [
-                      "Puede influir en nuestras decisiones morales (r)",
-                      "Siempre nos ayuda a tomar decisiones correctas",
-                      "Nunca afecta nuestras creencias personales"
+                      "coherencia",
+                      "popularidad",
+                      "antigüedad"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué son los prejuicios en un dilema moral?",
+                    "question": "La presión del grupo puede influir en la decisión, pero no reemplaza las ___ que la justifican.",
                     "answers": [
-                      "Son juicios preconcebidos que afectan decisiones (r)",
-                      "Son creencias que siempre guían correctamente",
-                      "Son experiencias previas que facilitan la elección"
+                      "razones",
+                      "reacciones del grupo",
+                      "votaciones informales"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

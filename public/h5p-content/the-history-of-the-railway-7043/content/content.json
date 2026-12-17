@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*locomotive* - engine that pulls railway cars\n*industrialization* - process of developing industries\n*electrification* - using electricity to power trains\n*transcontinental* - crossing a continent completely",
+                "textField": "*locomotive* - a powered rail vehicle that pulls or pushes a train\n*industrialization* - process of developing industries\n*electrification* - using electricity to power trains\n*transcontinental* - crossing a continent completely",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*standardization* - making systems uniform and consistent\n*privatization* - transferring state-owned to private control\n*magnetic levitation* - trains floating on magnetic fields\n*boiler* - part producing steam in engines",
+                "textField": "*standardization* - making systems uniform and consistent\n*privatization* - transferring state-owned to private control\n*magnetic levitation* - the use of magnetic forces to suspend a vehicle without contact with a conventional rail\n*boiler* - part producing steam in engines",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*The railway ...* - ... changed transport\n*Steam power ...* - ... allowed trains\n*Richard Trevithick ...* - ... invented one",
+                "textField": "The steam locomotive run at Penydarren in 1804 was built by Richard *Trevithick*.\nLocomotion No. 1 ran on the Stockton and *Darlington* Railway when it opened in 1825.\nMany early lines used iron rails, which were later widely superseded by *steel*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Trains ...* - ... connect cities\n*The Shinkansen ...* - ... was fast\n*Stations ...* - ... became new",
+                "textField": "Coordinated timetables were easier once stations adopted *standard* time.\nThe Shinkansen began high-speed service in *Japan* in 1964.\nMany lines replaced steam locomotives with electric or *diesel* locomotives in the twentieth century.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Wooden rails were used in early mines.",
-                      "Steam locomotives ran before wooden rails."
+                      "The steam locomotive run at Penydarren in 1804 was built by Richard Trevithick.",
+                      "The steam locomotive run at Penydarren in 1804 was built by Richard Stephenson."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Richard Trevithick built a steam locomotive first.",
-                      "Electric trains came before diesel locomotives."
+                      "Many early lines used iron rails, which were later widely superseded by steel.",
+                      "Many early lines used iron rails, which were later widely superseded by wood."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "The Stockton-Darlington line was public transport.",
-                      "Germany was the first country with railways."
+                      "The Shinkansen began high-speed service in Japan in 1964.",
+                      "The Shinkansen began high-speed service in France in 1964."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,7 +712,7 @@
                 },
                 "choices": [
                   {
-                    "question": "Who built one of the first steam locomotives?",
+                    "question": "Who built the steam locomotive that ran at Penydarren in 1804?",
                     "answers": [
                       "Richard Trevithick",
                       "George Stephenson",
@@ -721,29 +721,29 @@
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What was the first public railway line in England?",
+                    "question": "Which public railway opened in 1825 and used Stephenson’s Locomotion No. 1?",
                     "answers": [
-                      "Stockton-Darlington",
-                      "Nuremberg-Fürth",
-                      "London-Edinburgh"
+                      "Stockton and Darlington Railway",
+                      "Nuremberg–Fürth Railway",
+                      "Liverpool and Manchester Railway"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "Which material replaced wood for railway tracks?",
+                    "question": "Many early lines used iron rails, which were later widely superseded by ___.",
                     "answers": [
-                      "Iron",
-                      "Plastic",
-                      "Steel"
+                      "steel",
+                      "wood",
+                      "copper"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What was introduced to standardize railway times?",
+                    "question": "What system allowed stations in different places to use coordinated timetables?",
                     "answers": [
-                      "Time zones",
+                      "Standard time",
                       "Leap years",
-                      "Daylight saving"
+                      "Daylight saving time"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
@@ -757,11 +757,11 @@
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What replaced steam locomotives in the 1930s?",
+                    "question": "What type of engine powered many twentieth-century locomotives that replaced steam?",
                     "answers": [
                       "Diesel engines",
-                      "Electric engines",
-                      "Magnetic trains"
+                      "Gasoline aircraft engines",
+                      "Water wheels"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

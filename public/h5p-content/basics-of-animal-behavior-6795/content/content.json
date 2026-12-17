@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Animal behavior* - actions animals perform in their environment\n*Instinctive behavior* - automatic, innate actions without learning\n*Learned behavior* - actions acquired through experience or observation\n*Stimuli* - external factors triggering animal responses",
+                "textField": "*Animal behavior* - actions animals perform in their environment\n*Instinctive behaviour* - an inherited pattern that does not require the animal to learn the basic pattern first\n*Learned behavior* - actions acquired through experience or observation\n*Stimuli* - detectable changes inside or outside an organism that can elicit a response",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Animals respond to hunger ...* - ... and danger stimuli quickly.\n*Birds sing songs ...* - ... to attract mates effectively.\n*Predators like lions ...* - ... often hunt in groups.",
+                "textField": "A stimulus is a change an animal can detect in its *environment* or inside its body.\nBirdsong can serve different functions, such as attracting a mate or defending a *territory*.\nAn animal can show an inherited behaviour without needing to *learn* that specific pattern first.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Hedgehogs curl up ...* - ... into spiky balls defensively.\n*Dogs learn commands ...* - ... by observing or trial and error.\n*Monkeys maintain close relationships  ...* - ...  within their social groups.",
+                "textField": "If an animal stops reacting to a repeated, harmless sound, that can illustrate *habituation*.\nWatching how often lions hunt together tells us about *cooperative* behaviour, but does not show that they always hunt that way.\nDistinguishing inherited influences from the effects of experience does not mean they cannot *interact*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Animals act according to instinctive and learned behaviors.",
-                      "All animals learn behaviors by trial and error."
+                      "A stimulus is a change an animal can detect in its environment or inside its body.",
+                      "A stimulus is a change an animal can detect in its scientific name or inside its body."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Animals communicate using sounds, body language, or chemicals.",
-                      "Birds hunt in groups like lions."
+                      "An animal can show an inherited behaviour without needing to learn that specific pattern first.",
+                      "An animal can show an inherited behaviour without needing to perform currently that specific pattern first."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Many animals live in groups and cooperate for survival.",
-                      "Animals sleep only during the night."
+                      "Watching how often lions hunt together tells us about cooperative behaviour, but does not show that they always hunt that way.",
+                      "Watching how often lions hunt together tells us about solitary behaviour, but does not show that they always hunt that way."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What triggers animal behavior?",
+                    "question": "A stimulus is a change an animal can detect in its ___ or inside its body.",
                     "answers": [
-                      "External stimuli",
-                      "Internal organs",
-                      "Season changes"
+                      "environment",
+                      "scientific name",
+                      "family tree on paper"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "How do birds mark their territory?",
+                    "question": "Birdsong can serve different functions, such as attracting a mate or defending a ___.",
                     "answers": [
-                      "By singing",
-                      "By hiding",
-                      "By running"
+                      "territory",
+                      "scale of measurement",
+                      "calendar"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "Which behavior is automatic and innate?",
+                    "question": "An animal can show an inherited behaviour without needing to ___ that specific pattern first.",
                     "answers": [
-                      "Instinctive behavior",
-                      "Learned behavior",
-                      "Social behavior"
+                      "learn",
+                      "perform currently",
+                      "have the capacity to perform"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What do predators like lions do?",
+                    "question": "If an animal stops reacting to a repeated, harmless sound, that can illustrate ___.",
                     "answers": [
-                      "Hunt in groups",
-                      "Search for food alone",
-                      "Sleep during the day"
+                      "habituation",
+                      "migration",
+                      "sleep onset by definition"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "How do animals protect themselves?",
+                    "question": "Watching how often lions hunt together tells us about ___ behaviour, but does not show that they always hunt that way.",
                     "answers": [
-                      "Defensive behavior",
-                      "Reproductive behavior",
-                      "Foraging behavior"
+                      "cooperative",
+                      "solitary",
+                      "nocturnal by definition"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What is learned behavior based on?",
+                    "question": "Distinguishing inherited influences from the effects of experience does not mean they cannot ___.",
                     "answers": [
-                      "Experience and observation",
-                      "Innate instincts",
-                      "Sleeping patterns"
+                      "interact",
+                      "be studied separately",
+                      "be described"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

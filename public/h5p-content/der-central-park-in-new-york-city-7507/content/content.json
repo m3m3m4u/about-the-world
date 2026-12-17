@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Der Central Park ...* - ... bietet viele Freizeitmöglichkeiten für Besucher.\n*Andrew Jackson Downing ...* - ... plante die Anlage des Parks frühzeitig.\n*Frederick Law Olmsted ...* - ... entwarf zusammen mit Vaux den Park.",
+                "textField": "Der Greensward Plan wurde 1858 als Entwurf für den Central Park *in einem Wettbewerb ausgewählt*.\nDer Harlem Meer liegt im *Nordosten* des Central Parks.\nDer heutige Central Park Zoo liegt im südöstlichen Parkteil nahe *der Fifth Avenue*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Das Belvedere Castle ...* - ... befindet sich auf dem Vista Rock.\n*Der Zoo ...* - ... beherbergt Hirsche, Gänse und viele Tiere.\n*The Pond ...* - ... liegt direkt vor dem Plaza Hotel.",
+                "textField": "Frederick Law Olmsted und *Calvert Vaux* entwarfen den Park.\nAuf dem *Vista Rock* steht das Belvedere Castle.\nDie Central Park *Conservancy* betreut den Park in Zusammenarbeit mit der Stadt.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Der Central Park liegt im Zentrum von Manhattan.",
-                      "Der Central Park liegt im Süden von Manhattan."
+                      "Der Greensward Plan wurde 1858 als Entwurf für den Central Park in einem Wettbewerb ausgewählt.",
+                      "Der Greensward Plan wurde 1858 als Entwurf für den Central Park erstmals als fertiger Park eröffnet."
                     ],
                     "subContentId": "c647bd7e-999f-4ad4-970c-ca0252a4b42a",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Park erstreckt sich über 4,07 Kilometer Länge.",
-                      "Der Bau des Parks begann 1875."
+                      "Der Harlem Meer liegt im Nordosten des Central Parks.",
+                      "Der Harlem Meer liegt im Südwesten des Central Parks."
                     ],
                     "subContentId": "546fc1cb-2464-41fb-ac64-d56f5c07e913",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Frederick Law Olmsted entwarf den Central Park.",
-                      "Das Metropolitan Museum liegt westlich des Parks."
+                      "Der heutige Central Park Zoo liegt im südöstlichen Parkteil nahe der Fifth Avenue.",
+                      "Der heutige Central Park Zoo liegt im südöstlichen Parkteil nahe dem Harlem Meer."
                     ],
                     "subContentId": "18b116d3-d98a-4b7e-abf6-5064d5171ec0",
                     "tip": ""
@@ -697,11 +697,11 @@
                 },
                 "choices": [
                   {
-                    "question": "Wann begann der Bau des Central Parks?",
+                    "question": "Der Greensward Plan wurde 1858 als Entwurf für den Central Park ___.",
                     "answers": [
-                      "1858",
-                      "1848",
-                      "1873"
+                      "in einem Wettbewerb ausgewählt",
+                      "erstmals als fertiger Park eröffnet",
+                      "nach der Fertigstellung des Parks verworfen"
                     ],
                     "subContentId": "9a64be6b-e4ce-44df-bd91-938171af3f5e"
                   },
@@ -724,29 +724,29 @@
                     "subContentId": "3c969fc0-5f0c-4eb7-a4f6-6bf221e95e93"
                   },
                   {
-                    "question": "Welcher See liegt im Nordosten des Parks?",
+                    "question": "Der Harlem Meer liegt im ___ des Central Parks.",
                     "answers": [
-                      "Harlem Meer",
-                      "The Pond",
-                      "Jacqueline Kennedy Onassis Reservoir"
+                      "Nordosten",
+                      "Südwesten",
+                      "Südosten"
                     ],
                     "subContentId": "7cd75b71-bf55-4739-80f1-c9a9e1b2024a"
                   },
                   {
-                    "question": "Wann wurde der Central Park Zoo eröffnet?",
+                    "question": "Der heutige Central Park Zoo liegt im südöstlichen Parkteil nahe ___.",
                     "answers": [
-                      "1870",
-                      "1858",
-                      "1873"
+                      "der Fifth Avenue",
+                      "dem Harlem Meer",
+                      "dem nördlichen Ende des Parks"
                     ],
                     "subContentId": "d4a0694e-88e3-4b60-ac4f-b14d2ed7db13"
                   },
                   {
-                    "question": "Welche Organisation pflegt heute den Central Park?",
+                    "question": "Die Central Park Conservancy übernimmt in Partnerschaft mit der Stadt vor allem ___.",
                     "answers": [
-                      "Central Park Conservancy",
-                      "Metropolitan Museum",
-                      "Plaza Hotel Management"
+                      "Pflege und Erhalt des Central Parks",
+                      "Betrieb der New Yorker U-Bahn",
+                      "Verwaltung des gesamten Stadtbezirks Manhattan"
                     ],
                     "subContentId": "fedc4528-f1bb-4b4a-b596-501361a21384"
                   }

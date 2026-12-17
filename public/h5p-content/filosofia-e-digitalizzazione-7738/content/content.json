@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*Intelligenza artificiale* - macchine che simulano capacità umane\n*Privacy* - diritto alla protezione delle informazioni personali\n*Libertà digitale* - diritto di espressione e accesso online\n*Tecnologie* - strumenti che usano la scienza per migliorare la vita",
+                "textField": "*Intelligenza artificiale* - sistemi informatici che svolgono compiti come classificare dati o generare contenuti\n*Privacy* - diritto alla protezione delle informazioni personali\n*Libertà digitale* - diritto di espressione e accesso online\n*Tecnologie* - strumenti, procedure e conoscenze applicabili a scopi pratici",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*I filosofi analizzano il cambiamento della società digitale. ...* - ... La digitalizzazione crea nuove opportunità e sfide.\n*Le macchine non possono realmente pensare come gli esseri umani. ...* - ... La privacy è un aspetto fondamentale nell&#039;era digitale.\n*La filosofia cerca risposte sul significato della vita. ...* - ... L&#039;etica influisce sui sviluppi tecnologici.",
+                "textField": "Convertire una fotografia su carta in un file è un esempio di *digitalizzazione di un contenuto*.\nUn sistema di intelligenza artificiale può svolgere alcuni compiti senza possedere necessariamente *comprensione o coscienza umana*.\nUn quesito sulla libertà di espressione online riguarda il modo in cui le piattaforme *moderano i contenuti*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostra la soluzione. Le travail sera évalué avec la bonne réponse.",
                 "a11yRetry": "Riprova l&#039;esercizio. Cancella tutte le risposte e ricomincia.",
-                "textField": "*La digitalizzazione impatta ogni settore della vita. ...* - ... I filosofi riflettono sull&#039;uso giusto dei dati personali.\n*Internet può rendere il pensiero più superficiale. ...* - ... La tecnologia cambia il nostro modo di comunicare.\n*I filosofi si interrogano sull&#039;impatto delle IA nella vita. ...* - ... La libertà digitale è un diritto fondamentale online.",
+                "textField": "La *privacy* riguarda anche chi può raccogliere e usare dati personali.\nAutomatizzare una decisione non elimina il problema della *responsabilità*.\nLa stessa informazione digitale può essere *copiata* senza trasferire l’unico esemplare.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "I filosofi si chiedono come la digitalizzazione modifichi la società.",
-                      "Le persone non sono mai influenzate dalla digitalizzazione."
+                      "Convertire una fotografia su carta in un file è un esempio di digitalizzazione di un contenuto.",
+                      "Convertire una fotografia su carta in un file è un esempio di automazione di ogni decisione."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La digitalizzazione offre sia opportunità che sfide.",
-                      "La digitalizzazione non riguarda i dati analogici."
+                      "Un sistema di intelligenza artificiale può svolgere alcuni compiti senza possedere necessariamente comprensione o coscienza umana.",
+                      "Un sistema di intelligenza artificiale può svolgere alcuni compiti senza possedere necessariamente un modo di produrre risultati."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "L'intelligenza artificiale viene usata in molti settori.",
-                      "L'intelligenza artificiale è solo una teoria, non pratica."
+                      "Un quesito sulla libertà di espressione online riguarda il modo in cui le piattaforme moderano i contenuti.",
+                      "Un quesito sulla libertà di espressione online riguarda il modo in cui le piattaforme stabiliscono la durata del giorno."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,54 +712,54 @@
                 },
                 "choices": [
                   {
-                    "question": "Cos'è la filosofia?",
+                    "question": "Una domanda filosofica sulla digitalizzazione riguarda chi dovrebbe poter decidere come usare ___.",
                     "answers": [
-                      "si occupa di domande fondamentali sulla vita (r)",
-                      "è lo studio delle scienze naturali",
-                      "si concentra su temi di fisica e matematica"
+                      "i dati personali",
+                      "le costanti matematiche",
+                      "i moti planetari"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "Cos'è la digitalizzazione?",
+                    "question": "Convertire una fotografia su carta in un file è un esempio di ___.",
                     "answers": [
-                      "è la trasformazione dei dati in formato digitale (r)",
-                      "è il processo di digitalizzazione delle immagini",
-                      "è l’analisi delle tecnologie antiche"
+                      "digitalizzazione di un contenuto",
+                      "automazione di ogni decisione",
+                      "eliminazione dell’originale"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "Come la digitalizzazione influisce sulla filosofia?",
+                    "question": "La diffusione di contenuti prodotti da sistemi automatici pone domande sulla provenienza e sulla ___.",
                     "answers": [
-                      "pone nuove domande su pensiero e comunicazione (r)",
-                      "rendendo la filosofia più complicata",
-                      "non cambia il ruolo dei filosofi"
+                      "responsabilità",
+                      "distanza dalla Luna",
+                      "stampa su carta"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "Cosa si intende per intelligenza artificiale?",
+                    "question": "Un sistema di intelligenza artificiale può svolgere alcuni compiti senza possedere necessariamente ___.",
                     "answers": [
-                      "macchine con capacità simili a quelle umane (r)",
-                      "tecnologie che non utilizzano i dati",
-                      "sistemi che si concentrano solo sul lavoro"
+                      "comprensione o coscienza umana",
+                      "un modo di produrre risultati",
+                      "un modello di elaborazione"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "Cosa significa libertà digitale?",
+                    "question": "Un quesito sulla libertà di espressione online riguarda il modo in cui le piattaforme ___.",
                     "answers": [
-                      "diritto alla libera espressione online (r)",
-                      "uso di Internet senza controllo",
-                      "privacy assoluta su tutte le piattaforme"
+                      "moderano i contenuti",
+                      "stabiliscono la durata del giorno",
+                      "modificano le leggi della fisica"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
                     "question": "Qual è il ruolo della privacy nel mondo digitale?",
                     "answers": [
-                      "protezione delle informazioni personali (r)",
+                      "protezione delle informazioni personali",
                       "libertà totale nel condividere i dati",
                       "mancanza di regolamentazione sui dati"
                     ],

@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Filosofía de la ciencia* - estudio de las preguntas fundamentales sobre la ciencia\n*Sistemático* - método ordenado y metódico de estudio\n*Empirismo* - conocimiento adquirido a través de la experiencia\n*Racionalismo* - conocimiento basado en la razón y lógica",
+                "textField": "*Filosofía de la ciencia* - estudio de las preguntas fundamentales sobre la ciencia\n*Sistemático* - método ordenado y metódico de estudio\n*Empirismo* - enfoque que otorga a la experiencia un papel central en el conocimiento\n*Racionalismo* - enfoque que concede a la razón un papel que no se agota en la experiencia sensible",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Inducción* - proceso de pasar de observaciones a reglas generales\n*Falsificacionismo* - teoría que plantea que las teorías científicas deben ser falsables\n*Hipótesis* - suposiciones o conjeturas a comprobar mediante pruebas\n*Teoría* - modelo explicativo que organiza el conocimiento",
+                "textField": "*Inducción* - inferencia cuyas premisas aportan evidencia a favor de la conclusión sin garantizarla\n*Falsificacionismo* - enfoque según el cual una teoría científica debe poder entrar en conflicto con posibles observaciones\n*Hipótesis* - suposiciones o conjeturas a comprobar mediante pruebas\n*Teoría* - marco explicativo que organiza conocimientos y puede revisarse a la luz de nuevas evidencias",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La ciencia busca la verdad|pero acepta que pueda cambiar. ...* - ... 0\n*Las teorías evolucionan constantemente|según los nuevos descubrimientos. ...* - ... 0\n*El empirismo se basa en la observación|mientras que el racionalismo en la razón. ...* - ... 0",
+                "textField": "La filosofía de la ciencia estudia los métodos y los *supuestos* que sustentan las explicaciones científicas.\nUna hipótesis es contrastable si tiene consecuencias que se pueden comparar con la *evidencia*.\nPara Popper, una teoría científica debe estar abierta a una posible *refutación* por la evidencia.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Una revolución científica|puede reemplazar modelos científicos antiguos. ...* - ... 0\n*Las hipótesis científicas|se prueban mediante experimentos rigurosos. ...* - ... 0\n*El falsificacionismo propone|que las teorías nunca son definitivas. ...* - ... 0",
+                "textField": "Si dos modelos coinciden con todos los datos disponibles, un nuevo estudio puede comparar predicciones en las que los modelos *difieren*.\nLa evidencia inductiva apoya la conclusión pero no excluye que aparezca un caso que la *contradiga*.\nRepetir un estudio con datos nuevos y un método pertinente permite examinar la *replicabilidad* de un resultado.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La ciencia se basa en teorías verificables.",
-                      "La ciencia se basa en experiencias personales."
+                      "La filosofía de la ciencia estudia los métodos y los supuestos que sustentan las explicaciones científicas.",
+                      "La filosofía de la ciencia estudia los métodos y los precios de los instrumentos que sustentan las explicaciones científicas."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El empirismo obtiene conocimiento a través de la experiencia.",
-                      "El racionalismo depende exclusivamente de la observación."
+                      "Para Popper, una teoría científica debe estar abierta a una posible refutación por la evidencia.",
+                      "Para Popper, una teoría científica debe estar abierta a una posible aceptación por autoridad por la evidencia."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Las teorías científicas se ajustan según nuevos datos.",
-                      "Las conclusiones inductivas son siempre confiables."
+                      "La evidencia inductiva apoya la conclusión pero no excluye que aparezca un caso que la contradiga.",
+                      "La evidencia inductiva apoya la conclusión pero no excluye que aparezca un caso que la ilustre."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué estudia la filosofía de la ciencia?",
+                    "question": "La filosofía de la ciencia estudia los métodos y los ___ que sustentan las explicaciones científicas.",
                     "answers": [
-                      "Las preguntas fundamentales sobre la ciencia (r)",
-                      "Las teorías científicas y sus aplicaciones",
-                      "Las formas de conocimiento no científico"
+                      "supuestos",
+                      "precios de los instrumentos",
+                      "nombres de las revistas"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué caracteriza a la ciencia respecto a otros conocimientos?",
+                    "question": "Una hipótesis es contrastable si tiene consecuencias que se pueden comparar con la ___.",
                     "answers": [
-                      "Su enfoque sistemático y verificable (r)",
-                      "Su falta de necesidad de pruebas",
-                      "Su dependencia de experiencias personales"
+                      "evidencia",
+                      "fama del autor",
+                      "tradición institucional"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué hacen los científicos con las hipótesis?",
+                    "question": "Para Popper, una teoría científica debe estar abierta a una posible ___ por la evidencia.",
                     "answers": [
-                      "Las prueban para confirmar o refutar (r)",
-                      "Las ignoran hasta que son verificables",
-                      "Las aceptan sin cuestionar"
+                      "refutación",
+                      "aceptación por autoridad",
+                      "confirmación sin excepciones posibles"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué propone el falsificacionismo?",
+                    "question": "Si dos modelos coinciden con todos los datos disponibles, un nuevo estudio puede comparar predicciones en las que los modelos ___.",
                     "answers": [
-                      "Las teorías deben ser falsables (r)",
-                      "Las teorías científicas son definitivas",
-                      "Las teorías no necesitan pruebas"
+                      "difieren",
+                      "coinciden exactamente",
+                      "carecen de una predicción"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué es el problema de la inducción?",
+                    "question": "La evidencia inductiva apoya la conclusión pero no excluye que aparezca un caso que la ___.",
                     "answers": [
-                      "No se puede garantizar que se repita igual (r)",
-                      "Las observaciones siempre son concluyentes",
-                      "La inducción no tiene relevancia en la ciencia"
+                      "contradiga",
+                      "ilustre",
+                      "respalde"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué busca la ciencia en cuanto a la verdad?",
+                    "question": "Repetir un estudio con datos nuevos y un método pertinente permite examinar la ___ de un resultado.",
                     "answers": [
-                      "Explicaciones cada vez más precisas (r)",
-                      "Verdades absolutas e inmutables",
-                      "Confirmación de las ideas preexistentes"
+                      "replicabilidad",
+                      "autoría",
+                      "fecha de publicación"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

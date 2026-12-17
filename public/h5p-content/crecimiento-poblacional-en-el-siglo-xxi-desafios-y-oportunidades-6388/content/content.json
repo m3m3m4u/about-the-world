@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Crecimiento poblacional* - aumento de personas en un área\n*Esperanza de vida* - años promedio que vive una persona\n*Tasa de natalidad* - número de nacimientos por población\n*Inmigración* - llegada de personas a un lugar",
+                "textField": "*Crecimiento poblacional* - aumento de personas en un área\n*Esperanza de vida* - años promedio que vive una persona\n*Tasa de natalidad* - nacimientos vivos por cada mil habitantes durante un año\n*Inmigración* - llegada de personas a un lugar",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Urbanización* - aumento de población en zonas urbanas\n*Planificación familiar* - control del número de hijos\n*Recursos* - bienes necesarios para vivir y trabajar\n*Innovación* - creación de nuevas ideas o tecnologías",
+                "textField": "*Urbanización* - aumento de la proporción de población que vive en áreas urbanas\n*Planificación familiar* - información y servicios para decidir libremente si tener hijos, cuándo y cuántos\n*Recursos* - bienes necesarios para vivir y trabajar\n*Innovación* - creación de nuevas ideas o tecnologías",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La población mundial crece rápido ...* - ... y genera desafíos globales.\n*Las ciudades deben crecer ...* - ... para satisfacer más demandas.\n*La educación ayuda a controlar ...* - ... la tasa de natalidad.",
+                "textField": "La población mundial aumenta cuando, en conjunto, hay más *nacimientos* que defunciones.\nLa inmigración cambia la población de un país, pero por sí sola no cambia la población del *planeta*.\nQue la tasa de crecimiento disminuya no implica que la población total baje: puede seguir creciendo a un ritmo *menor*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El aumento de personas ...* - ... exige más recursos naturales.\n*El crecimiento poblacional ...* - ... impulsa la innovación económica.\n*Más personas trabajan ...* - ... y contribuyen al desarrollo social.",
+                "textField": "Si baja la natalidad y se vive más tiempo, puede aumentar la proporción de personas de mayor *edad*.\nLa demanda total de agua depende de cuántas personas la usan y del consumo por *persona*.\nEl acceso informado y voluntario a métodos anticonceptivos forma parte de la *planificación familiar*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "El crecimiento poblacional aumenta por nacimientos e inmigración.",
-                      "Europa tiene la tasa de natalidad más alta."
+                      "La población mundial aumenta cuando, en conjunto, hay más nacimientos que defunciones.",
+                      "La población mundial aumenta cuando, en conjunto, hay más llegadas de población desde otro país que defunciones."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La esperanza de vida influye en el crecimiento poblacional.",
-                      "El crecimiento poblacional no afecta el medio ambiente."
+                      "Que la tasa de crecimiento disminuya no implica que la población total baje: puede seguir creciendo a un ritmo menor.",
+                      "Que la tasa de crecimiento disminuya no implica que la población total baje: puede seguir creciendo a un ritmo mayor por definición."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "África y Asia tienen crecimiento poblacional rápido.",
-                      "Las ciudades disminuyen con el crecimiento poblacional."
+                      "La demanda total de agua depende de cuántas personas la usan y del consumo por persona.",
+                      "La demanda total de agua depende de cuántas personas la usan y del consumo por frontera nacional."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué describe el crecimiento poblacional?",
+                    "question": "La población mundial aumenta cuando, en conjunto, hay más ___ que defunciones.",
                     "answers": [
-                      "aumento de personas en un área",
-                      "disminución de recursos naturales",
-                      "reducción de la esperanza de vida"
+                      "nacimientos",
+                      "llegadas de población desde otro país",
+                      "traslados de una ciudad a otra"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Por qué aumenta la población mundial?",
+                    "question": "La inmigración cambia la población de un país, pero por sí sola no cambia la población del ___.",
                     "answers": [
-                      "por nacimientos e inmigración",
-                      "por disminución de la natalidad",
-                      "por falta de recursos"
+                      "planeta",
+                      "país de destino",
+                      "municipio de llegada"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Dónde crece más rápido la población?",
+                    "question": "Que la tasa de crecimiento disminuya no implica que la población total baje: puede seguir creciendo a un ritmo ___.",
                     "answers": [
-                      "en África y Asia",
-                      "en Europa y América",
-                      "en Australia y Oceanía"
+                      "menor",
+                      "mayor por definición",
+                      "exactamente nulo"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué efecto tiene el crecimiento poblacional en los recursos?",
+                    "question": "Si baja la natalidad y se vive más tiempo, puede aumentar la proporción de personas de mayor ___.",
                     "answers": [
-                      "aumenta la demanda de agua y alimentos",
-                      "reduce el uso de energía",
-                      "disminuye la necesidad de espacio"
+                      "edad",
+                      "tamaño de hogar",
+                      "movilidad residencial"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Cómo contribuye la educación al crecimiento poblacional?",
+                    "question": "La demanda total de agua depende de cuántas personas la usan y del consumo por ___.",
                     "answers": [
-                      "reduce la tasa de natalidad",
-                      "aumenta la migración",
-                      "crea más desechos"
+                      "persona",
+                      "frontera nacional",
+                      "año de fundación"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué ayuda a controlar la tasa de natalidad?",
+                    "question": "El acceso informado y voluntario a métodos anticonceptivos forma parte de la ___.",
                     "answers": [
-                      "la planificación familiar",
-                      "la urbanización",
-                      "el aumento de población"
+                      "planificación familiar",
+                      "planificación del transporte",
+                      "migración laboral"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

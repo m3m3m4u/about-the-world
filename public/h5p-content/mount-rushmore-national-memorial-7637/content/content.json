@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Monument* - großes Denkmal aus Stein\n*Historiker* - Person, die Geschichte erforscht\n*Geologie* - Wissenschaft von Gesteinen\n*Granit* - hartes, festes Gestein",
+                "textField": "*Monument* - Denkmal, das an Personen oder Ereignisse erinnert\n*Historiker* - Person, die Geschichte erforscht\n*Geologie* - Wissenschaft vom Aufbau, den Gesteinen und der Entwicklung der Erde\n*Granit* - hartes, festes Gestein",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Hall of Records* - Kammer für wichtige Dokumente\n*Indianer* - indigene Bevölkerung Nordamerikas\n*National Park Service* - US-Behörde für Denkmäler\n*Goldfunde* - Entdeckung von Gold in Erde",
+                "textField": "*Hall of Records* - Kammer für wichtige Dokumente\n*Lakota* - indigene Nation, deren angestammtes Gebiet die Black Hills umfasst\n*National Park Service* - US-Bundesbehörde für Nationalparks und zahlreiche weitere Schutz- und Gedenkstätten\n*Goldfunde* - Entdeckung von Gold in Erde",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Gutzon Borglum leitete die Arbeiten ...* - ... mit vielen Helfern.\n*Mount Rushmore zeigt Gesichter ...* - ... von berühmten US-Präsidenten.\n*Die Black Hills bestehen ...* - ... aus Granit und dichten Wäldern.",
+                "textField": "Der Historiker Doane Robinson regte an, eine monumentale Skulptur in den *Black Hills* zu schaffen.\nNeben George Washington, Thomas Jefferson und Abraham Lincoln zeigt das Denkmal *Theodore Roosevelt*.\nDer Vertrag von Fort Laramie von 1868 erkannte die Black Hills als Gebiet der *Lakota* an.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Jeder Präsidentenkopf misst ...* - ... etwa achtzehn Meter in Höhe.\n*Die Lakota betrachten das Monument ...* - ... als Provokation und Streitpunkt.\n*Die Truhe in der Hall of Records ...* - ... enthält wichtige historische Tafeln.",
+                "textField": "Die Bildhauerarbeiten am Mount Rushmore begannen *1927*.\n*Gutzon Borglum* leitete die Gestaltung des Denkmals.\nDie Gesichter wurden aus einer Felswand aus *Granit* gearbeitet.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Mount Rushmore liegt in den Black Hills.",
-                      "Die Black Hills liegen im Osten South Dakotas."
+                      "Der Historiker Doane Robinson regte an, eine monumentale Skulptur in den Black Hills zu schaffen.",
+                      "Der Historiker Doane Robinson regte an, eine monumentale Skulptur in den Rocky Mountains in Colorado zu schaffen."
                     ],
                     "subContentId": "9ec3330b-d881-4543-a79b-c76e6e8304d7",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "George Washingtons Gesicht war das erste fertig.",
-                      "Die Hall of Records ist 50 Meter lang."
+                      "Neben George Washington, Thomas Jefferson und Abraham Lincoln zeigt das Denkmal Theodore Roosevelt.",
+                      "Neben George Washington, Thomas Jefferson und Abraham Lincoln zeigt das Denkmal Franklin D. Roosevelt."
                     ],
                     "subContentId": "c994111d-13de-4dd9-ba7b-691399fbc35c",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Der Bau begann 1927 und endete 1941.",
-                      "Das Crazy Horse Memorial ist fertiggestellt."
+                      "Der Vertrag von Fort Laramie von 1868 erkannte die Black Hills als Gebiet der Lakota an.",
+                      "Der Vertrag von Fort Laramie von 1868 erkannte die Black Hills als Gebiet der Wampanoag an."
                     ],
                     "subContentId": "c1de9adb-1539-4b58-8897-080cf3943e68",
                     "tip": ""
@@ -697,47 +697,47 @@
                 },
                 "choices": [
                   {
-                    "question": "Wer hatte die Idee für Mount Rushmore?",
+                    "question": "Der Historiker Doane Robinson regte an, eine monumentale Skulptur in den ___ zu schaffen.",
                     "answers": [
-                      "Doane Robinson",
-                      "Gutzon Borglum",
-                      "Charles Rushmore"
+                      "Black Hills",
+                      "Rocky Mountains in Colorado",
+                      "Appalachen"
                     ],
                     "subContentId": "dc21d4c9-a8a3-4b1e-9fd8-4c6f6e4cc3ec"
                   },
                   {
-                    "question": "Welche Präsidenten sind dargestellt?",
+                    "question": "Neben George Washington, Thomas Jefferson und Abraham Lincoln zeigt das Denkmal ___.",
                     "answers": [
-                      "George Washington, Jefferson, Lincoln, Roosevelt",
-                      "Washington, Adams, Jefferson, Madison",
-                      "Lincoln, Roosevelt, Kennedy, Nixon"
+                      "Theodore Roosevelt",
+                      "Franklin D. Roosevelt",
+                      "John Adams"
                     ],
                     "subContentId": "56957fad-76f6-40f2-abdb-3df002e386ce"
                   },
                   {
-                    "question": "Wann begann der Bau von Mount Rushmore?",
+                    "question": "Die Arbeiten an den Präsidentenköpfen am Mount Rushmore begannen ___.",
                     "answers": [
                       "1927",
-                      "1924",
-                      "1930"
+                      "1827",
+                      "1972"
                     ],
                     "subContentId": "62966c7a-a18d-47b8-8a9c-c3b0b27f9a8c"
                   },
                   {
-                    "question": "Wo liegen die Black Hills?",
+                    "question": "Der Vertrag von Fort Laramie von 1868 erkannte die Black Hills als Gebiet der ___ an.",
                     "answers": [
-                      "Im Westen von South Dakota",
-                      "Im Osten von South Dakota",
-                      "In Nebraska"
+                      "Lakota",
+                      "Wampanoag",
+                      "Taíno"
                     ],
                     "subContentId": "ba7cefb5-1177-4f0c-bec0-f1b9b7e5388a"
                   },
                   {
-                    "question": "Wie hoch ist jeder Präsidentenkopf?",
+                    "question": "Die Gesichter des Mount Rushmore sind jeweils ungefähr ___ hoch.",
                     "answers": [
-                      "Etwa 18 Meter",
-                      "Etwa 12 Meter",
-                      "Etwa 25 Meter"
+                      "18 Meter",
+                      "3 Meter",
+                      "90 Meter"
                     ],
                     "subContentId": "a16f8bbd-0b75-4f3d-aa0a-5b4cb8c3c283"
                   },

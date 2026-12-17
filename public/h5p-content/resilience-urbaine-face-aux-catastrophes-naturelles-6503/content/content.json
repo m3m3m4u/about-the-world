@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Desarrollo regional* - crecimiento económico, social e infraestructural\n*Infraestructura* - redes físicas para transporte y comunicación\n*Fondos* - recursos económicos para proyectos específicos\n*Regiones desfavorecidas* - áreas con menos oportunidades económicas",
+                "textField": "*Desarrollo regional* - mejora de las oportunidades económicas, las condiciones de vida y la conectividad de un territorio\n*Infraestructura* - redes físicas para transporte y comunicación\n*Fondos* - recursos económicos para proyectos específicos\n*Regiones desfavorecidas* - áreas con menos oportunidades económicas",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Innovaciones* - nuevas tecnologías y mejoras aplicadas\n*Competitividad* - capacidad para crecer y atraer inversiones\n*Sostenible* - crecimiento que protege el medio ambiente\n*Calidad de vida* - bienestar y condiciones de vida de personas",
+                "textField": "*Innovaciones* - nuevas tecnologías y mejoras aplicadas\n*Competitividad* - capacidad para crecer y atraer inversiones\n*Sostenible* - que atiende necesidades actuales sin comprometer las posibilidades de las generaciones futuras\n*Calidad de vida* - bienestar y condiciones de vida de personas",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La UE promueve igualdad ...* - ... en todas las regiones.\n*Los fondos europeos ...* - ... apoyan infraestructura y empleos.\n*La protección ambiental ...* - ... es clave para desarrollo sostenible.",
+                "textField": "La política regional de la Unión Europea busca reducir las *disparidades* económicas, sociales y territoriales entre regiones.\nEl FEDER es el Fondo Europeo de Desarrollo *Regional*.\nSi una localidad aislada mejora su conexión digital, las empresas y habitantes pueden acceder con más facilidad a servicios en *línea*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Las regiones pobres ...* - ... reciben apoyo para crecer.\n*La educación ...* - ... impulsa la competitividad regional.\n*La agricultura ...* - ... mejora con ayudas de la UE.",
+                "textField": "Una vía férrea que conecta una comarca con otras ciudades puede mejorar su *accesibilidad* sin que cambie su ubicación.\nAdemás de inaugurar una obra, conviene medir cuántas personas la usan para evaluar su *impacto* en el territorio.\nEn la programación del FEDER intervienen autoridades europeas y de los Estados miembros, en un modelo de responsabilidad *compartida*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La UE invierte en carreteras y vías férreas.",
-                      "La UE solo financia grandes ciudades."
+                      "La política regional de la Unión Europea busca reducir las disparidades económicas, sociales y territoriales entre regiones.",
+                      "La política regional de la Unión Europea busca reducir las competencias compartidas económicas, sociales y territoriales entre regiones."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "El FEDER apoya proyectos que crean empleos.",
-                      "No existen programas para zonas rurales."
+                      "Si una localidad aislada mejora su conexión digital, las empresas y habitantes pueden acceder con más facilidad a servicios en línea.",
+                      "Si una localidad aislada mejora su conexión digital, las empresas y habitantes pueden acceder con más facilidad a servicios en un puerto marítimo."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "La UE protege el medio ambiente en regiones.",
-                      "La UE evita innovaciones tecnológicas regionales."
+                      "Además de inaugurar una obra, conviene medir cuántas personas la usan para evaluar su impacto en el territorio.",
+                      "Además de inaugurar una obra, conviene medir cuántas personas la usan para evaluar su logotipo en el territorio."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Qué significa desarrollo regional?",
+                    "question": "La política regional de la Unión Europea busca reducir las ___ económicas, sociales y territoriales entre regiones.",
                     "answers": [
-                      "crecimiento económico, social e infraestructural",
-                      "solo crecimiento económico",
-                      "expansión urbana únicamente"
+                      "disparidades",
+                      "competencias compartidas",
+                      "distancias geográficas"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué incluye la infraestructura según la UE?",
+                    "question": "El FEDER es el Fondo Europeo de Desarrollo ___.",
                     "answers": [
-                      "carreteras, vías férreas y redes digitales",
-                      "solo carreteras",
-                      "solo aeropuertos"
+                      "Regional",
+                      "Rural como nombre oficial",
+                      "de Recursos Naturales"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Cuál es el objetivo del FEDER?",
+                    "question": "Si una localidad aislada mejora su conexión digital, las empresas y habitantes pueden acceder con más facilidad a servicios en ___.",
                     "answers": [
-                      "apoyar proyectos que crean empleos",
-                      "financiar eventos deportivos",
-                      "reducir impuestos regionales"
+                      "línea",
+                      "un puerto marítimo",
+                      "un mercado que exige presencia física"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Cómo ayuda la UE a las regiones débiles?",
+                    "question": "Una vía férrea que conecta una comarca con otras ciudades puede mejorar su ___ sin que cambie su ubicación.",
                     "answers": [
-                      "financiando programas específicos",
-                      "ignorándolas",
-                      "incrementando impuestos"
+                      "accesibilidad",
+                      "latitud",
+                      "superficie terrestre"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué promueve la UE en educación?",
+                    "question": "Además de inaugurar una obra, conviene medir cuántas personas la usan para evaluar su ___ en el territorio.",
                     "answers": [
-                      "mejores oportunidades laborales",
-                      "exclusión social",
-                      "disminución de escuelas"
+                      "impacto",
+                      "logotipo",
+                      "nombre administrativo"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué papel tiene la UE en el medio ambiente?",
+                    "question": "En la programación del FEDER intervienen autoridades europeas y de los Estados miembros, en un modelo de responsabilidad ___.",
                     "answers": [
-                      "financia proyectos sostenibles",
-                      "ignora la naturaleza",
-                      "promueve industrias contaminantes"
+                      "compartida",
+                      "limitada al contratista",
+                      "exclusiva de una entidad privada"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

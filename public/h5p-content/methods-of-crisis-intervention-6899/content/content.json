@@ -211,7 +211,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Crisis Intervention* - immediate help in stressful situations\n*Stress* - mental or emotional strain\n*Stabilize* - restore balance or steadiness\n*Escalate* - increase or worsen in intensity",
+                "textField": "*Crisis Intervention* - short-term support during an acute crisis, focused on immediate needs, safety and next steps\n*Stress* - mental or emotional strain\n*Stabilize* - reduce immediate distress or danger enough to support safe next steps\n*Escalate* - increase or worsen in intensity",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Psychological* - related to the mind or emotions\n*Empathy* - understanding another&#039;s feelings\n*Therapists* - professionals treating mental health issues\n*Psychotherapy* - treatment of emotional problems",
+                "textField": "*Psychological* - related to the mind or emotions\n*Empathy* - understanding another&#039;s feelings\n*Therapists* - professionals treating mental health issues\n*Psychotherapy* - structured psychological treatment for mental health difficulties or distress",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Crisis intervention ...* - ... helps people in stressful situations.\n*Therapists ...* - ... offer long-term solutions to challenges.\n*Conversations ...* - ... help affected people view situations differently.",
+                "textField": "The first priority when someone faces immediate danger is *safety*, not a detailed account of events.\nIf someone does not want to describe a crisis, psychological first aid recommends *respecting their choice*.\nPractical help after a crisis may include linking a person with local services or trusted *contacts*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
                 "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
                 "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
-                "textField": "*Family support ...* - ... provides comfort during tough times.\n*Relaxation techniques ...* - ... calm the mind and reduce stress.\n*Crisis prevention  ...* - ...  helps avoid future emotional problems.",
+                "textField": "A person in distress may need different help depending on their immediate *needs*.\nPsychological first aid offers immediate practical support; it is not the same as long-term *psychotherapy*.\nDo not guarantee that everything will be fine; share *accurate* information about available help.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Crisis intervention aims to reduce stress.",
-                      "Crisis intervention only happens in hospitals."
+                      "The first priority when someone faces immediate danger is safety, not a detailed account of events.",
+                      "The first priority when someone faces immediate danger is a diagnosis on the spot, not a detailed account of events."
                     ],
                     "subContentId": "f39e40a0-3122-4fbf-857f-594ec697ee36",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Professional counseling offers long-term solutions to crises.",
-                      "Emergency psychological support is only for children."
+                      "Practical help after a crisis may include linking a person with local services or trusted contacts.",
+                      "Practical help after a crisis may include linking a person with local services or trusted spectators."
                     ],
                     "subContentId": "4475dadd-cfc8-4278-8836-39661284e2d4",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Support from family can ease emotional strain.",
-                      "Prevention measures are unnecessary in crisis management."
+                      "Psychological first aid offers immediate practical support; it is not the same as long-term psychotherapy.",
+                      "Psychological first aid offers immediate practical support; it is not the same as long-term follow-up contact."
                     ],
                     "subContentId": "9c5e5c67-21fc-4c0e-8df9-d1af507e5d5c",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "What is the main goal of crisis intervention?",
+                    "question": "The first priority when someone faces immediate danger is ___, not a detailed account of events.",
                     "answers": [
-                      "To stabilize the affected person",
-                      "To punish individuals",
-                      "To cause emotional distress"
+                      "safety",
+                      "a diagnosis on the spot",
+                      "a complete interview"
                     ],
                     "subContentId": "d516847d-5ead-4bf2-8035-bb8dfdb7525d"
                   },
                   {
-                    "question": "What can be achieved through relaxation techniques?",
+                    "question": "If someone does not want to describe a crisis, psychological first aid recommends ___.",
                     "answers": [
-                      "Calm both mind and body",
-                      "Increase emotional strain",
-                      "Cause emotional imbalance"
+                      "respecting their choice",
+                      "insisting on a detailed account",
+                      "asking others to pressure them"
                     ],
                     "subContentId": "36dc9b62-bcf0-45db-8d08-0ca650741e82"
                   },
                   {
-                    "question": "Who offers psychological emergency support?",
+                    "question": "Practical help after a crisis may include linking a person with local services or trusted ___.",
                     "answers": [
-                      "Specially trained professionals",
-                      "Teachers",
-                      "Friends and family"
+                      "contacts",
+                      "spectators",
+                      "anonymous advertisers"
                     ],
                     "subContentId": "771df9b4-ceca-4108-bf07-c357d3ebb854"
                   },
                   {
-                    "question": "What is the role of conversation in crisis intervention?",
+                    "question": "A person in distress may need different help depending on their immediate ___.",
                     "answers": [
-                      "To sort through thoughts and feelings",
-                      "To make the crisis worse",
-                      "To avoid emotional issues"
+                      "needs",
+                      "favourite colour",
+                      "handwriting"
                     ],
                     "subContentId": "18cce578-a27d-4f7c-827e-7432c988aa3b"
                   },
                   {
-                    "question": "Which professionals help identify the deeper causes of a crisis?",
+                    "question": "Psychological first aid offers immediate practical support; it is not the same as long-term ___.",
                     "answers": [
-                      "Therapists and psychologists",
-                      "Family members",
-                      "Friends"
+                      "psychotherapy",
+                      "follow-up contact",
+                      "access to services"
                     ],
                     "subContentId": "dbca9999-9536-4062-91bb-4396140e3144"
                   },
                   {
-                    "question": "What is the purpose of preventive measures in crisis management?",
+                    "question": "Do not guarantee that everything will be fine; share ___ information about available help.",
                     "answers": [
-                      "To reduce the risk of crises",
-                      "To make the crisis worse",
-                      "To delay crisis intervention"
+                      "accurate",
+                      "invented",
+                      "overconfident"
                     ],
                     "subContentId": "620f12cb-0a5e-4a5f-adca-5a17a39791eb"
                   }

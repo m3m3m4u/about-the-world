@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Lava* - roca fundida que emerge del volcán\n*Erupción* - expulsión de lava, gases o cenizas\n*Ceniza* - partículas finas de roca volcánica\n*Placas tectónicas* - grandes bloques de la corteza terrestre",
+                "textField": "*Lava* - roca fundida que emerge del volcán\n*Erupción* - expulsión de lava, gases o cenizas\n*Ceniza* - partículas finas de roca volcánica\n*Placas tectónicas* - grandes fragmentos móviles de la litosfera",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Fertilidad* - capacidad del suelo para alimentar plantas\n*Acidificación* - aumento de acidez en el suelo\n*Nutrientes* - sustancias necesarias para el crecimiento vegetal\n*Minerales* - compuestos inorgánicos presentes en las rocas",
+                "textField": "*Fertilidad* - capacidad del suelo para aportar condiciones y nutrientes para el crecimiento vegetal\n*Acidificación* - aumento de acidez en el suelo\n*Nutrientes* - sustancias necesarias para el crecimiento vegetal\n*Minerales* - sustancias naturales sólidas con estructura ordenada",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*La lava destruye pueblos y campos ...* - ... causando daños extensos\n*Las cenizas caen sobre los cultivos ...* - ... afectando su crecimiento\n*Las erupciones alteran el clima ...* - ... provocando enfriamiento global",
+                "textField": "Una capa gruesa de ceniza puede dañar los cultivos al cubrir las hojas y reducir la *luz disponible*.\nLa ceniza puede contener minerales, pero estos no se convierten de inmediato en *nutrientes* que las plantas puedan absorber.\nCon el tiempo, la *meteorización* descompone los materiales volcánicos y contribuye a la formación del suelo.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Las plantas sufren por la lava ...* - ... y mueren rápidamente\n*Los suelos volcánicos son fértiles ...* - ... pero necesitan irrigación\n*Los agricultores deben adaptarse ...* - ... con medidas protectoras",
+                "textField": "La ceniza acumulada puede obstruir canales de *riego* y dificultar el suministro de agua a los cultivos.\nTras una caída de ceniza, los animales pueden verse afectados si comen *pastos* contaminados.\nEl enfriamiento temporal tras algunas grandes erupciones se debe sobre todo a los *aerosoles de sulfato* formados a partir de gases sulfurosos.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "La lava destruye plantas y animales cercanos.",
-                      "La lava enfría el suelo rápidamente."
+                      "Una capa gruesa de ceniza puede dañar los cultivos al cubrir las hojas y reducir la luz disponible.",
+                      "Una capa gruesa de ceniza puede dañar los cultivos al cubrir las hojas y reducir la cantidad de ceniza que cae."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Las cenizas pueden enriquecer el suelo.",
-                      "Los volcanes solo tienen efectos negativos."
+                      "Con el tiempo, la meteorización descompone los materiales volcánicos y contribuye a la formación del suelo.",
+                      "Con el tiempo, la subducción descompone los materiales volcánicos y contribuye a la formación del suelo."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Las erupciones influyen en el clima local.",
-                      "La ceniza no cambia la agricultura."
+                      "Tras una caída de ceniza, los animales pueden verse afectados si comen pastos contaminados.",
+                      "Tras una caída de ceniza, los animales pueden verse afectados si comen piensos almacenados en recipientes cerrados y limpios contaminados."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Dónde se forman los volcanes principalmente?",
+                    "question": "Una capa gruesa de ceniza puede dañar los cultivos al cubrir las hojas y reducir la ___.",
                     "answers": [
-                      "en los límites de placas tectónicas",
-                      "en el centro de los océanos",
-                      "en las ciudades grandes"
+                      "luz disponible",
+                      "cantidad de ceniza que cae",
+                      "presión en la cámara magmática"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué puede expulsar una erupción volcánica?",
+                    "question": "La ceniza puede contener minerales, pero estos no se convierten de inmediato en ___ que las plantas puedan absorber.",
                     "answers": [
-                      "lava, cenizas y gases",
-                      "hielo, fuego y agua",
-                      "animales, rocas y agua"
+                      "nutrientes",
+                      "placas tectónicas",
+                      "gases de escape"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Qué causan las cenizas sobre las plantas?",
+                    "question": "Con el tiempo, la ___ descompone los materiales volcánicos y contribuye a la formación del suelo.",
                     "answers": [
-                      "pueden sofocarlas",
-                      "las fortalecen siempre",
-                      "las enfrían"
+                      "meteorización",
+                      "subducción",
+                      "evaporación del magma"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Qué contienen las cenizas volcánicas?",
+                    "question": "La ceniza acumulada puede obstruir canales de ___ y dificultar el suministro de agua a los cultivos.",
                     "answers": [
-                      "minerales y nutrientes",
-                      "plásticos y metales",
-                      "agua y carbón"
+                      "riego",
+                      "navegación oceánica lejos del volcán",
+                      "ventilación de edificios"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Cómo afectan los gases volcánicos al clima?",
+                    "question": "Tras una caída de ceniza, los animales pueden verse afectados si comen ___ contaminados.",
                     "answers": [
-                      "pueden bloquear la radiación solar",
-                      "incrementan el oxígeno",
-                      "provocan terremotos"
+                      "pastos",
+                      "piensos almacenados en recipientes cerrados y limpios",
+                      "alimentos protegidos de toda exposición"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Qué deben hacer los agricultores?",
+                    "question": "El enfriamiento temporal tras algunas grandes erupciones se debe sobre todo a los ___ formados a partir de gases sulfurosos.",
                     "answers": [
-                      "adaptarse a las erupciones",
-                      "abandonar los cultivos",
-                      "plantar solo árboles"
+                      "aerosoles de sulfato",
+                      "bloques de lava depositados en la ladera",
+                      "vapores de riego"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

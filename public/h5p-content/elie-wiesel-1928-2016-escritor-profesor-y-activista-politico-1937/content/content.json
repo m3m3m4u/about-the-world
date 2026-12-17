@@ -247,7 +247,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "a7:a10\n*Fauvismo - Estilo artístico con énfasis en colores puros y vívidos* - \n*Cubismo - Tendencia artística que rompe con la perspectiva tradicional* - \n*Textura - Característica táctil y visual de una superficie en el arte* - \n*Simbolismo - Uso de símbolos para representar ideas o cualidades* -",
+                "textField": "*Sighet* - ¿En qué ciudad creció Elie Wiesel?\n*La noche* - ¿En qué obra relata su experiencia del Holocausto?\n*Francia* - ¿Dónde estudió tras la guerra según la biografía?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -341,7 +341,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Abstracto - Arte que no representa objetos de la realidad de manera directa* - \n*Cerámica - Arte de crear objetos de arcilla endurecida por el calor* - \n*Constelaciones - Serie famosa de obras de Joan Miró* - \n*Folklore - Tradición y cultura popular de una comunidad* -",
+                "textField": "*1986* - ¿Cuándo recibió el Premio Nobel de la Paz?\n*la indiferencia* - ¿Qué actitud combatió con su trabajo y su fundación?\n*enseñanza del Holocausto* - ¿Qué tarea educativa forma parte de su legado?",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -435,7 +435,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Joan Miró nació en Barcelona ...* - ... el 20 de abril de 1893.\n*Estudió en la Escuela de Bellas ...* - ... Artes de Barcelona.\n*Miró fue influido por el surrealismo ...* - ... y el cubismo.",
+                "textField": "Elie Wiesel creció en *Sighet*.\nSu testimonio sobre el Holocausto se titula *La noche*.\nDespués de la guerra estudió en *Francia*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -529,7 +529,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Sus obras incluyen texturas ...* - ... y materiales no convencionales.\n*Miró expandió los límites ...* - ... del surrealismo.\n*Recibió reconocimientos y ...* - ... exposiciones internacionales.\n*Su legado sigue inspirando ...* - ... a artistas contemporáneos.",
+                "textField": "El Premio Nobel de la Paz le fue concedido en *1986*.\nLa fundación se creó, entre otros fines, para combatir *la indiferencia*.\nEl texto destaca su compromiso con la *enseñanza del Holocausto*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -635,32 +635,32 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Miró es conocido por su estilo surrealista y abstracto.",
-                      "Joan Miró nunca experimentó con técnicas no convencionales."
+                      "Elie Wiesel creció en Sighet.",
+                      "Elie Wiesel creció en París."
                     ],
                     "subContentId": "77503ced-0c21-4100-a88b-17e2ad363dda",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Contribuyó al arte con pinturas, esculturas y cerámicas.",
-                      "Su estilo se mantuvo constante a lo largo de su carrera."
+                      "Su testimonio sobre el Holocausto se titula La noche.",
+                      "Su testimonio sobre el Holocausto se titula El extranjero."
                     ],
                     "subContentId": "9f6bfada-edf4-4c9e-9c2b-8253fdc7eb11",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Su primera exposición individual fue en Barcelona en 1918.",
-                      "Miró no tuvo influencia en la cultura popular."
+                      "Después de la guerra estudió en Francia.",
+                      "Después de la guerra estudió en Canadá."
                     ],
                     "subContentId": "1b8a32ed-a5de-4b2b-8df1-98849d5e2e8f",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Incorporó elementos de la cultura catalana en su obra.",
-                      "Rechazó la abstracción y el simbolismo en su arte."
+                      "El Premio Nobel de la Paz le fue concedido en 1986.",
+                      "El Premio Nobel de la Paz le fue concedido en 1976."
                     ],
                     "subContentId": "0802b685-f86f-493b-b0fd-3a45664cc4fb",
                     "tip": ""
@@ -756,62 +756,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿En qué ciudad nació Joan Miró?",
+                    "question": "¿En qué ciudad creció Elie Wiesel?",
                     "answers": [
-                      "Barcelona",
-                      "Madrid",
+                      "Sighet",
                       "París",
-                      "Roma"
+                      "Budapest"
                     ],
                     "subContentId": "00acc294-9db6-4817-9b4c-7b7f65ed8c53"
                   },
                   {
-                    "question": "¿Qué movimiento artístico influenció fuertemente a Miró?",
+                    "question": "¿En qué obra relata su experiencia del Holocausto?",
                     "answers": [
-                      "Surrealismo",
-                      "Impresionismo",
-                      "Realismo",
-                      "Expresionismo"
+                      "La noche",
+                      "El extranjero",
+                      "El hombre en busca de sentido"
                     ],
                     "subContentId": "1821c98e-2d34-49ff-b3bd-cda6d7eb66fd"
                   },
                   {
-                    "question": "¿Cuál es una serie famosa de Miró?",
+                    "question": "¿Dónde estudió tras la guerra según la biografía?",
                     "answers": [
-                      "Constelaciones",
-                      "Naturalezas muertas",
-                      "Paisajes urbanos",
-                      "Retratos"
+                      "Francia",
+                      "Canadá",
+                      "España"
                     ],
                     "subContentId": "5a1278e0-8a24-4df8-bda8-de6d11710137"
                   },
                   {
-                    "question": "¿Qué técnica es notable en la obra de Miró?",
+                    "question": "¿Cuándo recibió el Premio Nobel de la Paz?",
                     "answers": [
-                      "Uso de texturas y materiales inusuales",
-                      "Pinceladas gruesas",
-                      "Dibujo detallado",
-                      "Pintura al óleo tradicional"
+                      "1986",
+                      "1976",
+                      "1996"
                     ],
                     "subContentId": "50f9a071-c16f-474b-8cb3-b25af4a50663"
                   },
                   {
-                    "question": "¿Dónde se encuentra la Fundación Joan Miró?",
+                    "question": "¿Qué actitud combatió con su trabajo y su fundación?",
                     "answers": [
-                      "Barcelona",
-                      "Madrid",
-                      "Londres",
-                      "Nueva York"
+                      "la indiferencia",
+                      "la investigación histórica",
+                      "la tolerancia"
                     ],
                     "subContentId": "9b8fee9d-a941-44e4-b0e7-e5aafb665e2d"
                   },
                   {
-                    "question": "¿En qué se destacó Miró además de la pintura?",
+                    "question": "¿Qué tarea educativa forma parte de su legado?",
                     "answers": [
-                      "Escultura y cerámica",
-                      "Fotografía",
-                      "Arquitectura",
-                      "Música"
+                      "enseñanza del Holocausto",
+                      "enseñanza de la arquitectura",
+                      "conservación de monumentos medievales"
                     ],
                     "subContentId": "eb328658-24dc-4912-8c0b-8afebe513412"
                   }

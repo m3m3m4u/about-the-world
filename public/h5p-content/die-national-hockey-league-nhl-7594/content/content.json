@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Montreal Canadiens spielen ...* - ... in der NHL seit 1917.\n*Die Teams treffen ...* - ... innerhalb der Division häufiger aufeinander.\n*Wayne Gretzky hält ...* - ... den Rekord für Punkte pro Spiel.",
+                "textField": "Die NHL ist eine Profiliga für *Eishockey*.\nSeit der Saison 2026/27 umfasst die NHL-Hauptrunde pro Team *84 Spiele*.\nDie Hart Trophy geht an den für sein Team *wertvollsten* Spieler der Hauptrunde.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Alexander Ovechkin erzielte ...* - ... 895 Tore in der NHL-Karriere.\n*Jedes Team besitzt ...* - ... ein eigenes Stadion für Heimspiele.\n*Die Play-offs beginnen ...* - ... nach der regulären Saisonzeit.",
+                "textField": "Die NHL wurde im Jahr *1917* gegründet.\nUm den *Stanley Cup* spielen die Teams in den Play-offs.\nDie NHL hat mit der Eastern und der Western Conference *zwei* große Gruppen.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Die NHL wurde 1917 gegründet.",
-                      "Die NHL wurde in den USA gegründet."
+                      "Die NHL ist eine Profiliga für Eishockey.",
+                      "Die NHL ist eine Profiliga für Feldhockey."
                     ],
                     "subContentId": "d36e1ee1-2720-4705-bdcb-88e2426dde9e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Frank Calder war erster Präsident der Liga.",
-                      "Es gibt nur 10 Teams in Kanada."
+                      "Seit der Saison 2026/27 umfasst die NHL-Hauptrunde pro Team 84 Spiele.",
+                      "Seit der Saison 2026/27 umfasst die NHL-Hauptrunde pro Team 82 Spiele."
                     ],
                     "subContentId": "fa35c46c-b88b-4807-864d-96d01ab83d46",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Die NHL hat heute 32 Teams.",
-                      "Der Stanley Cup wird jährlich an alle Teams vergeben."
+                      "Die Hart Trophy geht an den für sein Team wertvollsten Spieler der Hauptrunde.",
+                      "Die Hart Trophy geht an den für sein Team jüngsten Spieler der Hauptrunde."
                     ],
                     "subContentId": "5908d887-2266-41a3-917a-e33b4f0fa001",
                     "tip": ""
@@ -706,47 +706,47 @@
                     "subContentId": "0e92f739-07c7-4224-a035-384b3d7c326d"
                   },
                   {
-                    "question": "Wie viele Teams hat die NHL aktuell?",
+                    "question": "Die NHL ist eine Profiliga für ___.",
                     "answers": [
-                      "32",
-                      "30",
-                      "28"
+                      "Eishockey",
+                      "Feldhockey",
+                      "Baseball"
                     ],
                     "subContentId": "5bf1f39e-d0ab-4634-ae7a-c96c10e4981c"
                   },
                   {
-                    "question": "Wer gewann den Stanley Cup 2023-24?",
+                    "question": "Den Stanley Cup der Saison 2023/24 gewannen die ___.",
                     "answers": [
                       "Florida Panthers",
-                      "Montreal Canadiens",
-                      "Boston Bruins"
+                      "Edmonton Oilers",
+                      "New York Rangers"
                     ],
                     "subContentId": "ed525918-a192-4ea3-a2bc-c9034100251c"
                   },
                   {
-                    "question": "In welche Conferences ist die NHL unterteilt?",
+                    "question": "Die Teams der NHL sind in Eastern und Western ___ aufgeteilt.",
                     "answers": [
-                      "Eastern und Western",
-                      "Nord und Süd",
-                      "Osten und Westen"
+                      "Conference",
+                      "Division",
+                      "Play-offs"
                     ],
                     "subContentId": "2cfd172a-a715-4651-9ee3-b57a84777cfb"
                   },
                   {
-                    "question": "Wie viele Spiele spielt jedes Team regulär?",
+                    "question": "Seit der Saison 2026/27 umfasst die NHL-Hauptrunde pro Team ___.",
                     "answers": [
-                      "82",
-                      "70",
-                      "90"
+                      "84 Spiele",
+                      "82 Spiele",
+                      "72 Spiele"
                     ],
                     "subContentId": "308d73b6-285f-4f6e-9067-c65651145330"
                   },
                   {
-                    "question": "Wer bekommt die Hart Trophy?",
+                    "question": "Die Hart Trophy geht an den für sein Team ___ Spieler der Hauptrunde.",
                     "answers": [
-                      "wertvollster Spieler",
-                      "bester Torhüter",
-                      "Meisttorschütze"
+                      "wertvollsten",
+                      "jüngsten",
+                      "fairsten"
                     ],
                     "subContentId": "a484b3ce-9fbb-4ea4-bf20-526442a27c06"
                   }

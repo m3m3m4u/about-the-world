@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Gesundheitssystem* - Organisation für medizinische Versorgung\n*Krankenversicherung* - finanzielle Absicherung gegen Krankheitskosten\n*Private Krankenversicherung* - Versicherung über Arbeitgeber oder selbstständig\n*Vorerkrankung* - bestehende Krankheit vor Versicherungsabschluss",
+                "textField": "*Gesundheitssystem* - Organisation für medizinische Versorgung\n*Krankenversicherung* - finanzielle Absicherung gegen Krankheitskosten\n*Private Krankenversicherung* - Absicherung über private Anbieter, etwa über einen Arbeitgeber oder individuell abgeschlossen\n*Vorerkrankung* - bestehende Krankheit vor Versicherungsabschluss",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Medicare* - staatliches Programm für Menschen über 65\n*Medicaid* - staatliche Hilfe für Menschen mit geringem Einkommen\n*Obamacare* - Gesundheitsreform von 2010 in den USA\n*Infrastruktur* - Einrichtungen und Ausstattung für medizinische Versorgung",
+                "textField": "*Medicare* - Bundesprogramm vor allem für Menschen ab 65 sowie bestimmte anspruchsberechtigte jüngere Menschen\n*Medicaid* - gemeinsames Programm von Bund und Bundesstaaten für anspruchsberechtigte Menschen, insbesondere bei geringem Einkommen\n*Obamacare* - Gesundheitsreform von 2010 in den USA\n*Infrastruktur* - Einrichtungen und Ausstattung für medizinische Versorgung",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Das Gesundheitssystem in den USA ...* - ... ist sehr teuer.\n*Private Versicherungen entscheiden oft ...* - ... welche Ärzte man besuchen darf.\n*Arbeitgeber bieten den Mitarbeitern ...* - ... Krankenversicherungen als Zusatzleistung an.",
+                "textField": "Medicare richtet sich überwiegend an Menschen ab 65 Jahren, deckt aber unter bestimmten Bedingungen auch *jüngere Menschen mit bestimmten Behinderungen* ab.\nSeit dem Steuerjahr 2019 ist die frühere Bundesstrafe bei fehlender Krankenversicherung *auf null gesetzt*.\nBei ACA-Marktplatzplänen dürfen Versicherer wegen einer Vorerkrankung weder die Aufnahme *verweigern noch höhere Beiträge verlangen*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Vorerkrankungen machen es schwer ...* - ... eine Versicherung zu bekommen.\n*Medicare unterstützt ältere Menschen ...* - ... ab 65 Jahren in den USA.\n*Medicaid hilft Bürgern ...* - ... mit niedrigem Einkommen und Kindern.",
+                "textField": "*Medicaid* kann Menschen mit niedrigem Einkommen absichern; Details hängen vom Bundesstaat ab.\nEin Teil der Krankenversicherungen in den USA wird über *Arbeitgeber* angeboten.\nEinige *Bundesstaaten* haben eigene Vorschriften zur Versicherungspflicht.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Viele Amerikaner haben eine private Krankenversicherung.",
-                      "Alle Amerikaner haben eine staatliche Versicherung."
+                      "Medicare richtet sich überwiegend an Menschen ab 65 Jahren, deckt aber unter bestimmten Bedingungen auch jüngere Menschen mit bestimmten Behinderungen ab.",
+                      "Medicare richtet sich überwiegend an Menschen ab 65 Jahren, deckt aber unter bestimmten Bedingungen auch alle Kinder unabhängig vom Anspruch ab."
                     ],
                     "subContentId": "9c2810bb-2711-416c-8c5d-9ea4dd585f14",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Arbeitgeber bieten oft Krankenversicherungen an.",
-                      "Krankenhäuser behandeln keine Notfälle ohne Versicherung."
+                      "Seit dem Steuerjahr 2019 ist die frühere Bundesstrafe bei fehlender Krankenversicherung auf null gesetzt.",
+                      "Seit dem Steuerjahr 2019 ist die frühere Bundesstrafe bei fehlender Krankenversicherung für alle erhöht."
                     ],
                     "subContentId": "110f84bc-d48f-44b3-8436-2fff89147afc",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Medicare ist für Menschen über 65 Jahre.",
-                      "Die Gesundheitsreform wurde 2005 beschlossen."
+                      "Bei ACA-Marktplatzplänen dürfen Versicherer wegen einer Vorerkrankung weder die Aufnahme verweigern noch höhere Beiträge verlangen.",
+                      "Bei ACA-Marktplatzplänen dürfen Versicherer wegen einer Vorerkrankung die versicherte Person jederzeit ausschließen."
                     ],
                     "subContentId": "c785373a-3f1f-49ed-b81b-e7256c8e9661",
                     "tip": ""
@@ -697,38 +697,38 @@
                 },
                 "choices": [
                   {
-                    "question": "Welche Versicherung schützt vor hohen Krankheitskosten?",
+                    "question": "In den USA kann Krankenversicherung unter anderem über ___ organisiert sein.",
                     "answers": [
-                      "Private Krankenversicherung",
-                      "Medicare",
-                      "Medicaid"
+                      "Arbeitgeber, individuelle Verträge oder öffentliche Programme",
+                      "ein einziges öffentliches Programm für alle Einwohner",
+                      "ausschließlich eine private Police ohne Arbeitgeber"
                     ],
                     "subContentId": "c0663d1b-3db7-441e-bb1a-594351a55d70"
                   },
                   {
-                    "question": "Wer erhält Medicare?",
+                    "question": "Medicare richtet sich überwiegend an Menschen ab 65 Jahren, deckt aber unter bestimmten Bedingungen auch ___ ab.",
                     "answers": [
-                      "Menschen über 65 Jahre",
-                      "Kinder",
-                      "Arbeiter"
+                      "jüngere Menschen mit bestimmten Behinderungen",
+                      "alle Kinder unabhängig vom Anspruch",
+                      "nur Personen mit einer privaten Versicherung"
                     ],
                     "subContentId": "54615649-46c9-4de4-a0cd-2878444994ba"
                   },
                   {
-                    "question": "Wie viele Amerikaner hatten 2008 keine Versicherung?",
+                    "question": "Die Quote der nicht versicherten Menschen sollte man nur mit ___ vergleichen.",
                     "answers": [
-                      "45,7 Millionen",
-                      "20 Millionen",
-                      "60 Millionen"
+                      "demselben Bezugsjahr und einer vergleichbaren Erhebungsmethode",
+                      "der Anzahl aller Krankenhäuser ohne weiteren Kontext",
+                      "der Fläche der Bundesstaaten ohne Bevölkerungsdaten"
                     ],
                     "subContentId": "bfd20a52-a8da-4bbc-8290-593f4394efd5"
                   },
                   {
-                    "question": "Was regelt Obamacare seit 2014?",
+                    "question": "Seit dem Steuerjahr 2019 ist die frühere Bundesstrafe bei fehlender Krankenversicherung ___.",
                     "answers": [
-                      "Fast alle Bürger müssen versichert sein",
-                      "Alle Krankenhäuser werden privat",
-                      "Medicare endet"
+                      "auf null gesetzt",
+                      "für alle erhöht",
+                      "auf Medicare-Versicherte ausgeweitet"
                     ],
                     "subContentId": "09f3fe22-d400-4efd-b17a-fbeaf1515c30"
                   },
@@ -742,11 +742,11 @@
                     "subContentId": "b60ef896-d1f1-4a0d-aec1-fd524e01ba6b"
                   },
                   {
-                    "question": "Welche Versicherung prüfen Vorerkrankungen?",
+                    "question": "Bei ACA-Marktplatzplänen dürfen Versicherer wegen einer Vorerkrankung ___.",
                     "answers": [
-                      "Private Krankenversicherung",
-                      "Medicare",
-                      "Obamacare"
+                      "weder die Aufnahme verweigern noch höhere Beiträge verlangen",
+                      "die versicherte Person jederzeit ausschließen",
+                      "stets einen Risikoaufschlag verlangen"
                     ],
                     "subContentId": "188bcdaa-6b1d-4d75-859a-91124884be78"
                   }

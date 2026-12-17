@@ -211,7 +211,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Aeropuerto* - lugar donde despegan y aterrizan aviones\n*Terminal* - edificio para pasajeros y servicios aeroportuarios\n*Pista de aterrizaje* - zona para que aviones aterricen\n*Pista de rodaje* - camino para mover aviones en aeropuerto",
+                "textField": "*Aeropuerto* - lugar donde despegan y aterrizan aviones\n*Terminal* - edificio para pasajeros y servicios aeroportuarios\n*Pista de aterrizaje* - superficie donde despegan y aterrizan las aeronaves\n*Pista de rodaje* - camino para mover aviones en aeropuerto",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -305,7 +305,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Carga* - mercancías transportadas en aviones\n*Controles de seguridad* - inspecciones para evitar riesgos\n*Tecnología avanzada* - sistemas modernos para facilitar operaciones\n*CO2* - gas contaminante emitido por aviones",
+                "textField": "*Carga* - mercancías transportadas en aviones\n*Controles de seguridad* - inspecciones para evitar riesgos\n*Tecnología avanzada* - sistemas modernos para facilitar operaciones\n*CO2* - dióxido de carbono, un gas de efecto invernadero emitido al quemar combustible",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -399,7 +399,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*El aeropuerto conecta ...* - ... diferentes medios de transporte.\n*Los viajeros pasan ...* - ... por estrictos controles de seguridad.\n*El transporte aéreo ...* - ... es rápido para productos perecederos.",
+                "textField": "Un aeropuerto donde confluyen rutas y los pasajeros cambian de vuelo funciona como un *nodo de conexiones*.\nLa parte del aeropuerto en la que los viajeros facturan y acceden a las puertas de embarque es la *terminal*.\nUn autobús o tren que une un aeropuerto con la ciudad mejora su *acceso terrestre*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -493,7 +493,7 @@
                 "a11yCheck": "Comprueba las respuestas. Las respuestas se marcarán como correctas, incorrectas o sin respuesta.",
                 "a11yShowSolution": "Mostrar la solución. El trabajo será calificado con su solución correcta.",
                 "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo.",
-                "textField": "*Los aeropuertos ofrecen ...* - ... tiendas y restaurantes a viajeros.\n*La contaminación aérea ...* - ... afecta al medio ambiente local.\n*La tecnología moderna ...* - ... facilita operaciones y comunicación aérea.",
+                "textField": "El envío de productos perecederos de alto valor es un uso habitual de la *carga aérea* cuando el tiempo de entrega es decisivo.\nEl paso de aeronaves puede afectar a los vecindarios cercanos por el *ruido*.\nSeparar los pasajeros en tránsito de quienes tienen la ciudad como destino permite medir cuántos hacen una *conexión entre vuelos*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -599,24 +599,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Los aeropuertos conectan aviones, trenes y autobuses.",
-                      "Los aeropuertos no tienen impacto en la economía."
+                      "Un aeropuerto donde confluyen rutas y los pasajeros cambian de vuelo funciona como un nodo de conexiones.",
+                      "Un aeropuerto donde confluyen rutas y los pasajeros cambian de vuelo funciona como un destino sin vuelos de enlace."
                     ],
                     "subContentId": "cf133448-9948-4c04-9c59-c8619cf52607",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los aeropuertos facilitan el comercio de productos perecederos.",
-                      "No existe tecnología en la comunicación con controladores."
+                      "Un autobús o tren que une un aeropuerto con la ciudad mejora su acceso terrestre.",
+                      "Un autobús o tren que une un aeropuerto con la ciudad mejora su alcance de vuelo."
                     ],
                     "subContentId": "8df68063-f14a-4a77-9e32-c7134ddae32e",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Los controles de seguridad incluyen inspección de bolsos.",
-                      "Los aeropuertos no reciben pasajeros internacionales."
+                      "El paso de aeronaves puede afectar a los vecindarios cercanos por el ruido.",
+                      "El paso de aeronaves puede afectar a los vecindarios cercanos por el cambio en la zona horaria."
                     ],
                     "subContentId": "f5627a33-74ab-433b-b64c-caa634150e6b",
                     "tip": ""
@@ -712,56 +712,56 @@
                 },
                 "choices": [
                   {
-                    "question": "¿Cuál es la función principal de un aeropuerto?",
+                    "question": "Un aeropuerto donde confluyen rutas y los pasajeros cambian de vuelo funciona como un ___.",
                     "answers": [
-                      "lugar para despegar y aterrizar aviones",
-                      "estacionamiento para vehículos",
-                      "terminal de trenes y autobuses"
+                      "nodo de conexiones",
+                      "destino sin vuelos de enlace",
+                      "centro únicamente ferroviario"
                     ],
                     "subContentId": "796a3bf1-81b2-441e-9a60-a4a8fab96747"
                   },
                   {
-                    "question": "¿Qué medios de transporte conectan los aeropuertos?",
+                    "question": "La parte del aeropuerto en la que los viajeros facturan y acceden a las puertas de embarque es la ___.",
                     "answers": [
-                      "aviones, trenes y autobuses",
-                      "solo aviones",
-                      "solo autobuses"
+                      "terminal",
+                      "pista de rodaje",
+                      "torre de control"
                     ],
                     "subContentId": "a7ea2b2e-026b-4c43-83b8-685947278a3c"
                   },
                   {
-                    "question": "¿Cuáles aeropuertos son centros neurálgicos?",
+                    "question": "Un autobús o tren que une un aeropuerto con la ciudad mejora su ___.",
                     "answers": [
-                      "Dubái, Frankfurt y Hong Kong",
-                      "París, Roma y Madrid",
-                      "Buenos Aires, Lima y Santiago"
+                      "acceso terrestre",
+                      "alcance de vuelo",
+                      "capacidad de pista"
                     ],
                     "subContentId": "c5b5ffc0-4783-4bc5-9a59-564670bcf947"
                   },
                   {
-                    "question": "¿Por qué el transporte aéreo es importante para el comercio?",
+                    "question": "El envío de productos perecederos de alto valor es un uso habitual de la ___ cuando el tiempo de entrega es decisivo.",
                     "answers": [
-                      "permite entrega rápida de productos",
-                      "es el transporte más barato",
-                      "solo transporta pasajeros"
+                      "carga aérea",
+                      "navegación de recreo",
+                      "distribución exclusivamente local"
                     ],
                     "subContentId": "e37a96bd-6882-421e-a0e6-5a1dbc6f8f6d"
                   },
                   {
-                    "question": "¿Qué se revisa en los controles de seguridad?",
+                    "question": "El paso de aeronaves puede afectar a los vecindarios cercanos por el ___.",
                     "answers": [
-                      "equipaje y pasajeros",
-                      "solo pasaportes",
-                      "solo tickets"
+                      "ruido",
+                      "cambio en la zona horaria",
+                      "aumento directo del nivel del mar"
                     ],
                     "subContentId": "85dfcf4d-bf74-4e6a-b6f2-e137196b5d2f"
                   },
                   {
-                    "question": "¿Cuál es un desafío futuro para los aeropuertos?",
+                    "question": "Separar los pasajeros en tránsito de quienes tienen la ciudad como destino permite medir cuántos hacen una ___.",
                     "answers": [
-                      "ser más ecológicos",
-                      "cerrar terminales",
-                      "reducir número de vuelos"
+                      "conexión entre vuelos",
+                      "entrega por carretera",
+                      "compra en la terminal"
                     ],
                     "subContentId": "aade5e73-6ec0-48ad-8157-971bd55c725c"
                   }

@@ -207,7 +207,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Bundesstaat* - Teil der USA mit eigener Regierung\n*Bundesdistrikt* - Gebiet ohne Bundesstaatenstatus\n*Exekutive* - ausführende Gewalt der Regierung\n*Legislative* - gesetzgebende Gewalt der Regierung",
+                "textField": "*Bundesstaat* - Teil der USA mit eigener Regierung\n*Bundesdistrikt* - Gebiet ohne Bundesstaatenstatus\n*Exekutive* - ausführende Staatsgewalt, insbesondere Regierung und Verwaltung\n*Legislative* - gesetzgebende Gewalt der Regierung",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -299,7 +299,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Judikative* - richterliche Gewalt im Staat\n*Föderalismus* - Aufteilung von Macht zwischen Bund und Ländern\n*Verfassung* - grundlegende Regeln eines Staates\n*Gouverneur* - Leiter eines Bundesstaates",
+                "textField": "*Judikative* - richterliche Gewalt im Staat\n*Föderalismus* - Aufteilung von Macht zwischen Bund und Ländern\n*Verfassung* - grundlegende Regeln eines Staates\n*Gouverneur* - Amtsbezeichnung für das gewählte Oberhaupt der Exekutive eines US-Bundesstaates",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -391,7 +391,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Die Bundesregierung regelt den Handel ...* - ... zwischen allen Staaten.\n*Jeder Bundesstaat hat eine eigene ...* - ... Verfassung und Regierung.\n*Der Kongress kann Gesetze ...* - ... in bestimmten Bereichen erlassen.",
+                "textField": "An der Spitze der Exekutive eines Bundesstaates steht in der Regel der *Gouverneur oder die Gouverneurin*.\nDie Durchführung von Gesetzen ist eine Aufgabe der *Exekutive*.\nAn der Spitze der Bundesgerichtsbarkeit der USA steht der *Supreme Court*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -483,7 +483,7 @@
                 "a11yCheck": "Die Antworten überprüfen. Die Eingaben werden als richtig, falsch oder unbeantwortet markiert.",
                 "a11yShowSolution": "Die Lösung anzeigen. Die richtigen Lösungen werden in der Aufgabe angezeigt.",
                 "a11yRetry": "Die Aufgabe wiederholen. Alle Eingaben werden zurückgesetzt und die Aufgabe wird erneut gestartet.",
-                "textField": "*Bundesgerichte entscheiden über Fälle ...* - ... die das Bundesrecht betreffen.\n*Bundesstaaten erkennen die Entscheidungen ...* - ... anderer Staaten gegenseitig an.\n*Kalifornien hat strenge Regeln ...* - ... für den Umweltschutz eingeführt.",
+                "textField": "Föderalismus verteilt *Zuständigkeiten* zwischen Bund und Bundesstaaten.\nWashington, D.C. ist ein *Bundesdistrikt* und kein Bundesstaat.\nDie gesetzgebende Gewalt heißt *Legislative*.",
                 "media": {
                   "disableImageZooming": false
                 }
@@ -586,24 +586,24 @@
                 "summaries": [
                   {
                     "summary": [
-                      "Die USA bestehen aus 50 Bundesstaaten.",
-                      "Washington, D.C. ist ein Bundesstaat."
+                      "An der Spitze der Exekutive eines Bundesstaates steht in der Regel der Gouverneur oder die Gouverneurin.",
+                      "An der Spitze der Exekutive eines Bundesstaates steht in der Regel der US-Vizepräsident oder die US-Vizepräsidentin."
                     ],
                     "subContentId": "e0b494de-1dc7-4179-9310-bf4545947869",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Washington, D.C. ist die Hauptstadt der USA.",
-                      "Alle Bundesstaaten haben eine Einkammerregierung."
+                      "Die Durchführung von Gesetzen ist eine Aufgabe der Exekutive.",
+                      "Die Durchführung von Gesetzen ist eine Aufgabe der Legislative."
                     ],
                     "subContentId": "06d947db-3d39-40b9-894f-48c83173f015",
                     "tip": ""
                   },
                   {
                     "summary": [
-                      "Nebraska hat ein Einkammerparlament.",
-                      "Die Bundesregierung regelt keine internationalen Handelsgeschäfte."
+                      "An der Spitze der Bundesgerichtsbarkeit der USA steht der Supreme Court.",
+                      "An der Spitze der Bundesgerichtsbarkeit der USA steht der US-Senat."
                     ],
                     "subContentId": "2a70ea34-e507-4f21-8ef2-6b209b4a5687",
                     "tip": ""
@@ -706,29 +706,29 @@
                     "subContentId": "1309f86e-c68a-437b-b0be-5a7dd5b1188b"
                   },
                   {
-                    "question": "Wer leitet einen Bundesstaat?",
+                    "question": "An der Spitze der Exekutive eines Bundesstaates steht in der Regel der ___.",
                     "answers": [
-                      "Gouverneur",
-                      "Präsident",
-                      "Kongressmitglied"
+                      "Gouverneur oder die Gouverneurin",
+                      "US-Vizepräsident oder die US-Vizepräsidentin",
+                      "Mehrheitsführer oder die Mehrheitsführerin im US-Senat"
                     ],
                     "subContentId": "9f000d1b-3fb5-40cc-bcc4-79e7e5f0d294"
                   },
                   {
-                    "question": "Was regelt die Exekutive?",
+                    "question": "Die Durchführung von Gesetzen ist eine Aufgabe der ___.",
                     "answers": [
-                      "Ausführung von Gesetzen",
-                      "Gesetzgebung",
-                      "Gerichtsurteile"
+                      "Exekutive",
+                      "Legislative",
+                      "Judikative"
                     ],
                     "subContentId": "aef9d2fe-fe7f-495f-9fbf-bffd9c5f4d99"
                   },
                   {
-                    "question": "Welche Stadt ist kein Bundesstaat?",
+                    "question": "Washington, D.C. ist ein ___.",
                     "answers": [
-                      "Washington, D.C.",
-                      "Texas",
-                      "Kalifornien"
+                      "Bundesdistrikt",
+                      "Bundesstaat",
+                      "County in Maryland"
                     ],
                     "subContentId": "332f4b12-895c-4c16-a3c2-adaa9336e408"
                   },
@@ -742,11 +742,11 @@
                     "subContentId": "e6dabbb5-6cc6-409a-9c06-efc970ddc520"
                   },
                   {
-                    "question": "Wer entscheidet über Verfassungsfragen?",
+                    "question": "An der Spitze der Bundesgerichtsbarkeit der USA steht der ___.",
                     "answers": [
-                      "Oberster Gerichtshof",
-                      "Bundesparlament",
-                      "Kongress"
+                      "Supreme Court",
+                      "US-Senat",
+                      "Bundeskongress"
                     ],
                     "subContentId": "ed7ee96a-a5aa-4252-83d0-7135f26f5125"
                   }
