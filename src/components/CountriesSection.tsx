@@ -262,12 +262,12 @@ export function CountriesSection({ initialContinentId }: CountriesSectionProps =
             </Link>
           </div>
 
-          {/* Horizontale Länder-Auswahlleiste (Tabs / Pills) */}
+          {/* Länder-Auswahlleiste (Tabs / Pills, mehrzeilig ohne Scrollbar) */}
           <div style={{
             display: 'flex',
+            flexWrap: 'wrap',
             gap: 8,
-            overflowX: 'auto',
-            paddingBottom: 8,
+            paddingBottom: 12,
             paddingTop: 4,
             borderBottom: '1px solid var(--border-light)'
           }}>
