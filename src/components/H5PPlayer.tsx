@@ -41,7 +41,7 @@ interface H5PFrameWindow extends Window {
     instances?: { getCurrentState?: () => unknown }[];
     externalDispatcher?: {
       on(type: 'xAPI', listener: (event: XapiEvent) => void): void;
-      off(type: 'xAPI', listener: (event: XapiEvent) => void): void;
+      off(type: 'xAPI', listener?: (event: XapiEvent) => void): void;
     };
   };
 }
@@ -227,7 +227,16 @@ export function H5PPlayer({ module, showTitle = false, onComplete }: H5PPlayerPr
             clearInterval(attachRetry);
             clearTimeout(stopAttaching);
             dispatcher.on('xAPI', handleXapi);
-            detachListener = () => dispatcher.off('xAPI', handleXapi);
+            detachListener = () => {
+              try {
+                // Omit the parent-realm listener argument because H5P's iframe EventDispatcher.off
+                // uses `instanceof Function` from the iframe realm, which throws for cross-realm functions.
+                // This iframe is immediately torn down by container.replaceChildren() on cleanup.
+                dispatcher.off('xAPI');
+              } catch {
+                // Ignore if the iframe has already been detached or navigated away.
+              }
+            };
           };
 
           attachRetry = setInterval(attachListeners, 100);
