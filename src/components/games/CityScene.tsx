@@ -54,12 +54,16 @@ function Landscape({ grid }: { grid: GridCell[][] }) {
 }
 
 export default function CityScene({
+  showGrid,
+  controls,
   grid,
   selected,
   rotate,
   onCell,
   remove,
 }: {
+  showGrid: boolean;
+  controls: React.RefObject<import('three-stdlib').OrbitControls | null>;
   grid: GridCell[][];
   selected: BuildingType | null;
   rotate: number;
@@ -82,13 +86,14 @@ export default function CityScene({
         <Landscape grid={grid} />
       </CityGraphicsScene>
       <OrbitControls
+        ref={controls}
         makeDefault
         maxPolarAngle={1.35}
         minDistance={3}
         maxDistance={54}
         mouseButtons={{ LEFT: MOUSE.PAN, MIDDLE: MOUSE.DOLLY, RIGHT: MOUSE.ROTATE }}
       />
-      {(selected || remove) && (
+      {(showGrid || selected || remove) && (
         <Grid
           args={[size, size]}
           position={[0, 0.023, 0]}

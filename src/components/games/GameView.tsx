@@ -2,18 +2,29 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import dynamic from 'next/dynamic';
 import Link from 'next/link';
-import { ArrowLeft, Coins, RotateCw, X, ChevronRight } from 'lucide-react';
+import {
+  ArrowLeft,
+  Coins,
+  RotateCw,
+  X,
+  Hammer,
+  Trash2,
+  Grid2X2,
+  BarChart3,
+  Camera,
+  Wheat,
+  LandPlot,
+  RotateCcw,
+} from 'lucide-react';
 import type { OrbitControls } from 'three-stdlib';
 import type { Language } from '@/types';
 import { useLanguage } from '@/context/LanguageContext';
-import { buildingData } from '../arena/digitalarena/buildingData';
 import type { BuildingType } from '../arena/digitalarena/types';
-import { FARM_CATALOG } from '../farmarena/core/farmCatalog';
 import { getFieldBuyCost, getPurchasedFieldCount } from '../farmarena/core/farmTerritory';
 import type { FarmItemType } from '../farmarena/core/types';
 import { FARM_LANDSCAPE_THEME } from '../farmarena/core/farmThemes';
 import { label, type Label } from './labels';
-import { cityNames, farmNames, itemIndex } from './items';
+import BuildCatalog, { cityTabs, itemName, type Tab } from './BuildCatalog';
 import { play, prices, stats, start, type Game, type World } from './engine';
 import styles from './game.module.css';
 
@@ -21,49 +32,13 @@ const CityScene = dynamic(() => import('./CityScene'), { ssr: false });
 const FarmScene = dynamic(() => import('../farmarena/FarmCanvasScene'), { ssr: false });
 const noop = () => {};
 
-const preview: Record<string, string> = {
-  'type-a': 'red-house',
-  'city-library': 'library',
-  'city-market': 'market',
-  'industry-solar-workshop': 'solar-workshop',
-  'road-slant': 'road-slant-high',
-  'road-slant-down': 'road-slant-high',
-  'park-fountain': 'fountain-garden',
-  'park-playground': 'playground',
-};
-const cityTabs: Label[] = ['homes', 'roads', 'town', 'industry', 'power', 'rail', 'deco'];
-const farmTabs: Label[] = ['crops', 'animals', 'buildings', 'paths', 'deco'];
-function category(key: string, game: Game): Label {
-  if (game === 'farm')
-    return (
-      { crop: 'crops', animal: 'animals', building: 'buildings', road: 'paths', decoration: 'deco' } as const
-    )[FARM_CATALOG[key as FarmItemType].category];
-  const item = buildingData[key as BuildingType];
-  if (key.startsWith('power-')) return 'power';
-  if (item.category === 'road') return 'roads';
-  if (item.category === 'rail' || item.category === 'port') return 'rail';
-  if (item.category !== 'building') return 'deco';
-  return item.subcategory === 'residential'
-    ? 'homes'
-    : item.subcategory === 'industrial'
-      ? 'industry'
-      : 'town';
-}
-function name(key: string, game: Game, language: Language) {
-  if (game === 'city') {
-    const type = key as BuildingType;
-    return language === 'de' ? buildingData[type].name : cityNames[type][itemIndex[language]];
-  }
-  const type = key as FarmItemType;
-  return language === 'de' ? FARM_CATALOG[type].name : farmNames[type][itemIndex[language]];
-}
-
 export default function GameView({ game }: { game: Game }) {
   const { language, setLanguage } = useLanguage();
   const t = (key: Label) => label(language, key);
   const city = game === 'city';
-  const tabs = city ? cityTabs : farmTabs;
-  const [tab, setTab] = useState<Label>(tabs[0]);
+  const [tab, setTab] = useState<Tab | null>(null);
+  const [panel, setPanel] = useState<'build' | 'stats' | 'camera' | null>(null);
+  const [showGrid, setShowGrid] = useState(false);
   const [tool, setTool] = useState('');
   const [rotation, setRotation] = useState(0);
   const [world, setWorld] = useState<World>();
@@ -79,6 +54,7 @@ export default function GameView({ game }: { game: Game }) {
   const summary = useMemo(() => (world ? stats(world) : null), [world]);
   const building = Object.hasOwn(costs, tool);
   const choose = (key: string) => {
+    setPanel(null);
     setTool(key);
     setRotation(0);
     setMessage(undefined);
@@ -146,17 +122,22 @@ export default function GameView({ game }: { game: Game }) {
   const tip = message
     ? t(message)
     : building
-      ? name(tool, game, language)
+      ? itemName(tool, game, language)
       : tool
         ? t(tool as Label)
         : t('hint');
   return (
-    <main className={styles.game}>
-      <header>
+    <main className={styles.game} data-game={game}>
+      <header className={styles.hud}>
         <Link href="/" aria-label={t('home')}>
           <ArrowLeft size={20} />
         </Link>
-        <strong>{t(game)}</strong>
+        <div className={styles.title}>
+          <strong>{t(game)}</strong>
+          <small role="status">
+            {world ? (busy ? t('saving') : owner ? t('saved') : t('guest')) : t('loading')}
+          </small>
+        </div>
         <select
           aria-label={language}
           value={language}
@@ -168,9 +149,7 @@ export default function GameView({ game }: { game: Game }) {
             </option>
           ))}
         </select>
-        <small role="status">
-          {world ? (busy ? t('saving') : owner ? t('saved') : t('guest')) : t('loading')}
-        </small>
+
         {world && summary && (
           <>
             <b>
@@ -178,8 +157,12 @@ export default function GameView({ game }: { game: Game }) {
               {world.coins.toLocaleString(language)}
             </b>
             <button disabled={busy} onClick={() => act('next')}>
-              {t(city ? 'year' : 'week')} {world.turn} · {t('next')} +{summary.income}
-              <ChevronRight size={16} />
+              <span>
+                {t(city ? 'year' : 'week')} {world.turn} · {t('next')}
+              </span>
+              <span>
+                <Coins size={12} /> +{summary.income.toLocaleString(language)}
+              </span>
             </button>
           </>
         )}
@@ -193,6 +176,8 @@ export default function GameView({ game }: { game: Game }) {
             <section onContextMenu={(e) => e.preventDefault()}>
               {world.game === 'city' ? (
                 <CityScene
+                  controls={controls}
+                  showGrid={showGrid}
                   grid={world.grid}
                   selected={building ? (tool as BuildingType) : null}
                   rotate={rotation}
@@ -210,7 +195,7 @@ export default function GameView({ game }: { game: Game }) {
                   selectedItem={building ? (tool as FarmItemType) : null}
                   previewRotation={rotation}
                   isDemolishMode={tool === 'remove'}
-                  showGrid={tool === 'buy'}
+                  showGrid={showGrid || tool === 'buy'}
                   checkItemAffordability={(type) => ({
                     canAfford: costs[type] <= world.coins,
                     price: costs[type],
@@ -224,98 +209,151 @@ export default function GameView({ game }: { game: Game }) {
                   landLabel={t('buy')}
                 />
               )}
-              <div className={styles.info}>
-                {summary.power ? (
-                  <>
-                    {t('people')}: {summary.population} · {t('power')}: {summary.power.production}/
-                    {summary.power.demand}
-                  </>
-                ) : (
-                  world.game === 'farm' && (
-                    <>
-                      {t('ripe')}: {summary.ripe} · {t('feed')}: {world.feed.grain}/{world.feed.hay}/
-                      {world.feed.silage}
-                    </>
-                  )
-                )}
-              </div>
-              <div role="status" className={styles.hint} data-warning={!!message}>
-                {tip}
-              </div>
             </section>
-            <footer>
-              <div className={styles.tools}>
-                {world.game === 'farm' && (
-                  <>
-                    <button aria-pressed={tool === 'harvest'} onClick={() => choose('harvest')}>
-                      {t('harvest')}
-                    </button>
-                    <button aria-pressed={tool === 'buy'} onClick={() => choose('buy')}>
-                      {t('buy')} · {getFieldBuyCost(getPurchasedFieldCount(world.grid))}
-                    </button>
-                  </>
-                )}
-                <button aria-pressed={tool === 'remove'} onClick={() => choose('remove')}>
-                  {t('remove')}
-                </button>
-                {building && (
-                  <button onClick={() => setRotation((rotation + 90) % 360)}>
-                    <RotateCw size={15} />
-                    {t('rotate')} {rotation}°
+            <div className={styles.dock}>
+              {panel === 'stats' && (
+                <div className={styles.info}>
+                  {summary.power ? (
+                    <>
+                      {t('people')}: {summary.population} · {t('power')}: {summary.power.production}/
+                      {summary.power.demand}
+                    </>
+                  ) : null}
+                </div>
+              )}
+              {panel === 'camera' && (
+                <div className={styles.tools}>
+                  <button onClick={() => controls.current?.reset()}>
+                    <RotateCcw size={16} />
+                    {t('resetView')}
                   </button>
-                )}
-                {tool && (
+                </div>
+              )}
+              {panel === 'build' && city && (
+                <div className={styles.buildPanel} id="city-build-panel">
+                  {Object.entries(cityTabs).map(([key, Icon]) => (
+                    <button
+                      key={key}
+                      aria-haspopup="dialog"
+                      onClick={() => {
+                        setTab(key as Tab);
+                        setPanel(null);
+                      }}
+                    >
+                      <Icon size={16} />
+                      {t(key as Tab)}
+                    </button>
+                  ))}
+                  <button
+                    aria-pressed={tool === 'remove'}
+                    onClick={() => choose(tool === 'remove' ? '' : 'remove')}
+                  >
+                    <Trash2 size={16} />
+                    {t('remove')}
+                  </button>
+                  <button aria-pressed={showGrid} onClick={() => setShowGrid(!showGrid)}>
+                    <Grid2X2 size={16} />
+                    {t('grid')}
+                  </button>
+                </div>
+              )}
+              {!panel && (tool || message) && (
+                <div className={styles.tools}>
+                  <span role="status" data-warning={!!message}>
+                    {tip}
+                  </span>
+                  {building && (
+                    <button onClick={() => setRotation((rotation + 90) % 360)}>
+                      <RotateCw size={16} />
+                      {t('rotate')} {rotation}°
+                    </button>
+                  )}
                   <button onClick={cancel} aria-label={t('cancel')}>
                     <X size={17} />
                   </button>
+                </div>
+              )}
+              <div role="group" aria-label={t('build')} className={styles.actions}>
+                <button
+                  className={styles.buildPrimary}
+                  aria-expanded={city ? panel === 'build' : !!tab}
+                  aria-haspopup={city ? undefined : 'dialog'}
+                  onClick={() => {
+                    if (city) setPanel(panel === 'build' ? null : 'build');
+                    else {
+                      setPanel(null);
+                      setTab('produce');
+                    }
+                  }}
+                >
+                  <Hammer size={16} />
+                  {t('build')}
+                </button>
+                {city ? (
+                  <>
+                    <button
+                      aria-expanded={panel === 'stats'}
+                      onClick={() => setPanel(panel === 'stats' ? null : 'stats')}
+                    >
+                      <BarChart3 size={16} />
+                      {t('town')}
+                    </button>
+                    <button
+                      aria-expanded={panel === 'camera'}
+                      onClick={() => setPanel(panel === 'camera' ? null : 'camera')}
+                    >
+                      <Camera size={16} />
+                      {t('camera')}
+                    </button>
+                  </>
+                ) : (
+                  <>
+                    <button
+                      aria-pressed={tool === 'remove'}
+                      onClick={() => choose(tool === 'remove' ? '' : 'remove')}
+                    >
+                      <Trash2 size={16} />
+                      {t('remove')}
+                    </button>
+                    <button aria-pressed={showGrid} onClick={() => setShowGrid(!showGrid)}>
+                      <Grid2X2 size={16} />
+                      {t('grid')}
+                    </button>
+                  </>
                 )}
               </div>
-              <nav>
-                {tabs.map((k) => (
-                  <button
-                    key={k}
-                    aria-pressed={tab === k}
-                    onClick={() => {
-                      setTab(k);
-                      cancel();
-                    }}
-                  >
-                    {t(k)}
-                  </button>
-                ))}
-              </nav>
-              <div key={tab} className={styles.shop}>
-                {Object.keys(costs)
-                  .filter((k) => category(k, game) === tab)
-                  .sort((a, b) => costs[a] - costs[b])
-                  .map((k) => {
-                    const image = city
-                      ? '/citybuilder/previews/' + (preview[k] ?? k) + '.png'
-                      : '/farm-thumbnails/' + k + '.webp';
-                    const item = city ? buildingData[k as BuildingType] : FARM_CATALOG[k as FarmItemType];
-                    return (
-                      <button
-                        key={k}
-                        aria-pressed={tool === k}
-                        disabled={costs[k] > world.coins}
-                        onClick={() => choose(k)}
-                      >
-                        <span
-                          style={{
-                            backgroundImage:
-                              k === 'water' ? 'linear-gradient(#84cfe9,#4391c4)' : 'url(' + image + ')',
-                          }}
-                        />
-                        {name(k, game, language)}
-                        <small>
-                          {item.size.width}×{item.size.depth} · <Coins size={13} />
-                          {costs[k].toLocaleString(language)}
-                        </small>
-                      </button>
-                    );
-                  })}
+            </div>
+            {world.game === 'farm' && (
+              <div className={styles.farmTools}>
+                <button
+                  aria-pressed={tool === 'harvest'}
+                  onClick={() => choose(tool === 'harvest' ? '' : 'harvest')}
+                >
+                  <Wheat size={16} />
+                  {t('harvest')} · {summary.ripe}
+                </button>
+                <button aria-pressed={tool === 'buy'} onClick={() => choose(tool === 'buy' ? '' : 'buy')}>
+                  <LandPlot size={16} />
+                  {t('buy')} · {getFieldBuyCost(getPurchasedFieldCount(world.grid))}
+                </button>
+                <small>
+                  {t('feed')}: {world.feed.grain}/{world.feed.hay}/{world.feed.silage}
+                </small>
               </div>
-            </footer>
+            )}
+            {tab && (
+              <BuildCatalog
+                game={game}
+                language={language}
+                tab={tab}
+                onTab={setTab}
+                onClose={() => setTab(null)}
+                choose={choose}
+                tool={tool}
+                coins={world.coins}
+                costs={costs}
+              />
+            )}
           </>
         )
       )}
