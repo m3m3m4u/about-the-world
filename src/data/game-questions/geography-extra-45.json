@@ -1,0 +1,572 @@
+[
+  {
+    "id": "geo-latitude",
+    "subject": "geography",
+    "category": "karten_orientierung",
+    "difficulty": "easy",
+    "question": {
+      "de": "Was geben Breitengrade an?",
+      "en": "What do lines of latitude indicate?",
+      "fr": "Que indiquent les latitudes ?",
+      "es": "¿Qué indican las latitudes?",
+      "it": "Che cosa indicano le latitudini?"
+    },
+    "correctAnswer": {
+      "de": "Die Entfernung vom Äquator",
+      "en": "Distance from the equator",
+      "fr": "La distance par rapport à l'équateur",
+      "es": "La distancia respecto al ecuador",
+      "it": "La distanza dall'equatore"
+    },
+    "wrongAnswers": [
+      {
+        "de": "Die Entfernung zum Mond",
+        "en": "Distance to the Moon",
+        "fr": "La distance à la Lune",
+        "es": "La distancia a la Luna",
+        "it": "La distanza dalla Luna"
+      },
+      {
+        "de": "Die Tiefe eines Meeres",
+        "en": "Depth of a sea",
+        "fr": "La profondeur d'une mer",
+        "es": "La profundidad de un mar",
+        "it": "La profondità di un mare"
+      },
+      {
+        "de": "Die Höhe über dem Meer nur in Städten",
+        "en": "Height above sea level only in cities",
+        "fr": "L'altitude uniquement dans les villes",
+        "es": "La altura sobre el mar solo en ciudades",
+        "it": "L'altezza sul mare solo nelle città"
+      }
+    ],
+    "explanation": {
+      "de": "Breitengrade verlaufen parallel zum Äquator und werden in Grad Nord oder Süd angegeben.",
+      "en": "Latitudes run parallel to the equator and are given in degrees north or south.",
+      "fr": "Les latitudes sont parallèles à l'équateur et s'expriment en degrés nord ou sud.",
+      "es": "Las latitudes son paralelas al ecuador y se expresan en grados norte o sur.",
+      "it": "Le latitudini sono parallele all'equatore e si esprimono in gradi nord o sud."
+    },
+    "hint": {
+      "de": "Der Äquator hat 0° Breite.",
+      "en": "The equator is at 0° latitude.",
+      "fr": "L'équateur est à 0° de latitude.",
+      "es": "El ecuador está en 0° de latitud.",
+      "it": "L'equatore è a 0° di latitudine."
+    }
+  },
+  {
+    "id": "geo-water-cycle-lakes",
+    "subject": "geography",
+    "category": "gewaesser",
+    "difficulty": "easy",
+    "question": {
+      "de": "Wie gelangt Wasser aus Seen in die Atmosphäre?",
+      "en": "How does water from lakes enter the atmosphere?",
+      "fr": "Comment l'eau des lacs entre-t-elle dans l'atmosphère ?",
+      "es": "¿Cómo llega el agua de los lagos a la atmósfera?",
+      "it": "Come entra nell'atmosfera l'acqua dei laghi?"
+    },
+    "correctAnswer": {
+      "de": "Durch Verdunstung",
+      "en": "Through evaporation",
+      "fr": "Par évaporation",
+      "es": "Mediante evaporación",
+      "it": "Attraverso l'evaporazione"
+    },
+    "wrongAnswers": [
+      {
+        "de": "Durch Versteinerung",
+        "en": "Through fossilization",
+        "fr": "Par fossilisation",
+        "es": "Mediante fosilización",
+        "it": "Attraverso la fossilizzazione"
+      },
+      {
+        "de": "Durch Magnetismus",
+        "en": "Through magnetism",
+        "fr": "Par magnétisme",
+        "es": "Mediante magnetismo",
+        "it": "Attraverso il magnetismo"
+      },
+      {
+        "de": "Durch Erdbeben",
+        "en": "Through earthquakes",
+        "fr": "Par les séismes",
+        "es": "Mediante terremotos",
+        "it": "Attraverso terremoti"
+      }
+    ],
+    "explanation": {
+      "de": "Sonnenenergie verwandelt flüssiges Wasser in Wasserdampf.",
+      "en": "Solar energy turns liquid water into vapor.",
+      "fr": "L'énergie solaire transforme l'eau liquide en vapeur.",
+      "es": "La energía solar transforma el agua líquida en vapor.",
+      "it": "L'energia solare trasforma l'acqua liquida in vapore."
+    },
+    "hint": {
+      "de": "Der Wasserdampf kann später wieder kondensieren.",
+      "en": "The vapor can later condense again.",
+      "fr": "La vapeur peut ensuite se condenser.",
+      "es": "El vapor puede condensarse después.",
+      "it": "Il vapore può poi condensare."
+    }
+  },
+  {
+    "id": "geo-coral-reef-habitat",
+    "subject": "geography",
+    "category": "natur_landschaften",
+    "difficulty": "medium",
+    "question": {
+      "de": "Wo wachsen Korallenriffe besonders gut?",
+      "en": "Where do coral reefs grow especially well?",
+      "fr": "Où les récifs coralliens se développent-ils particulièrement bien ?",
+      "es": "¿Dónde crecen especialmente bien los arrecifes de coral?",
+      "it": "Dove crescono particolarmente bene le barriere coralline?"
+    },
+    "correctAnswer": {
+      "de": "In warmem, klarem und flachem Meerwasser",
+      "en": "In warm, clear, shallow seawater",
+      "fr": "Dans une eau de mer chaude, claire et peu profonde",
+      "es": "En aguas marinas cálidas, claras y poco profundas",
+      "it": "In acque marine calde, limpide e poco profonde"
+    },
+    "wrongAnswers": [
+      {
+        "de": "Im dunklen Tiefseegraben",
+        "en": "In a dark deep-sea trench",
+        "fr": "Dans une fosse profonde et sombre",
+        "es": "En una fosa oceánica oscura",
+        "it": "In una fossa oceanica buia"
+      },
+      {
+        "de": "Unter dauerndem Packeis",
+        "en": "Under permanent pack ice",
+        "fr": "Sous une banquise permanente",
+        "es": "Bajo hielo permanente",
+        "it": "Sotto ghiaccio permanente"
+      },
+      {
+        "de": "In sehr kalten Gebirgsseen",
+        "en": "In very cold mountain lakes",
+        "fr": "Dans des lacs de montagne très froids",
+        "es": "En lagos de montaña muy fríos",
+        "it": "In laghi montani molto freddi"
+      }
+    ],
+    "explanation": {
+      "de": "Korallen benötigen Licht und warme Temperaturen für ihre Lebensgemeinschaften.",
+      "en": "Corals need light and warm temperatures for their symbiotic communities.",
+      "fr": "Les coraux ont besoin de lumière et d'eau chaude pour leurs symbioses.",
+      "es": "Los corales necesitan luz y agua cálida para sus comunidades simbióticas.",
+      "it": "I coralli hanno bisogno di luce e acqua calda per le loro simbiosi."
+    },
+    "hint": {
+      "de": "Viele Riffe liegen in tropischen Meeren.",
+      "en": "Many reefs lie in tropical seas.",
+      "fr": "De nombreux récifs se trouvent dans les mers tropicales.",
+      "es": "Muchos arrecifes están en mares tropicales.",
+      "it": "Molte barriere si trovano nei mari tropicali."
+    }
+  },
+  {
+    "id": "geo-windward",
+    "subject": "geography",
+    "category": "klima_wetter",
+    "difficulty": "hard",
+    "question": {
+      "de": "Was ist die Luvseite eines Berges?",
+      "en": "What is the windward side of a mountain?",
+      "fr": "Qu'est-ce que le versant au vent d'une montagne ?",
+      "es": "¿Qué es la ladera de barlovento de una montaña?",
+      "it": "Che cos'è il versante sopravento di una montagna?"
+    },
+    "correctAnswer": {
+      "de": "Die dem Wind zugewandte Seite",
+      "en": "The side facing the wind",
+      "fr": "Le versant exposé au vent",
+      "es": "La ladera orientada hacia el viento",
+      "it": "Il versante rivolto verso il vento"
+    },
+    "wrongAnswers": [
+      {
+        "de": "Die windgeschützte Leeseite",
+        "en": "The sheltered leeward side",
+        "fr": "Le versant sous le vent",
+        "es": "La ladera de sotavento",
+        "it": "Il versante sottovento"
+      },
+      {
+        "de": "Der höchste Gipfelpunkt",
+        "en": "The highest summit point",
+        "fr": "Le point culminant",
+        "es": "El punto más alto",
+        "it": "Il punto più alto"
+      },
+      {
+        "de": "Der unterirdische Fuß des Berges",
+        "en": "The underground foot of the mountain",
+        "fr": "Le pied souterrain de la montagne",
+        "es": "La base subterránea de la montaña",
+        "it": "La base sotterranea della montagna"
+      }
+    ],
+    "explanation": {
+      "de": "Auf der Luvseite steigt Luft auf und kühlt ab, häufig fällt dort mehr Niederschlag.",
+      "en": "Air rises and cools on the windward side, often causing more precipitation.",
+      "fr": "L'air monte et se refroidit au vent, ce qui apporte souvent plus de précipitations.",
+      "es": "El aire asciende y se enfría en barlovento, donde suele llover más.",
+      "it": "Sul versante sopravento l'aria sale e si raffredda, portando spesso più precipitazioni."
+    },
+    "hint": {
+      "de": "Die andere Seite heißt Lee.",
+      "en": "The opposite side is called leeward.",
+      "fr": "L'autre versant est sous le vent.",
+      "es": "El lado opuesto es sotavento.",
+      "it": "Il lato opposto è sottovento."
+    }
+  },
+  {
+    "id": "geo-fjord",
+    "subject": "geography",
+    "category": "gewaesser",
+    "difficulty": "medium",
+    "question": {
+      "de": "Wie entsteht ein Fjord?",
+      "en": "How does a fjord form?",
+      "fr": "Comment se forme un fjord ?",
+      "es": "¿Cómo se forma un fiordo?",
+      "it": "Come si forma un fiordo?"
+    },
+    "correctAnswer": {
+      "de": "Ein Gletscher vertieft ein Tal, das später vom Meer überflutet wird",
+      "en": "A glacier deepens a valley that is later flooded by the sea",
+      "fr": "Un glacier creuse une vallée ensuite envahie par la mer",
+      "es": "Un glaciar profundiza un valle que luego inunda el mar",
+      "it": "Un ghiacciaio scava una valle poi invasa dal mare"
+    },
+    "wrongAnswers": [
+      {
+        "de": "Ein Korallenriff wächst an einer Wüste",
+        "en": "A coral reef grows in a desert",
+        "fr": "Un récif corallien pousse dans un désert",
+        "es": "Un arrecife crece en un desierto",
+        "it": "Una barriera corallina cresce in un deserto"
+      },
+      {
+        "de": "Ein Vulkan füllt einen See mit Lava",
+        "en": "A volcano fills a lake with lava",
+        "fr": "Un volcan remplit un lac de lave",
+        "es": "Un volcán llena un lago de lava",
+        "it": "Un vulcano riempie un lago di lava"
+      },
+      {
+        "de": "Wind formt eine gerade Küste",
+        "en": "Wind shapes a straight coast",
+        "fr": "Le vent forme une côte droite",
+        "es": "El viento forma una costa recta",
+        "it": "Il vento forma una costa dritta"
+      }
+    ],
+    "explanation": {
+      "de": "Gletscher erodieren tiefe Trogtäler; nach dem Abschmelzen dringt Meerwasser ein.",
+      "en": "Glaciers erode deep U-shaped valleys; after melting, seawater enters them.",
+      "fr": "Les glaciers creusent des vallées en auge ; après leur fonte, la mer les envahit.",
+      "es": "Los glaciares excavan valles en U; al fundirse, entra el agua del mar.",
+      "it": "I ghiacciai scavano valli a U; dopo lo scioglimento vi entra l'acqua marina."
+    },
+    "hint": {
+      "de": "Norwegen ist für Fjorde bekannt.",
+      "en": "Norway is famous for fjords.",
+      "fr": "La Norvège est célèbre pour ses fjords.",
+      "es": "Noruega es famosa por sus fiordos.",
+      "it": "La Norvegia è famosa per i fiordi."
+    }
+  },
+  {
+    "id": "geo-steppe-grassland",
+    "subject": "geography",
+    "category": "natur_landschaften",
+    "difficulty": "easy",
+    "question": {
+      "de": "Was ist eine Steppe?",
+      "en": "What is a steppe?",
+      "fr": "Qu'est-ce qu'une steppe ?",
+      "es": "¿Qué es una estepa?",
+      "it": "Che cos'è una steppa?"
+    },
+    "correctAnswer": {
+      "de": "Ein trockenes Grasland mit wenigen Bäumen",
+      "en": "A dry grassland with few trees",
+      "fr": "Une prairie sèche avec peu d'arbres",
+      "es": "Una pradera seca con pocos árboles",
+      "it": "Una prateria secca con pochi alberi"
+    },
+    "wrongAnswers": [
+      {
+        "de": "Ein immerfeuchter Regenwald",
+        "en": "An ever-wet rainforest",
+        "fr": "Une forêt toujours humide",
+        "es": "Una selva siempre húmeda",
+        "it": "Una foresta pluviale sempre umida"
+      },
+      {
+        "de": "Eine reine Eisfläche",
+        "en": "A pure ice field",
+        "fr": "Une étendue de glace",
+        "es": "Una superficie de hielo",
+        "it": "Una distesa di ghiaccio"
+      },
+      {
+        "de": "Ein dicht bebautes Stadtzentrum",
+        "en": "A densely built city center",
+        "fr": "Un centre-ville dense",
+        "es": "Un centro urbano denso",
+        "it": "Un centro cittadino densamente edificato"
+      }
+    ],
+    "explanation": {
+      "de": "Niedrige Niederschläge verhindern dichte Wälder, aber Gräser können wachsen.",
+      "en": "Low precipitation prevents dense forests, but grasses can grow.",
+      "fr": "Les faibles précipitations empêchent les forêts denses, mais les graminées poussent.",
+      "es": "Las pocas precipitaciones impiden bosques densos, pero permiten crecer hierbas.",
+      "it": "Le scarse precipitazioni impediscono foreste dense, ma permettono alle erbe di crescere."
+    },
+    "hint": {
+      "de": "Die eurasische Steppe ist besonders groß.",
+      "en": "The Eurasian Steppe is especially extensive.",
+      "fr": "La steppe eurasienne est particulièrement vaste.",
+      "es": "La estepa euroasiática es especialmente extensa.",
+      "it": "La steppa eurasiatica è particolarmente estesa."
+    }
+  },
+  {
+    "id": "geo-earth-axis",
+    "subject": "geography",
+    "category": "karten_orientierung",
+    "difficulty": "medium",
+    "question": {
+      "de": "Was verursacht die Jahreszeiten?",
+      "en": "What causes the seasons?",
+      "fr": "Qu'est-ce qui cause les saisons ?",
+      "es": "¿Qué causa las estaciones?",
+      "it": "Che cosa causa le stagioni?"
+    },
+    "correctAnswer": {
+      "de": "Die Neigung der Erdachse beim Umlauf um die Sonne",
+      "en": "Earth's axial tilt as it orbits the Sun",
+      "fr": "L'inclinaison de l'axe terrestre pendant sa révolution autour du Soleil",
+      "es": "La inclinación del eje terrestre durante su órbita alrededor del Sol",
+      "it": "L'inclinazione dell'asse terrestre durante l'orbita intorno al Sole"
+    },
+    "wrongAnswers": [
+      {
+        "de": "Die wechselnde Entfernung zum Mond",
+        "en": "Changing distance to the Moon",
+        "fr": "La distance variable à la Lune",
+        "es": "La distancia cambiante a la Luna",
+        "it": "La distanza variabile dalla Luna"
+      },
+      {
+        "de": "Die tägliche Erdrotation allein",
+        "en": "Daily rotation alone",
+        "fr": "La rotation quotidienne seule",
+        "es": "Solo la rotación diaria",
+        "it": "Solo la rotazione quotidiana"
+      },
+      {
+        "de": "Die Form der Kontinente",
+        "en": "The shape of continents",
+        "fr": "La forme des continents",
+        "es": "La forma de los continentes",
+        "it": "La forma dei continenti"
+      }
+    ],
+    "explanation": {
+      "de": "Durch die Achsneigung erhalten die Hemisphären im Jahreslauf unterschiedlich viel Sonnenlicht.",
+      "en": "Because of axial tilt, hemispheres receive different amounts of sunlight during the year.",
+      "fr": "L'inclinaison fait varier l'ensoleillement des hémisphères au cours de l'année.",
+      "es": "La inclinación hace variar la luz solar recibida por cada hemisferio durante el año.",
+      "it": "L'inclinazione fa variare la luce ricevuta dagli emisferi nel corso dell'anno."
+    },
+    "hint": {
+      "de": "Sommer ist auf einer Halbkugel, wenn sie zur Sonne geneigt ist.",
+      "en": "It is summer where a hemisphere tilts toward the Sun.",
+      "fr": "C'est l'été dans l'hémisphère incliné vers le Soleil.",
+      "es": "Es verano en el hemisferio inclinado hacia el Sol.",
+      "it": "È estate nell'emisfero inclinato verso il Sole."
+    }
+  },
+  {
+    "id": "geo-desert-oasis",
+    "subject": "geography",
+    "category": "natur_landschaften",
+    "difficulty": "easy",
+    "question": {
+      "de": "Wodurch zeichnet sich eine Oase aus?",
+      "en": "What characterizes an oasis?",
+      "fr": "Qu'est-ce qui caractérise une oasis ?",
+      "es": "¿Qué caracteriza a un oasis?",
+      "it": "Che cosa caratterizza un'oasi?"
+    },
+    "correctAnswer": {
+      "de": "Ein wasserreicher Ort in einer trockenen Region",
+      "en": "A water-rich place in a dry region",
+      "fr": "Un lieu riche en eau dans une région aride",
+      "es": "Un lugar con agua en una región seca",
+      "it": "Un luogo ricco d'acqua in una regione arida"
+    },
+    "wrongAnswers": [
+      {
+        "de": "Ein Salzsee ohne Pflanzen",
+        "en": "A salt lake without plants",
+        "fr": "Un lac salé sans plantes",
+        "es": "Un lago salado sin plantas",
+        "it": "Un lago salato senza piante"
+      },
+      {
+        "de": "Ein Gletscherpass",
+        "en": "A glacial pass",
+        "fr": "Un col glaciaire",
+        "es": "Un paso glaciar",
+        "it": "Un passo glaciale"
+      },
+      {
+        "de": "Ein windiger Berggipfel",
+        "en": "A windy mountain summit",
+        "fr": "Un sommet montagneux venteux",
+        "es": "Una cumbre ventosa",
+        "it": "Una vetta montuosa ventosa"
+      }
+    ],
+    "explanation": {
+      "de": "Quellen oder Grundwasser ermöglichen dort Pflanzen, Tiere und menschliche Siedlungen.",
+      "en": "Springs or groundwater allow plants, animals and settlements there.",
+      "fr": "Les sources ou l'eau souterraine y permettent plantes, animaux et habitats.",
+      "es": "Los manantiales o el agua subterránea permiten plantas, animales y asentamientos.",
+      "it": "Sorgenti o acque sotterranee permettono piante, animali e insediamenti."
+    },
+    "hint": {
+      "de": "Oasen sind besonders aus Wüsten bekannt.",
+      "en": "Oases are especially associated with deserts.",
+      "fr": "Les oasis sont surtout associées aux déserts.",
+      "es": "Los oasis se asocian sobre todo con desiertos.",
+      "it": "Le oasi sono associate soprattutto ai deserti."
+    }
+  },
+  {
+    "id": "geo-transport-canal",
+    "subject": "geography",
+    "category": "natur_landschaften",
+    "difficulty": "medium",
+    "question": {
+      "de": "Warum werden Kanäle als Verkehrswege gebaut?",
+      "en": "Why are canals built as transport routes?",
+      "fr": "Pourquoi construit-on des canaux comme voies de transport ?",
+      "es": "¿Por qué se construyen canales como vías de transporte?",
+      "it": "Perché si costruiscono canali come vie di trasporto?"
+    },
+    "correctAnswer": {
+      "de": "Sie verbinden Wasserwege und verkürzen Transportstrecken",
+      "en": "They connect waterways and shorten transport routes",
+      "fr": "Ils relient des voies navigables et raccourcissent les trajets",
+      "es": "Conectan vías navegables y acortan las rutas",
+      "it": "Collegano vie d'acqua e accorciano i percorsi"
+    },
+    "wrongAnswers": [
+      {
+        "de": "Sie verhindern jede Verdunstung",
+        "en": "They prevent all evaporation",
+        "fr": "Ils empêchent toute évaporation",
+        "es": "Evitan toda evaporación",
+        "it": "Impediscono ogni evaporazione"
+      },
+      {
+        "de": "Sie erzeugen Gebirge",
+        "en": "They create mountains",
+        "fr": "Ils créent des montagnes",
+        "es": "Crean montañas",
+        "it": "Creano montagne"
+      },
+      {
+        "de": "Sie machen Flüsse salzig",
+        "en": "They make rivers salty",
+        "fr": "Ils rendent les rivières salées",
+        "es": "Vuelven salados los ríos",
+        "it": "Rendono salati i fiumi"
+      }
+    ],
+    "explanation": {
+      "de": "Kanäle schaffen schiffbare Verbindungen zwischen Flüssen, Seen oder Meeren.",
+      "en": "Canals create navigable connections between rivers, lakes or seas.",
+      "fr": "Les canaux créent des liaisons navigables entre rivières, lacs ou mers.",
+      "es": "Los canales crean conexiones navegables entre ríos, lagos o mares.",
+      "it": "I canali creano collegamenti navigabili tra fiumi, laghi o mari."
+    },
+    "hint": {
+      "de": "Der Panamakanal verbindet zwei Ozeane.",
+      "en": "The Panama Canal connects two oceans.",
+      "fr": "Le canal de Panama relie deux océans.",
+      "es": "El canal de Panamá conecta dos océanos.",
+      "it": "Il canale di Panama collega due oceani."
+    }
+  },
+  {
+    "id": "geo-lichen",
+    "subject": "geography",
+    "category": "natur_landschaften",
+    "difficulty": "hard",
+    "question": {
+      "de": "Warum gelten Flechten als Pionierorganismen?",
+      "en": "Why are lichens considered pioneer organisms?",
+      "fr": "Pourquoi les lichens sont-ils des organismes pionniers ?",
+      "es": "¿Por qué los líquenes son organismos pioneros?",
+      "it": "Perché i licheni sono organismi pionieri?"
+    },
+    "correctAnswer": {
+      "de": "Sie besiedeln nacktes Gestein und bereiten Bodenbildung vor",
+      "en": "They colonize bare rock and help initiate soil formation",
+      "fr": "Ils colonisent la roche nue et amorcent la formation du sol",
+      "es": "Colonizan roca desnuda e inician la formación del suelo",
+      "it": "Colonizzano la roccia nuda e avviano la formazione del suolo"
+    },
+    "wrongAnswers": [
+      {
+        "de": "Sie wachsen nur in tiefem Meer",
+        "en": "They grow only in deep sea",
+        "fr": "Ils ne poussent qu'en mer profonde",
+        "es": "Solo crecen en el mar profundo",
+        "it": "Crescono solo in mare profondo"
+      },
+      {
+        "de": "Sie benötigen fruchtbare Äcker",
+        "en": "They need fertile fields",
+        "fr": "Ils ont besoin de terres fertiles",
+        "es": "Necesitan campos fértiles",
+        "it": "Necessitano di campi fertili"
+      },
+      {
+        "de": "Sie bilden ausschließlich Sanddünen",
+        "en": "They form only sand dunes",
+        "fr": "Ils forment uniquement des dunes",
+        "es": "Solo forman dunas",
+        "it": "Formano solo dune di sabbia"
+      }
+    ],
+    "explanation": {
+      "de": "Flechten verwittern Gestein und reichern mit abgestorbenem Material den ersten Boden an.",
+      "en": "Lichens weather rock and add organic material to the first soil.",
+      "fr": "Les lichens altèrent la roche et apportent de la matière organique au premier sol.",
+      "es": "Los líquenes desgastan la roca y aportan materia orgánica al primer suelo.",
+      "it": "I licheni alterano la roccia e aggiungono materia organica al primo suolo."
+    },
+    "hint": {
+      "de": "Sie können auf sehr kargen Oberflächen leben.",
+      "en": "They can live on very barren surfaces.",
+      "fr": "Ils vivent sur des surfaces très pauvres.",
+      "es": "Pueden vivir sobre superficies muy desnudas.",
+      "it": "Possono vivere su superfici molto povere."
+    }
+  }
+]

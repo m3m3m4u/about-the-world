@@ -1,0 +1,47 @@
+[
+  {
+    "id": "geo-valley",
+    "subject": "geography",
+    "category": "berge_vulkane",
+    "difficulty": "easy",
+    "question": {"de": "Was ist ein Tal?", "en": "What is a valley?", "fr": "Qu'est-ce qu'une vallée ?", "es": "¿Qué es un valle?", "it": "Che cos'è una valle?"},
+    "correctAnswer": {"de": "Ein tiefer Geländestreifen zwischen höheren Bereichen", "en": "A low area between higher lands", "fr": "Une zone basse entre des reliefs plus élevés", "es": "Una zona baja entre relieves más altos", "it": "Un'area bassa tra rilievi più elevati"},
+    "wrongAnswers": [
+      {"de": "Ein einzelner Berggipfel", "en": "A single mountain peak", "fr": "Un sommet isolé", "es": "Una cima aislada", "it": "Una vetta isolata"},
+      {"de": "Eine Meeresströmung", "en": "An ocean current", "fr": "Un courant marin", "es": "Una corriente oceánica", "it": "Una corrente oceanica"},
+      {"de": "Eine Wolkenschicht", "en": "A cloud layer", "fr": "Une couche nuageuse", "es": "Una capa de nubes", "it": "Uno strato di nuvole"}
+    ],
+    "explanation": {"de": "Täler liegen zwischen Bergen oder Hügeln und werden oft von einem Fluss oder Gletscher geformt.", "en": "Valleys lie between hills or mountains and are often shaped by rivers or glaciers.", "fr": "Les vallées se trouvent entre reliefs et sont souvent façonnées par les rivières ou les glaciers.", "es": "Los valles se encuentran entre montañas o colinas y suelen formarse por ríos o glaciares.", "it": "Le valli si trovano tra colline o montagne e sono spesso modellate da fiumi o ghiacciai."},
+    "hint": {"de": "Flüsse fließen häufig durch Täler.", "en": "Rivers often flow through valleys.", "fr": "Les rivières coulent souvent dans les vallées.", "es": "Los ríos suelen atravesar valles.", "it": "I fiumi scorrono spesso nelle valli."}
+  },
+  {
+    "id": "geo-humidity",
+    "subject": "geography",
+    "category": "klima_wetter",
+    "difficulty": "easy",
+    "question": {"de": "Was misst die Luftfeuchtigkeit?", "en": "What does humidity measure?", "fr": "Que mesure l'humidité de l'air ?", "es": "¿Qué mide la humedad del aire?", "it": "Che cosa misura l'umidità dell'aria?"},
+    "correctAnswer": {"de": "Den Anteil von Wasserdampf in der Luft", "en": "The amount of water vapor in the air", "fr": "La quantité de vapeur d'eau dans l'air", "es": "La cantidad de vapor de agua en el aire", "it": "La quantità di vapore acqueo nell'aria"},
+    "wrongAnswers": [
+      {"de": "Die Windrichtung", "en": "Wind direction", "fr": "La direction du vent", "es": "La dirección del viento", "it": "La direzione del vento"},
+      {"de": "Die Höhe eines Berges", "en": "The height of a mountain", "fr": "La hauteur d'une montagne", "es": "La altura de una montaña", "it": "L'altezza di una montagna"},
+      {"de": "Die Länge eines Flusses", "en": "The length of a river", "fr": "La longueur d'un fleuve", "es": "La longitud de un río", "it": "La lunghezza di un fiume"}
+    ],
+    "explanation": {"de": "Luftfeuchtigkeit beschreibt, wie viel Wasserdampf die Luft enthält. Warme Luft kann meist mehr Wasserdampf aufnehmen.", "en": "Humidity describes how much water vapor air contains. Warm air can usually hold more vapor.", "fr": "L'humidité indique la vapeur d'eau contenue dans l'air; l'air chaud en retient généralement davantage.", "es": "La humedad indica cuánto vapor contiene el aire; el aire cálido suele contener más.", "it": "L'umidità indica quanto vapore contiene l'aria; l'aria calda ne può contenere di più."},
+    "hint": {"de": "Nebel und Wolken hängen mit Wasserdampf zusammen.", "en": "Fog and clouds involve water vapor.", "fr": "Le brouillard et les nuages sont liés à la vapeur d'eau.", "es": "La niebla y las nubes están relacionadas con el vapor de agua.", "it": "Nebbia e nuvole sono legate al vapore acqueo."}
+  },
+  {
+    "id": "geo-map-north",
+    "subject": "geography",
+    "category": "karten_orientierung",
+    "difficulty": "easy",
+    "question": {"de": "Welche Richtung liegt auf den meisten Karten oben?", "en": "Which direction is at the top of most maps?", "fr": "Quelle direction se trouve en haut de la plupart des cartes ?", "es": "¿Qué dirección aparece arriba en la mayoría de los mapas?", "it": "Quale direzione si trova in alto nella maggior parte delle carte?"},
+    "correctAnswer": {"de": "Norden", "en": "North", "fr": "Le nord", "es": "El norte", "it": "Il nord"},
+    "wrongAnswers": [
+      {"de": "Süden", "en": "South", "fr": "Le sud", "es": "El sur", "it": "Il sud"},
+      {"de": "Osten", "en": "East", "fr": "L'est", "es": "El este", "it": "L'est"},
+      {"de": "Westen", "en": "West", "fr": "L'ouest", "es": "El oeste", "it": "L'ovest"}
+    ],
+    "explanation": {"de": "Die Nordausrichtung ist eine verbreitete Konvention, damit Karten leichter vergleichbar und lesbar sind.", "en": "North-up is a common convention that makes maps easier to compare and read.", "fr": "L'orientation vers le nord est une convention courante qui facilite la lecture des cartes.", "es": "Orientar los mapas al norte es una convención que facilita su lectura y comparación.", "it": "L'orientamento verso nord è una convenzione che facilita lettura e confronto delle carte."},
+    "hint": {"de": "Eine Kompassrose hilft, diese Richtung zu erkennen.", "en": "A compass rose helps identify this direction.", "fr": "Une rose des vents aide à l'identifier.", "es": "Una rosa de los vientos ayuda a identificarla.", "it": "Una rosa dei venti aiuta a riconoscerla."}
+  }
+]

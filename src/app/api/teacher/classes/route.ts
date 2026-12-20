@@ -1,5 +1,6 @@
 import { getSession } from '@/lib/auth';
 import { getDatabase } from '@/lib/mongodb';
+import { deleteGameSaves } from '@/lib/building-games';
 import { ObjectId } from 'mongodb';
 import { resolveClassOwnerId } from '@/lib/class-sharing';
 
@@ -88,6 +89,7 @@ export async function DELETE(request: Request) {
   }
 
   const studentIds = students.map((s) => s._id);
+  await deleteGameSaves(db, 'student', studentIds);
 
   // Delete all H5P progress records for these students
   await db.collection('h5p_progress').deleteMany({

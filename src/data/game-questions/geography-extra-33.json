@@ -1,0 +1,47 @@
+[
+  {
+    "id": "geo-reservoir",
+    "subject": "geography",
+    "category": "gewaesser",
+    "difficulty": "easy",
+    "question": {"de": "Was ist ein Stausee?", "en": "What is a reservoir?", "fr": "Qu'est-ce qu'un lac de retenue ?", "es": "¿Qué es un embalse?", "it": "Che cos'è un bacino artificiale?"},
+    "correctAnswer": {"de": "Ein künstlich aufgestautes Gewässer", "en": "A body of water created by damming", "fr": "Une étendue d'eau créée par un barrage", "es": "Una masa de agua creada mediante una presa", "it": "Uno specchio d'acqua creato da una diga"},
+    "wrongAnswers": [
+      {"de": "Ein natürlicher Gletscher", "en": "A natural glacier", "fr": "Un glacier naturel", "es": "Un glaciar natural", "it": "Un ghiacciaio naturale"},
+      {"de": "Eine unterirdische Höhle", "en": "An underground cave", "fr": "Une grotte souterraine", "es": "Una cueva subterránea", "it": "Una grotta sotterranea"},
+      {"de": "Ein trockener Canyon", "en": "A dry canyon", "fr": "Un canyon sec", "es": "Un cañón seco", "it": "Un canyon secco"}
+    ],
+    "explanation": {"de": "Ein Damm hält Flusswasser zurück. Stauseen liefern Wasser, Strom oder dienen dem Hochwasserschutz.", "en": "A dam holds back river water for supply, electricity or flood protection.", "fr": "Un barrage retient l'eau pour l'approvisionnement, l'électricité ou la protection contre les crues.", "es": "Una presa retiene agua para abastecimiento, electricidad o control de inundaciones.", "it": "Una diga trattiene acqua per rifornimento, energia o protezione dalle piene."},
+    "hint": {"de": "Der Name enthält das Wort Stau.", "en": "The name refers to water being held back.", "fr": "Le nom indique que l'eau est retenue.", "es": "El nombre indica que el agua queda retenida.", "it": "Il nome indica che l'acqua viene trattenuta."}
+  },
+  {
+    "id": "geo-rift-valley",
+    "subject": "geography",
+    "category": "berge_vulkane",
+    "difficulty": "hard",
+    "question": {"de": "Wie entsteht ein Grabenbruch?", "en": "How does a rift valley form?", "fr": "Comment se forme un fossé tectonique ?", "es": "¿Cómo se forma un valle de rift?", "it": "Come si forma una valle di rift?"},
+    "correctAnswer": {"de": "Die Erdkruste wird gedehnt und sinkt zwischen Brüchen ab", "en": "The crust stretches and sinks between faults", "fr": "La croûte s'étire et s'affaisse entre des failles", "es": "La corteza se estira y se hunde entre fallas", "it": "La crosta si tende e sprofonda tra le faglie"},
+    "wrongAnswers": [
+      {"de": "Ein Fluss lagert nur Sand ab", "en": "A river deposits only sand", "fr": "Un fleuve dépose uniquement du sable", "es": "Un río deposita solo arena", "it": "Un fiume deposita solo sabbia"},
+      {"de": "Ein Gletscher schmilzt vollständig", "en": "A glacier melts completely", "fr": "Un glacier fond entièrement", "es": "Un glaciar se derrite por completo", "it": "Un ghiacciaio si scioglie completamente"},
+      {"de": "Eine Insel wird vom Wind geteilt", "en": "Wind splits an island", "fr": "Le vent sépare une île", "es": "El viento divide una isla", "it": "Il vento divide un'isola"}
+    ],
+    "explanation": {"de": "Wenn tektonische Platten auseinanderdriften, kann die Kruste reißen und ein langes abgesenktes Tal bilden.", "en": "When tectonic plates move apart, the crust can crack and form a long sunken valley.", "fr": "Lorsque les plaques s'écartent, la croûte se fracture et forme une longue vallée abaissée.", "es": "Cuando las placas se separan, la corteza se fractura y forma un valle hundido.", "it": "Quando le placche si allontanano, la crosta si frattura e forma una valle ribassata."},
+    "hint": {"de": "Der Ostafrikanische Graben ist ein bekanntes Beispiel.", "en": "The East African Rift is a famous example.", "fr": "Le rift est-africain est un exemple célèbre.", "es": "El Gran Valle del Rift africano es un ejemplo famoso.", "it": "La Rift Valley africana è un esempio famoso."}
+  },
+  {
+    "id": "geo-heatwave",
+    "subject": "geography",
+    "category": "klima_wetter",
+    "difficulty": "medium",
+    "question": {"de": "Was ist eine Hitzewelle?", "en": "What is a heatwave?", "fr": "Qu'est-ce qu'une vague de chaleur ?", "es": "¿Qué es una ola de calor?", "it": "Che cos'è un'ondata di calore?"},
+    "correctAnswer": {"de": "Eine ungewöhnlich lange Periode sehr hoher Temperaturen", "en": "An unusually long period of very high temperatures", "fr": "Une période inhabituellement longue de températures très élevées", "es": "Un periodo inusualmente largo de temperaturas muy altas", "it": "Un periodo insolitamente lungo di temperature molto elevate"},
+    "wrongAnswers": [
+      {"de": "Ein einzelner warmer Nachmittag", "en": "A single warm afternoon", "fr": "Un seul après-midi chaud", "es": "Una sola tarde cálida", "it": "Un solo pomeriggio caldo"},
+      {"de": "Ein starker Schneesturm", "en": "A strong snowstorm", "fr": "Une forte tempête de neige", "es": "Una fuerte tormenta de nieve", "it": "Una forte tempesta di neve"},
+      {"de": "Eine tägliche Meeresbrise", "en": "A daily sea breeze", "fr": "Une brise marine quotidienne", "es": "Una brisa marina diaria", "it": "Una brezza marina quotidiana"}
+    ],
+    "explanation": {"de": "Eine Hitzewelle dauert mehrere Tage oder länger und liegt deutlich über den üblichen Temperaturen einer Region.", "en": "A heatwave lasts several days or longer and is well above normal temperatures for a region.", "fr": "Une vague de chaleur dure plusieurs jours et dépasse largement les températures habituelles.", "es": "Una ola de calor dura varios días y supera claramente las temperaturas normales.", "it": "Un'ondata di calore dura diversi giorni e supera nettamente le temperature normali."},
+    "hint": {"de": "Nicht nur die Höhe, auch die Dauer ist wichtig.", "en": "Both intensity and duration matter.", "fr": "L'intensité et la durée sont importantes.", "es": "Importan tanto la intensidad como la duración.", "it": "Contano sia intensità sia durata."}
+  }
+]

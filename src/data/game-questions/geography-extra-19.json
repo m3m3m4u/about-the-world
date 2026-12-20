@@ -1,0 +1,47 @@
+[
+  {
+    "id": "geo-thermocline",
+    "subject": "geography",
+    "category": "gewaesser",
+    "difficulty": "hard",
+    "question": {"de": "Was ist eine Thermokline im Meer?", "en": "What is a thermocline in the ocean?", "fr": "Qu'est-ce qu'une thermocline dans l'océan ?", "es": "¿Qué es una termoclina en el océano?", "it": "Che cos'è una termoclina nell'oceano?"},
+    "correctAnswer": {"de": "Eine Schicht mit starkem Temperaturabfall", "en": "A layer with a sharp temperature decrease", "fr": "Une couche où la température diminue fortement", "es": "Una capa con una fuerte disminución de temperatura", "it": "Uno strato con un forte calo di temperatura"},
+    "wrongAnswers": [
+      {"de": "Eine Schicht aus Meereis", "en": "A layer of sea ice", "fr": "Une couche de glace de mer", "es": "Una capa de hielo marino", "it": "Uno strato di ghiaccio marino"},
+      {"de": "Ein unterseeischer Vulkan", "en": "An underwater volcano", "fr": "Un volcan sous-marin", "es": "Un volcán submarino", "it": "Un vulcano sottomarino"},
+      {"de": "Eine Grenze zwischen Kontinenten", "en": "A boundary between continents", "fr": "Une frontière entre continents", "es": "Una frontera entre continentes", "it": "Un confine tra continenti"}
+    ],
+    "explanation": {"de": "In der Thermokline sinkt die Wassertemperatur mit zunehmender Tiefe besonders schnell.", "en": "In the thermocline, water temperature decreases rapidly with depth.", "fr": "Dans la thermocline, la température de l'eau diminue rapidement avec la profondeur.", "es": "En la termoclina, la temperatura del agua disminuye rápidamente con la profundidad.", "it": "Nella termoclina la temperatura dell'acqua diminuisce rapidamente con la profondità."},
+    "hint": {"de": "„Thermo“ bezieht sich auf Wärme.", "en": "“Thermo” relates to heat.", "fr": "« Thermo » se rapporte à la chaleur.", "es": "«Termo» se relaciona con el calor.", "it": "«Termo» si riferisce al calore."}
+  },
+  {
+    "id": "geo-lichen-tundra",
+    "subject": "geography",
+    "category": "natur_landschaften",
+    "difficulty": "easy",
+    "question": {"de": "Welche Pflanzen wachsen häufig in der Tundra?", "en": "Which plants commonly grow in the tundra?", "fr": "Quelles plantes poussent souvent dans la toundra ?", "es": "¿Qué plantas crecen normalmente en la tundra?", "it": "Quali piante crescono spesso nella tundra?"},
+    "correctAnswer": {"de": "Moose und Flechten", "en": "Mosses and lichens", "fr": "Des mousses et des lichens", "es": "Musgos y líquenes", "it": "Muschi e licheni"},
+    "wrongAnswers": [
+      {"de": "Palmen und Bananen", "en": "Palms and bananas", "fr": "Palmiers et bananiers", "es": "Palmeras y bananos", "it": "Palme e banani"},
+      {"de": "Korallen und Algenriffe", "en": "Corals and algal reefs", "fr": "Coraux et récifs d'algues", "es": "Corales y arrecifes de algas", "it": "Coralli e barriere algali"},
+      {"de": "Olivenbäume und Zitrusfrüchte", "en": "Olive and citrus trees", "fr": "Oliviers et agrumes", "es": "Olivos y cítricos", "it": "Ulivi e agrumi"}
+    ],
+    "explanation": {"de": "Moose und Flechten sind niedrig und widerstandsfähig; sie kommen mit Kälte und kurzen Sommern zurecht.", "en": "Mosses and lichens are low-growing and hardy, tolerating cold and short summers.", "fr": "Les mousses et lichens sont bas et résistants au froid et aux étés courts.", "es": "Los musgos y líquenes son bajos y resistentes al frío y a los veranos cortos.", "it": "Muschi e licheni sono bassi e resistenti al freddo e alle estati brevi."},
+    "hint": {"de": "In der Tundra fehlen meist hohe Bäume.", "en": "Tall trees are mostly absent from the tundra.", "fr": "Les grands arbres sont généralement absents de la toundra.", "es": "En la tundra casi no hay árboles altos.", "it": "Nella tundra mancano quasi sempre alberi alti."}
+  },
+  {
+    "id": "geo-map-projection",
+    "subject": "geography",
+    "category": "karten_orientierung",
+    "difficulty": "hard",
+    "question": {"de": "Warum verzerren Kartenprojektionen die Erde?", "en": "Why do map projections distort Earth?", "fr": "Pourquoi les projections cartographiques déforment-elles la Terre ?", "es": "¿Por qué las proyecciones cartográficas deforman la Tierra?", "it": "Perché le proiezioni cartografiche deformano la Terra?"},
+    "correctAnswer": {"de": "Eine Kugel wird auf eine flache Fläche übertragen", "en": "A sphere is transferred onto a flat surface", "fr": "Une sphère est représentée sur une surface plane", "es": "Una esfera se representa sobre una superficie plana", "it": "Una sfera viene rappresentata su una superficie piana"},
+    "wrongAnswers": [
+      {"de": "Weil Kontinente jeden Tag ihre Form ändern", "en": "Because continents change shape every day", "fr": "Parce que les continents changent de forme chaque jour", "es": "Porque los continentes cambian de forma cada día", "it": "Perché i continenti cambiano forma ogni giorno"},
+      {"de": "Weil der Meeresspiegel überall gleich ist", "en": "Because sea level is equal everywhere", "fr": "Parce que le niveau de la mer est partout égal", "es": "Porque el nivel del mar es igual en todas partes", "it": "Perché il livello del mare è uguale ovunque"},
+      {"de": "Weil Karten keine Maßstäbe besitzen", "en": "Because maps have no scales", "fr": "Parce que les cartes n'ont pas d'échelle", "es": "Porque los mapas no tienen escala", "it": "Perché le carte non hanno scala"}
+    ],
+    "explanation": {"de": "Die gekrümmte Erdoberfläche lässt sich nicht ohne Kompromisse auf einer Ebene darstellen. Je nach Projektion werden Flächen, Formen oder Entfernungen verzerrt.", "en": "Earth's curved surface cannot be shown on a plane without compromises; projections distort area, shape or distance.", "fr": "La surface courbe de la Terre ne peut être aplatie sans déformer les surfaces, formes ou distances.", "es": "La superficie curva de la Tierra no puede representarse en un plano sin deformar áreas, formas o distancias.", "it": "La superficie curva terrestre non può essere appiattita senza deformare aree, forme o distanze."},
+    "hint": {"de": "Denke an das Aufschneiden und Abrollen einer Orangenschale.", "en": "Think of flattening an orange peel.", "fr": "Imagine aplatir une écorce d'orange.", "es": "Imagina aplanar la cáscara de una naranja.", "it": "Immagina di appiattire una buccia d'arancia."}
+  }
+]

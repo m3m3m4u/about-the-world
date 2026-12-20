@@ -1,0 +1,47 @@
+[
+  {
+    "id": "geo-snowline",
+    "subject": "geography",
+    "category": "berge_vulkane",
+    "difficulty": "medium",
+    "question": {"de": "Was bezeichnet die Schneegrenze im Gebirge?", "en": "What does the snow line in mountains refer to?", "fr": "Que désigne la limite des neiges en montagne ?", "es": "¿Qué indica el límite de nieves en las montañas?", "it": "Che cosa indica il limite delle nevi in montagna?"},
+    "correctAnswer": {"de": "Die Höhe, ab der Schnee ganzjährig liegen bleibt", "en": "The altitude above which snow remains year-round", "fr": "L'altitude au-dessus de laquelle la neige reste toute l'année", "es": "La altitud por encima de la cual la nieve permanece todo el año", "it": "L'altitudine sopra la quale la neve resta tutto l'anno"},
+    "wrongAnswers": [
+      {"de": "Die Stelle, an der Regen beginnt", "en": "The point where rain begins", "fr": "L'endroit où commence la pluie", "es": "El lugar donde empieza la lluvia", "it": "Il punto in cui inizia la pioggia"},
+      {"de": "Die tiefste Stelle eines Tals", "en": "The lowest point of a valley", "fr": "Le point le plus bas d'une vallée", "es": "El punto más bajo de un valle", "it": "Il punto più basso di una valle"},
+      {"de": "Die Grenze eines Landes", "en": "A national border", "fr": "Une frontière nationale", "es": "Una frontera nacional", "it": "Un confine nazionale"}
+    ],
+    "explanation": {"de": "Oberhalb der Schneegrenze fällt im Jahresmittel mehr Schnee, als durch Schmelzen verschwindet.", "en": "Above the snow line, average snowfall exceeds the amount that melts away.", "fr": "Au-dessus de la limite des neiges, les chutes dépassent en moyenne la fonte.", "es": "Por encima del límite de nieves, cae más nieve de la que se derrite.", "it": "Sopra il limite delle nevi cade mediamente più neve di quanta ne sciolga."},
+    "hint": {"de": "Die Höhe der Schneegrenze hängt auch vom Klima ab.", "en": "The snow line also depends on climate.", "fr": "La limite des neiges dépend aussi du climat.", "es": "El límite de nieves también depende del clima.", "it": "Il limite delle nevi dipende anche dal clima."}
+  },
+  {
+    "id": "geo-rainforest-layers",
+    "subject": "geography",
+    "category": "natur_landschaften",
+    "difficulty": "medium",
+    "question": {"de": "Welche Struktur ist typisch für einen tropischen Regenwald?", "en": "Which structure is typical of a tropical rainforest?", "fr": "Quelle structure est typique d'une forêt tropicale humide ?", "es": "¿Qué estructura es típica de una selva tropical?", "it": "Quale struttura è tipica di una foresta pluviale tropicale?"},
+    "correctAnswer": {"de": "Mehrere übereinanderliegende Vegetationsschichten", "en": "Several layers of vegetation", "fr": "Plusieurs étages de végétation superposés", "es": "Varias capas de vegetación superpuestas", "it": "Più strati di vegetazione sovrapposti"},
+    "wrongAnswers": [
+      {"de": "Nur eine einzige Grasebene", "en": "Only one grass layer", "fr": "Une seule couche d'herbe", "es": "Una sola capa de hierba", "it": "Un solo strato erboso"},
+      {"de": "Völlig kahle Felsen", "en": "Completely bare rocks", "fr": "Des rochers totalement nus", "es": "Rocas completamente desnudas", "it": "Rocce completamente nude"},
+      {"de": "Nur Pflanzen unter Wasser", "en": "Only underwater plants", "fr": "Uniquement des plantes sous-marines", "es": "Solo plantas submarinas", "it": "Solo piante subacquee"}
+    ],
+    "explanation": {"de": "Kronendach, Unterwuchs und Boden bilden verschiedene Stockwerke mit unterschiedlichen Lichtbedingungen.", "en": "Canopy, understory and forest floor form layers with different light conditions.", "fr": "La canopée, le sous-bois et le sol forment des étages aux lumières différentes.", "es": "La cubierta, el sotobosque y el suelo forman capas con distinta luz.", "it": "Chioma, sottobosco e suolo formano strati con diversa disponibilità di luce."},
+    "hint": {"de": "Im Kronendach ist es heller als am Boden.", "en": "The canopy is brighter than the forest floor.", "fr": "La canopée est plus lumineuse que le sol.", "es": "En la cubierta hay más luz que en el suelo.", "it": "Nella chioma c'è più luce che sul suolo."}
+  },
+  {
+    "id": "geo-map-symbol-key",
+    "subject": "geography",
+    "category": "karten_orientierung",
+    "difficulty": "easy",
+    "question": {"de": "Wie entschlüsselt man die Zeichen einer Karte?", "en": "How can you decode the symbols on a map?", "fr": "Comment décoder les signes d'une carte ?", "es": "¿Cómo se pueden descifrar los símbolos de un mapa?", "it": "Come si possono decifrare i simboli di una carta?"},
+    "correctAnswer": {"de": "Sie erklärt die verwendeten Symbole und Farben", "en": "It explains the symbols and colors used", "fr": "Elle explique les symboles et les couleurs utilisés", "es": "Explica los símbolos y colores utilizados", "it": "Spiega i simboli e i colori utilizzati"},
+    "wrongAnswers": [
+      {"de": "Sie misst die Lufttemperatur", "en": "It measures air temperature", "fr": "Elle mesure la température de l'air", "es": "Mide la temperatura del aire", "it": "Misura la temperatura dell'aria"},
+      {"de": "Sie zeigt nur den Maßstab", "en": "It shows only the scale", "fr": "Elle montre uniquement l'échelle", "es": "Muestra solo la escala", "it": "Mostra solo la scala"},
+      {"de": "Sie ersetzt den Kompass", "en": "It replaces a compass", "fr": "Elle remplace une boussole", "es": "Sustituye a la brújula", "it": "Sostituisce la bussola"}
+    ],
+    "explanation": {"de": "Die Legende ordnet Farben, Linien und Zeichen ihrer Bedeutung zu, etwa Straßen, Flüsse oder Grenzen.", "en": "The legend explains colors, lines and symbols for roads, rivers or borders.", "fr": "La légende explique les couleurs, lignes et signes représentant routes, rivières ou frontières.", "es": "La leyenda explica colores, líneas y símbolos de carreteras, ríos o fronteras.", "it": "La legenda spiega colori, linee e simboli per strade, fiumi o confini."},
+    "hint": {"de": "Ohne Legende wären viele Kartensymbole unklar.", "en": "Without a legend, many map symbols would be unclear.", "fr": "Sans légende, de nombreux signes seraient incompréhensibles.", "es": "Sin leyenda muchos símbolos no se entenderían.", "it": "Senza legenda molti simboli sarebbero poco chiari."}
+  }
+]

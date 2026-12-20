@@ -1,0 +1,572 @@
+[
+  {
+    "id": "geo-contour-line",
+    "subject": "geography",
+    "category": "karten_orientierung",
+    "difficulty": "medium",
+    "question": {
+      "de": "Was verbindet eine Höhenlinie auf einer Karte?",
+      "en": "What does a contour line connect on a map?",
+      "fr": "Que relie une courbe de niveau sur une carte ?",
+      "es": "¿Qué conecta una curva de nivel en un mapa?",
+      "it": "Che cosa collega una curva di livello su una carta?"
+    },
+    "correctAnswer": {
+      "de": "Punkte gleicher Höhe",
+      "en": "Points of equal elevation",
+      "fr": "Des points de même altitude",
+      "es": "Puntos de igual altitud",
+      "it": "Punti della stessa altitudine"
+    },
+    "wrongAnswers": [
+      {
+        "de": "Orte gleicher Einwohnerzahl",
+        "en": "Places with equal population",
+        "fr": "Des lieux de même population",
+        "es": "Lugares con igual población",
+        "it": "Luoghi con la stessa popolazione"
+      },
+      {
+        "de": "Flüsse gleicher Länge",
+        "en": "Rivers of equal length",
+        "fr": "Des rivières de même longueur",
+        "es": "Ríos de igual longitud",
+        "it": "Fiumi della stessa lunghezza"
+      },
+      {
+        "de": "Grenzen gleicher Staaten",
+        "en": "Borders of equal states",
+        "fr": "Des frontières d'États égaux",
+        "es": "Fronteras de estados iguales",
+        "it": "Confini di stati uguali"
+      }
+    ],
+    "explanation": {
+      "de": "Höhenlinien zeigen das Relief; enge Abstände bedeuten einen steilen Hang.",
+      "en": "Contour lines show relief; close spacing indicates a steep slope.",
+      "fr": "Les courbes montrent le relief ; des lignes rapprochées indiquent une pente raide.",
+      "es": "Las curvas muestran el relieve; líneas juntas indican una pendiente fuerte.",
+      "it": "Le curve mostrano il rilievo; linee ravvicinate indicano un pendio ripido."
+    },
+    "hint": {
+      "de": "Sie werden auch Isohypsen genannt.",
+      "en": "They are also called isohypses.",
+      "fr": "On les appelle aussi isohypses.",
+      "es": "También se llaman isohipsas.",
+      "it": "Si chiamano anche isoipse."
+    }
+  },
+  {
+    "id": "geo-isobar-weather",
+    "subject": "geography",
+    "category": "klima_wetter",
+    "difficulty": "hard",
+    "question": {
+      "de": "Was verbindet eine Isobare?",
+      "en": "What does an isobar connect?",
+      "fr": "Que relie une isobare ?",
+      "es": "¿Qué conecta una isobara?",
+      "it": "Che cosa collega un'isobara?"
+    },
+    "correctAnswer": {
+      "de": "Orte gleichen Luftdrucks",
+      "en": "Places with equal air pressure",
+      "fr": "Des lieux de même pression atmosphérique",
+      "es": "Lugares con igual presión atmosférica",
+      "it": "Luoghi con la stessa pressione atmosferica"
+    },
+    "wrongAnswers": [
+      {
+        "de": "Orte gleicher Meerestiefe",
+        "en": "Places of equal sea depth",
+        "fr": "Des lieux de même profondeur marine",
+        "es": "Lugares con igual profundidad marina",
+        "it": "Luoghi con la stessa profondità marina"
+      },
+      {
+        "de": "Punkte gleicher Vegetation",
+        "en": "Points with equal vegetation",
+        "fr": "Des points de même végétation",
+        "es": "Puntos con igual vegetación",
+        "it": "Punti con la stessa vegetazione"
+      },
+      {
+        "de": "Städte gleicher Größe",
+        "en": "Cities of equal size",
+        "fr": "Des villes de même taille",
+        "es": "Ciudades de igual tamaño",
+        "it": "Città della stessa dimensione"
+      }
+    ],
+    "explanation": {
+      "de": "Isobaren helfen, Hoch- und Tiefdruckgebiete auf Wetterkarten zu erkennen.",
+      "en": "Isobars help identify high- and low-pressure systems on weather maps.",
+      "fr": "Les isobares permettent d'identifier les anticyclones et dépressions.",
+      "es": "Las isobaras ayudan a identificar altas y bajas presiones.",
+      "it": "Le isobare aiutano a riconoscere alte e basse pressioni."
+    },
+    "hint": {
+      "de": "Druck wird meist in Hektopascal angegeben.",
+      "en": "Pressure is usually given in hectopascals.",
+      "fr": "La pression est généralement donnée en hectopascals.",
+      "es": "La presión suele medirse en hectopascales.",
+      "it": "La pressione si misura di solito in ettopascal."
+    }
+  },
+  {
+    "id": "geo-urban-density-measure",
+    "subject": "geography",
+    "category": "natur_landschaften",
+    "difficulty": "medium",
+    "question": {
+      "de": "Wie wird die Bevölkerungsdichte berechnet?",
+      "en": "How is population density calculated?",
+      "fr": "Comment calcule-t-on la densité de population ?",
+      "es": "¿Cómo se calcula la densidad de población?",
+      "it": "Come si calcola la densità di popolazione?"
+    },
+    "correctAnswer": {
+      "de": "Einwohnerzahl pro Fläche",
+      "en": "Number of inhabitants per area",
+      "fr": "Nombre d'habitants par unité de surface",
+      "es": "Número de habitantes por superficie",
+      "it": "Numero di abitanti per superficie"
+    },
+    "wrongAnswers": [
+      {
+        "de": "Gebäudehöhe pro Stadt",
+        "en": "Building height per city",
+        "fr": "Hauteur des bâtiments par ville",
+        "es": "Altura de edificios por ciudad",
+        "it": "Altezza degli edifici per città"
+      },
+      {
+        "de": "Wasserverbrauch pro Fluss",
+        "en": "Water use per river",
+        "fr": "Consommation d'eau par rivière",
+        "es": "Consumo de agua por río",
+        "it": "Consumo d'acqua per fiume"
+      },
+      {
+        "de": "Straßenlänge pro Berg",
+        "en": "Road length per mountain",
+        "fr": "Longueur des routes par montagne",
+        "es": "Longitud de carreteras por montaña",
+        "it": "Lunghezza delle strade per montagna"
+      }
+    ],
+    "explanation": {
+      "de": "Sie wird oft in Einwohnern pro Quadratkilometer angegeben.",
+      "en": "It is often expressed as inhabitants per square kilometre.",
+      "fr": "Elle s'exprime souvent en habitants par kilomètre carré.",
+      "es": "Suele expresarse en habitantes por kilómetro cuadrado.",
+      "it": "Si esprime spesso in abitanti per chilometro quadrato."
+    },
+    "hint": {
+      "de": "Großstädte haben meist hohe Dichten.",
+      "en": "Large cities usually have high densities.",
+      "fr": "Les grandes villes ont généralement une forte densité.",
+      "es": "Las grandes ciudades suelen tener densidades altas.",
+      "it": "Le grandi città hanno spesso densità elevate."
+    }
+  },
+  {
+    "id": "geo-erosion-river",
+    "subject": "geography",
+    "category": "gewaesser",
+    "difficulty": "medium",
+    "question": {
+      "de": "Was bewirkt Flusserosion?",
+      "en": "What does river erosion do?",
+      "fr": "Que fait l'érosion fluviale ?",
+      "es": "¿Qué produce la erosión fluvial?",
+      "it": "Che cosa provoca l'erosione fluviale?"
+    },
+    "correctAnswer": {
+      "de": "Sie trägt Gestein und Boden ab",
+      "en": "It removes rock and soil",
+      "fr": "Elle enlève la roche et le sol",
+      "es": "Elimina roca y suelo",
+      "it": "Asporta roccia e suolo"
+    },
+    "wrongAnswers": [
+      {
+        "de": "Sie erzeugt nur Wolken",
+        "en": "It only creates clouds",
+        "fr": "Elle ne crée que des nuages",
+        "es": "Solo crea nubes",
+        "it": "Crea solo nuvole"
+      },
+      {
+        "de": "Sie stoppt jeden Wasserlauf",
+        "en": "It stops every watercourse",
+        "fr": "Elle arrête tous les cours d'eau",
+        "es": "Detiene todos los cursos de agua",
+        "it": "Blocca ogni corso d'acqua"
+      },
+      {
+        "de": "Sie bildet ausschließlich Gletscher",
+        "en": "It forms only glaciers",
+        "fr": "Elle forme uniquement des glaciers",
+        "es": "Forma solo glaciares",
+        "it": "Forma solo ghiacciai"
+      }
+    ],
+    "explanation": {
+      "de": "Strömendes Wasser lockert, transportiert und formt Sedimente und Fels.",
+      "en": "Moving water loosens, transports and shapes sediment and rock.",
+      "fr": "L'eau courante détache, transporte et façonne les sédiments et la roche.",
+      "es": "El agua corriente desprende, transporta y modela sedimentos y roca.",
+      "it": "L'acqua corrente stacca, trasporta e modella sedimenti e roccia."
+    },
+    "hint": {
+      "de": "Bei Hochwasser ist die Erosionskraft größer.",
+      "en": "Erosive power is greater during floods.",
+      "fr": "La force érosive augmente lors des crues.",
+      "es": "La fuerza erosiva aumenta durante las crecidas.",
+      "it": "La forza erosiva aumenta durante le piene."
+    }
+  },
+  {
+    "id": "geo-volcanic-caldera",
+    "subject": "geography",
+    "category": "berge_vulkane",
+    "difficulty": "hard",
+    "question": {
+      "de": "Was ist eine Caldera?",
+      "en": "What is a caldera?",
+      "fr": "Qu'est-ce qu'une caldeira ?",
+      "es": "¿Qué es una caldera volcánica?",
+      "it": "Che cos'è una caldera?"
+    },
+    "correctAnswer": {
+      "de": "Eine große vulkanische Einsturzmulde",
+      "en": "A large volcanic collapse depression",
+      "fr": "Une grande dépression formée par effondrement volcanique",
+      "es": "Una gran depresión por colapso volcánico",
+      "it": "Una grande depressione da collasso vulcanico"
+    },
+    "wrongAnswers": [
+      {
+        "de": "Eine Sandbank",
+        "en": "A sandbar",
+        "fr": "Un banc de sable",
+        "es": "Un banco de arena",
+        "it": "Una barra di sabbia"
+      },
+      {
+        "de": "Ein Gletschergrat",
+        "en": "A glacial ridge",
+        "fr": "Une arête glaciaire",
+        "es": "Una cresta glaciar",
+        "it": "Una cresta glaciale"
+      },
+      {
+        "de": "Eine Flussquelle",
+        "en": "A river source",
+        "fr": "Une source de rivière",
+        "es": "Un nacimiento de río",
+        "it": "Una sorgente fluviale"
+      }
+    ],
+    "explanation": {
+      "de": "Nach einer großen Eruption kann die entleerte Magmakammer einstürzen.",
+      "en": "After a major eruption, the emptied magma chamber can collapse.",
+      "fr": "Après une grande éruption, la chambre magmatique vidée peut s'effondrer.",
+      "es": "Tras una gran erupción puede hundirse la cámara magmática vacía.",
+      "it": "Dopo una grande eruzione la camera magmatica svuotata può collassare."
+    },
+    "hint": {
+      "de": "Calderen können mehrere Kilometer breit sein.",
+      "en": "Calderas can be several kilometres wide.",
+      "fr": "Les caldeiras peuvent mesurer plusieurs kilomètres.",
+      "es": "Las calderas pueden tener varios kilómetros.",
+      "it": "Le caldere possono essere larghe chilometri."
+    }
+  },
+  {
+    "id": "geo-snowline-altitude",
+    "subject": "geography",
+    "category": "berge_vulkane",
+    "difficulty": "medium",
+    "question": {
+      "de": "Was ist die Schneegrenze?",
+      "en": "What is the snow line?",
+      "fr": "Qu'est-ce que la limite des neiges ?",
+      "es": "¿Qué es la línea de nieve?",
+      "it": "Che cos'è il limite delle nevi?"
+    },
+    "correctAnswer": {
+      "de": "Die Höhe, oberhalb der Schnee ganzjährig liegen bleibt",
+      "en": "The altitude above which snow remains year-round",
+      "fr": "L'altitude au-dessus de laquelle la neige reste toute l'année",
+      "es": "La altitud por encima de la cual la nieve permanece todo el año",
+      "it": "L'altitudine sopra la quale la neve resta tutto l'anno"
+    },
+    "wrongAnswers": [
+      {
+        "de": "Die Tiefe eines Schneesturms",
+        "en": "The depth of a snowstorm",
+        "fr": "La profondeur d'une tempête de neige",
+        "es": "La profundidad de una tormenta de nieve",
+        "it": "La profondità di una bufera"
+      },
+      {
+        "de": "Die Breite eines Gletschers",
+        "en": "The width of a glacier",
+        "fr": "La largeur d'un glacier",
+        "es": "La anchura de un glaciar",
+        "it": "La larghezza di un ghiacciaio"
+      },
+      {
+        "de": "Die Temperatur in einem Tal",
+        "en": "The temperature in a valley",
+        "fr": "La température dans une vallée",
+        "es": "La temperatura en un valle",
+        "it": "La temperatura in una valle"
+      }
+    ],
+    "explanation": {
+      "de": "Sie sinkt in kalten Regionen und steigt in warmen Regionen oder an sonnigen Hängen.",
+      "en": "It is lower in cold regions and higher in warm regions or sunny slopes.",
+      "fr": "Elle est plus basse dans les régions froides et plus haute dans les régions chaudes.",
+      "es": "Es más baja en regiones frías y más alta en zonas cálidas o soleadas.",
+      "it": "È più bassa nelle regioni fredde e più alta in quelle calde o soleggiate."
+    },
+    "hint": {
+      "de": "Mit der Höhe nimmt die Temperatur ab.",
+      "en": "Temperature decreases with altitude.",
+      "fr": "La température diminue avec l'altitude.",
+      "es": "La temperatura desciende con la altitud.",
+      "it": "La temperatura diminuisce con l'altitudine."
+    }
+  },
+  {
+    "id": "geo-ocean-current-flow",
+    "subject": "geography",
+    "category": "gewaesser",
+    "difficulty": "medium",
+    "question": {
+      "de": "Wie bewegt sich Wasser in einer Meeresströmung?",
+      "en": "How does water move in an ocean current?",
+      "fr": "Comment l'eau se déplace-t-elle dans un courant marin ?",
+      "es": "¿Cómo se mueve el agua en una corriente oceánica?",
+      "it": "Come si muove l'acqua in una corrente oceanica?"
+    },
+    "correctAnswer": {
+      "de": "Eine gerichtete Bewegung von Meerwasser",
+      "en": "A directed movement of seawater",
+      "fr": "Un mouvement dirigé de l'eau de mer",
+      "es": "Un movimiento dirigido del agua marina",
+      "it": "Un movimento diretto dell'acqua marina"
+    },
+    "wrongAnswers": [
+      {
+        "de": "Eine einzelne Meereswelle",
+        "en": "A single ocean wave",
+        "fr": "Une seule vague",
+        "es": "Una sola ola",
+        "it": "Una singola onda"
+      },
+      {
+        "de": "Ein unterseeischer Berg",
+        "en": "An underwater mountain",
+        "fr": "Une montagne sous-marine",
+        "es": "Una montaña submarina",
+        "it": "Una montagna sottomarina"
+      },
+      {
+        "de": "Eine Küstenstadt",
+        "en": "A coastal city",
+        "fr": "Une ville côtière",
+        "es": "Una ciudad costera",
+        "it": "Una città costiera"
+      }
+    ],
+    "explanation": {
+      "de": "Strömungen werden unter anderem durch Wind, Temperatur- und Salzunterschiede angetrieben.",
+      "en": "Currents are driven by wind and by differences in temperature and salinity.",
+      "fr": "Les courants sont entraînés par le vent et les différences de température et de salinité.",
+      "es": "Las corrientes son impulsadas por el viento y diferencias de temperatura y salinidad.",
+      "it": "Le correnti sono spinte dal vento e da differenze di temperatura e salinità."
+    },
+    "hint": {
+      "de": "Der Golfstrom transportiert warmes Wasser nach Norden.",
+      "en": "The Gulf Stream carries warm water northward.",
+      "fr": "Le Gulf Stream transporte de l'eau chaude vers le nord.",
+      "es": "La corriente del Golfo lleva agua cálida hacia el norte.",
+      "it": "La Corrente del Golfo trasporta acqua calda verso nord."
+    }
+  },
+  {
+    "id": "geo-humidity-air",
+    "subject": "geography",
+    "category": "klima_wetter",
+    "difficulty": "easy",
+    "question": {
+      "de": "Wovon hängt die Luftfeuchtigkeit ab?",
+      "en": "What does air humidity depend on?",
+      "fr": "De quoi dépend l'humidité de l'air ?",
+      "es": "¿De qué depende la humedad del aire?",
+      "it": "Da che cosa dipende l'umidità dell'aria?"
+    },
+    "correctAnswer": {
+      "de": "Den Anteil von Wasserdampf in der Luft",
+      "en": "The amount of water vapor in the air",
+      "fr": "La quantité de vapeur d'eau dans l'air",
+      "es": "La cantidad de vapor de agua en el aire",
+      "it": "La quantità di vapore acqueo nell'aria"
+    },
+    "wrongAnswers": [
+      {
+        "de": "Den Anteil von Staub im Boden",
+        "en": "The amount of dust in soil",
+        "fr": "La quantité de poussière dans le sol",
+        "es": "La cantidad de polvo en el suelo",
+        "it": "La quantità di polvere nel suolo"
+      },
+      {
+        "de": "Die Geschwindigkeit eines Flusses",
+        "en": "The speed of a river",
+        "fr": "La vitesse d'un fleuve",
+        "es": "La velocidad de un río",
+        "it": "La velocità di un fiume"
+      },
+      {
+        "de": "Die Höhe einer Wolke",
+        "en": "The height of a cloud",
+        "fr": "La hauteur d'un nuage",
+        "es": "La altura de una nube",
+        "it": "L'altezza di una nuvola"
+      }
+    ],
+    "explanation": {
+      "de": "Warme Luft kann meist mehr Wasserdampf aufnehmen als kalte Luft.",
+      "en": "Warm air can generally hold more water vapor than cold air.",
+      "fr": "L'air chaud peut généralement contenir plus de vapeur que l'air froid.",
+      "es": "El aire cálido suele contener más vapor que el aire frío.",
+      "it": "L'aria calda può contenere in genere più vapore di quella fredda."
+    },
+    "hint": {
+      "de": "Hohe Luftfeuchtigkeit fühlt sich oft schwül an.",
+      "en": "High humidity often feels muggy.",
+      "fr": "Une forte humidité donne souvent une sensation étouffante.",
+      "es": "La humedad alta suele sentirse bochornosa.",
+      "it": "L'umidità alta dà spesso una sensazione afosa."
+    }
+  },
+  {
+    "id": "geo-biodiversity",
+    "subject": "geography",
+    "category": "natur_landschaften",
+    "difficulty": "medium",
+    "question": {
+      "de": "Welche Bereiche umfasst Biodiversität?",
+      "en": "Which areas does biodiversity include?",
+      "fr": "Quels domaines comprend la biodiversité ?",
+      "es": "¿Qué ámbitos incluye la biodiversidad?",
+      "it": "Quali ambiti comprende la biodiversità?"
+    },
+    "correctAnswer": {
+      "de": "Die Vielfalt von Arten, Genen und Lebensräumen",
+      "en": "The variety of species, genes and habitats",
+      "fr": "La diversité des espèces, des gènes et des habitats",
+      "es": "La variedad de especies, genes y hábitats",
+      "it": "La varietà di specie, geni e habitat"
+    },
+    "wrongAnswers": [
+      {
+        "de": "Nur die Anzahl von Bergen",
+        "en": "Only the number of mountains",
+        "fr": "Uniquement le nombre de montagnes",
+        "es": "Solo el número de montañas",
+        "it": "Solo il numero di montagne"
+      },
+      {
+        "de": "Die Tiefe aller Ozeane",
+        "en": "The depth of all oceans",
+        "fr": "La profondeur de tous les océans",
+        "es": "La profundidad de todos los océanos",
+        "it": "La profondità di tutti gli oceani"
+      },
+      {
+        "de": "Die Länge eines einzelnen Flusses",
+        "en": "The length of one river",
+        "fr": "La longueur d'une seule rivière",
+        "es": "La longitud de un río",
+        "it": "La lunghezza di un fiume"
+      }
+    ],
+    "explanation": {
+      "de": "Hohe Biodiversität stärkt oft die Stabilität und Anpassungsfähigkeit von Ökosystemen.",
+      "en": "High biodiversity often strengthens ecosystem stability and adaptability.",
+      "fr": "Une forte biodiversité renforce souvent la stabilité et l'adaptation des écosystèmes.",
+      "es": "Una biodiversidad alta suele fortalecer la estabilidad y adaptación de los ecosistemas.",
+      "it": "Un'elevata biodiversità rafforza spesso stabilità e adattamento degli ecosistemi."
+    },
+    "hint": {
+      "de": "Regenwälder zählen zu den artenreichsten Lebensräumen.",
+      "en": "Rainforests are among the most species-rich habitats.",
+      "fr": "Les forêts tropicales comptent parmi les milieux les plus riches en espèces.",
+      "es": "Las selvas tropicales están entre los hábitats más diversos.",
+      "it": "Le foreste pluviali sono tra gli habitat più ricchi di specie."
+    }
+  },
+  {
+    "id": "geo-landslide-slope",
+    "subject": "geography",
+    "category": "berge_vulkane",
+    "difficulty": "medium",
+    "question": {
+      "de": "Welche Bewegung kennzeichnet einen Erdrutsch?",
+      "en": "What movement characterizes a landslide?",
+      "fr": "Quel mouvement caractérise un glissement de terrain ?",
+      "es": "¿Qué movimiento caracteriza un deslizamiento?",
+      "it": "Quale movimento caratterizza una frana?"
+    },
+    "correctAnswer": {
+      "de": "Das Abrutschen von Boden und Gestein an einem Hang",
+      "en": "The downslope movement of soil and rock",
+      "fr": "Le déplacement de sols et de roches vers le bas d'une pente",
+      "es": "El movimiento cuesta abajo de suelo y roca",
+      "it": "Il movimento verso valle di suolo e roccia"
+    },
+    "wrongAnswers": [
+      {
+        "de": "Das Aufsteigen warmer Luft",
+        "en": "The rising of warm air",
+        "fr": "La montée d'air chaud",
+        "es": "El ascenso de aire cálido",
+        "it": "La salita di aria calda"
+      },
+      {
+        "de": "Die Bildung einer Meeresströmung",
+        "en": "The formation of an ocean current",
+        "fr": "La formation d'un courant marin",
+        "es": "La formación de una corriente marina",
+        "it": "La formazione di una corrente marina"
+      },
+      {
+        "de": "Das Gefrieren von Grundwasser",
+        "en": "The freezing of groundwater",
+        "fr": "Le gel de l'eau souterraine",
+        "es": "La congelación del agua subterránea",
+        "it": "Il congelamento dell'acqua sotterranea"
+      }
+    ],
+    "explanation": {
+      "de": "Starker Regen, Erdbeben oder das Entfernen von Vegetation können Hänge instabil machen.",
+      "en": "Heavy rain, earthquakes or vegetation removal can destabilize slopes.",
+      "fr": "De fortes pluies, des séismes ou la disparition de la végétation déstabilisent les pentes.",
+      "es": "Lluvias intensas, terremotos o pérdida de vegetación pueden desestabilizar laderas.",
+      "it": "Piogge intense, terremoti o perdita di vegetazione possono destabilizzare i pendii."
+    },
+    "hint": {
+      "de": "Erdrutsche treten an steilen Hängen auf.",
+      "en": "Landslides occur on slopes.",
+      "fr": "Les glissements surviennent sur les pentes.",
+      "es": "Los deslizamientos ocurren en laderas.",
+      "it": "Le frane avvengono sui pendii."
+    }
+  }
+]

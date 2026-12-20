@@ -1,0 +1,47 @@
+[
+  {
+    "id": "geo-drought",
+    "subject": "geography",
+    "category": "klima_wetter",
+    "difficulty": "medium",
+    "question": {"de": "Was ist eine Dürre?", "en": "What is a drought?", "fr": "Qu'est-ce qu'une sécheresse ?", "es": "¿Qué es una sequía?", "it": "Che cos'è una siccità?"},
+    "correctAnswer": {"de": "Eine ungewöhnlich lange Zeit mit sehr wenig Niederschlag", "en": "An unusually long period with very little precipitation", "fr": "Une période anormalement longue avec très peu de précipitations", "es": "Un periodo inusualmente largo con muy pocas precipitaciones", "it": "Un periodo insolitamente lungo con pochissime precipitazioni"},
+    "wrongAnswers": [
+      {"de": "Ein kurzer Schneefall", "en": "A brief snowfall", "fr": "Une brève chute de neige", "es": "Una breve nevada", "it": "Una breve nevicata"},
+      {"de": "Eine tägliche Flut", "en": "A daily tide", "fr": "Une marée quotidienne", "es": "Una marea diaria", "it": "Una marea quotidiana"},
+      {"de": "Ein einzelner Nebeltag", "en": "A single foggy day", "fr": "Une seule journée brumeuse", "es": "Un solo día de niebla", "it": "Un solo giorno di nebbia"}
+    ],
+    "explanation": {"de": "Bei einer Dürre fehlt über längere Zeit Wasser für Böden, Pflanzen, Tiere und Menschen.", "en": "During a drought, water is lacking for soils, plants, animals and people over a long period.", "fr": "Pendant une sécheresse, l'eau manque longtemps aux sols, plantes, animaux et populations.", "es": "Durante una sequía falta agua durante mucho tiempo para suelos, plantas, animales y personas.", "it": "Durante una siccità manca acqua a lungo per suoli, piante, animali e persone."},
+    "hint": {"de": "Das Gegenteil wären ungewöhnlich viele Niederschläge.", "en": "The opposite would be unusually heavy rainfall.", "fr": "L'opposé serait des précipitations exceptionnellement fortes.", "es": "Lo contrario serían precipitaciones excepcionalmente abundantes.", "it": "L'opposto sarebbero precipitazioni insolitamente abbondanti."}
+  },
+  {
+    "id": "geo-iceberg",
+    "subject": "geography",
+    "category": "gewaesser",
+    "difficulty": "easy",
+    "question": {"de": "Was ist ein Eisberg?", "en": "What is an iceberg?", "fr": "Qu'est-ce qu'un iceberg ?", "es": "¿Qué es un iceberg?", "it": "Che cos'è un iceberg?"},
+    "correctAnswer": {"de": "Ein schwimmendes Stück Gletschereis", "en": "A floating piece of glacial ice", "fr": "Un morceau flottant de glace glaciaire", "es": "Un fragmento flotante de hielo glaciar", "it": "Un frammento galleggiante di ghiaccio glaciale"},
+    "wrongAnswers": [
+      {"de": "Eine gefrorene Wolke", "en": "A frozen cloud", "fr": "Un nuage gelé", "es": "Una nube congelada", "it": "Una nuvola congelata"},
+      {"de": "Ein unterseeischer Berg", "en": "An underwater mountain", "fr": "Une montagne sous-marine", "es": "Una montaña submarina", "it": "Una montagna sottomarina"},
+      {"de": "Eine Koralleninsel", "en": "A coral island", "fr": "Une île corallienne", "es": "Una isla de coral", "it": "Un'isola corallina"}
+    ],
+    "explanation": {"de": "Eisberge brechen von Gletschern oder Eisschelfen ab und treiben im Meer. Der größte Teil liegt unter Wasser.", "en": "Icebergs break from glaciers or ice shelves and drift at sea; most of their volume is underwater.", "fr": "Les icebergs se détachent des glaciers ou plateformes et dérivent; la plupart sont sous l'eau.", "es": "Los icebergs se desprenden de glaciares o plataformas y flotan; la mayor parte queda sumergida.", "it": "Gli iceberg si staccano da ghiacciai o piattaforme e galleggiano; la maggior parte è sommersa."},
+    "hint": {"de": "Nur ein kleiner Teil ist über der Wasseroberfläche sichtbar.", "en": "Only a small part is visible above water.", "fr": "Seule une petite partie est visible au-dessus de l'eau.", "es": "Solo una pequeña parte es visible sobre el agua.", "it": "Solo una piccola parte è visibile sopra l'acqua."}
+  },
+  {
+    "id": "geo-river-terrace",
+    "subject": "geography",
+    "category": "natur_landschaften",
+    "difficulty": "hard",
+    "question": {"de": "Wie entsteht eine Flussterrasse?", "en": "How does a river terrace form?", "fr": "Comment se forme une terrasse fluviale ?", "es": "¿Cómo se forma una terraza fluvial?", "it": "Come si forma una terrazza fluviale?"},
+    "correctAnswer": {"de": "Ein Fluss schneidet sich tiefer ein und lässt alte Talböden zurück", "en": "A river cuts deeper and leaves former valley floors behind", "fr": "Un fleuve s'enfonce et laisse d'anciens fonds de vallée", "es": "Un río se encaja y deja antiguos fondos de valle", "it": "Un fiume incide più in profondità e lascia antichi fondovalle"},
+    "wrongAnswers": [
+      {"de": "Durch das Wachstum von Korallen", "en": "Through coral growth", "fr": "Par la croissance des coraux", "es": "Por crecimiento de corales", "it": "Per crescita dei coralli"},
+      {"de": "Durch das Gefrieren der Luft", "en": "By freezing air", "fr": "Par le gel de l'air", "es": "Por congelación del aire", "it": "Congelando l'aria"},
+      {"de": "Durch eine einzelne Welle", "en": "Through a single wave", "fr": "Par une seule vague", "es": "Por una sola ola", "it": "Per una singola onda"}
+    ],
+    "explanation": {"de": "Wenn sich Gefälle oder Abfluss ändern, kann ein Fluss tiefer erodieren; frühere Talflächen bleiben seitlich als Stufen erhalten.", "en": "When slope or discharge changes, a river may erode downward, leaving former valley floors as steps.", "fr": "Si la pente ou le débit changent, le fleuve creuse et laisse d'anciens fonds en gradins.", "es": "Al cambiar la pendiente o el caudal, el río excava y deja antiguos fondos como escalones.", "it": "Cambiando pendenza o portata, il fiume erode verso il basso e lascia antichi fondovalle a gradini."},
+    "hint": {"de": "Terrassen erinnern an Stufen im Tal.", "en": "Terraces resemble steps along a valley.", "fr": "Les terrasses ressemblent à des marches dans la vallée.", "es": "Las terrazas parecen escalones en el valle.", "it": "Le terrazze sembrano gradini nella valle."}
+  }
+]

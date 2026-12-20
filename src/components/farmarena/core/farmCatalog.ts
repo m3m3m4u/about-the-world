@@ -1,0 +1,823 @@
+/**
+ * Vollständiger Objektkatalog für FarmArena (`FARM_CATALOG`) sowie Hilfsfunktionen
+ * für Preise, Freischaltungen und den Pflanzen-Wachstumszustand.
+ */
+import { CropGrowthState, FarmGridCell, FarmItemDef, FarmItemType } from './types';
+
+/** Stammdaten aller platzierbaren Feldfrüchte, Tiere, Hofgebäude, Wege und Deko-Objekte. */
+export const FARM_CATALOG: Record<FarmItemType, FarmItemDef> = {
+  'road-bridge': {
+    type: 'road-bridge', name: 'Holzbrücke', category: 'road', price: 180,
+    size: { width: 1, depth: 1 }, farmValue: 18, weeklyIncome: 0, starterUnlocked: true,
+    description: '180 Münzen je Wasserfeld. Vom eigenen Ufer aus bauen und gerade verlängern. Teile schließen ohne Höhenversatz an; Rampen entstehen automatisch an den Ufern. Wege schließen an den Brückenenden an.',
+  },
+  'animal-fishfarm': {
+    type: 'animal-fishfarm', name: 'Fischzucht', category: 'animal', price: 950, unlockCost: 600,
+    size: { width: 1, depth: 1 }, farmValue: 90, weeklyIncome: 90, starterUnlocked: false,
+    description: 'Fischgehege auf einem eigenen Seefeld am Ufer oder neben einer Brücke. Verbraucht 2 Körnerfutter und liefert 90 Münzen Fischertrag pro Woche, wenn ausreichend Futter im Lager ist.',
+  },
+  // === Feldfrüchte & Obst ===
+  'crop-carrot': {
+    type: 'crop-carrot',
+    name: 'Karotten',
+    category: 'crop',
+    price: 30,
+    size: { width: 1, depth: 1 },
+    farmValue: 5,
+    weeklyIncome: 0,
+    starterUnlocked: true,
+    growthWeeks: 1,
+    witherAfterWeeks: 1,
+    harvestReward: 48,
+    description: 'Einmal-Ernte: Nach 1 Woche reif. 48 Münzen Erlös, 18 Münzen Gewinn vor Bewässerungsbonus.',
+  },
+  'crop-strawberry': {
+    type: 'crop-strawberry',
+    name: 'Erdbeeren',
+    category: 'crop',
+    price: 50,
+    size: { width: 1, depth: 1 },
+    farmValue: 8,
+    weeklyIncome: 0,
+    starterUnlocked: false,
+    unlockCost: 200,
+    growthWeeks: 2,
+    witherAfterWeeks: 1,
+    harvestReward: 100,
+    description: 'Einmal-Ernte: Nach 2 Wochen reif. 100 Münzen Erlös, 50 Münzen Gewinn.',
+  },
+  'crop-wheat': {
+    type: 'crop-wheat',
+    name: 'Weizen',
+    category: 'crop',
+    price: 60,
+    size: { width: 1, depth: 1 },
+    farmValue: 10,
+    weeklyIncome: 0,
+    starterUnlocked: true,
+    growthWeeks: 2,
+    witherAfterWeeks: 2,
+    harvestReward: 0,
+    description: 'Futterpflanze: Nach 2 Wochen ernten. Liefert 6 Körner ins Futterlager für Hühner und Fische. Kein Verkaufserlös.',
+  },
+  'crop-potato': {
+    type: 'crop-potato',
+    name: 'Kartoffeln',
+    category: 'crop',
+    price: 80,
+    size: { width: 1, depth: 1 },
+    farmValue: 14,
+    weeklyIncome: 0,
+    starterUnlocked: false,
+    unlockCost: 350,
+    growthWeeks: 3,
+    witherAfterWeeks: 3,
+    harvestReward: 170,
+    description: 'Einmal-Ernte: Nach 3 Wochen reif. 170 Münzen Erlös, 90 Münzen Gewinn. Lange haltbar.',
+  },
+  'crop-corn': {
+    type: 'crop-corn',
+    name: 'Mais',
+    category: 'crop',
+    price: 100,
+    size: { width: 1, depth: 1 },
+    farmValue: 18,
+    weeklyIncome: 0,
+    starterUnlocked: false,
+    unlockCost: 550,
+    growthWeeks: 3,
+    witherAfterWeeks: 2,
+    harvestReward: 0,
+    description: 'Futterpflanze: Nach 3 Wochen ernten. Liefert 6 Körner und 6 Silage ins Futterlager. Kein Verkaufserlös.',
+  },
+  'crop-sunflower': {
+    type: 'crop-sunflower',
+    name: 'Sonnenblumen',
+    category: 'crop',
+    price: 140,
+    size: { width: 1, depth: 1 },
+    farmValue: 24,
+    weeklyIncome: 0,
+    starterUnlocked: false,
+    unlockCost: 800,
+    growthWeeks: 4,
+    witherAfterWeeks: 2,
+    harvestReward: 0,
+    description: 'Futterpflanze: Nach 4 Wochen ernten. Liefert 16 Körner ins Futterlager für Hühner und Fische. Kein Verkaufserlös.',
+  },
+  'crop-pumpkin': {
+    type: 'crop-pumpkin',
+    name: 'Kürbisse',
+    category: 'crop',
+    price: 180,
+    size: { width: 1, depth: 1 },
+    farmValue: 30,
+    weeklyIncome: 0,
+    starterUnlocked: false,
+    unlockCost: 1200,
+    growthWeeks: 4,
+    witherAfterWeeks: 3,
+    harvestReward: 340,
+    description: 'Einmal-Ernte: Nach 4 Wochen reif. 340 Münzen Erlös, 160 Münzen Gewinn.',
+  },
+  'crop-clover': {
+    type: 'crop-clover',
+    name: 'Futterklee',
+    category: 'crop',
+    price: 45,
+    size: { width: 1, depth: 1 },
+    farmValue: 8,
+    weeklyIncome: 0,
+    starterUnlocked: true,
+    growthWeeks: 2,
+    witherAfterWeeks: 2,
+    harvestReward: 0,
+    description: 'Futterpflanze: Nach 2 Wochen ernten. Liefert 4 Heu ins Futterlager für Schafe. Kein Verkaufserlös.',
+  },
+  'crop-beet': {
+    type: 'crop-beet',
+    name: 'Futterrüben',
+    category: 'crop',
+    price: 85,
+    size: { width: 1, depth: 1 },
+    farmValue: 15,
+    weeklyIncome: 0,
+    starterUnlocked: false,
+    unlockCost: 450,
+    growthWeeks: 3,
+    witherAfterWeeks: 2,
+    harvestReward: 0,
+    description: 'Futterpflanze: Nach 3 Wochen ernten. Liefert 4 Silage ins Futterlager für Kühe. Kein Verkaufserlös.',
+  },
+  'crop-apple-tree': {
+    harvestIntervalWeeks: 3,
+    type: 'crop-apple-tree',
+    name: 'Apfelbaum',
+    category: 'crop',
+    price: 450,
+    size: { width: 2, depth: 2 },
+    farmValue: 50,
+    weeklyIncome: 0,
+    starterUnlocked: false,
+    unlockCost: 1600,
+    growthWeeks: 4,
+    witherAfterWeeks: 99,
+    harvestReward: 180,
+    isPerennial: true,
+    description: 'Erste Ernte nach 4 Wochen, danach alle 3 Wochen 180 Münzen Erlös. Bleibt stehen und verwelkt nicht.',
+  },
+  'crop-cherry-tree': {
+    harvestIntervalWeeks: 3,
+    type: 'crop-cherry-tree',
+    name: 'Kirschbaum',
+    category: 'crop',
+    price: 580,
+    size: { width: 2, depth: 2 },
+    farmValue: 65,
+    weeklyIncome: 0,
+    starterUnlocked: false,
+    unlockCost: 2100,
+    growthWeeks: 4,
+    witherAfterWeeks: 99,
+    harvestReward: 230,
+    isPerennial: true,
+    description: 'Erste Ernte nach 4 Wochen, danach alle 3 Wochen 230 Münzen Erlös. Bleibt stehen und verwelkt nicht.',
+  },
+  'crop-pear-tree': {
+    harvestIntervalWeeks: 4,
+    type: 'crop-pear-tree',
+    name: 'Birnenbaum',
+    category: 'crop',
+    price: 720,
+    size: { width: 2, depth: 2 },
+    farmValue: 80,
+    weeklyIncome: 0,
+    starterUnlocked: false,
+    unlockCost: 2700,
+    growthWeeks: 5,
+    witherAfterWeeks: 99,
+    harvestReward: 280,
+    isPerennial: true,
+    description: 'Erste Ernte nach 5 Wochen, danach alle 4 Wochen 280 Münzen Erlös. Bleibt stehen und verwelkt nicht.',
+  },
+  'crop-plum-tree': {
+    harvestIntervalWeeks: 4,
+    type: 'crop-plum-tree',
+    name: 'Pflaumenbaum',
+    category: 'crop',
+    price: 860,
+    size: { width: 2, depth: 2 },
+    farmValue: 95,
+    weeklyIncome: 0,
+    starterUnlocked: false,
+    unlockCost: 3400,
+    growthWeeks: 5,
+    witherAfterWeeks: 99,
+    harvestReward: 340,
+    isPerennial: true,
+    description: 'Erste Ernte nach 5 Wochen, danach alle 4 Wochen 340 Münzen Erlös. Bleibt stehen und verwelkt nicht.',
+  },
+  'crop-walnut-tree': {
+    harvestIntervalWeeks: 4,
+    type: 'crop-walnut-tree',
+    name: 'Walnussbaum',
+    category: 'crop',
+    price: 1250,
+    size: { width: 2, depth: 2 },
+    farmValue: 140,
+    weeklyIncome: 0,
+    starterUnlocked: false,
+    unlockCost: 4600,
+    growthWeeks: 6,
+    witherAfterWeeks: 99,
+    harvestReward: 440,
+    isPerennial: true,
+    description: 'Erste Ernte nach 6 Wochen, danach alle 4 Wochen 440 Münzen Erlös. Bleibt stehen und verwelkt nicht.',
+  },
+
+  // === Tiere, Weiden & Ställe ===
+  'animal-chicken': {
+    type: 'animal-chicken',
+    name: 'Hühnerauslauf',
+    category: 'animal',
+    price: 65,
+    size: { width: 1, depth: 1 },
+    farmValue: 8,
+    weeklyIncome: 22,
+    starterUnlocked: true,
+    description: 'Erweiterbarer Hühnerauslauf: 2 Hühner je Kachel. Verbraucht 1 Körnerfutter und liefert 22 Münzen Eier-Ertrag pro Kachel und Woche.',
+  },
+  'stall-chicken': {
+    type: 'stall-chicken',
+    name: 'Hühnerstall',
+    category: 'animal',
+    price: 220,
+    size: { width: 1, depth: 1 },
+    farmValue: 30,
+    weeklyIncome: 15,
+    starterUnlocked: true,
+    description: 'Gemütlicher Holzstall auf Stelzen. Steigert den Eier-Erlös der Weide um +30 % (mind. 2 Weidekacheln nötig, 1 Stall je 6 Kacheln).',
+  },
+  'animal-bees': {
+    type: 'animal-bees',
+    name: 'Bienenstock',
+    category: 'animal',
+    price: 260,
+    size: { width: 1, depth: 1 },
+    farmValue: 35,
+    weeklyIncome: 18,
+    starterUnlocked: false,
+    unlockCost: 650,
+    description: 'Fleißige Bienen bringen wöchentlichen Honig-Ertrag (+18 / Wo) und bestäuben Blumen.',
+  },
+  'animal-sheep': {
+    type: 'animal-sheep',
+    name: 'Schafweide',
+    category: 'animal',
+    price: 120,
+    size: { width: 1, depth: 1 },
+    farmValue: 16,
+    weeklyIncome: 28,
+    starterUnlocked: false,
+    unlockCost: 900,
+    description: 'Erweiterbare Schafweide: 1 Schaf je 2 Kacheln (mindestens 1). Verbraucht 1 Heu je Schaf und liefert 28 Münzen Woll-Ertrag pro Kachel und Woche.',
+  },
+  'stall-sheep': {
+    type: 'stall-sheep',
+    name: 'Schafunterstand',
+    category: 'animal',
+    price: 380,
+    size: { width: 1, depth: 1 },
+    farmValue: 55,
+    weeklyIncome: 30,
+    starterUnlocked: false,
+    unlockCost: 1100,
+    description: 'Wetterfester Holzunterstand mit Futterraufe. Steigert den Woll-Erlös der Weide um +35 % (mind. 2 Weidekacheln nötig, 1 Stall je 6 Kacheln).',
+  },
+  'animal-cow': {
+    type: 'animal-cow',
+    name: 'Kuhweide',
+    category: 'animal',
+    price: 210,
+    size: { width: 1, depth: 1 },
+    farmValue: 28,
+    weeklyIncome: 52,
+    starterUnlocked: false,
+    unlockCost: 1800,
+    description: 'Erweiterbare Kuhweide: 1 Kuh je 2 Kacheln (mindestens 1). Verbraucht 1 Silage je Kuh und liefert 52 Münzen Milch-Ertrag pro Kachel und Woche.',
+  },
+  'stall-cow': {
+    type: 'stall-cow',
+    name: 'Kuhstall',
+    category: 'animal',
+    price: 680,
+    size: { width: 2, depth: 1 },
+    farmValue: 110,
+    weeklyIncome: 65,
+    starterUnlocked: false,
+    unlockCost: 2400,
+    description: 'Großer Holzstall mit Futterkrippe & Milchkannen. Steigert den Milch-Erlös der Weide um +40 % (mind. 2 Weidekacheln nötig, 1 Stall je 6 Kacheln).',
+  },
+
+  // === Hofgebäude ===
+  'building-well': {
+    type: 'building-well',
+    name: 'Hofbrunnen',
+    category: 'building',
+    price: 160,
+    size: { width: 1, depth: 1 },
+    farmValue: 15,
+    weeklyIncome: 5,
+    starterUnlocked: true,
+    description: 'Bewässert Felder im 2-Felder-Umkreis (+1 Woche Haltbarkeit & +15 % Ertrag).',
+  },
+  'building-silo': {
+    maxCount: 1,
+    type: 'building-silo',
+    name: 'Getreidesilo',
+    category: 'building',
+    price: 280,
+    size: { width: 1, depth: 1 },
+    farmValue: 35,
+    weeklyIncome: 0,
+    starterUnlocked: false,
+    unlockCost: 400,
+    description: 'Einmal je Hof: +50 Lagerplätze je Futtersorte. Lagert die Ernte, erzeugt selbst kein Futter.',
+  },
+  'building-feedmill': {
+    maxCount: 1,
+    type: 'building-feedmill',
+    name: 'Hof-Futtermühle',
+    category: 'building',
+    price: 800,
+    size: { width: 2, depth: 1 },
+    farmValue: 75,
+    weeklyIncome: 0,
+    starterUnlocked: false,
+    unlockCost: 1800,
+    description: 'Einmal je Hof: liefert nach dem Füttern jede Woche 2 Körner, 1 Heu und 1 Silage. +30 Lagerplätze je Sorte.',
+  },
+  'building-barn': {
+    type: 'building-barn',
+    name: 'Rote Holzscheune',
+    category: 'building',
+    price: 550,
+    size: { width: 2, depth: 2 },
+    farmValue: 65,
+    weeklyIncome: 45,
+    starterUnlocked: true,
+    description: 'Geräumige Scheune für Ernte, Heu und Hofgeräte.',
+  },
+  'building-farmhouse': {
+    type: 'building-farmhouse',
+    name: 'Bauernhaus',
+    category: 'building',
+    price: 650,
+    size: { width: 2, depth: 2 },
+    farmValue: 80,
+    weeklyIncome: 35,
+    starterUnlocked: true,
+    description: 'Gemütliches Haupthaus des Hofes.',
+  },
+  'building-tractor': {
+    type: 'building-tractor',
+    name: 'Traktor-Schuppen',
+    category: 'building',
+    price: 480,
+    size: { width: 2, depth: 1 },
+    farmValue: 55,
+    weeklyIncome: 30,
+    starterUnlocked: false,
+    unlockCost: 1400,
+    description: 'Unterstand mit Hof-Traktor für effiziente Feldarbeit.',
+  },
+  'building-windmill': {
+    type: 'building-windmill',
+    name: 'Windmühle',
+    category: 'building',
+    price: 850,
+    size: { width: 2, depth: 2 },
+    farmValue: 100,
+    weeklyIncome: 70,
+    starterUnlocked: false,
+    unlockCost: 2200,
+    description: 'Historische Hofmühle mit wöchentlichen Einnahmen aus dem Mühlenbetrieb.',
+  },
+  'building-greenhouse': {
+    type: 'building-greenhouse',
+    name: 'Gewächshaus',
+    category: 'building',
+    price: 980,
+    size: { width: 2, depth: 2 },
+    farmValue: 120,
+    weeklyIncome: 95,
+    starterUnlocked: false,
+    unlockCost: 3200,
+    description: 'Bringt konstanten Erlös aus dem Gemüseverkauf.',
+  },
+  'building-market': {
+    type: 'building-market',
+    name: 'Hofladen',
+    category: 'building',
+    price: 1200,
+    size: { width: 2, depth: 2 },
+    farmValue: 150,
+    weeklyIncome: 125,
+    starterUnlocked: false,
+    unlockCost: 4500,
+    description: 'Direktverkauf für Besucher mit starkem Wocheneinkommen.',
+  },
+  'building-watertower': {
+    type: 'building-watertower',
+    name: 'Wasserturm',
+    category: 'building',
+    price: 480,
+    size: { width: 1, depth: 1 },
+    farmValue: 60,
+    weeklyIncome: 20,
+    starterUnlocked: false,
+    unlockCost: 950,
+    description: 'Großer Wassertank auf Holzgerüst: bewässert alle Felder im 3-Felder-Radius (+20% Erlös).',
+  },
+  'building-bakery': {
+    type: 'building-bakery',
+    name: 'Hof-Bäckerei',
+    category: 'building',
+    price: 920,
+    size: { width: 2, depth: 1 },
+    farmValue: 85,
+    weeklyIncome: 85,
+    starterUnlocked: false,
+    unlockCost: 2600,
+    description: 'Hofbäckerei mit Steinofen und wöchentlichen Einnahmen aus dem Brotverkauf.',
+  },
+  'building-cidery': {
+    type: 'building-cidery',
+    name: 'Apfel-Mosterei',
+    category: 'building',
+    price: 1100,
+    size: { width: 2, depth: 1 },
+    farmValue: 110,
+    weeklyIncome: 110,
+    starterUnlocked: false,
+    unlockCost: 3800,
+    description: 'Kelterei presst geerntete Äpfel zu Most und Saft (+35% Obst-Erlös).',
+  },
+  'building-dairy': {
+    type: 'building-dairy',
+    name: 'Hof-Käserei',
+    category: 'building',
+    price: 1450,
+    size: { width: 2, depth: 2 },
+    farmValue: 180,
+    weeklyIncome: 160,
+    starterUnlocked: false,
+    unlockCost: 5400,
+    description: 'Benötigt versorgte Kühe: +160 Münzen Käseverkauf pro Woche und +25 % auf den Grundertrag der Kuhweiden.',
+  },
+  'building-windmill-pump': {
+    type: 'building-windmill-pump',
+    name: 'Windkraft-Pumpe',
+    category: 'building',
+    price: 4000,
+    size: { width: 1, depth: 1 },
+    farmValue: 130,
+    weeklyIncome: 70,
+    starterUnlocked: false,
+    unlockCost: 6500,
+    description: 'Amerikanisches Gitter-Windrad: bewässert alle Felder im 3-Felder-Umkreis (+20 % Erlös) und erzeugt stetig +70 Münzen/Woche.',
+  },
+  'building-pavilion': {
+    type: 'building-pavilion',
+    name: 'Orangerie-Pavillon',
+    category: 'building',
+    price: 6500,
+    size: { width: 2, depth: 2 },
+    farmValue: 240,
+    weeklyIncome: 180,
+    starterUnlocked: false,
+    unlockCost: 12000,
+    description: 'Prachtvoller Glas-Pavillon mit Kuppel: zieht vornehme Gäste an und bringt +180 Münzen/Woche sowie +240 Hofwert.',
+  },
+  'building-fountain': {
+    type: 'building-fountain',
+    name: 'Barock-Springbrunnen',
+    category: 'building',
+    price: 9500,
+    size: { width: 2, depth: 2 },
+    farmValue: 290,
+    weeklyIncome: 110,
+    starterUnlocked: false,
+    unlockCost: 18000,
+    description: 'Marmorner Prunkbrunnen mit Fontäne: bewässert riesigen 4-Felder-Radius (+20 % Erlös) und bringt +290 Hofwert.',
+  },
+  'building-manor': {
+    type: 'building-manor',
+    name: 'Herrensitz-Gutshaus',
+    category: 'building',
+    price: 16000,
+    size: { width: 2, depth: 2 },
+    farmValue: 420,
+    weeklyIncome: 280,
+    starterUnlocked: false,
+    unlockCost: 30000,
+    description: 'Herrschaftliches Gutshaus mit Säulenportal und Mansarddach (+420 Hofwert, +280 Münzen/Woche). Ein Meilenstein auf dem Weg zum Hofschloss.',
+  },
+
+  'building-grand-orangerie': {
+    type: 'building-grand-orangerie', name: 'Königliche Orangerie', category: 'building',
+    price: 24000, unlockCost: 42000, size: { width: 3, depth: 3 }, farmValue: 1300,
+    weeklyIncome: 420, starterUnlocked: false, maxCount: 1,
+    description: 'Großes gläsernes Palmenhaus mit Kupferkuppel, goldenen Zierleisten und Orangenbäumen. Einmal je Hof: +1.300 Hofwert und 420 Münzen Besucher-Erlös pro Spielwoche.',
+  },
+  'building-riding-hall': {
+    type: 'building-riding-hall', name: 'Fürstliche Reithalle', category: 'building',
+    price: 32000, unlockCost: 56000, size: { width: 4, depth: 3 }, farmValue: 1800,
+    weeklyIncome: 540, starterUnlocked: false, maxCount: 1,
+    description: 'Festliche Reithalle aus Backstein mit Uhrturm, großem Reitportal und einem goldenen Pferd über dem Eingang. Einmal je Hof: +1.800 Hofwert und 540 Münzen Veranstaltungs-Erlös pro Spielwoche.',
+  },
+  'building-farm-castle': {
+    type: 'building-farm-castle', name: 'Hofschloss Rosenkrone', category: 'building',
+    price: 52000, unlockCost: 90000, size: { width: 4, depth: 4 }, farmValue: 3200,
+    weeklyIncome: 800, starterUnlocked: false, maxCount: 1,
+    description: 'Das große Hofwahrzeichen: vier Schlosstürme mit blauen Spitzdächern, goldene Turmspitzen, ein Säulenportal und ein Rosengarten. Einmal je Hof: +3.200 Hofwert und 800 Münzen Besucher-Erlös pro Spielwoche.',
+  },
+
+  // === Wege & Zäune ===
+  'road-dirt': {
+    type: 'road-dirt',
+    name: 'Feldweg',
+    category: 'road',
+    price: 10,
+    size: { width: 1, depth: 1 },
+    farmValue: 1,
+    weeklyIncome: 0,
+    starterUnlocked: true,
+    description: 'Verbindet Hofgebäude und Tiergehege.',
+  },
+  'road-stone': {
+    type: 'road-stone',
+    name: 'Natursteinweg',
+    category: 'road',
+    price: 20,
+    size: { width: 1, depth: 1 },
+    farmValue: 2,
+    weeklyIncome: 0,
+    starterUnlocked: false,
+    unlockCost: 150,
+    description: 'Befestigter Hofweg aus Natursteinen.',
+  },
+  'fence-wood': {
+    type: 'fence-wood',
+    name: 'Holzzaun',
+    category: 'road',
+    price: 15,
+    size: { width: 1, depth: 1 },
+    farmValue: 2,
+    weeklyIncome: 0,
+    starterUnlocked: true,
+    description: 'Rahmt Wiesen, Äcker und Hofbereiche ordentlich ein.',
+  },
+
+  // === Natur & Deko ===
+  'deco-oak': {
+    type: 'deco-oak',
+    name: 'Hof-Eiche',
+    category: 'decoration',
+    price: 35,
+    size: { width: 1, depth: 1 },
+    farmValue: 4,
+    weeklyIncome: 0,
+    starterUnlocked: true,
+    description: 'Schattenspendender Laubbaum am Wegesrand.',
+  },
+  'deco-pine': {
+    type: 'deco-pine',
+    name: 'Tanne',
+    category: 'decoration',
+    price: 35,
+    size: { width: 1, depth: 1 },
+    farmValue: 4,
+    weeklyIncome: 0,
+    starterUnlocked: true,
+    description: 'Immergrüner Nadelbaum für den Hof.',
+  },
+  'deco-haybale': {
+    type: 'deco-haybale',
+    name: 'Heuballen',
+    category: 'decoration',
+    price: 25,
+    size: { width: 1, depth: 1 },
+    farmValue: 3,
+    weeklyIncome: 0,
+    starterUnlocked: true,
+    description: 'Gerollte goldene Stroh- und Heuballen.',
+  },
+  'deco-pond': {
+    type: 'deco-pond',
+    name: 'Ententeich',
+    category: 'decoration',
+    price: 380,
+    size: { width: 2, depth: 2 },
+    farmValue: 40,
+    weeklyIncome: 15,
+    starterUnlocked: false,
+    unlockCost: 800,
+    description: 'Bewässert angrenzende Felder (2 Felder Umkreis) wie ein Brunnen.',
+  },
+  'deco-flowerbed': {
+    type: 'deco-flowerbed',
+    name: 'Blumenrabatte',
+    category: 'decoration',
+    price: 65,
+    size: { width: 1, depth: 1 },
+    farmValue: 8,
+    weeklyIncome: 0,
+    starterUnlocked: true,
+    description: 'Farbenfrohes Blumenmeer: lockt Schmetterlinge und Bienen an (+8 Hofwert).',
+  },
+  'deco-campfire': {
+    type: 'deco-campfire',
+    name: 'Feuerstelle',
+    category: 'decoration',
+    price: 95,
+    size: { width: 1, depth: 1 },
+    farmValue: 12,
+    weeklyIncome: 5,
+    starterUnlocked: false,
+    unlockCost: 350,
+    description: 'Gemütlicher Lagerfeuerplatz aus Stein mit Holzbänken (+5 Münzen/Woche).',
+  },
+  'deco-dovecove': {
+    type: 'deco-dovecove',
+    name: 'Taubenschlag',
+    category: 'decoration',
+    price: 160,
+    size: { width: 1, depth: 1 },
+    farmValue: 20,
+    weeklyIncome: 8,
+    starterUnlocked: false,
+    unlockCost: 550,
+    description: 'Weißer Holzkobel auf Pfahl mit gurrenden Tauben (+8 Münzen/Woche).',
+  },
+  'deco-statue': {
+    type: 'deco-statue',
+    name: 'Ernte-Monument',
+    category: 'decoration',
+    price: 450,
+    size: { width: 1, depth: 1 },
+    farmValue: 55,
+    weeklyIncome: 0,
+    starterUnlocked: false,
+    unlockCost: 1200,
+    description: 'Klassische Sandstein-Statue auf Podest. Steigert das Hof-Ansehen um +55 Hofwert.',
+  },
+};
+
+export const FARM_LISTS: Record<'pflanzen' | 'tiere' | 'gebaeude' | 'prestige' | 'wege' | 'dekoration', FarmItemType[]> = {
+  pflanzen: [
+    'crop-carrot',
+    'crop-strawberry',
+    'crop-potato',
+    'crop-pumpkin',
+    'crop-apple-tree',
+    'crop-cherry-tree',
+    'crop-pear-tree',
+    'crop-plum-tree',
+    'crop-walnut-tree',
+  ],
+  tiere: [
+    'animal-chicken',
+    'crop-wheat',
+    'crop-sunflower',
+    'stall-chicken',
+    'animal-sheep',
+    'crop-clover',
+    'stall-sheep',
+    'animal-cow',
+    'crop-beet',
+    'crop-corn',
+    'stall-cow',
+    'animal-bees',
+    'animal-fishfarm',
+  ],
+  gebaeude: [
+    'building-well',
+    'building-silo',
+    'building-feedmill',
+    'building-barn',
+    'building-farmhouse',
+    'building-watertower',
+    'building-tractor',
+    'building-windmill',
+    'building-bakery',
+    'building-greenhouse',
+    'building-cidery',
+    'building-market',
+    'building-dairy',
+  ],
+  prestige: [
+    'building-windmill-pump',
+    'building-pavilion',
+    'building-fountain',
+    'building-manor',
+    'building-grand-orangerie',
+    'building-riding-hall',
+    'building-farm-castle',
+  ],
+  wege: ['road-dirt', 'road-stone', 'road-bridge', 'fence-wood'],
+  dekoration: [
+    'deco-flowerbed',
+    'deco-oak',
+    'deco-pine',
+    'deco-haybale',
+    'deco-campfire',
+    'deco-dovecove',
+    'deco-pond',
+    'deco-statue',
+  ],
+};
+
+/** Liefert die Katalog-Definition zu einem Objekttyp. */
+export function getFarmItemDef(type: FarmItemType): FarmItemDef {
+  return FARM_CATALOG[type];
+}
+
+/** Liefert die Raster-Abmessungen (`width × depth`) eines Objekts. */
+export function getFarmItemSize(type: FarmItemType, rotation = 0): { width: number; depth: number } {
+  const size = FARM_CATALOG[type]?.size || { width: 1, depth: 1 };
+  return Math.abs(Math.round(rotation / 90)) % 2 === 1 ? { width: size.depth, depth: size.width } : size;
+}
+
+/** Mehrfachkäufe: Tiere +20 %, Gebäude +35 %, Obstbäume +12 % je vorhandenem Exemplar. */
+export function getFarmItemPrice(type: FarmItemType, existingCount = 0): number {
+  const def = FARM_CATALOG[type];
+  if (!def) return 0;
+  if ((def.category === 'crop' && !def.isPerennial) || def.category === 'road' || def.category === 'decoration') {
+    return def.price;
+  }
+  const rate = def.isPerennial ? 0.12 : def.category === 'building' ? 0.35 : 0.2;
+  return Math.round(def.price * (1 + Math.max(0, existingCount) * rate));
+}
+
+/** Liefert die einmaligen Freischaltkosten für gesperrte Objekte im Baumarkt. */
+export function getUnlockCost(type: FarmItemType): number {
+  const def = FARM_CATALOG[type];
+  if (!def) return 500;
+  return def.unlockCost ?? Math.max(200, Math.round(def.price * 1.4));
+}
+
+/**
+ * Berechnet die progressiven Kosten für die nächste Landerweiterung (+10×10 Felder).
+ * Skaliert mit jeder Stufe nach oben für langanhaltenden Spielspaß und unbegrenzte Erweiterung.
+ */
+export function getGridExpansionCost(gridSize: number): number {
+  const step = Math.max(0, Math.round((gridSize - 30) / 10));
+  const costs = [1200, 3200, 7800, 18000, 39000, 82000, 175000, 360000];
+  if (step < costs.length) {
+    return costs[step];
+  }
+  return Math.round(costs[costs.length - 1] * Math.pow(2.0, step - (costs.length - 1)));
+}
+
+/** Gibt alle zum Spielstart bereits freigeschalteten Objekttypen zurück. */
+export function getStarterUnlockedItems(): FarmItemType[] {
+  return (Object.values(FARM_CATALOG) as FarmItemDef[])
+    .filter((item) => item.starterUnlocked)
+    .map((item) => item.type);
+}
+
+/**
+ * Berechnet den Wachstumszustand einer Feldfrucht (`seedling`, `growing`, `ripe`, `withered`).
+ * Bewässerte Felder erhalten eine Woche länger Schutz vor dem Verwelken; mehrjährige Pflanzen verwelken nicht.
+ */
+export function computeCropState(
+  cell: Pick<FarmGridCell, 'type' | 'plantedWeek' | 'lastHarvestedWeek'>,
+  currentWeek: number,
+  isIrrigated: boolean
+): CropGrowthState {
+  if (!cell.type) return 'seedling';
+  const def = FARM_CATALOG[cell.type];
+  if (!def || def.category !== 'crop') return 'seedling';
+
+  if (def.isPerennial && Number.isFinite(cell.lastHarvestedWeek)) {
+    const remaining = cell.lastHarvestedWeek! + (def.harvestIntervalWeeks ?? 3) - currentWeek;
+    return remaining > 0 ? 'growing' : 'ripe';
+  }
+
+  const growthWeeks = def.growthWeeks ?? 1;
+  const plantedWeek = cell.plantedWeek ?? currentWeek;
+  const elapsed = Math.max(0, currentWeek - plantedWeek);
+
+  if (elapsed < growthWeeks) {
+    return elapsed >= Math.ceil(growthWeeks / 2) ? 'growing' : 'seedling';
+  }
+
+  if (def.isPerennial) {
+    return 'ripe';
+  }
+
+  const ripeDuration = elapsed - growthWeeks;
+  const witherLimit = (def.witherAfterWeeks ?? 1) + (isIrrigated ? 1 : 0);
+  return ripeDuration < witherLimit ? 'ripe' : 'withered';
+}

@@ -1,6 +1,8 @@
 'use client';
 
 import React from 'react';
+import { label } from '@/components/games/labels';
+import { Building2, Tractor } from 'lucide-react';
 import Link from 'next/link';
 import { SiteLayout } from '@/components/SiteLayout';
 import { useLanguage } from '@/context/LanguageContext';
@@ -140,6 +142,8 @@ export default function HomePage() {
         language === 'it' ? 'Libri consigliati su geografia, storia, biologia e IA nella didattica.' :
         'Curated book recommendations on geography, world history, biology, and AI in education.',
     },
+    { id: 'city', href: '/stadtspiel', icon: Building2, title: label(language, 'city'), desc: label(language, 'cityDesc') },
+    { id: 'farm', href: '/farmspiel', icon: Tractor, title: label(language, 'farm'), desc: label(language, 'farmDesc') },
   ];
 
   return (

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "geo-frost",
+    "subject": "geography",
+    "category": "klima_wetter",
+    "difficulty": "easy",
+    "question": {"de": "Wann entsteht Bodenfrost?", "en": "When does ground frost form?", "fr": "Quand le gel au sol se forme-t-il ?", "es": "¿Cuándo se forma la escarcha en el suelo?", "it": "Quando si forma la brina al suolo?"},
+    "correctAnswer": {"de": "Wenn die Oberfläche unter den Gefrierpunkt abkühlt", "en": "When the surface cools below freezing", "fr": "Lorsque la surface se refroidit sous le point de congélation", "es": "Cuando la superficie se enfría por debajo de cero", "it": "Quando la superficie si raffredda sotto il punto di congelamento"},
+    "wrongAnswers": [
+      {"de": "Nur bei tropischer Hitze", "en": "Only in tropical heat", "fr": "Uniquement par chaleur tropicale", "es": "Solo con calor tropical", "it": "Solo con caldo tropicale"},
+      {"de": "Wenn der Wind stillsteht", "en": "When wind stops", "fr": "Lorsque le vent s'arrête", "es": "Cuando se detiene el viento", "it": "Quando il vento si ferma"},
+      {"de": "Bei jeder Wolke", "en": "With every cloud", "fr": "Avec chaque nuage", "es": "Con cualquier nube", "it": "Con ogni nuvola"}
+    ],
+    "explanation": {"de": "Nach klaren, ruhigen Nächten kann der Boden stark auskühlen und Wasser an der Oberfläche gefrieren lassen.", "en": "After clear, calm nights, the ground can cool enough for surface water to freeze.", "fr": "Après des nuits claires et calmes, le sol peut se refroidir et l'eau geler en surface.", "es": "Tras noches despejadas y tranquilas, el suelo puede enfriarse hasta congelar el agua superficial.", "it": "Dopo notti serene e calme, il suolo può raffreddarsi fino a congelare l'acqua superficiale."},
+    "hint": {"de": "Pflanzen können dadurch geschädigt werden.", "en": "Plants can be damaged by it.", "fr": "Les plantes peuvent être endommagées.", "es": "Las plantas pueden sufrir daños.", "it": "Le piante possono subire danni."}
+  },
+  {
+    "id": "geo-microclimate",
+    "subject": "geography",
+    "category": "klima_wetter",
+    "difficulty": "hard",
+    "question": {"de": "Was ist ein Mikroklima?", "en": "What is a microclimate?", "fr": "Qu'est-ce qu'un microclimat ?", "es": "¿Qué es un microclima?", "it": "Che cos'è un microclima?"},
+    "correctAnswer": {"de": "Das Klima eines kleinen, begrenzten Bereichs", "en": "The climate of a small, limited area", "fr": "Le climat d'un espace restreint", "es": "El clima de un espacio pequeño y limitado", "it": "Il clima di una piccola area delimitata"},
+    "wrongAnswers": [
+      {"de": "Das Klima des ganzen Planeten", "en": "The climate of the whole planet", "fr": "Le climat de toute la planète", "es": "El clima de todo el planeta", "it": "Il clima dell'intero pianeta"},
+      {"de": "Nur das Wetter über einem Ozean", "en": "Only weather over an ocean", "fr": "Uniquement la météo au-dessus d'un océan", "es": "Solo el tiempo sobre un océano", "it": "Solo il tempo sopra un oceano"},
+      {"de": "Die Temperatur im Erdinneren", "en": "Temperature inside Earth", "fr": "La température à l'intérieur de la Terre", "es": "La temperatura en el interior terrestre", "it": "La temperatura all'interno della Terra"}
+    ],
+    "explanation": {"de": "Wälder, Städte, Hänge oder Gewässer können auf kleinem Raum eigene Temperatur- und Feuchtebedingungen schaffen.", "en": "Forests, cities, slopes or water bodies can create local temperature and moisture conditions.", "fr": "Forêts, villes, pentes ou eaux créent parfois des conditions locales de température et d'humidité.", "es": "Bosques, ciudades, laderas o masas de agua pueden crear condiciones locales de temperatura y humedad.", "it": "Boschi, città, pendii o acque possono creare condizioni locali di temperatura e umidità."},
+    "hint": {"de": "Ein Stadtpark kann kühler sein als seine Umgebung.", "en": "A city park can be cooler than its surroundings.", "fr": "Un parc urbain peut être plus frais que ses alentours.", "es": "Un parque urbano puede ser más fresco que su entorno.", "it": "Un parco urbano può essere più fresco dei dintorni."}
+  },
+  {
+    "id": "geo-satellite-map",
+    "subject": "geography",
+    "category": "karten_orientierung",
+    "difficulty": "medium",
+    "question": {"de": "Was zeigen Satellitenbilder der Erde?", "en": "What do satellite images of Earth show?", "fr": "Que montrent les images satellites de la Terre ?", "es": "¿Qué muestran las imágenes satelitales de la Tierra?", "it": "Che cosa mostrano le immagini satellitari della Terra?"},
+    "correctAnswer": {"de": "Die Erdoberfläche aus dem Weltraum", "en": "Earth's surface from space", "fr": "La surface terrestre vue depuis l'espace", "es": "La superficie terrestre vista desde el espacio", "it": "La superficie terrestre vista dallo spazio"},
+    "wrongAnswers": [
+      {"de": "Nur das Erdinnere", "en": "Only Earth's interior", "fr": "Uniquement l'intérieur de la Terre", "es": "Solo el interior terrestre", "it": "Solo l'interno della Terra"},
+      {"de": "Ausschließlich historische Grenzen", "en": "Only historical borders", "fr": "Uniquement les frontières historiques", "es": "Solo fronteras históricas", "it": "Solo confini storici"},
+      {"de": "Nur die Sterne", "en": "Only the stars", "fr": "Uniquement les étoiles", "es": "Solo las estrellas", "it": "Solo le stelle"}
+    ],
+    "explanation": {"de": "Satelliten erfassen Landflächen, Wolken, Gewässer und Veränderungen der Erdoberfläche aus großer Höhe.", "en": "Satellites capture land, clouds, water and changes on Earth's surface from high above.", "fr": "Les satellites observent les terres, nuages, eaux et changements de surface depuis l'espace.", "es": "Los satélites captan tierra, nubes, agua y cambios de la superficie desde gran altura.", "it": "I satelliti rilevano terre, nuvole, acque e cambiamenti della superficie dall'alto."},
+    "hint": {"de": "Google Earth nutzt unter anderem solche Aufnahmen.", "en": "Google Earth uses such imagery among other sources.", "fr": "Google Earth utilise notamment ce type d'images.", "es": "Google Earth utiliza este tipo de imágenes.", "it": "Google Earth usa anche questo tipo di immagini."}
+  }
+]

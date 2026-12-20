@@ -1,5 +1,6 @@
 import { getSession } from '@/lib/auth';
 import { getDatabase } from '@/lib/mongodb';
+import { deleteGameSaves } from '@/lib/building-games';
 import { ObjectId } from 'mongodb';
 
 // GET /api/admin/users — alle Lehrpersonen mit Anzahl Schüler und erledigten Aufgaben
@@ -99,8 +100,10 @@ export async function DELETE(request: Request) {
 
   // Delete progress, students, teacher
   if (studentIds.length > 0) {
+    await deleteGameSaves(db, 'student', studentIds);
     await db.collection('h5p_progress').deleteMany({ studentId: { $in: studentIds } });
   }
+  await deleteGameSaves(db, 'teacher', [oid]);
   await db.collection('students').deleteMany({ teacherId: oid });
   await db.collection('teachers').deleteOne({ _id: oid });
 

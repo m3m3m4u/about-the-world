@@ -1,0 +1,857 @@
+[
+  {
+    "id": "geo-paris",
+    "subject": "geography",
+    "category": "laender_hauptstaedte",
+    "difficulty": "easy",
+    "question": {
+      "de": "Welche Stadt ist die Hauptstadt Frankreichs?",
+      "en": "Which city is the capital of France?",
+      "fr": "Quelle ville est la capitale de la France ?",
+      "es": "¿Cuál es la capital de Francia?",
+      "it": "Qual è la capitale della Francia?"
+    },
+    "correctAnswer": {
+      "de": "Paris",
+      "en": "Paris",
+      "fr": "Paris",
+      "es": "París",
+      "it": "Parigi"
+    },
+    "wrongAnswers": [
+      {
+        "de": "Lyon",
+        "en": "Lyon",
+        "fr": "Lyon",
+        "es": "Lyon",
+        "it": "Lione"
+      },
+      {
+        "de": "Marseille",
+        "en": "Marseille",
+        "fr": "Marseille",
+        "es": "Marsella",
+        "it": "Marsiglia"
+      },
+      {
+        "de": "Bordeaux",
+        "en": "Bordeaux",
+        "fr": "Bordeaux",
+        "es": "Burdeos",
+        "it": "Bordeaux"
+      }
+    ],
+    "explanation": {
+      "de": "In Paris sitzen die französische Regierung und das Parlament. Die Stadt liegt an der Seine.",
+      "en": "Paris is home to the French government and parliament. The city lies on the Seine.",
+      "fr": "Paris accueille le gouvernement et le Parlement français. La Seine traverse la ville.",
+      "es": "París es la sede del Gobierno y del Parlamento de Francia. El río Sena atraviesa la ciudad.",
+      "it": "Parigi ospita il governo e il parlamento francesi. La Senna attraversa la città."
+    },
+    "hint": {
+      "de": "Dort steht der Eiffelturm.",
+      "en": "Look for the Eiffel Tower.",
+      "fr": "La tour Eiffel s’y trouve.",
+      "es": "Allí está la torre Eiffel.",
+      "it": "Qui si trova la torre Eiffel."
+    }
+  },
+  {
+    "id": "geo-canberra",
+    "subject": "geography",
+    "category": "laender_hauptstaedte",
+    "difficulty": "medium",
+    "question": {
+      "de": "Welche Stadt ist Australiens Hauptstadt?",
+      "en": "Which city is the capital of Australia?",
+      "fr": "Quelle est la capitale de l’Australie ?",
+      "es": "¿Cuál es la capital de Australia?",
+      "it": "Qual è la capitale dell’Australia?"
+    },
+    "correctAnswer": {
+      "de": "Canberra",
+      "en": "Canberra",
+      "fr": "Canberra",
+      "es": "Canberra",
+      "it": "Canberra"
+    },
+    "wrongAnswers": [
+      {
+        "de": "Sydney",
+        "en": "Sydney",
+        "fr": "Sydney",
+        "es": "Sídney",
+        "it": "Sydney"
+      },
+      {
+        "de": "Melbourne",
+        "en": "Melbourne",
+        "fr": "Melbourne",
+        "es": "Melbourne",
+        "it": "Melbourne"
+      },
+      {
+        "de": "Perth",
+        "en": "Perth",
+        "fr": "Perth",
+        "es": "Perth",
+        "it": "Perth"
+      }
+    ],
+    "explanation": {
+      "de": "Canberra wurde als Hauptstadt geplant. Ihr Standort war ein Kompromiss zwischen den Rivalinnen Sydney und Melbourne.",
+      "en": "Canberra was planned as the capital. Its location was a compromise between rival cities Sydney and Melbourne.",
+      "fr": "Canberra a été conçue pour être la capitale. Le choix du site était un compromis entre Sydney et Melbourne, deux villes rivales.",
+      "es": "Canberra se diseñó como capital. Su ubicación fue una solución de compromiso entre las ciudades rivales de Sídney y Melbourne.",
+      "it": "Canberra è stata progettata come capitale. La scelta del luogo fu un compromesso tra le città rivali di Sydney e Melbourne."
+    },
+    "hint": {
+      "de": "Gesucht ist eine Stadt im Landesinneren.",
+      "en": "Look for an inland city.",
+      "fr": "Cherche une ville à l’intérieur des terres.",
+      "es": "Busca una ciudad del interior.",
+      "it": "Cerca una città dell’entroterra."
+    }
+  },
+  {
+    "id": "geo-landlocked",
+    "subject": "geography",
+    "category": "laender_hauptstaedte",
+    "difficulty": "hard",
+    "question": {
+      "de": "Welches dieser Länder ist ausschließlich von Binnenstaaten umgeben?",
+      "en": "Which country is surrounded entirely by landlocked countries?",
+      "fr": "Quel pays est entouré uniquement de pays sans accès à la mer ?",
+      "es": "¿Qué país está rodeado únicamente de países sin salida al mar?",
+      "it": "Quale paese è circondato soltanto da paesi senza sbocco sul mare?"
+    },
+    "correctAnswer": {
+      "de": "Liechtenstein",
+      "en": "Liechtenstein",
+      "fr": "Liechtenstein",
+      "es": "Liechtenstein",
+      "it": "Liechtenstein"
+    },
+    "wrongAnswers": [
+      {
+        "de": "Österreich",
+        "en": "Austria",
+        "fr": "Autriche",
+        "es": "Austria",
+        "it": "Austria"
+      },
+      {
+        "de": "Schweiz",
+        "en": "Switzerland",
+        "fr": "Suisse",
+        "es": "Suiza",
+        "it": "Svizzera"
+      },
+      {
+        "de": "Luxemburg",
+        "en": "Luxembourg",
+        "fr": "Luxembourg",
+        "es": "Luxemburgo",
+        "it": "Lussemburgo"
+      }
+    ],
+    "explanation": {
+      "de": "Liechtenstein grenzt nur an Österreich und die Schweiz. Beide haben selbst keinen Zugang zum offenen Meer.",
+      "en": "Liechtenstein borders only Austria and Switzerland. Neither neighbour has a coastline on the open sea.",
+      "fr": "Le Liechtenstein ne touche que l’Autriche et la Suisse. Aucun de ces deux pays n’a de littoral maritime.",
+      "es": "Liechtenstein solo limita con Austria y Suiza. Ninguno de los dos países tiene salida al mar.",
+      "it": "Il Liechtenstein confina solo con l’Austria e la Svizzera. Nessuno dei due paesi ha uno sbocco sul mare."
+    },
+    "hint": {
+      "de": "Das gesuchte Land hat genau zwei Nachbarländer.",
+      "en": "The country has exactly two neighbours.",
+      "fr": "Ce pays a exactement deux voisins.",
+      "es": "El país tiene exactamente dos vecinos.",
+      "it": "Questo paese ha esattamente due vicini."
+    }
+  },
+  {
+    "id": "geo-atlantic",
+    "subject": "geography",
+    "category": "gewaesser",
+    "difficulty": "easy",
+    "question": {
+      "de": "Welchen Ozean überquerst du auf einem Direktflug von Lissabon nach New York?",
+      "en": "Which ocean do you cross on a direct flight from Lisbon to New York?",
+      "fr": "Quel océan survoles-tu lors d’un vol direct de Lisbonne à New York ?",
+      "es": "¿Qué océano cruzas en un vuelo directo de Lisboa a Nueva York?",
+      "it": "Quale oceano sorvoli durante un volo diretto da Lisbona a New York?"
+    },
+    "correctAnswer": {
+      "de": "Atlantischer Ozean",
+      "en": "Atlantic Ocean",
+      "fr": "Océan Atlantique",
+      "es": "Océano Atlántico",
+      "it": "Oceano Atlantico"
+    },
+    "wrongAnswers": [
+      {
+        "de": "Pazifischer Ozean",
+        "en": "Pacific Ocean",
+        "fr": "Océan Pacifique",
+        "es": "Océano Pacífico",
+        "it": "Oceano Pacifico"
+      },
+      {
+        "de": "Indischer Ozean",
+        "en": "Indian Ocean",
+        "fr": "Océan Indien",
+        "es": "Océano Índico",
+        "it": "Oceano Indiano"
+      },
+      {
+        "de": "Arktischer Ozean",
+        "en": "Arctic Ocean",
+        "fr": "Océan Arctique",
+        "es": "Océano Ártico",
+        "it": "Oceano Artico"
+      }
+    ],
+    "explanation": {
+      "de": "Der Nordatlantik liegt zwischen der Westküste Europas und der Ostküste Nordamerikas.",
+      "en": "The North Atlantic lies between the west coast of Europe and the east coast of North America.",
+      "fr": "L’Atlantique Nord sépare la côte ouest de l’Europe de la côte est de l’Amérique du Nord.",
+      "es": "El Atlántico Norte separa la costa oeste de Europa de la costa este de América del Norte.",
+      "it": "L’Atlantico settentrionale separa la costa occidentale dell’Europa da quella orientale dell’America del Nord."
+    },
+    "hint": {
+      "de": "Suche auf der Karte das Meer westlich von Portugal.",
+      "en": "Look on a map for the ocean west of Portugal.",
+      "fr": "Sur la carte, cherche l’océan à l’ouest du Portugal.",
+      "es": "Busca en el mapa el océano al oeste de Portugal.",
+      "it": "Cerca sulla carta l’oceano a ovest del Portogallo."
+    }
+  },
+  {
+    "id": "geo-danube",
+    "subject": "geography",
+    "category": "gewaesser",
+    "difficulty": "medium",
+    "question": {
+      "de": "In welches Meer mündet die Donau?",
+      "en": "Which sea does the Danube flow into?",
+      "fr": "Dans quelle mer se jette le Danube ?",
+      "es": "¿En qué mar desemboca el Danubio?",
+      "it": "In quale mare sfocia il Danubio?"
+    },
+    "correctAnswer": {
+      "de": "Schwarzes Meer",
+      "en": "Black Sea",
+      "fr": "Mer Noire",
+      "es": "Mar Negro",
+      "it": "Mar Nero"
+    },
+    "wrongAnswers": [
+      {
+        "de": "Nordsee",
+        "en": "North Sea",
+        "fr": "Mer du Nord",
+        "es": "Mar del Norte",
+        "it": "Mare del Nord"
+      },
+      {
+        "de": "Ostsee",
+        "en": "Baltic Sea",
+        "fr": "Mer Baltique",
+        "es": "Mar Báltico",
+        "it": "Mar Baltico"
+      },
+      {
+        "de": "Adriatisches Meer",
+        "en": "Adriatic Sea",
+        "fr": "Mer Adriatique",
+        "es": "Mar Adriático",
+        "it": "Mar Adriatico"
+      }
+    ],
+    "explanation": {
+      "de": "Die Donau fließt von Deutschland nach Südosten. In Rumänien und der Ukraine verzweigt sie sich zu einem Delta am Schwarzen Meer.",
+      "en": "The Danube flows southeast from Germany. In Romania and Ukraine it branches into a delta on the Black Sea.",
+      "fr": "Le Danube coule vers le sud-est depuis l’Allemagne. En Roumanie et en Ukraine, il forme un delta au bord de la mer Noire.",
+      "es": "El Danubio fluye desde Alemania hacia el sureste. En Rumanía y Ucrania forma un delta a orillas del mar Negro.",
+      "it": "Il Danubio scorre dalla Germania verso sud-est. In Romania e Ucraina forma un delta sul Mar Nero."
+    },
+    "hint": {
+      "de": "Folge dem Fluss von Wien über Budapest weiter nach Osten.",
+      "en": "Follow the river east from Vienna through Budapest.",
+      "fr": "Suis le fleuve depuis Vienne vers l’est en passant par Budapest.",
+      "es": "Sigue el río desde Viena hacia el este pasando por Budapest.",
+      "it": "Segui il fiume da Vienna verso est passando per Budapest."
+    }
+  },
+  {
+    "id": "geo-volga",
+    "subject": "geography",
+    "category": "gewaesser",
+    "difficulty": "hard",
+    "question": {
+      "de": "Welcher Fluss mündet in einen See, obwohl dessen Name auf ein Meer hindeutet?",
+      "en": "Which river flows into a lake whose name suggests it is a sea?",
+      "fr": "Quel fleuve se jette dans un lac dont le nom évoque une mer ?",
+      "es": "¿Qué río desemboca en un lago cuyo nombre sugiere que es un mar?",
+      "it": "Quale fiume sfocia in un lago il cui nome fa pensare a un mare?"
+    },
+    "correctAnswer": {
+      "de": "Wolga",
+      "en": "Volga",
+      "fr": "Volga",
+      "es": "Volga",
+      "it": "Volga"
+    },
+    "wrongAnswers": [
+      {
+        "de": "Rhein",
+        "en": "Rhine",
+        "fr": "Rhin",
+        "es": "Rin",
+        "it": "Reno"
+      },
+      {
+        "de": "Nil",
+        "en": "Nile",
+        "fr": "Nil",
+        "es": "Nilo",
+        "it": "Nilo"
+      },
+      {
+        "de": "Mekong",
+        "en": "Mekong",
+        "fr": "Mékong",
+        "es": "Mekong",
+        "it": "Mekong"
+      }
+    ],
+    "explanation": {
+      "de": "Die Wolga mündet ins Kaspische Meer. Dieses Gewässer hat keinen natürlichen Abfluss zum Ozean und gilt als größter See der Erde nach Fläche.",
+      "en": "The Volga flows into the Caspian Sea. It has no natural outlet to the ocean and is the world’s largest lake by area.",
+      "fr": "La Volga se jette dans la mer Caspienne. Cette étendue d’eau sans débouché naturel vers l’océan est le plus grand lac du monde par sa superficie.",
+      "es": "El Volga desemboca en el mar Caspio. Sin salida natural al océano, es el lago más extenso del mundo.",
+      "it": "Il Volga sfocia nel Mar Caspio. Privo di sbocchi naturali verso l’oceano, è il lago più esteso del mondo."
+    },
+    "hint": {
+      "de": "Der gesuchte Fluss verläuft vollständig in Russland.",
+      "en": "The river runs entirely within Russia.",
+      "fr": "Le fleuve coule entièrement en Russie.",
+      "es": "El río discurre íntegramente por Rusia.",
+      "it": "Il fiume scorre interamente in Russia."
+    }
+  },
+  {
+    "id": "geo-alps",
+    "subject": "geography",
+    "category": "berge_vulkane",
+    "difficulty": "easy",
+    "question": {
+      "de": "Welches Gebirge erstreckt sich über große Teile Österreichs?",
+      "en": "Which mountain range covers much of Austria?",
+      "fr": "Quelle chaîne de montagnes couvre une grande partie de l’Autriche ?",
+      "es": "¿Qué cordillera ocupa gran parte de Austria?",
+      "it": "Quale catena montuosa copre gran parte dell’Austria?"
+    },
+    "correctAnswer": {
+      "de": "Alpen",
+      "en": "Alps",
+      "fr": "Alpes",
+      "es": "Alpes",
+      "it": "Alpi"
+    },
+    "wrongAnswers": [
+      {
+        "de": "Pyrenäen",
+        "en": "Pyrenees",
+        "fr": "Pyrénées",
+        "es": "Pirineos",
+        "it": "Pirenei"
+      },
+      {
+        "de": "Anden",
+        "en": "Andes",
+        "fr": "Andes",
+        "es": "Andes",
+        "it": "Ande"
+      },
+      {
+        "de": "Himalaya",
+        "en": "Himalayas",
+        "fr": "Himalaya",
+        "es": "Himalaya",
+        "it": "Himalaya"
+      }
+    ],
+    "explanation": {
+      "de": "Die Ostalpen prägen weite Teile Österreichs. Zu ihnen gehört auch der Großglockner, der höchste Berg des Landes.",
+      "en": "The Eastern Alps cover much of Austria. They include the Grossglockner, the country’s highest mountain.",
+      "fr": "Les Alpes orientales couvrent une grande partie de l’Autriche. Le Grossglockner, point culminant du pays, en fait partie.",
+      "es": "Los Alpes orientales cubren gran parte de Austria. Allí se encuentra el Grossglockner, la montaña más alta del país.",
+      "it": "Le Alpi orientali coprono gran parte dell’Austria. Ne fa parte il Grossglockner, la montagna più alta del paese."
+    },
+    "hint": {
+      "de": "Das Gebirge reicht auch in die Schweiz und nach Italien.",
+      "en": "The range also extends into Switzerland and Italy.",
+      "fr": "Cette chaîne s’étend aussi en Suisse et en Italie.",
+      "es": "La cordillera también se extiende por Suiza e Italia.",
+      "it": "La catena si estende anche in Svizzera e in Italia."
+    }
+  },
+  {
+    "id": "geo-andes",
+    "subject": "geography",
+    "category": "berge_vulkane",
+    "difficulty": "medium",
+    "question": {
+      "de": "Welche Gebirgskette begleitet die Westküste Südamerikas?",
+      "en": "Which mountain range runs along the west coast of South America?",
+      "fr": "Quelle chaîne de montagnes longe la côte ouest de l’Amérique du Sud ?",
+      "es": "¿Qué cordillera recorre la costa occidental de América del Sur?",
+      "it": "Quale catena montuosa costeggia la parte occidentale del Sud America?"
+    },
+    "correctAnswer": {
+      "de": "Anden",
+      "en": "Andes",
+      "fr": "Andes",
+      "es": "Andes",
+      "it": "Ande"
+    },
+    "wrongAnswers": [
+      {
+        "de": "Rocky Mountains",
+        "en": "Rocky Mountains",
+        "fr": "Montagnes Rocheuses",
+        "es": "Montañas Rocosas",
+        "it": "Montagne Rocciose"
+      },
+      {
+        "de": "Appalachen",
+        "en": "Appalachians",
+        "fr": "Appalaches",
+        "es": "Apalaches",
+        "it": "Appalachi"
+      },
+      {
+        "de": "Atlas",
+        "en": "Atlas Mountains",
+        "fr": "Atlas",
+        "es": "Atlas",
+        "it": "Atlante"
+      }
+    ],
+    "explanation": {
+      "de": "Die Anden ziehen sich am Pazifik entlang. Sie prägen unter anderem die Landschaften Perus und Chiles.",
+      "en": "The Andes run along the Pacific coast. They shape the landscapes of Peru and Chile, among other countries.",
+      "fr": "Les Andes longent le Pacifique. Elles façonnent notamment les paysages du Pérou et du Chili.",
+      "es": "Los Andes se extienden a lo largo del Pacífico. Dan forma al paisaje de Perú y Chile, entre otros países.",
+      "it": "Le Ande si estendono lungo il Pacifico. Modellano, tra gli altri, i paesaggi del Perù e del Cile."
+    },
+    "hint": {
+      "de": "Die Ruinenstadt Machu Picchu liegt in diesem Gebirge.",
+      "en": "The ruins of Machu Picchu are in this range.",
+      "fr": "Les ruines du Machu Picchu se trouvent dans cette chaîne.",
+      "es": "Las ruinas de Machu Picchu están en esta cordillera.",
+      "it": "Le rovine di Machu Picchu si trovano in questa catena montuosa."
+    }
+  },
+  {
+    "id": "geo-himalayas",
+    "subject": "geography",
+    "category": "berge_vulkane",
+    "difficulty": "hard",
+    "question": {
+      "de": "Welcher Vorgang hat den Himalaya hauptsächlich entstehen lassen?",
+      "en": "Which process was mainly responsible for forming the Himalayas?",
+      "fr": "Quel phénomène est principalement à l’origine de l’Himalaya ?",
+      "es": "¿Qué proceso fue el principal responsable de la formación del Himalaya?",
+      "it": "Quale processo ha dato origine principalmente all’Himalaya?"
+    },
+    "correctAnswer": {
+      "de": "Kollision zweier Kontinentalplatten",
+      "en": "Collision of two continental plates",
+      "fr": "Collision de deux plaques continentales",
+      "es": "Colisión de dos placas continentales",
+      "it": "Collisione tra due placche continentali"
+    },
+    "wrongAnswers": [
+      {
+        "de": "Auseinanderdriften zweier Ozeanplatten",
+        "en": "Separation of two oceanic plates",
+        "fr": "Écartement de deux plaques océaniques",
+        "es": "Separación de dos placas oceánicas",
+        "it": "Separazione di due placche oceaniche"
+      },
+      {
+        "de": "Ablagerung von Flusssand",
+        "en": "Deposition of river sand",
+        "fr": "Dépôt de sable fluvial",
+        "es": "Depósito de arena fluvial",
+        "it": "Deposito di sabbia fluviale"
+      },
+      {
+        "de": "Abtragung durch Gletscher",
+        "en": "Erosion by glaciers",
+        "fr": "Érosion par les glaciers",
+        "es": "Erosión por glaciares",
+        "it": "Erosione glaciale"
+      }
+    ],
+    "explanation": {
+      "de": "Die Indische Platte stieß mit der Eurasischen Platte zusammen. Dabei wurde die Erdkruste zusammengeschoben, verdickt und angehoben.",
+      "en": "The Indian Plate collided with the Eurasian Plate. The collision compressed, thickened and uplifted the crust.",
+      "fr": "La plaque indienne est entrée en collision avec la plaque eurasienne. La croûte terrestre s’est alors comprimée, épaissie et soulevée.",
+      "es": "La placa india chocó con la placa euroasiática. La corteza terrestre se comprimió, aumentó de grosor y se elevó.",
+      "it": "La placca indiana si è scontrata con quella eurasiatica. La crosta terrestre si è compressa, ispessita e sollevata."
+    },
+    "hint": {
+      "de": "Stell dir vor, du schiebst einen Teppich von beiden Seiten zur Mitte.",
+      "en": "Imagine pushing a rug towards the middle from both ends.",
+      "fr": "Imagine que tu pousses les deux extrémités d’un tapis vers le centre.",
+      "es": "Imagina que empujas los dos extremos de una alfombra hacia el centro.",
+      "it": "Immagina di spingere le due estremità di un tappeto verso il centro."
+    }
+  },
+  {
+    "id": "geo-sahara",
+    "subject": "geography",
+    "category": "natur_landschaften",
+    "difficulty": "easy",
+    "question": {
+      "de": "Auf welchem Kontinent liegt die Sahara?",
+      "en": "Which continent is home to the Sahara?",
+      "fr": "Sur quel continent se trouve le Sahara ?",
+      "es": "¿En qué continente está el Sahara?",
+      "it": "In quale continente si trova il Sahara?"
+    },
+    "correctAnswer": {
+      "de": "Afrika",
+      "en": "Africa",
+      "fr": "Afrique",
+      "es": "África",
+      "it": "Africa"
+    },
+    "wrongAnswers": [
+      {
+        "de": "Asien",
+        "en": "Asia",
+        "fr": "Asie",
+        "es": "Asia",
+        "it": "Asia"
+      },
+      {
+        "de": "Australien",
+        "en": "Australia",
+        "fr": "Australie",
+        "es": "Australia",
+        "it": "Australia"
+      },
+      {
+        "de": "Südamerika",
+        "en": "South America",
+        "fr": "Amérique du Sud",
+        "es": "América del Sur",
+        "it": "America meridionale"
+      }
+    ],
+    "explanation": {
+      "de": "Die Sahara erstreckt sich quer durch Nordafrika, vom Atlantik bis zum Roten Meer.",
+      "en": "The Sahara stretches across North Africa from the Atlantic Ocean to the Red Sea.",
+      "fr": "Le Sahara s’étend à travers l’Afrique du Nord, de l’océan Atlantique à la mer Rouge.",
+      "es": "El Sahara se extiende por el norte de África, desde el océano Atlántico hasta el mar Rojo.",
+      "it": "Il Sahara si estende attraverso l’Africa settentrionale, dall’Atlantico al Mar Rosso."
+    },
+    "hint": {
+      "de": "Teile der Wüste liegen in Ägypten und Algerien.",
+      "en": "Parts of the desert lie in Egypt and Algeria.",
+      "fr": "Une partie de ce désert se trouve en Égypte et en Algérie.",
+      "es": "Parte del desierto se encuentra en Egipto y Argelia.",
+      "it": "Parti del deserto si trovano in Egitto e in Algeria."
+    }
+  },
+  {
+    "id": "geo-madagascar",
+    "subject": "geography",
+    "category": "natur_landschaften",
+    "difficulty": "medium",
+    "question": {
+      "de": "Welche große Insel liegt vor der Südostküste Afrikas?",
+      "en": "Which large island lies off the southeast coast of Africa?",
+      "fr": "Quelle grande île se trouve au large de la côte sud-est de l’Afrique ?",
+      "es": "¿Qué gran isla está frente a la costa sureste de África?",
+      "it": "Quale grande isola si trova al largo della costa sudorientale dell’Africa?"
+    },
+    "correctAnswer": {
+      "de": "Madagaskar",
+      "en": "Madagascar",
+      "fr": "Madagascar",
+      "es": "Madagascar",
+      "it": "Madagascar"
+    },
+    "wrongAnswers": [
+      {
+        "de": "Borneo",
+        "en": "Borneo",
+        "fr": "Bornéo",
+        "es": "Borneo",
+        "it": "Borneo"
+      },
+      {
+        "de": "Sumatra",
+        "en": "Sumatra",
+        "fr": "Sumatra",
+        "es": "Sumatra",
+        "it": "Sumatra"
+      },
+      {
+        "de": "Neuguinea",
+        "en": "New Guinea",
+        "fr": "Nouvelle-Guinée",
+        "es": "Nueva Guinea",
+        "it": "Nuova Guinea"
+      }
+    ],
+    "explanation": {
+      "de": "Die Straße von Mosambik trennt Madagaskar vom afrikanischen Festland. Sie ist ein Teil des Indischen Ozeans.",
+      "en": "The Mozambique Channel separates Madagascar from mainland Africa. It is part of the Indian Ocean.",
+      "fr": "Le canal du Mozambique sépare Madagascar du continent africain. Il fait partie de l’océan Indien.",
+      "es": "El canal de Mozambique separa Madagascar del continente africano. Forma parte del océano Índico.",
+      "it": "Il Canale del Mozambico separa il Madagascar dal continente africano. Fa parte dell’Oceano Indiano."
+    },
+    "hint": {
+      "de": "Auf der Insel leben viele verschiedene Lemurenarten.",
+      "en": "Many species of lemur live on the island.",
+      "fr": "De nombreuses espèces de lémuriens vivent sur cette île.",
+      "es": "En la isla viven muchas especies de lémures.",
+      "it": "Sull’isola vivono molte specie di lemuri."
+    }
+  },
+  {
+    "id": "geo-rain-shadow",
+    "subject": "geography",
+    "category": "natur_landschaften",
+    "difficulty": "hard",
+    "question": {
+      "de": "Warum fällt im Regenschatten eines Gebirges oft wenig Niederschlag?",
+      "en": "Why is there often little precipitation in a mountain range’s rain shadow?",
+      "fr": "Pourquoi pleut-il souvent peu dans la zone d’ombre pluviométrique d’une montagne ?",
+      "es": "¿Por qué suele llover poco en la sombra pluviométrica de una montaña?",
+      "it": "Perché nella zona d’ombra pluviometrica di una montagna piove spesso poco?"
+    },
+    "correctAnswer": {
+      "de": "Absinkende Luft erwärmt sich",
+      "en": "Descending air warms up",
+      "fr": "L’air se réchauffe en descendant",
+      "es": "El aire se calienta al descender",
+      "it": "L’aria si riscalda scendendo"
+    },
+    "wrongAnswers": [
+      {
+        "de": "Absinkende Luft kühlt sich ab",
+        "en": "Descending air cools down",
+        "fr": "L’air se refroidit en descendant",
+        "es": "El aire se enfría al descender",
+        "it": "L’aria si raffredda scendendo"
+      },
+      {
+        "de": "Das Gestein zieht Wolken an",
+        "en": "Rocks attract clouds",
+        "fr": "Les roches attirent les nuages",
+        "es": "Las rocas atraen las nubes",
+        "it": "Le rocce attirano le nuvole"
+      },
+      {
+        "de": "Der Berg blockiert das Sonnenlicht",
+        "en": "The mountain blocks sunlight",
+        "fr": "La montagne bloque la lumière du soleil",
+        "es": "La montaña bloquea la luz solar",
+        "it": "La montagna blocca la luce solare"
+      }
+    ],
+    "explanation": {
+      "de": "Auf der Windseite steigt Luft auf und regnet sich ab. Auf der anderen Seite sinkt sie ab und erwärmt sich. Die relative Luftfeuchtigkeit sinkt und Wolken lösen sich auf.",
+      "en": "Air rises and releases rain on the windward side. On the other side it descends and warms up. Relative humidity falls and clouds clear.",
+      "fr": "Sur le versant exposé au vent, l’air monte et libère de la pluie. De l’autre côté, il descend et se réchauffe. L’humidité relative baisse et les nuages se dissipent.",
+      "es": "En la ladera expuesta al viento, el aire asciende y descarga lluvia. Al otro lado desciende y se calienta. Baja la humedad relativa y se disipan las nubes.",
+      "it": "Sul versante esposto al vento l’aria sale e scarica pioggia. Sull’altro versante scende e si riscalda. L’umidità relativa cala e le nuvole si dissolvono."
+    },
+    "hint": {
+      "de": "Überlege, wie sich die Lufttemperatur beim Abstieg verändert.",
+      "en": "Think about how air temperature changes during descent.",
+      "fr": "Pense à l’évolution de la température de l’air pendant la descente.",
+      "es": "Piensa en cómo cambia la temperatura del aire durante el descenso.",
+      "it": "Pensa a come cambia la temperatura dell’aria durante la discesa."
+    }
+  },
+  {
+    "id": "geo-east",
+    "subject": "geography",
+    "category": "karten_orientierung",
+    "difficulty": "easy",
+    "question": {
+      "de": "Auf einer Karte ist Norden oben. Welche Himmelsrichtung liegt rechts?",
+      "en": "North is at the top of a map. Which direction is on the right?",
+      "fr": "Le nord est en haut de la carte. Quelle direction est à droite ?",
+      "es": "En un mapa con el norte arriba, ¿qué punto cardinal queda a la derecha?",
+      "it": "Su una carta con il nord in alto, quale punto cardinale si trova a destra?"
+    },
+    "correctAnswer": {
+      "de": "Osten",
+      "en": "East",
+      "fr": "Est",
+      "es": "Este",
+      "it": "Est"
+    },
+    "wrongAnswers": [
+      {
+        "de": "Westen",
+        "en": "West",
+        "fr": "Ouest",
+        "es": "Oeste",
+        "it": "Ovest"
+      },
+      {
+        "de": "Süden",
+        "en": "South",
+        "fr": "Sud",
+        "es": "Sur",
+        "it": "Sud"
+      },
+      {
+        "de": "Norden",
+        "en": "North",
+        "fr": "Nord",
+        "es": "Norte",
+        "it": "Nord"
+      }
+    ],
+    "explanation": {
+      "de": "Auf einer nach Norden ausgerichteten Karte liegt Osten rechts, Süden unten und Westen links.",
+      "en": "On a north-up map, east is on the right, south at the bottom and west on the left.",
+      "fr": "Quand le nord est en haut, l’est est à droite, le sud en bas et l’ouest à gauche.",
+      "es": "Si el norte está arriba, el este queda a la derecha, el sur abajo y el oeste a la izquierda.",
+      "it": "Con il nord in alto, l’est è a destra, il sud in basso e l’ovest a sinistra."
+    },
+    "hint": {
+      "de": "Denk an die Reihenfolge der Himmelsrichtungen im Uhrzeigersinn.",
+      "en": "Think of the compass directions in clockwise order.",
+      "fr": "Pense aux points cardinaux dans le sens des aiguilles d’une montre.",
+      "es": "Piensa en el orden de los puntos cardinales en el sentido de las agujas del reloj.",
+      "it": "Pensa all’ordine dei punti cardinali in senso orario."
+    }
+  },
+  {
+    "id": "geo-scale",
+    "subject": "geography",
+    "category": "karten_orientierung",
+    "difficulty": "medium",
+    "question": {
+      "de": "Zwei Orte liegen auf einer Karte im Maßstab 1 : 100 000 genau 4 cm auseinander. Wie weit ist es in Luftlinie?",
+      "en": "Two places are 4 cm apart on a map with a scale of 1:100,000. What is the straight-line distance?",
+      "fr": "Sur une carte au 1 : 100 000, deux villes sont distantes de 4 cm. Quelle distance les sépare à vol d’oiseau ?",
+      "es": "Dos localidades están separadas por 4 cm en un mapa a escala 1:100 000. ¿Cuál es la distancia real en línea recta?",
+      "it": "Due località distano 4 cm su una carta in scala 1:100 000. Qual è la distanza reale in linea d’aria?"
+    },
+    "correctAnswer": {
+      "de": "4 km",
+      "en": "4 km",
+      "fr": "4 km",
+      "es": "4 km",
+      "it": "4 km"
+    },
+    "wrongAnswers": [
+      {
+        "de": "400 m",
+        "en": "400 m",
+        "fr": "400 m",
+        "es": "400 m",
+        "it": "400 m"
+      },
+      {
+        "de": "40 km",
+        "en": "40 km",
+        "fr": "40 km",
+        "es": "40 km",
+        "it": "40 km"
+      },
+      {
+        "de": "400 km",
+        "en": "400 km",
+        "fr": "400 km",
+        "es": "400 km",
+        "it": "400 km"
+      }
+    ],
+    "explanation": {
+      "de": "1 cm auf der Karte entspricht 100 000 cm in der Natur, also 1 km. Bei 4 cm sind es daher 4 km.",
+      "en": "Each centimetre on the map represents 100,000 cm on the ground, or 1 km. So 4 cm represents 4 km.",
+      "fr": "Sur cette carte, 1 cm représente 100 000 cm sur le terrain, soit 1 km. Ainsi, 4 cm représentent 4 km.",
+      "es": "Cada centímetro del mapa representa 100 000 cm en el terreno, es decir, 1 km. Por tanto, 4 cm representan 4 km.",
+      "it": "Ogni centimetro sulla carta rappresenta 100 000 cm sul terreno, cioè 1 km. Quindi 4 cm rappresentano 4 km."
+    },
+    "hint": {
+      "de": "Rechne erst die Zentimeter in Meter um und dann die Meter in Kilometer.",
+      "en": "First convert centimetres to metres, then metres to kilometres.",
+      "fr": "Convertis d’abord les centimètres en mètres, puis les mètres en kilomètres.",
+      "es": "Convierte primero los centímetros en metros y después los metros en kilómetros.",
+      "it": "Converti prima i centimetri in metri e poi i metri in chilometri."
+    }
+  },
+  {
+    "id": "geo-contours",
+    "subject": "geography",
+    "category": "karten_orientierung",
+    "difficulty": "hard",
+    "question": {
+      "de": "Auf einer Wanderkarte mit gleichmäßigen Höhenstufen liegen die Höhenlinien an Hang A näher beieinander als an Hang B. Was folgt daraus?",
+      "en": "On the same hiking map, contour lines are closer together on slope A than on slope B. What does this tell you?",
+      "fr": "Sur une même carte de randonnée, les courbes de niveau sont plus serrées sur le versant A que sur le versant B. Que peut-on en conclure ?",
+      "es": "En un mismo mapa de senderismo, las curvas de nivel están más juntas en la ladera A que en la B. ¿Qué indica esto?",
+      "it": "Sulla stessa carta escursionistica, le curve di livello sono più vicine sul versante A che sul versante B. Che cosa significa?"
+    },
+    "correctAnswer": {
+      "de": "Hang A ist steiler",
+      "en": "Slope A is steeper",
+      "fr": "Le versant A est plus raide",
+      "es": "La ladera A es más empinada",
+      "it": "Il versante A è più ripido"
+    },
+    "wrongAnswers": [
+      {
+        "de": "Hang A ist höher",
+        "en": "Slope A is higher",
+        "fr": "Le versant A est plus haut",
+        "es": "La ladera A es más alta",
+        "it": "Il versante A è più alto"
+      },
+      {
+        "de": "Hang A ist flacher",
+        "en": "Slope A is gentler",
+        "fr": "Le versant A est moins raide",
+        "es": "La ladera A es menos empinada",
+        "it": "Il versante A è meno ripido"
+      },
+      {
+        "de": "Hang A zeigt nach Norden",
+        "en": "Slope A faces north",
+        "fr": "Le versant A est orienté au nord",
+        "es": "La ladera A mira al norte",
+        "it": "Il versante A è esposto a nord"
+      }
+    ],
+    "explanation": {
+      "de": "Der Höhenunterschied zwischen benachbarten Höhenlinien ist auf dieser Karte gleich. An Hang A verteilen sich dieselben Höhenmeter auf eine kürzere waagerechte Strecke.",
+      "en": "The vertical interval between neighbouring contours is constant on this map. On slope A, the same change in height occurs over a shorter horizontal distance.",
+      "fr": "Sur cette carte, l’écart d’altitude entre deux courbes voisines est constant. Sur le versant A, le même dénivelé est franchi sur une distance horizontale plus courte.",
+      "es": "En este mapa, el desnivel entre curvas consecutivas es constante. En la ladera A se salva el mismo desnivel en una distancia horizontal menor.",
+      "it": "Su questa carta il dislivello tra curve adiacenti è costante. Sul versante A si supera lo stesso dislivello in una distanza orizzontale minore."
+    },
+    "hint": {
+      "de": "Vergleiche zwei Treppen, die gleich hoch sind, aber unterschiedlich weit in den Raum reichen.",
+      "en": "Imagine two staircases that rise equally high but extend different distances across the floor.",
+      "fr": "Imagine deux escaliers de même hauteur qui occupent des longueurs différentes au sol.",
+      "es": "Imagina dos escaleras que suben la misma altura pero ocupan distintas longitudes en el suelo.",
+      "it": "Immagina due scale che raggiungono la stessa altezza ma occupano lunghezze diverse sul pavimento."
+    }
+  }
+]

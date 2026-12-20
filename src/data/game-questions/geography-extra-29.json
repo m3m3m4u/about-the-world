@@ -1,0 +1,47 @@
+[
+  {
+    "id": "geo-weather-front",
+    "subject": "geography",
+    "category": "klima_wetter",
+    "difficulty": "medium",
+    "question": {"de": "Was ist eine Wetterfront?", "en": "What is a weather front?", "fr": "Qu'est-ce qu'un front météorologique ?", "es": "¿Qué es un frente meteorológico?", "it": "Che cos'è un fronte meteorologico?"},
+    "correctAnswer": {"de": "Die Grenze zwischen Luftmassen mit unterschiedlichen Eigenschaften", "en": "The boundary between air masses with different properties", "fr": "La limite entre des masses d'air aux propriétés différentes", "es": "El límite entre masas de aire con propiedades distintas", "it": "Il confine tra masse d'aria con proprietà diverse"},
+    "wrongAnswers": [
+      {"de": "Eine Grenze zwischen Kontinenten", "en": "A boundary between continents", "fr": "Une frontière entre continents", "es": "Una frontera entre continentes", "it": "Un confine tra continenti"},
+      {"de": "Eine unterirdische Gesteinsschicht", "en": "An underground rock layer", "fr": "Une couche rocheuse souterraine", "es": "Una capa rocosa subterránea", "it": "Uno strato roccioso sotterraneo"},
+      {"de": "Ein Meeresbodenriss", "en": "A crack in the seafloor", "fr": "Une fissure du fond marin", "es": "Una grieta del fondo marino", "it": "Una frattura del fondale"}
+    ],
+    "explanation": {"de": "An Fronten treffen oft unterschiedlich warme und feuchte Luftmassen aufeinander und verursachen Wolken oder Niederschlag.", "en": "At fronts, air masses with different temperatures and moisture meet, often producing clouds or rain.", "fr": "Aux fronts, des masses d'air de températures et humidités différentes se rencontrent et produisent souvent des nuages.", "es": "En los frentes se encuentran masas de aire de distinta temperatura y humedad, generando nubes o lluvia.", "it": "Ai fronti si incontrano masse d'aria con temperatura e umidità diverse, producendo nubi o pioggia."},
+    "hint": {"de": "Kaltfront und Warmfront sind bekannte Beispiele.", "en": "Cold fronts and warm fronts are common examples.", "fr": "Les fronts froids et chauds en sont des exemples.", "es": "Los frentes fríos y cálidos son ejemplos conocidos.", "it": "I fronti freddi e caldi sono esempi noti."}
+  },
+  {
+    "id": "geo-earthquake-magnitude",
+    "subject": "geography",
+    "category": "berge_vulkane",
+    "difficulty": "medium",
+    "question": {"de": "Was beschreibt die Magnitude eines Erdbebens?", "en": "What does an earthquake's magnitude describe?", "fr": "Que décrit la magnitude d'un séisme ?", "es": "¿Qué describe la magnitud de un terremoto?", "it": "Che cosa descrive la magnitudo di un terremoto?"},
+    "correctAnswer": {"de": "Die freigesetzte Energie des Bebens", "en": "The energy released by the earthquake", "fr": "L'énergie libérée par le séisme", "es": "La energía liberada por el terremoto", "it": "L'energia liberata dal terremoto"},
+    "wrongAnswers": [
+      {"de": "Nur die Zahl der Gebäude", "en": "Only the number of buildings", "fr": "Uniquement le nombre de bâtiments", "es": "Solo el número de edificios", "it": "Solo il numero di edifici"},
+      {"de": "Die Meerestiefe", "en": "Ocean depth", "fr": "La profondeur de l'océan", "es": "La profundidad del océano", "it": "La profondità dell'oceano"},
+      {"de": "Die Windgeschwindigkeit", "en": "Wind speed", "fr": "La vitesse du vent", "es": "La velocidad del viento", "it": "La velocità del vento"}
+    ],
+    "explanation": {"de": "Die Magnitude ist ein Maß für die Stärke beziehungsweise Energie eines Erdbebens am Ursprung.", "en": "Magnitude measures the strength or energy of an earthquake at its source.", "fr": "La magnitude mesure la force ou l'énergie d'un séisme à sa source.", "es": "La magnitud mide la fuerza o energía de un terremoto en su origen.", "it": "La magnitudo misura la forza o energia di un terremoto alla sorgente."},
+    "hint": {"de": "Die Magnitude ist nicht dasselbe wie die lokale Schadenswirkung.", "en": "Magnitude is not the same as local damage.", "fr": "La magnitude n'est pas la même chose que les dégâts locaux.", "es": "La magnitud no equivale a los daños locales.", "it": "La magnitudo non coincide con i danni locali."}
+  },
+  {
+    "id": "geo-tropopause",
+    "subject": "geography",
+    "category": "klima_wetter",
+    "difficulty": "hard",
+    "question": {"de": "Was ist die Tropopause?", "en": "What is the tropopause?", "fr": "Qu'est-ce que la tropopause ?", "es": "¿Qué es la tropopausa?", "it": "Che cos'è la tropopausa?"},
+    "correctAnswer": {"de": "Die Grenze zwischen Troposphäre und Stratosphäre", "en": "The boundary between the troposphere and stratosphere", "fr": "La limite entre la troposphère et la stratosphère", "es": "El límite entre la troposfera y la estratosfera", "it": "Il confine tra troposfera e stratosfera"},
+    "wrongAnswers": [
+      {"de": "Die Grenze zwischen Meer und Land", "en": "The boundary between sea and land", "fr": "La limite entre mer et terre", "es": "El límite entre mar y tierra", "it": "Il confine tra mare e terra"},
+      {"de": "Der Mittelpunkt der Erde", "en": "The center of Earth", "fr": "Le centre de la Terre", "es": "El centro de la Tierra", "it": "Il centro della Terra"},
+      {"de": "Eine Grenze zwischen Zeitzonen", "en": "A time-zone boundary", "fr": "Une limite de fuseau horaire", "es": "Un límite de huso horario", "it": "Un confine di fuso orario"}
+    ],
+    "explanation": {"de": "Die Tropopause liegt am oberen Rand der Troposphäre, in der unser Wetter stattfindet.", "en": "The tropopause is at the top of the troposphere, where our weather occurs.", "fr": "La tropopause se situe au sommet de la troposphère, où se produit la météo.", "es": "La tropopausa está en la parte superior de la troposfera, donde ocurre el tiempo meteorológico.", "it": "La tropopausa è al limite superiore della troposfera, dove si manifesta il tempo atmosferico."},
+    "hint": {"de": "Das Wetter spielt sich fast vollständig darunter ab.", "en": "Almost all weather occurs below it.", "fr": "Presque toute la météo se produit en dessous.", "es": "Casi todo el tiempo meteorológico ocurre debajo.", "it": "Quasi tutto il tempo atmosferico avviene al di sotto."}
+  }
+]

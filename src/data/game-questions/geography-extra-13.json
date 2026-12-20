@@ -1,0 +1,77 @@
+[
+  {
+    "id": "geo-groundwater",
+    "subject": "geography",
+    "category": "gewaesser",
+    "difficulty": "medium",
+    "question": {"de": "Wo befindet sich Grundwasser?", "en": "Where is groundwater found?", "fr": "Où trouve-t-on les eaux souterraines ?", "es": "¿Dónde se encuentra el agua subterránea?", "it": "Dove si trova l'acqua sotterranea?"},
+    "correctAnswer": {"de": "In Poren und Spalten unter der Erdoberfläche", "en": "In pores and cracks below the surface", "fr": "Dans les pores et fissures sous la surface", "es": "En poros y grietas bajo la superficie", "it": "Nei pori e nelle fratture sotto la superficie"},
+    "wrongAnswers": [
+      {"de": "Nur in Wolken", "en": "Only in clouds", "fr": "Uniquement dans les nuages", "es": "Solo en las nubes", "it": "Solo nelle nuvole"},
+      {"de": "Auf der Sonne", "en": "On the Sun", "fr": "Sur le Soleil", "es": "En el Sol", "it": "Sul Sole"},
+      {"de": "Nur auf Gletscherspitzen", "en": "Only on glacier peaks", "fr": "Uniquement sur les sommets glaciaires", "es": "Solo en cumbres glaciares", "it": "Solo sulle cime dei ghiacciai"}
+    ],
+    "explanation": {"de": "Niederschlag versickert und sammelt sich in durchlässigen Gesteinsschichten unter der Oberfläche.", "en": "Precipitation seeps down and collects in permeable rock layers below the surface.", "fr": "Les précipitations s'infiltrent et s'accumulent dans des couches de roche perméables.", "es": "La lluvia se infiltra y se acumula en capas de roca permeables.", "it": "Le precipitazioni penetrano e si accumulano in strati rocciosi permeabili."},
+    "hint": {"de": "Brunnen können dieses Wasser erreichen.", "en": "Wells can reach this water.", "fr": "Les puits peuvent atteindre cette eau.", "es": "Los pozos pueden alcanzar esta agua.", "it": "I pozzi possono raggiungere quest'acqua."}
+  },
+  {
+    "id": "geo-geyser",
+    "subject": "geography",
+    "category": "berge_vulkane",
+    "difficulty": "medium",
+    "question": {"de": "Was ist ein Geysir?", "en": "What is a geyser?", "fr": "Qu'est-ce qu'un geyser ?", "es": "¿Qué es un géiser?", "it": "Che cos'è un geyser?"},
+    "correctAnswer": {"de": "Eine heiße Quelle, die regelmäßig Wasser ausstößt", "en": "A hot spring that periodically erupts water", "fr": "Une source chaude qui projette périodiquement de l'eau", "es": "Un manantial caliente que expulsa agua periódicamente", "it": "Una sorgente calda che spruzza periodicamente acqua"},
+    "wrongAnswers": [
+      {"de": "Ein unterirdischer Gletscher", "en": "An underground glacier", "fr": "Un glacier souterrain", "es": "Un glaciar subterráneo", "it": "Un ghiacciaio sotterraneo"},
+      {"de": "Ein trockener Krater", "en": "A dry crater", "fr": "Un cratère sec", "es": "Un cráter seco", "it": "Un cratere secco"},
+      {"de": "Eine Meeresströmung", "en": "An ocean current", "fr": "Un courant marin", "es": "Una corriente marina", "it": "Una corrente marina"}
+    ],
+    "explanation": {"de": "Unterirdische Wärme erhitzt Wasser. Druck baut sich auf, bis heißes Wasser und Dampf nach oben schießen.", "en": "Underground heat warms water until pressure sends hot water and steam upward.", "fr": "La chaleur souterraine chauffe l'eau jusqu'à ce que la pression la projette avec de la vapeur.", "es": "El calor subterráneo calienta el agua hasta que la presión la expulsa con vapor.", "it": "Il calore sotterraneo scalda l'acqua finché la pressione la spinge fuori con vapore."},
+    "hint": {"de": "Island ist für diese Naturerscheinung bekannt.", "en": "Iceland is famous for this phenomenon.", "fr": "L'Islande est célèbre pour ce phénomène.", "es": "Islandia es famosa por este fenómeno.", "it": "L'Islanda è famosa per questo fenomeno."}
+  },
+  {
+    "id": "geo-archipelago",
+    "subject": "geography",
+    "category": "natur_landschaften",
+    "difficulty": "easy",
+    "question": {"de": "Was ist ein Archipel?", "en": "What is an archipelago?", "fr": "Qu'est-ce qu'un archipel ?", "es": "¿Qué es un archipiélago?", "it": "Che cos'è un arcipelago?"},
+    "correctAnswer": {"de": "Eine Gruppe von Inseln", "en": "A group of islands", "fr": "Un groupe d'îles", "es": "Un grupo de islas", "it": "Un gruppo di isole"},
+    "wrongAnswers": [
+      {"de": "Eine einzelne Halbinsel", "en": "A single peninsula", "fr": "Une seule péninsule", "es": "Una sola península", "it": "Una singola penisola"},
+      {"de": "Ein unterirdischer See", "en": "An underground lake", "fr": "Un lac souterrain", "es": "Un lago subterráneo", "it": "Un lago sotterraneo"},
+      {"de": "Ein Gebirgspass", "en": "A mountain pass", "fr": "Un col de montagne", "es": "Un paso de montaña", "it": "Un passo di montagna"}
+    ],
+    "explanation": {"de": "Ein Archipel besteht aus mehreren Inseln, die räumlich nahe beieinanderliegen.", "en": "An archipelago consists of several islands located relatively close together.", "fr": "Un archipel est formé de plusieurs îles relativement proches les unes des autres.", "es": "Un archipiélago está formado por varias islas relativamente cercanas.", "it": "Un arcipelago è formato da più isole relativamente vicine."},
+    "hint": {"de": "Japan und Indonesien sind bekannte Beispiele.", "en": "Japan and Indonesia are well-known examples.", "fr": "Le Japon et l'Indonésie en sont des exemples connus.", "es": "Japón e Indonesia son ejemplos conocidos.", "it": "Giappone e Indonesia sono esempi noti."}
+  },
+  {
+    "id": "geo-trade-winds",
+    "subject": "geography",
+    "category": "klima_wetter",
+    "difficulty": "hard",
+    "question": {"de": "In welche Richtung wehen die Passatwinde in den Tropen grundsätzlich?", "en": "In which direction do trade winds generally blow in the tropics?", "fr": "Dans quelle direction soufflent généralement les alizés sous les tropiques ?", "es": "¿En qué dirección soplan generalmente los vientos alisios en los trópicos?", "it": "In quale direzione soffiano generalmente gli alisei ai tropici?"},
+    "correctAnswer": {"de": "Von den subtropischen Hochdruckgebieten zum Äquator", "en": "From subtropical high-pressure zones toward the Equator", "fr": "Des hautes pressions subtropicales vers l'équateur", "es": "De las altas presiones subtropicales hacia el ecuador", "it": "Dalle alte pressioni subtropicali verso l'equatore"},
+    "wrongAnswers": [
+      {"de": "Vom Äquator zu den Polen", "en": "From the Equator to the poles", "fr": "De l'équateur vers les pôles", "es": "Del ecuador hacia los polos", "it": "Dall'equatore verso i poli"},
+      {"de": "Nur von West nach Ost", "en": "Only from west to east", "fr": "Uniquement d'ouest en est", "es": "Solo de oeste a este", "it": "Solo da ovest a est"},
+      {"de": "Vom Meer direkt in die Erde", "en": "From the sea directly into the ground", "fr": "De la mer directement dans le sol", "es": "Del mar directamente al suelo", "it": "Dal mare direttamente nel terreno"}
+    ],
+    "explanation": {"de": "Passate entstehen durch globale Luftzirkulation zwischen subtropischen Hochdruckgebieten und der äquatorialen Tiefdruckzone.", "en": "Trade winds are part of global circulation between subtropical high pressure and the equatorial low-pressure zone.", "fr": "Les alizés résultent de la circulation entre les hautes pressions subtropicales et la basse pression équatoriale.", "es": "Los alisios forman parte de la circulación entre las altas presiones subtropicales y la baja presión ecuatorial.", "it": "Gli alisei fanno parte della circolazione tra alte pressioni subtropicali e bassa pressione equatoriale."},
+    "hint": {"de": "Sie wehen in Richtung der tropischen Tiefdruckzone.", "en": "They blow toward the tropical low-pressure zone.", "fr": "Ils soufflent vers la zone tropicale de basse pression.", "es": "Soplan hacia la zona tropical de baja presión.", "it": "Soffiano verso la zona tropicale di bassa pressione."}
+  },
+  {
+    "id": "geo-biodiversity-hotspot",
+    "subject": "geography",
+    "category": "natur_landschaften",
+    "difficulty": "hard",
+    "question": {"de": "Was bedeutet Biodiversität?", "en": "What does biodiversity mean?", "fr": "Que signifie la biodiversité ?", "es": "¿Qué significa biodiversidad?", "it": "Che cosa significa biodiversità?"},
+    "correctAnswer": {"de": "Vielfalt des Lebens", "en": "The variety of life", "fr": "La diversité du vivant", "es": "La variedad de la vida", "it": "La varietà della vita"},
+    "wrongAnswers": [
+      {"de": "Nur die Größe eines Landes", "en": "Only the size of a country", "fr": "Uniquement la taille d'un pays", "es": "Solo el tamaño de un país", "it": "Solo la dimensione di un Paese"},
+      {"de": "Die Geschwindigkeit des Windes", "en": "The speed of the wind", "fr": "La vitesse du vent", "es": "La velocidad del viento", "it": "La velocità del vento"},
+      {"de": "Die Tiefe eines Meeres", "en": "The depth of a sea", "fr": "La profondeur d'une mer", "es": "La profundidad de un mar", "it": "La profondità di un mare"}
+    ],
+    "explanation": {"de": "Biodiversität umfasst die Vielfalt von Arten, Genen und Lebensräumen in einem Gebiet.", "en": "Biodiversity includes the variety of species, genes and habitats in an area.", "fr": "La biodiversité comprend la diversité des espèces, des gènes et des habitats.", "es": "La biodiversidad incluye la variedad de especies, genes y hábitats de una zona.", "it": "La biodiversità comprende la varietà di specie, geni e habitat di un'area."},
+    "hint": {"de": "„Bio“ steht für Leben, „Diversität“ für Vielfalt.", "en": "“Bio” means life and “diversity” means variety.", "fr": "« Bio » signifie vie et « diversité » signifie variété.", "es": "«Bio» significa vida y «diversidad» significa variedad.", "it": "«Bio» significa vita e «diversità» significa varietà."}
+  }
+]

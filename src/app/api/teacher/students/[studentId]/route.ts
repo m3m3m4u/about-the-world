@@ -1,5 +1,6 @@
 import { getSession } from '@/lib/auth';
 import { getDatabase } from '@/lib/mongodb';
+import { deleteGameSaves } from '@/lib/building-games';
 import { ObjectId } from 'mongodb';
 import { findAccessibleStudent } from '@/lib/class-sharing';
 
@@ -32,6 +33,7 @@ export async function DELETE(
   }
 
   // Delete student and their progress
+  await deleteGameSaves(db, 'student', [studentObjectId]);
   await db.collection('students').deleteOne({ _id: studentObjectId });
   await db.collection('h5p_progress').deleteMany({ studentId: studentObjectId });
 

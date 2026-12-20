@@ -5,6 +5,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useLanguage } from '@/context/LanguageContext';
+import { label } from './games/labels';
 import { LanguageSwitcher } from './LanguageSwitcher';
 import LoginButton from './LoginButton';
 import { Menu, ChevronDown, ChevronUp } from 'lucide-react';
@@ -16,7 +17,7 @@ interface HeaderProps {
 }
 
 export function Header({ activeSection }: HeaderProps) {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
   const pathname = usePathname();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
@@ -32,6 +33,8 @@ export function Header({ activeSection }: HeaderProps) {
     { id: 'presidents', href: '/praesidenten-der-usa', label: t.navPresidents },
     { id: 'us-states', href: '/us-bundesstaaten', label: t.navUsStates },
     { id: 'buchtipps', href: '/buchtipps', label: t.navBuchtipps },
+    { id: 'city', href: '/stadtspiel', label: label(language, 'city') },
+    { id: 'farm', href: '/farmspiel', label: label(language, 'farm') },
   ];
 
   return (
