@@ -5,29 +5,21 @@ import { WorksheetLink } from '@/lib/arbeitsblaetter';
 import { getWorksheetUi } from '@/lib/arbeitsblaetter';
 import { useLanguage } from '@/context/LanguageContext';
 
-const LANGUAGE_LABELS: Record<WorksheetLink['language'], string> = {
-  de: 'Deutsch',
-  en: 'English',
-  es: 'Español',
-  fr: 'Français',
-  it: 'Italiano',
-};
-
 export default function WorksheetLinkCard({ item }: { item: WorksheetLink }) {
   const { language } = useLanguage();
   const ui = getWorksheetUi(language);
 
   return (
-    <article className="buchtipp-card" style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
+    <article className="buchtipp-card" style={{ display: 'flex', flexDirection: 'column', gap: 8, padding: 14 }}>
       <div>
-        <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 10 }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 6 }}>
           <span
             aria-hidden="true"
             style={{
               display: 'grid',
               placeItems: 'center',
-              width: 36,
-              height: 36,
+              width: 28,
+              height: 28,
               flexShrink: 0,
               color: 'var(--green-dark)',
               background: 'var(--green-light)',
@@ -35,28 +27,30 @@ export default function WorksheetLinkCard({ item }: { item: WorksheetLink }) {
               borderRadius: 7,
             }}
           >
-            <FileText size={18} />
+            <FileText size={15} />
           </span>
-          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
-            <span className="buchtipp-topic-tag">{item.subject === 'geographie' ? ui.geography : ui.biology}</span>
-            <span className="buchtipp-topic-tag">{LANGUAGE_LABELS[item.language]}</span>
-          </div>
+          <span className="buchtipp-topic-tag">{item.subject === 'geographie' ? ui.geography : ui.biology}</span>
         </div>
-        <h3 className="buchtipp-title" style={{ margin: '0 0 8px' }}>{item.title}</h3>
-        <p style={{ margin: 0, color: 'var(--text-muted)', fontSize: 13, lineHeight: 1.55 }}>
+        <h3 className="buchtipp-title" style={{ margin: '0 0 4px', fontSize: 15 }}>{item.title}</h3>
+        <p
+          style={{
+            margin: 0,
+            color: 'var(--text-muted)',
+            fontSize: 12,
+            lineHeight: 1.45,
+            display: '-webkit-box',
+            WebkitLineClamp: 3,
+            WebkitBoxOrient: 'vertical',
+            overflow: 'hidden',
+          }}
+        >
           {item.description}
         </p>
-        <div className="buchtipp-topics" style={{ marginTop: 12 }}>
-          {item.topics.map((topic) => <span key={topic} className="buchtipp-topic-tag">{topic}</span>)}
-        </div>
-        {item.pagesOrItems && <p style={{ margin: '10px 0 0', color: 'var(--text-muted)', fontSize: 12 }}>{item.pagesOrItems}</p>}
+        {item.pagesOrItems && <p style={{ margin: '6px 0 0', color: 'var(--text-muted)', fontSize: 11 }}>{item.pagesOrItems}</p>}
       </div>
-      <div style={{ marginTop: 'auto', borderTop: '1px solid var(--border-light)', paddingTop: 12 }}>
-        <p style={{ margin: '0 0 10px', color: 'var(--text-muted)', fontSize: 12 }}>
-          {ui.provider}: <strong>{item.provider}</strong>
-          <br />
-          {item.author || (item.provider === 'Teachers Pay Teachers' ? 'YoshiHeartArt' : 'eduki-Anbieter')}
-          {' · '}{ui.price}: <strong>{item.priceLabel}</strong>
+      <div style={{ marginTop: 'auto', borderTop: '1px solid var(--border-light)', paddingTop: 8 }}>
+        <p style={{ margin: '0 0 8px', color: 'var(--text-muted)', fontSize: 11 }}>
+          <strong>{item.provider}</strong> · {item.priceLabel}
         </p>
         <a
           href={item.url}

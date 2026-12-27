@@ -351,7 +351,7 @@ export default function HomePage() {
                   alignItems: 'center', 
                   gap: 4 
                 }}>
-                  <span>Thema öffnen</span>
+                  <span>{language === 'de' ? 'Thema öffnen' : language === 'fr' ? 'Ouvrir le thème' : language === 'es' ? 'Abrir tema' : language === 'it' ? 'Apri tema' : 'Open topic'}</span>
                   <ArrowRight style={{ width: 14, height: 14 }} />
                 </div>
               </Link>

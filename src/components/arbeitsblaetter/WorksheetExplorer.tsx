@@ -14,11 +14,12 @@ export default function WorksheetExplorer() {
   const filtered = useMemo(() => {
     const query = search.trim().toLocaleLowerCase();
     return WORKSHEETS.filter((item) => {
+      if (item.language !== language) return false;
       if (subject !== 'all' && item.subject !== subject) return false;
       if (!query) return true;
       return `${item.title} ${item.description} ${item.provider} ${item.topics.join(' ')}`.toLocaleLowerCase().includes(query);
     });
-  }, [search, subject]);
+  }, [search, subject, language]);
 
   return (
     <div>
