@@ -23,7 +23,7 @@ export default function GeographyQuizPage() {
         </Link>
       </div>
 
-      <GeographyQuiz />
+      <GeographyQuiz initialSubject="geography" />
     </SiteLayout>
   );
 }

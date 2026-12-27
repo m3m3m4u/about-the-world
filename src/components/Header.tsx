@@ -25,6 +25,7 @@ export function Header({ activeSection }: HeaderProps) {
     { id: 'home', href: '/', label: t.navHome },
     { id: 'geography', href: '/geographie', label: t.navGeography },
     { id: 'countries', href: '/laender-der-erde', label: t.navCountries },
+    { id: 'quiz', href: '/quiz', label: language === 'de' ? 'Wissensquiz' : language === 'fr' ? 'Quiz général' : language === 'es' ? 'Quiz general' : language === 'it' ? 'Quiz generale' : 'Knowledge Quiz' },
     { id: 'geography-quiz', href: '/geographie-quiz', label: t.navGeographyQuiz },
     { id: 'flagquiz', href: '/flaggenquiz', label: t.navFlagQuiz },
     { id: 'mapquiz', href: '/kartenquiz', label: t.navMapQuiz },

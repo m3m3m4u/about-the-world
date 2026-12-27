@@ -88,8 +88,14 @@ export interface AnswerVerificationResult {
   questionId: string;
   correct: boolean;
   correctIndex: number;
+  correctAnswerText: string;
   explanation: string;
   earnedStars: number;
+}
+
+export interface QuizRoundItem {
+  question: ClientGameQuestion;
+  token: string;
 }
 
 interface ChallengePayload {
@@ -314,47 +320,20 @@ export async function getQuestionFacets(language: Language): Promise<QuestionFac
   return data;
 }
 
-export async function pickGameQuestion(params: {
-  language: Language;
-  subject?: SubjectKey;
-  category?: CategoryKey;
-  difficulty?: DifficultyKey;
-  excludeIds?: string[];
-}): Promise<PickedGameQuestion | null> {
-  const { language, subject, category, difficulty, excludeIds = [] } = params;
-  const excluded = new Set(excludeIds);
-
-  const { collection, query } = await buildCollectionQuery({ language, subject, category, difficulty });
-  const idDocs = await collection.find(query, { projection: { _id: 1 } }).toArray();
-
-  let chosen: GameQuestion | null = null;
-  let totalMatching = idDocs.length;
-  let poolReset = false;
-
-  if (idDocs.length > 0) {
-    const available = idDocs.filter((doc) => !excluded.has(doc._id));
-    const pool = available.length > 0 ? available : idDocs;
-    poolReset = available.length === 0;
-    const chosenId = pool[crypto.randomInt(pool.length)]._id;
-    chosen = await collection.findOne({ _id: chosenId });
-  } else {
-    // Only fall back to local JSON if the DB collection has no active questions at all
-    const activeCount = await collection.countDocuments({ archivedDuplicateOf: { $exists: false } }, { limit: 1 });
-    if (activeCount === 0) {
-      const fallback = filterFallback(await loadFallbackQuestions(), { language, subject, category, difficulty });
-      totalMatching = fallback.length;
-      if (fallback.length === 0) return null;
-      const available = fallback.filter((q) => !excluded.has(q._id));
-      const pool = available.length > 0 ? available : fallback;
-      poolReset = available.length === 0;
-      chosen = pool[crypto.randomInt(pool.length)];
-    } else {
-      return null;
-    }
+function shuffleInPlace<T>(items: T[]): T[] {
+  for (let i = items.length - 1; i > 0; i--) {
+    const j = crypto.randomInt(i + 1);
+    const tmp = items[i];
+    items[i] = items[j];
+    items[j] = tmp;
   }
+  return items;
+}
 
-  if (!chosen) return null;
-
+function buildClientChallenge(chosen: GameQuestion, language: Language): {
+  question: ClientGameQuestion;
+  token: string;
+} {
   const seed = crypto.randomBytes(16).toString('hex');
   const order = computePermutation(chosen._id, seed);
   const rawAnswers = [
@@ -385,9 +364,163 @@ export async function pickGameQuestion(params: {
       hint: localizedText(chosen.hint, language),
     },
     token,
+  };
+}
+
+function pickFairCandidate<T extends { _id: string; subject: SubjectKey; category: CategoryKey }>(
+  pool: T[],
+): T {
+  const bucketMap = new Map<string, T[]>();
+  for (const item of pool) {
+    const key = `${item.subject}:${item.category}`;
+    const list = bucketMap.get(key);
+    if (list) list.push(item);
+    else bucketMap.set(key, [item]);
+  }
+  const buckets = [...bucketMap.values()];
+  const chosenBucket = buckets[crypto.randomInt(buckets.length)];
+  return chosenBucket[crypto.randomInt(chosenBucket.length)];
+}
+
+export async function pickGameQuestion(params: {
+  language: Language;
+  subject?: SubjectKey;
+  category?: CategoryKey;
+  difficulty?: DifficultyKey;
+  excludeIds?: string[];
+}): Promise<PickedGameQuestion | null> {
+  const { language, subject, category, difficulty, excludeIds = [] } = params;
+  const excluded = new Set(excludeIds);
+
+  const { collection, query } = await buildCollectionQuery({ language, subject, category, difficulty });
+  const idDocs = await collection
+    .find(query, { projection: { _id: 1, subject: 1, category: 1 } })
+    .toArray();
+
+  let chosen: GameQuestion | null = null;
+  let totalMatching = idDocs.length;
+  let poolReset = false;
+
+  if (idDocs.length > 0) {
+    const available = idDocs.filter((doc) => !excluded.has(doc._id));
+    const pool = available.length > 0 ? available : idDocs;
+    poolReset = available.length === 0;
+    const chosenHeader = pickFairCandidate(pool);
+    chosen = await collection.findOne({ _id: chosenHeader._id });
+  } else {
+    // Only fall back to local JSON if the DB collection has no active questions at all
+    const activeCount = await collection.countDocuments({ archivedDuplicateOf: { $exists: false } }, { limit: 1 });
+    if (activeCount === 0) {
+      const fallback = filterFallback(await loadFallbackQuestions(), { language, subject, category, difficulty });
+      totalMatching = fallback.length;
+      if (fallback.length === 0) return null;
+      const available = fallback.filter((q) => !excluded.has(q._id));
+      const pool = available.length > 0 ? available : fallback;
+      poolReset = available.length === 0;
+      chosen = pickFairCandidate(pool);
+    } else {
+      return null;
+    }
+  }
+
+  if (!chosen) return null;
+
+  const { question, token } = buildClientChallenge(chosen, language);
+  return {
+    question,
+    token,
     totalMatching,
     poolReset,
   };
+}
+
+export async function pickQuizRound(params: {
+  language: Language;
+  subjects?: SubjectKey[];
+  categories?: CategoryKey[];
+  difficulties?: DifficultyKey[];
+  count: number;
+}): Promise<{ items: QuizRoundItem[]; totalMatching: number }> {
+  const { language, subjects, categories, difficulties } = params;
+  const targetCount = Math.max(1, Math.min(100, Math.floor(params.count) || 10));
+
+  const db = await getDatabase();
+  const collection = db.collection<GameQuestion>('game_questions');
+  const query: Record<string, unknown> = {
+    archivedDuplicateOf: { $exists: false },
+    $or: [{ languageScope: { $exists: false } }, { languageScope: language }],
+  };
+  if (subjects && subjects.length > 0) query.subject = { $in: subjects };
+  if (categories && categories.length > 0) query.category = { $in: categories };
+  if (difficulties && difficulties.length > 0) query.difficulty = { $in: difficulties };
+
+  let candidates: { _id: string; subject: SubjectKey; category: CategoryKey }[] = await collection
+    .find(query, { projection: { _id: 1, subject: 1, category: 1 } })
+    .toArray();
+  let usingFallback = false;
+  let fallbackMap: Map<string, GameQuestion> | null = null;
+
+  if (candidates.length === 0) {
+    const activeCount = await collection.countDocuments({ archivedDuplicateOf: { $exists: false } }, { limit: 1 });
+    if (activeCount === 0) {
+      const subjectSet = subjects && subjects.length > 0 ? new Set(subjects) : null;
+      const categorySet = categories && categories.length > 0 ? new Set(categories) : null;
+      const difficultySet = difficulties && difficulties.length > 0 ? new Set(difficulties) : null;
+      const fallbackAll = (await loadFallbackQuestions()).filter(
+        (q) =>
+          (!q.languageScope || q.languageScope === language) &&
+          (!subjectSet || subjectSet.has(q.subject)) &&
+          (!categorySet || categorySet.has(q.category)) &&
+          (!difficultySet || difficultySet.has(q.difficulty)),
+      );
+      usingFallback = true;
+      fallbackMap = new Map(fallbackAll.map((q) => [q._id, q]));
+      candidates = fallbackAll.map((q) => ({ _id: q._id, subject: q.subject, category: q.category }));
+    }
+  }
+
+  const totalMatching = candidates.length;
+  if (totalMatching === 0) {
+    return { items: [], totalMatching: 0 };
+  }
+
+  // Group by (subject, category) and pick round-robin across buckets for fair weighting
+  const bucketMap = new Map<string, string[]>();
+  for (const item of candidates) {
+    const key = `${item.subject}:${item.category}`;
+    const list = bucketMap.get(key);
+    if (list) list.push(item._id);
+    else bucketMap.set(key, [item._id]);
+  }
+  let activeBuckets = [...bucketMap.values()].map((ids) => shuffleInPlace(ids));
+
+  const limit = Math.min(targetCount, totalMatching);
+  const selectedIds: string[] = [];
+  while (selectedIds.length < limit && activeBuckets.length > 0) {
+    shuffleInPlace(activeBuckets);
+    for (const bucket of activeBuckets) {
+      if (selectedIds.length >= limit) break;
+      const id = bucket.pop();
+      if (id) selectedIds.push(id);
+    }
+    activeBuckets = activeBuckets.filter((bucket) => bucket.length > 0);
+  }
+  shuffleInPlace(selectedIds);
+
+  const byId = usingFallback
+    ? fallbackMap!
+    : new Map(
+        (await collection.find({ _id: { $in: selectedIds } }).toArray()).map((doc) => [doc._id, doc]),
+      );
+
+  const items: QuizRoundItem[] = [];
+  for (const id of selectedIds) {
+    const doc = byId.get(id);
+    if (!doc) continue;
+    items.push(buildClientChallenge(doc, language));
+  }
+
+  return { items, totalMatching };
 }
 
 export async function verifyGameQuestionAnswer(
@@ -422,6 +555,7 @@ export async function verifyGameQuestionAnswer(
     questionId: question._id,
     correct,
     correctIndex,
+    correctAnswerText: localizedText(question.correctAnswer, language),
     explanation: localizedText(question.explanation, language),
     earnedStars: correct ? STARS_BY_DIFFICULTY[question.difficulty] : 0,
   };

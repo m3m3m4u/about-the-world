@@ -1,8 +1,8 @@
-# Fragenkatalog für Stadt- und Farmspiel
+# Fragenkatalog für Quizze, Stadt- und Farmspiel
 
 ## Ziel
 
-Der Katalog enthält strukturell geprüfte Multiple-Choice-Fragen für die Spiele.
+Der Katalog ist die zentrale Single Source of Truth für Multiple-Choice-Fragen in `/quiz`, `/geographie-quiz`, `/stadtspiel` und `/farmspiel`.
 Jede Frage hat:
 
 - eine stabile ID
@@ -23,18 +23,17 @@ Jede Frage hat:
 Der Prüfer lehnt fehlende Übersetzungen, leere Texte, doppelte Fragen und doppelte Antwortoptionen ab.
 Die Synchronisierung arbeitet per Upsert und kann deshalb wiederholt ausgeführt werden.
 
-## Bestand nach der Dublettenprüfung
+## Zusammenführung & Gewichtung
 
-Geografie: 1.000 allgemeine Fragen in fünf Sprachen und je 200 lokale Aufgaben
+Die früher getrennte Datei `src/data/geography_quiz_data.json` (507 Fragen) wurde bereinigt und um Duplikate reduziert. Die **388 fehlenden Fragen** (152 Gewässer, 105 Berge & Vulkane, 59 Inseln/Wüsten/Natur, 72 Länder/Hauptstädte) wurden als `geography-extra-85.json` in diesen Katalog übernommen und nach MongoDB synchronisiert (`2.405` aktive Datensätze insgesamt).
+
+`/quiz` (alle Fächer kombinierbar) und `/geographie-quiz` (Geographie vorausgewählt, weitere Fächer zuschaltbar) nutzen denselben Server-Katalog über `/api/quiz/questions`. Bei der Fragenauswahl in Quizzen (`pickQuizRound`) und Spielen (`pickGameQuestion`) werden die aktiven `(subject, category)`-Buckets gleichmäßig gewichtet, sodass auch die umfangreiche Kategorie **Karten & Orientierung** standardmäßig aktiv bleibt, ohne kleinere Kategorien zu verdrängen.
+
+## Bestand nach der Zusammenführung
+
+Geografie: 1.388 allgemeine Fragen in fünf Sprachen und je 200 lokale Aufgaben
 auf Deutsch, Englisch, Französisch, Spanisch und Italienisch. Pro Sprache ergeben
-sich 1.200 unterschiedliche Fragetexte. Das ist keine Zählung von Lernzielen.
-
-251 ältere Einträge wurden beibehalten, 103 Hauptstadtfragen stammen aus
-[dem Geografiequiz](../src/data/geography_quiz_data.json). 1.646 Aufgaben
-verwenden wiederkehrende Aufgabentypen mit unterschiedlichen Orten, darunter
-Luftlinien, Himmelsrichtungen, Länder und Koordinatenvergleiche. Ortsdaten:
-[GeoNames](https://www.geonames.org/export/) (cities15000, CC BY, abgerufen am
-22.12.2026). Entfernungen sind gerundete Großkreisstrecken mit Radius 6.371 km.
+sich 1.588 unterschiedliche Fragetexte.
 
 Die übrigen Fächer enthalten derzeit 17 Originale: je vier in Biologie, Physik
 und Geschichte sowie je eines in Chemie, Psychologie, Philosophie, Politik und
