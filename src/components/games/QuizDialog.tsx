@@ -20,15 +20,24 @@ import type {
   QuestionFacets,
 } from '@/lib/game-questions';
 import type { Game } from './engine';
+import { STREAK_FOR_STAR } from './engine';
 import InGameMapQuiz from './InGameMapQuiz';
 import { label, type Label } from './labels';
 import styles from './game.module.css';
+
+export interface AppliedQuizOutcome {
+  earnedStars: number;
+  streak: number;
+  completedStreak: boolean;
+}
 
 interface QuizFeedback {
   correct: boolean;
   correctIndex: number;
   explanation: string;
   earnedStars: number;
+  streak: number;
+  completedStreak: boolean;
 }
 
 const OPTION_LETTERS = ['A', 'B', 'C', 'D'] as const;
@@ -37,26 +46,35 @@ export default function QuizDialog({
   game,
   language,
   stars,
+  streak,
   needStarNotice = false,
   initialActivity = 'questions',
   owner,
   version,
   busy,
-  onAwardGuestStars,
-  onSyncAuthStars,
+  onApplyOutcome,
   onConflict,
   onClose,
 }: {
   game: Game;
   language: Language;
   stars: number;
+  streak: number;
   needStarNotice?: boolean;
   initialActivity?: 'questions' | 'map';
   owner: string;
   version: number;
   busy: boolean;
-  onAwardGuestStars: (earned: number) => void;
-  onSyncAuthStars: (stars: number, version: number) => void;
+  onApplyOutcome: (params: {
+    correct: boolean;
+    serverState?: {
+      stars: number;
+      streak: number;
+      version: number;
+      earnedStars: number;
+      completedStreak: boolean;
+    };
+  }) => AppliedQuizOutcome;
   onConflict: () => void;
   onClose: () => void;
 }) {
@@ -67,6 +85,7 @@ export default function QuizDialog({
   const loadedLangRef = useRef<Language | null>(null);
 
   const [activity, setActivity] = useState<'questions' | 'map'>(initialActivity);
+  const [celebrating, setCelebrating] = useState(false);
   const [subject, setSubject] = useState('all');
   const [category, setCategory] = useState('all');
   const [difficulty, setDifficulty] = useState('all');
@@ -99,6 +118,7 @@ export default function QuizDialog({
       setShowHint(false);
       setSelectedIndex(null);
       setFeedback(null);
+      setCelebrating(false);
 
       const query = new URLSearchParams({ lang: language });
       if (nextSubject !== 'all') query.set('subject', nextSubject);
@@ -277,18 +297,29 @@ export default function QuizDialog({
         seenIdsRef.current = [...seenIdsRef.current.slice(-79), question.id];
       }
 
+      const outcome = onApplyOutcome({
+        correct: data.correct,
+        serverState:
+          owner && typeof data.stars === 'number' && typeof data.version === 'number'
+            ? {
+                stars: data.stars,
+                streak: data.streak ?? 0,
+                version: data.version,
+                earnedStars: data.earnedStars ?? 0,
+                completedStreak: !!data.completedStreak,
+              }
+            : undefined,
+      });
+
+      setCelebrating(outcome.completedStreak);
       setFeedback({
         correct: data.correct,
         correctIndex: data.correctIndex,
         explanation: data.explanation,
-        earnedStars: data.earnedStars ?? 0,
+        earnedStars: outcome.earnedStars,
+        streak: outcome.streak,
+        completedStreak: outcome.completedStreak,
       });
-
-      if (owner && typeof data.stars === 'number' && typeof data.version === 'number') {
-        onSyncAuthStars(data.stars, data.version);
-      } else if (!owner && data.earnedStars > 0) {
-        onAwardGuestStars(data.earnedStars);
-      }
     } catch {
       setSelectedIndex(null);
       setLoadError(true);
@@ -298,6 +329,7 @@ export default function QuizDialog({
   };
 
   const totalAllQuestions = facets?.subjects.reduce((sum, s) => sum + s.count, 0) ?? 0;
+  const displayStreak = celebrating ? STREAK_FOR_STAR : streak;
 
   return (
     <dialog
@@ -335,7 +367,10 @@ export default function QuizDialog({
             type="button"
             aria-pressed={activity === 'questions'}
             className={styles.catalogTab}
-            onClick={() => setActivity('questions')}
+            onClick={() => {
+              setActivity('questions');
+              setCelebrating(false);
+            }}
           >
             <BookOpen size={15} />
             {t('knowledgeQuiz')}
@@ -344,11 +379,39 @@ export default function QuizDialog({
             type="button"
             aria-pressed={activity === 'map'}
             className={styles.catalogTab}
-            onClick={() => setActivity('map')}
+            onClick={() => {
+              setActivity('map');
+              setCelebrating(false);
+            }}
           >
             <Globe size={15} />
             {t('mapQuiz')}
           </button>
+        </div>
+
+        <div className={styles.quizStreakBar} role="status" aria-live="polite">
+          <div className={styles.quizStreakDots} aria-hidden="true">
+            {[0, 1, 2].map((step) => {
+              const filled = step < displayStreak;
+              const isRewardStep = step === STREAK_FOR_STAR - 1;
+              return (
+                <span
+                  key={step}
+                  className={styles.quizStreakDot}
+                  data-filled={filled}
+                  data-complete={celebrating}
+                >
+                  {isRewardStep ? <Star size={12} fill="currentColor" /> : step + 1}
+                </span>
+              );
+            })}
+          </div>
+          <div className={styles.quizStreakInfo}>
+            <strong>
+              {t('streakRule')} ({displayStreak}/{STREAK_FOR_STAR})
+            </strong>
+            <small>{t('streakResetRule')}</small>
+          </div>
         </div>
 
         {activity === 'questions' && (
@@ -399,7 +462,7 @@ export default function QuizDialog({
                   const count = difficultyCounts[diff.key];
                   return (
                     <option key={diff.key} value={diff.key} disabled={count === 0}>
-                      {diff.label} (+{diff.stars} ★) ({count.toLocaleString(language)})
+                      {diff.label} ({count.toLocaleString(language)})
                     </option>
                   );
                 })}
@@ -413,12 +476,13 @@ export default function QuizDialog({
         <InGameMapQuiz
           game={game}
           language={language}
+          streak={streak}
           needStarNotice={needStarNotice}
           owner={owner}
           version={version}
           busy={busy}
-          onAwardGuestStars={onAwardGuestStars}
-          onSyncAuthStars={onSyncAuthStars}
+          onApplyOutcome={onApplyOutcome}
+          onCelebrateStreak={setCelebrating}
           onConflict={onConflict}
           onClose={onClose}
         />
@@ -459,7 +523,8 @@ export default function QuizDialog({
                   {question.difficultyLabel}
                 </span>
                 <span className={styles.quizReward}>
-                  <Star size={13} fill="currentColor" />+{question.starsReward}
+                  <Star size={13} fill="currentColor" />
+                  {t('streakLabel')} {displayStreak}/{STREAK_FOR_STAR}
                 </span>
                 {totalMatching > 0 && (
                   <small className={styles.quizPoolCount}>
@@ -532,10 +597,18 @@ export default function QuizDialog({
                   <div className={styles.quizFeedbackHead}>
                     {feedback.correct ? <CheckCircle2 size={20} /> : <XCircle size={20} />}
                     <strong>{feedback.correct ? t('correct') : t('wrong')}</strong>
-                    {feedback.earnedStars > 0 && (
+                    {feedback.completedStreak ? (
                       <span className={styles.quizEarnedPill}>
-                        <Star size={14} fill="currentColor" />+{feedback.earnedStars}{' '}
-                        {t(feedback.earnedStars === 1 ? 'starEarned' : 'starsEarned')}
+                        <Star size={14} fill="currentColor" />
+                        {t('streakCompleted')}
+                      </span>
+                    ) : feedback.correct ? (
+                      <span className={styles.quizStreakPill} data-state="progress">
+                        {t(feedback.streak === 1 ? 'streakStep1' : 'streakStep2')}
+                      </span>
+                    ) : (
+                      <span className={styles.quizStreakPill} data-state="reset">
+                        {t('streakReset')}
                       </span>
                     )}
                   </div>

@@ -65,7 +65,7 @@ const labels = {
   questions: ["Fragen","Questions","Questions","Preguntas","Domande"],
   stars: ["Sterne","Stars","Étoiles","Estrellas","Stelle"],
   earnStars: ["Fragen & Sterne","Questions & stars","Questions et étoiles","Preguntas y estrellas","Domande e stelle"],
-  noStars: ["Beantworte eine Frage, um einen Stern für die nächste Runde zu erhalten.","Answer a question to earn a star for the next turn.","Réponds à une question pour gagner une étoile pour le tour suivant.","Responde una pregunta para ganar una estrella para el siguiente turno.","Rispondi a una domanda per guadagnare una stella per il prossimo turno."],
+  noStars: ["Für die nächste Runde brauchst du 1 Stern: Beantworte 3 Fragen am Stück richtig (+1 ★)!","You need 1 star for the next turn: answer 3 questions in a row correctly (+1 ★)!","Il te faut 1 étoile pour le tour suivant : réponds correctement à 3 questions de suite (+1 ★) !","Necesitas 1 estrella para el siguiente turno: ¡responde 3 preguntas seguidas correctamente (+1 ★)!","Ti serve 1 stella per il prossimo turno: rispondi correttamente a 3 domande di fila (+1 ★)!"],
   allSubjects: ["Alle Fächer","All subjects","Toutes les matières","Todas las materias","Tutte le materie"],
   allCategories: ["Alle Kategorien","All categories","Toutes les catégories","Todas las categorías","Tutte le categorie"],
   allDifficulties: ["Alle Stufen","All levels","Tous les niveaux","Todos los niveles","Tutti i livelli"],
@@ -87,6 +87,13 @@ const labels = {
   mapAreaLabel: ["Gebiet","Area","Zone","Región","Area"],
   mapTaskLabel: ["Aufgabentyp","Task type","Type de tâche","Tipo de tarea","Tipo di compito"],
   upTo: ["bis","up to","jusqu’à","hasta","fino a"],
+  streakRule: ["3 richtige Antworten am Stück = +1 Stern","3 correct answers in a row = +1 star","3 bonnes réponses de suite = +1 étoile","3 respuestas correctas seguidas = +1 estrella","3 risposte corrette di fila = +1 stella"],
+  streakResetRule: ["Bei einer falschen Antwort startet die Serie wieder bei 0/3.","A wrong answer resets the streak to 0/3.","Une mauvaise réponse remet la série à 0/3.","Un fallo reinicia la racha a 0/3.","Un errore riporta la serie a 0/3."],
+  streakLabel: ["Serie","Streak","Série","Racha","Serie"],
+  streakStep1: ["1/3 richtig – noch 2 am Stück bis +1 ★","1/3 correct – 2 more in a row for +1 ★","1/3 juste – encore 2 de suite pour +1 ★","1/3 aciertos – faltan 2 seguidas para +1 ★","1/3 corrette – altre 2 di fila per +1 ★"],
+  streakStep2: ["2/3 richtig – noch 1 Antwort bis +1 ★!","2/3 correct – 1 more for +1 ★!","2/3 justes – plus qu’une pour +1 ★ !","2/3 aciertos – ¡falta 1 para +1 ★!","2/3 corrette – ancora 1 per +1 ★!"],
+  streakCompleted: ["3/3 am Stück! +1 Stern erhalten","3/3 in a row! +1 star earned","3/3 de suite ! +1 étoile gagnée","¡3/3 seguidas! +1 estrella ganada","3/3 di fila! +1 stella ottenuta"],
+  streakReset: ["Serie zurückgesetzt (0/3)","Streak reset (0/3)","Série remise à 0/3","Racha reiniciada (0/3)","Serie azzerata (0/3)"],
 };
 export type Label = keyof typeof labels;
 export const label = (language: Language, key: Label) => labels[key][index[language]];

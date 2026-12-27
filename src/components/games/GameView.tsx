@@ -27,8 +27,8 @@ import type { FarmItemType } from '../farmarena/core/types';
 import { FARM_LANDSCAPE_THEME } from '../farmarena/core/farmThemes';
 import { label, type Label } from './labels';
 import BuildCatalog, { cityTabs, itemName, type Tab } from './BuildCatalog';
-import QuizDialog from './QuizDialog';
-import { awardStars, getStars, play, prices, stats, start, type Game, type World } from './engine';
+import QuizDialog, { type AppliedQuizOutcome } from './QuizDialog';
+import { getStars, getStreak, play, prices, recordQuizOutcome, stats, start, type Game, type World } from './engine';
 import styles from './game.module.css';
 
 const CityScene = dynamic(() => import('./CityScene'), { ssr: false });
@@ -54,12 +54,18 @@ export default function GameView({ game }: { game: Game }) {
   const [message, setMessage] = useState<Label>();
   const [bursts, setBursts] = useState<import('../farmarena/FarmCanvasScene').ActiveHarvestEffect[]>([]);
   const controls = useRef<OrbitControls | null>(null);
+  const worldRef = useRef<World | undefined>(undefined);
   const endpoint = '/api/aufbauspiele?game=' + game;
   const localKey = 'atw:building:v1:' + game;
   const costs = useMemo(() => (world ? prices(world) : {}), [world]);
   const summary = useMemo(() => (world ? stats(world) : null), [world]);
   const currentStars = world ? getStars(world) : 0;
+  const currentStreak = world ? getStreak(world) : 0;
   const building = Object.hasOwn(costs, tool);
+
+  useEffect(() => {
+    worldRef.current = world;
+  }, [world]);
   const openQuiz = (needStar = false, activity: 'questions' | 'map' = 'questions') => {
     setPanel(null);
     setTab(null);
@@ -184,6 +190,7 @@ export default function GameView({ game }: { game: Game }) {
             >
               <Star size={17} fill="currentColor" />
               <span>{currentStars.toLocaleString(language)}</span>
+              {currentStreak > 0 && <span className={styles.hudStreakTag}>{currentStreak}/3</span>}
               <span className={styles.starsCta}>+ {t('questions')}</span>
             </button>
             <button
@@ -415,23 +422,30 @@ export default function GameView({ game }: { game: Game }) {
                 game={game}
                 language={language}
                 stars={currentStars}
+                streak={currentStreak}
                 needStarNotice={needStarNotice}
                 initialActivity={quizActivity}
                 owner={owner}
                 version={world.version}
                 busy={busy}
-                onAwardGuestStars={(earned) => {
-                  setWorld((prev) => {
-                    if (!prev) return prev;
-                    const next = awardStars(prev, earned);
-                    localStorage.setItem(localKey, JSON.stringify(next));
-                    return next;
-                  });
-                  setNeedStarNotice(false);
-                }}
-                onSyncAuthStars={(stars, version) => {
-                  setWorld((prev) => (prev ? { ...prev, stars, version } : prev));
-                  if (stars > 0) setNeedStarNotice(false);
+                onApplyOutcome={(params): AppliedQuizOutcome => {
+                  if (owner && params.serverState) {
+                    const { stars, streak, version, earnedStars, completedStreak } = params.serverState;
+                    setWorld((prev) => (prev ? { ...prev, stars, streak, version } : prev));
+                    if (stars > 0) setNeedStarNotice(false);
+                    return { earnedStars, streak, completedStreak };
+                  }
+                  const currentWorld = worldRef.current ?? world;
+                  const outcome = recordQuizOutcome(currentWorld, params.correct);
+                  worldRef.current = outcome.world;
+                  localStorage.setItem(localKey, JSON.stringify(outcome.world));
+                  setWorld(outcome.world);
+                  if (outcome.earnedStars > 0) setNeedStarNotice(false);
+                  return {
+                    earnedStars: outcome.earnedStars,
+                    streak: outcome.streak,
+                    completedStreak: outcome.completedStreak,
+                  };
                 }}
                 onConflict={() => {
                   setQuizOpen(false);

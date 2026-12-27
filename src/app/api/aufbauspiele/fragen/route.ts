@@ -2,7 +2,7 @@ import { getSession } from '@/lib/auth';
 import { getDatabase } from '@/lib/mongodb';
 import { gameId, gameSaves } from '@/lib/building-games';
 import { checkRateLimit, getClientIp } from '@/lib/rate-limit';
-import { awardStars, getStars, start } from '@/components/games/engine';
+import { getStars, recordQuizOutcome, start } from '@/components/games/engine';
 import {
   getQuestionFacets,
   isCategoryKey,
@@ -97,9 +97,9 @@ export async function POST(request: Request) {
       return Response.json({ error: 'Invalid or expired question' }, { status: 400, headers: NO_STORE });
     }
 
-    if (result.earnedStars > 0) {
-      const next = awardStars(world, result.earnedStars);
-      const update = { world: next, updatedAt: new Date() };
+    const outcome = recordQuizOutcome(world, result.correct);
+    if (outcome.world !== world) {
+      const update = { world: outcome.world, updatedAt: new Date() };
       if (!world.version) {
         const write = await saves.updateOne({ _id: id }, { $setOnInsert: update }, { upsert: true });
         if (!write.upsertedCount) return new Response(null, { status: 409 });
@@ -107,14 +107,17 @@ export async function POST(request: Request) {
         const write = await saves.updateOne({ _id: id, 'world.version': world.version }, { $set: update });
         if (!write.matchedCount) return new Response(null, { status: 409 });
       }
-      return Response.json(
-        { ...result, stars: getStars(next), version: next.version },
-        { headers: NO_STORE },
-      );
     }
 
     return Response.json(
-      { ...result, stars: getStars(world), version: world.version },
+      {
+        ...result,
+        earnedStars: outcome.earnedStars,
+        streak: outcome.streak,
+        completedStreak: outcome.completedStreak,
+        stars: getStars(outcome.world),
+        version: outcome.world.version,
+      },
       { headers: NO_STORE },
     );
   }

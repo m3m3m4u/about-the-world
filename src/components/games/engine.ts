@@ -39,23 +39,68 @@ import {
 import { FARM_BASE_WEEKLY_INCOME } from '../farmarena/core/farmEconomy';
 
 export const INITIAL_STARS = 3;
+export const STREAK_FOR_STAR = 3;
 export type Game = 'city' | 'farm';
-type Base = { coins: number; turn: number; version: number; stars?: number };
+type Base = { coins: number; turn: number; version: number; stars?: number; streak?: number };
 export type World = Base &
   ({ game: 'city'; grid: GridCell[][] } | { game: 'farm'; grid: FarmGridCell[][]; feed: FarmFeedInventory });
 export type Action = { tool: string; rotation: number; x: number; z: number };
+
+export interface QuizOutcome {
+  world: World;
+  earnedStars: number;
+  streak: number;
+  completedStreak: boolean;
+}
 
 export function getStars(world: World): number {
   return typeof world.stars === 'number' ? world.stars : INITIAL_STARS;
 }
 
+export function getStreak(world: World): number {
+  return typeof world.streak === 'number' && Number.isInteger(world.streak) && world.streak >= 0
+    ? world.streak % STREAK_FOR_STAR
+    : 0;
+}
+
 export function awardStars(world: World, earned: number): World {
   if (!Number.isInteger(earned) || earned <= 0) return world;
-  return { ...world, version: world.version + 1, stars: getStars(world) + earned };
+  return { ...world, version: world.version + 1, stars: getStars(world) + earned, streak: getStreak(world) };
+}
+
+export function recordQuizOutcome(world: World, correct: boolean): QuizOutcome {
+  const prevStars = getStars(world);
+  const prevStreak = getStreak(world);
+  if (!correct) {
+    if (prevStreak === 0) {
+      return { world, earnedStars: 0, streak: 0, completedStreak: false };
+    }
+    return {
+      world: { ...world, version: world.version + 1, stars: prevStars, streak: 0 },
+      earnedStars: 0,
+      streak: 0,
+      completedStreak: false,
+    };
+  }
+  const nextStreak = prevStreak + 1;
+  if (nextStreak >= STREAK_FOR_STAR) {
+    return {
+      world: { ...world, version: world.version + 1, stars: prevStars + 1, streak: 0 },
+      earnedStars: 1,
+      streak: 0,
+      completedStreak: true,
+    };
+  }
+  return {
+    world: { ...world, version: world.version + 1, stars: prevStars, streak: nextStreak },
+    earnedStars: 0,
+    streak: nextStreak,
+    completedStreak: false,
+  };
 }
 
 export function start(game: Game): World {
-  const base = { version: 0, turn: 1, stars: INITIAL_STARS };
+  const base = { version: 0, turn: 1, stars: INITIAL_STARS, streak: 0 };
   return game === 'city'
     ? { ...base, game, coins: 5000, grid: createStarterGrid() }
     : { ...base, game, coins: 1500, grid: createStarterFarmGrid(), feed: DEFAULT_FEED_INVENTORY };
@@ -170,10 +215,11 @@ export function play(
     return 'invalid';
   const version = world.version + 1;
   const stars = getStars(world);
+  const streak = getStreak(world);
   const buildingId = 'plot-' + version;
   if (tool === 'next') {
     if (stars < 1) return 'noStars';
-    const base = { version, turn: world.turn + 1, coins: world.coins + stats(world).income, stars: stars - 1 };
+    const base = { version, turn: world.turn + 1, coins: world.coins + stats(world).income, stars: stars - 1, streak };
     return world.game === 'city'
       ? { ...world, ...base }
       : { ...world, ...base, feed: nextFeed(world.grid, world.feed) };
@@ -187,7 +233,7 @@ export function play(
           c === cell || (cell.buildingId && c.buildingId === cell.buildingId) ? removeCityTile(c) : c,
         ),
       );
-      return { ...world, grid, version, stars, coins: world.coins + getCityDemolitionRefund(cell) };
+      return { ...world, grid, version, stars, streak, coins: world.coins + getCityDemolitionRefund(cell) };
     }
     if (!Object.hasOwn(buildingData, tool)) return 'invalid';
     const type = tool as BuildingType;
@@ -199,6 +245,7 @@ export function play(
       ...world,
       version,
       stars,
+      streak,
       coins,
       grid: writeCityPlot(world.grid, { x, z }, type, rotation, buildingId),
     };
@@ -211,7 +258,7 @@ export function play(
     const coins = world.coins - getFieldBuyCost(getPurchasedFieldCount(grid));
     if (coins < 0) return 'poor';
     grid[z][x] = { ...cell, owned: true };
-    return { ...world, version, stars, grid, coins };
+    return { ...world, version, stars, streak, grid, coins };
   }
   if (!cell.owned) return 'land';
   if (tool === 'remove' || tool === 'harvest') {
@@ -243,7 +290,7 @@ export function play(
               terrainVersion: old.terrainVersion,
             };
     }
-    return { ...world, version, stars, grid, feed, coins: world.coins + reward };
+    return { ...world, version, stars, streak, grid, feed, coins: world.coins + reward };
   }
   if (!Object.hasOwn(FARM_CATALOG, tool)) return 'invalid';
   const type = tool as FarmItemType;
@@ -274,5 +321,5 @@ export function play(
         ...(FARM_CATALOG[type].category === 'crop' && { plantedWeek: world.turn }),
       };
     }
-  return { ...world, version, stars, grid, coins };
+  return { ...world, version, stars, streak, grid, coins };
 }

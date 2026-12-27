@@ -20,8 +20,15 @@ import type {
   MapQuizFacets,
 } from '@/lib/game-map-quiz';
 import type { Game } from './engine';
+import { STREAK_FOR_STAR } from './engine';
+import type { AppliedQuizOutcome } from './QuizDialog';
 import { label, type Label } from './labels';
 import styles from './game.module.css';
+
+type MapQuizFeedback = MapAnswerVerificationResult & {
+  streak: number;
+  completedStreak: boolean;
+};
 
 const InteractiveMap = dynamic(
   () => import('@/components/InteractiveMap').then((mod) => mod.InteractiveMap),
@@ -33,23 +40,34 @@ const OPTION_LETTERS = ['A', 'B', 'C', 'D'] as const;
 export default function InGameMapQuiz({
   game,
   language,
+  streak,
   needStarNotice = false,
   owner,
   version,
   busy,
-  onAwardGuestStars,
-  onSyncAuthStars,
+  onApplyOutcome,
+  onCelebrateStreak,
   onConflict,
   onClose,
 }: {
   game: Game;
   language: Language;
+  streak: number;
   needStarNotice?: boolean;
   owner: string;
   version: number;
   busy: boolean;
-  onAwardGuestStars: (earned: number) => void;
-  onSyncAuthStars: (stars: number, version: number) => void;
+  onApplyOutcome: (params: {
+    correct: boolean;
+    serverState?: {
+      stars: number;
+      streak: number;
+      version: number;
+      earnedStars: number;
+      completedStreak: boolean;
+    };
+  }) => AppliedQuizOutcome;
+  onCelebrateStreak: (completed: boolean) => void;
   onConflict: () => void;
   onClose: () => void;
 }) {
@@ -71,7 +89,7 @@ export default function InGameMapQuiz({
   const [showHint, setShowHint] = useState(false);
   const [selectedOption, setSelectedOption] = useState<number | null>(null);
   const [userCoords, setUserCoords] = useState<[number, number] | null>(null);
-  const [feedback, setFeedback] = useState<MapAnswerVerificationResult | null>(null);
+  const [feedback, setFeedback] = useState<MapQuizFeedback | null>(null);
 
   const loadChallenge = useCallback(
     async (nextMode: MapQuizMode, nextArea: string, nextTask: MapQuestionType) => {
@@ -85,6 +103,7 @@ export default function InGameMapQuiz({
       setSelectedOption(null);
       setUserCoords(null);
       setFeedback(null);
+      onCelebrateStreak(false);
 
       const query = new URLSearchParams({
         lang: language,
@@ -116,7 +135,7 @@ export default function InGameMapQuiz({
         if (!controller.signal.aborted) setLoading(false);
       }
     },
-    [language],
+    [language, onCelebrateStreak],
   );
 
   useEffect(() => {
@@ -186,12 +205,27 @@ export default function InGameMapQuiz({
         seenIdsRef.current = [...seenIdsRef.current.slice(-99), challenge.id];
       }
 
-      setFeedback(data);
-      if (owner && typeof data.stars === 'number' && typeof data.version === 'number') {
-        onSyncAuthStars(data.stars, data.version);
-      } else if (!owner && data.earnedStars > 0) {
-        onAwardGuestStars(data.earnedStars);
-      }
+      const outcome = onApplyOutcome({
+        correct: data.correct,
+        serverState:
+          owner && typeof data.stars === 'number' && typeof data.version === 'number'
+            ? {
+                stars: data.stars,
+                streak: data.streak ?? 0,
+                version: data.version,
+                earnedStars: data.earnedStars ?? 0,
+                completedStreak: !!data.completedStreak,
+              }
+            : undefined,
+      });
+
+      onCelebrateStreak(outcome.completedStreak);
+      setFeedback({
+        ...data,
+        earnedStars: outcome.earnedStars,
+        streak: outcome.streak,
+        completedStreak: outcome.completedStreak,
+      });
     } catch {
       setSelectedOption(null);
       setUserCoords(null);
@@ -228,7 +262,7 @@ export default function InGameMapQuiz({
         : getMapQuizText('taskFindOnMap', language);
 
   return (
-    <div className={styles.quizBody}>
+    <div className={`${styles.quizBody} ${styles.quizBodyMap}`}>
       <div className={styles.quizMapFilterBar}>
         <label className={styles.quizMapFilterField}>
           <span>{t('mapModeLabel')}</span>
@@ -273,7 +307,7 @@ export default function InGameMapQuiz({
           >
             {(facets?.questionTypes ?? []).map((item) => (
               <option key={item.key} value={item.key}>
-                {item.label} ({item.variableStars ? `${t('upTo')} +${item.maxStars}` : `+${item.maxStars}`} ★)
+                {item.label}
               </option>
             ))}
           </select>
@@ -307,14 +341,14 @@ export default function InGameMapQuiz({
         </div>
       ) : (
         challenge && (
-          <div className={styles.quizCard}>
+          <div className={`${styles.quizCard} ${styles.quizCardMap}`}>
             <div className={styles.quizMapPromptHead}>
               <div className={styles.quizMapPromptMain}>
                 <div className={styles.quizMeta}>
                   <span className={styles.quizBadge}>{taskInstruction}</span>
                   <span className={styles.quizReward}>
                     <Star size={13} fill="currentColor" />
-                    {challenge.variableStars ? `${t('upTo')} +${challenge.maxStars}` : `+${challenge.maxStars}`}
+                    {t('streakLabel')} {feedback?.completedStreak ? STREAK_FOR_STAR : streak}/{STREAK_FOR_STAR}
                   </span>
                   {totalMatching > 0 && (
                     <small className={styles.quizPoolCount}>
@@ -430,10 +464,18 @@ export default function InGameMapQuiz({
                   <strong>
                     {feedback.ratingText || (feedback.correct ? t('correct') : t('wrong'))}
                   </strong>
-                  {feedback.earnedStars > 0 && (
+                  {feedback.completedStreak ? (
                     <span className={styles.quizEarnedPill}>
-                      <Star size={14} fill="currentColor" />+{feedback.earnedStars}{' '}
-                      {t(feedback.earnedStars === 1 ? 'starEarned' : 'starsEarned')}
+                      <Star size={14} fill="currentColor" />
+                      {t('streakCompleted')}
+                    </span>
+                  ) : feedback.correct ? (
+                    <span className={styles.quizStreakPill} data-state="progress">
+                      {t(feedback.streak === 1 ? 'streakStep1' : 'streakStep2')}
+                    </span>
+                  ) : (
+                    <span className={styles.quizStreakPill} data-state="reset">
+                      {t('streakReset')}
                     </span>
                   )}
                 </div>

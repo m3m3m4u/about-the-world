@@ -415,7 +415,7 @@ export async function pickMapQuizChallenge(params: {
         es: 'Población',
         it: 'Popolazione',
       };
-      secondaryInfo = `${infoPrefix[language]}: ${countryLabel}${target.population ? ` • ${popPrefix[language]}: ${target.population}` : ''}`;
+      secondaryInfo = `${infoPrefix[language]}: ${countryLabel}${target.population ? ` • ${popPrefix[language]}: ${target.population}` : ''} • ≤ 250 km`;
       hint =
         target.landmarkHint?.[language] ||
         target.landmarkHint?.de ||
@@ -547,13 +547,12 @@ export async function verifyMapQuizAnswer(params: {
   if (isMultipleChoice) {
     const idx = params.answerIndex as number;
     const correct = idx === correctIndex;
-    const reward = questionType === 'satellite_detective' ? 2 : 1;
     const answeredFeatureId = optionIds?.[idx] ?? null;
     const answeredName = answeredFeatureId ? resolveById(answeredFeatureId) : null;
     return {
       id: `${mode}:${area}:${targetId}`,
       correct,
-      earnedStars: correct ? reward : 0,
+      earnedStars: 0,
       targetId,
       targetName,
       targetCoordinates,
@@ -570,11 +569,10 @@ export async function verifyMapQuizAnswer(params: {
     const rawLng = params.coordinates![1];
     const lng = ((((rawLng + 180) % 360) + 360) % 360) - 180;
     const distanceKm = calculateDistanceKm(lat, lng, targetCoordinates[0], targetCoordinates[1]);
-    const earnedStars = distanceKm <= 100 ? 2 : distanceKm <= 250 ? 1 : 0;
     return {
       id: `${mode}:${area}:${targetId}`,
-      correct: earnedStars > 0,
-      earnedStars,
+      correct: distanceKm <= 250,
+      earnedStars: 0,
       targetId,
       targetName,
       targetCoordinates,
@@ -591,7 +589,7 @@ export async function verifyMapQuizAnswer(params: {
   return {
     id: `${mode}:${area}:${targetId}`,
     correct,
-    earnedStars: correct ? 2 : 0,
+    earnedStars: 0,
     targetId,
     targetName,
     targetCoordinates: null,

@@ -11,8 +11,8 @@ export type DifficultyKey = keyof typeof labels.difficulty;
 
 export const STARS_BY_DIFFICULTY: Record<DifficultyKey, number> = {
   easy: 1,
-  medium: 2,
-  hard: 3,
+  medium: 1,
+  hard: 1,
 };
 
 const LANGUAGES: readonly Language[] = ['de', 'en', 'fr', 'es', 'it'];
@@ -557,7 +557,7 @@ export async function verifyGameQuestionAnswer(
     correctIndex,
     correctAnswerText: localizedText(question.correctAnswer, language),
     explanation: localizedText(question.explanation, language),
-    earnedStars: correct ? STARS_BY_DIFFICULTY[question.difficulty] : 0,
+    earnedStars: 0,
   };
 }
 
