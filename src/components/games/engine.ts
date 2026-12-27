@@ -38,14 +38,24 @@ import {
 } from '../farmarena/core/farmFeed';
 import { FARM_BASE_WEEKLY_INCOME } from '../farmarena/core/farmEconomy';
 
+export const INITIAL_STARS = 3;
 export type Game = 'city' | 'farm';
-type Base = { coins: number; turn: number; version: number };
+type Base = { coins: number; turn: number; version: number; stars?: number };
 export type World = Base &
   ({ game: 'city'; grid: GridCell[][] } | { game: 'farm'; grid: FarmGridCell[][]; feed: FarmFeedInventory });
 export type Action = { tool: string; rotation: number; x: number; z: number };
 
+export function getStars(world: World): number {
+  return typeof world.stars === 'number' ? world.stars : INITIAL_STARS;
+}
+
+export function awardStars(world: World, earned: number): World {
+  if (!Number.isInteger(earned) || earned <= 0) return world;
+  return { ...world, version: world.version + 1, stars: getStars(world) + earned };
+}
+
 export function start(game: Game): World {
-  const base = { version: 0, turn: 1 };
+  const base = { version: 0, turn: 1, stars: INITIAL_STARS };
   return game === 'city'
     ? { ...base, game, coins: 5000, grid: createStarterGrid() }
     : { ...base, game, coins: 1500, grid: createStarterFarmGrid(), feed: DEFAULT_FEED_INVENTORY };
@@ -148,7 +158,7 @@ function nextFeed(grid: FarmGridCell[][], feed: FarmFeedInventory) {
 export function play(
   world: World,
   action: Action,
-): World | 'invalid' | 'poor' | 'road' | 'land' | 'unripe' | 'stall' {
+): World | 'invalid' | 'poor' | 'road' | 'land' | 'unripe' | 'stall' | 'noStars' {
   const { x, z, tool, rotation } = action;
   if (
     !Number.isInteger(x) ||
@@ -159,9 +169,11 @@ export function play(
   )
     return 'invalid';
   const version = world.version + 1;
+  const stars = getStars(world);
   const buildingId = 'plot-' + version;
   if (tool === 'next') {
-    const base = { version, turn: world.turn + 1, coins: world.coins + stats(world).income };
+    if (stars < 1) return 'noStars';
+    const base = { version, turn: world.turn + 1, coins: world.coins + stats(world).income, stars: stars - 1 };
     return world.game === 'city'
       ? { ...world, ...base }
       : { ...world, ...base, feed: nextFeed(world.grid, world.feed) };
@@ -175,7 +187,7 @@ export function play(
           c === cell || (cell.buildingId && c.buildingId === cell.buildingId) ? removeCityTile(c) : c,
         ),
       );
-      return { ...world, grid, version, coins: world.coins + getCityDemolitionRefund(cell) };
+      return { ...world, grid, version, stars, coins: world.coins + getCityDemolitionRefund(cell) };
     }
     if (!Object.hasOwn(buildingData, tool)) return 'invalid';
     const type = tool as BuildingType;
@@ -186,6 +198,7 @@ export function play(
     return {
       ...world,
       version,
+      stars,
       coins,
       grid: writeCityPlot(world.grid, { x, z }, type, rotation, buildingId),
     };
@@ -198,7 +211,7 @@ export function play(
     const coins = world.coins - getFieldBuyCost(getPurchasedFieldCount(grid));
     if (coins < 0) return 'poor';
     grid[z][x] = { ...cell, owned: true };
-    return { ...world, version, grid, coins };
+    return { ...world, version, stars, grid, coins };
   }
   if (!cell.owned) return 'land';
   if (tool === 'remove' || tool === 'harvest') {
@@ -230,7 +243,7 @@ export function play(
               terrainVersion: old.terrainVersion,
             };
     }
-    return { ...world, version, grid, feed, coins: world.coins + reward };
+    return { ...world, version, stars, grid, feed, coins: world.coins + reward };
   }
   if (!Object.hasOwn(FARM_CATALOG, tool)) return 'invalid';
   const type = tool as FarmItemType;
@@ -261,5 +274,5 @@ export function play(
         ...(FARM_CATALOG[type].category === 'crop' && { plantedWeek: world.turn }),
       };
     }
-  return { ...world, version, grid, coins };
+  return { ...world, version, stars, grid, coins };
 }

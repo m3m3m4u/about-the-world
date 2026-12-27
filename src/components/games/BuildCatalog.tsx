@@ -177,7 +177,12 @@ export default function BuildCatalog({
               ? '/citybuilder/previews/' + (preview[key] ?? key) + '.png'
               : '/farm-thumbnails/' + key + '.webp';
             return (
-              <article key={key} data-selected={tool === key} className={styles.catalogCard}>
+              <article
+                key={key}
+                data-selected={tool === key}
+                data-affordable={price <= coins}
+                className={styles.catalogCard}
+              >
                 <button
                   type="button"
                   disabled={price > coins}

@@ -15,6 +15,8 @@ import {
   Wheat,
   LandPlot,
   RotateCcw,
+  Star,
+  Globe,
 } from 'lucide-react';
 import type { OrbitControls } from 'three-stdlib';
 import type { Language } from '@/types';
@@ -25,7 +27,8 @@ import type { FarmItemType } from '../farmarena/core/types';
 import { FARM_LANDSCAPE_THEME } from '../farmarena/core/farmThemes';
 import { label, type Label } from './labels';
 import BuildCatalog, { cityTabs, itemName, type Tab } from './BuildCatalog';
-import { play, prices, stats, start, type Game, type World } from './engine';
+import QuizDialog from './QuizDialog';
+import { awardStars, getStars, play, prices, stats, start, type Game, type World } from './engine';
 import styles from './game.module.css';
 
 const CityScene = dynamic(() => import('./CityScene'), { ssr: false });
@@ -37,6 +40,9 @@ export default function GameView({ game }: { game: Game }) {
   const t = (key: Label) => label(language, key);
   const city = game === 'city';
   const [tab, setTab] = useState<Tab | null>(null);
+  const [quizOpen, setQuizOpen] = useState(false);
+  const [quizActivity, setQuizActivity] = useState<'questions' | 'map'>('questions');
+  const [needStarNotice, setNeedStarNotice] = useState(false);
   const [panel, setPanel] = useState<'build' | 'stats' | 'camera' | null>(null);
   const [showGrid, setShowGrid] = useState(false);
   const [tool, setTool] = useState('');
@@ -52,7 +58,16 @@ export default function GameView({ game }: { game: Game }) {
   const localKey = 'atw:building:v1:' + game;
   const costs = useMemo(() => (world ? prices(world) : {}), [world]);
   const summary = useMemo(() => (world ? stats(world) : null), [world]);
+  const currentStars = world ? getStars(world) : 0;
   const building = Object.hasOwn(costs, tool);
+  const openQuiz = (needStar = false, activity: 'questions' | 'map' = 'questions') => {
+    setPanel(null);
+    setTab(null);
+    setMessage(undefined);
+    setNeedStarNotice(needStar);
+    setQuizActivity(activity);
+    setQuizOpen(true);
+  };
   const choose = (key: string) => {
     setPanel(null);
     setTool(key);
@@ -85,6 +100,10 @@ export default function GameView({ game }: { game: Game }) {
     const action = { tool: key, x, z, rotation };
     const next = play(world, action);
     if (typeof next === 'string') {
+      if (next === 'noStars') {
+        openQuiz(true);
+        return;
+      }
       setMessage(next);
       return;
     }
@@ -152,16 +171,33 @@ export default function GameView({ game }: { game: Game }) {
 
         {world && summary && (
           <>
-            <b>
+            <b className={styles.coinsBadge}>
               <Coins size={18} />
               {world.coins.toLocaleString(language)}
             </b>
-            <button disabled={busy} onClick={() => act('next')}>
+            <button
+              type="button"
+              className={styles.starsButton}
+              aria-haspopup="dialog"
+              aria-label={`${t('stars')}: ${currentStars} – ${t('earnStars')}`}
+              onClick={() => openQuiz(false)}
+            >
+              <Star size={17} fill="currentColor" />
+              <span>{currentStars.toLocaleString(language)}</span>
+              <span className={styles.starsCta}>+ {t('questions')}</span>
+            </button>
+            <button
+              type="button"
+              className={styles.nextButton}
+              disabled={busy}
+              onClick={() => (currentStars < 1 ? openQuiz(true) : act('next'))}
+            >
               <span>
                 {t(city ? 'year' : 'week')} {world.turn} · {t('next')}
               </span>
               <span>
-                <Coins size={12} /> +{summary.income.toLocaleString(language)}
+                <Star size={11} fill="currentColor" /> -1 · <Coins size={12} /> +
+                {summary.income.toLocaleString(language)}
               </span>
             </button>
           </>
@@ -289,6 +325,26 @@ export default function GameView({ game }: { game: Game }) {
                   <Hammer size={16} />
                   {t('build')}
                 </button>
+                <button
+                  type="button"
+                  className={styles.quizTrigger}
+                  aria-haspopup="dialog"
+                  aria-expanded={quizOpen && quizActivity === 'questions'}
+                  onClick={() => openQuiz(false, 'questions')}
+                >
+                  <Star size={16} fill="currentColor" />
+                  {t('questions')}
+                </button>
+                <button
+                  type="button"
+                  className={styles.mapQuizTrigger}
+                  aria-haspopup="dialog"
+                  aria-expanded={quizOpen && quizActivity === 'map'}
+                  onClick={() => openQuiz(false, 'map')}
+                >
+                  <Globe size={16} />
+                  {t('mapQuiz')}
+                </button>
                 {city ? (
                   <>
                     <button
@@ -352,6 +408,39 @@ export default function GameView({ game }: { game: Game }) {
                 tool={tool}
                 coins={world.coins}
                 costs={costs}
+              />
+            )}
+            {quizOpen && (
+              <QuizDialog
+                game={game}
+                language={language}
+                stars={currentStars}
+                needStarNotice={needStarNotice}
+                initialActivity={quizActivity}
+                owner={owner}
+                version={world.version}
+                busy={busy}
+                onAwardGuestStars={(earned) => {
+                  setWorld((prev) => {
+                    if (!prev) return prev;
+                    const next = awardStars(prev, earned);
+                    localStorage.setItem(localKey, JSON.stringify(next));
+                    return next;
+                  });
+                  setNeedStarNotice(false);
+                }}
+                onSyncAuthStars={(stars, version) => {
+                  setWorld((prev) => (prev ? { ...prev, stars, version } : prev));
+                  if (stars > 0) setNeedStarNotice(false);
+                }}
+                onConflict={() => {
+                  setQuizOpen(false);
+                  setError('conflict');
+                }}
+                onClose={() => {
+                  setQuizOpen(false);
+                  setNeedStarNotice(false);
+                }}
               />
             )}
           </>

@@ -68,6 +68,13 @@ export function InteractiveMap({
   const markersLayerRef = useRef<any>(null);
   const linesLayerRef = useRef<any>(null);
   const isMountedRef = useRef<boolean>(false);
+  const onMapClickRef = useRef(onMapClick);
+  const disabledRef = useRef(disabled);
+
+  useEffect(() => {
+    onMapClickRef.current = onMapClick;
+    disabledRef.current = disabled;
+  }, [onMapClick, disabled]);
 
   const [geojsonData, setGeojsonData] = useState<any>(null);
   const [leafletReady, setLeafletReady] = useState<boolean>(false);
@@ -155,8 +162,8 @@ export function InteractiveMap({
 
     // Map click handler
     map.on('click', (e: any) => {
-      if (onMapClick) {
-        onMapClick(e.latlng.lat, e.latlng.lng);
+      if (!disabledRef.current && onMapClickRef.current) {
+        onMapClickRef.current(e.latlng.lat, e.latlng.lng);
       }
     });
 
@@ -166,6 +173,17 @@ export function InteractiveMap({
       map.remove();
       mapInstanceRef.current = null;
     };
+  }, [leafletReady]);
+
+  // Keep Leaflet viewport synced when mounted/resized inside dialogs or tabs
+  useEffect(() => {
+    const el = mapContainerRef.current;
+    if (!el || typeof ResizeObserver === 'undefined') return;
+    const observer = new ResizeObserver(() => {
+      mapInstanceRef.current?.invalidateSize();
+    });
+    observer.observe(el);
+    return () => observer.disconnect();
   }, [leafletReady]);
 
   // Invalidate size on fullscreen change
