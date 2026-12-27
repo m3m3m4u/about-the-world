@@ -37,18 +37,6 @@ export default function HomePage() {
         'General geographical topics, continents, oceans, and zones.',
     },
     {
-      id: 'quiz',
-      href: '/quiz',
-      icon: BookOpen,
-      title: language === 'de' ? 'Wissensquiz' : language === 'fr' ? 'Quiz général' : language === 'es' ? 'Quiz general' : language === 'it' ? 'Quiz generale' : 'Knowledge Quiz',
-      desc:
-        language === 'de' ? 'Gemeinsamer Fragenkatalog für alle Fächer – mit fairer Kategorie-Gewichtung und 5 Sprachen.' :
-        language === 'fr' ? 'Catalogue de questions unifié pour toutes les matières en 5 langues.' :
-        language === 'es' ? 'Catálogo unificado de preguntas para todas las materias en 5 idiomas.' :
-        language === 'it' ? 'Catalogo unificato di domande per tutte le materie in 5 lingue.' :
-        'Unified question catalog across all subjects in 5 languages with fair category weighting.',
-    },
-    {
       id: 'geography-quiz',
       href: '/geographie-quiz',
       icon: BookOpen,

@@ -86,7 +86,6 @@ export default function QuizDialog({
 
   const [activity, setActivity] = useState<'questions' | 'map'>(initialActivity);
   const [celebrating, setCelebrating] = useState(false);
-  const [subject, setSubject] = useState('all');
   const [category, setCategory] = useState('all');
   const [difficulty, setDifficulty] = useState('all');
 
@@ -108,7 +107,7 @@ export default function QuizDialog({
   }, []);
 
   const loadQuestion = useCallback(
-    async (nextSubject: string, nextCategory: string, nextDifficulty: string) => {
+    async (nextCategory: string, nextDifficulty: string) => {
       abortRef.current?.abort();
       const controller = new AbortController();
       abortRef.current = controller;
@@ -121,7 +120,6 @@ export default function QuizDialog({
       setCelebrating(false);
 
       const query = new URLSearchParams({ lang: language });
-      if (nextSubject !== 'all') query.set('subject', nextSubject);
       if (nextCategory !== 'all') query.set('category', nextCategory);
       if (nextDifficulty !== 'all') query.set('difficulty', nextDifficulty);
       if (seenIdsRef.current.length > 0) {
@@ -166,7 +164,6 @@ export default function QuizDialog({
 
     async function initialLoad() {
       const query = new URLSearchParams({ lang: language });
-      if (subject !== 'all') query.set('subject', subject);
       if (category !== 'all') query.set('category', category);
       if (difficulty !== 'all') query.set('difficulty', difficulty);
       if (seenIdsRef.current.length > 0) {
@@ -195,42 +192,27 @@ export default function QuizDialog({
 
     initialLoad();
     return () => controller.abort();
-  }, [activity, language, subject, category, difficulty, question]);
+  }, [activity, language, category, difficulty, question]);
 
   const availableCategories = useMemo(() => {
     if (!facets) return [];
-    if (subject === 'all') {
-      return facets.categories.map((cat) => ({
-        key: cat.key,
-        label: cat.label,
-        count: cat.total,
-      }));
-    }
-    return facets.categories
-      .filter((cat) => (cat.countsBySubject[subject as keyof typeof cat.countsBySubject] ?? 0) > 0)
-      .map((cat) => ({
-        key: cat.key,
-        label: cat.label,
-        count: cat.countsBySubject[subject as keyof typeof cat.countsBySubject] ?? 0,
-      }));
-  }, [facets, subject]);
+    return facets.categories.map(({ key, label, total }) => ({ key, label, count: total }));
+  }, [facets]);
 
   const difficultyCounts = useMemo(() => {
     const counts: Record<DifficultyKey, number> = { easy: 0, medium: 0, hard: 0 };
     if (!facets) return counts;
     for (const entry of facets.matrix) {
-      if (subject !== 'all' && entry.subject !== subject) continue;
       if (category !== 'all' && entry.category !== category) continue;
       counts[entry.difficulty] += entry.count;
     }
     return counts;
-  }, [facets, subject, category]);
+  }, [facets, category]);
 
-  const countForCombo = (s: string, c: string, d: string) => {
+  const countForCombo = (c: string, d: string) => {
     if (!facets) return 0;
     let total = 0;
     for (const entry of facets.matrix) {
-      if (s !== 'all' && entry.subject !== s) continue;
       if (c !== 'all' && entry.category !== c) continue;
       if (d !== 'all' && entry.difficulty !== d) continue;
       total += entry.count;
@@ -238,34 +220,19 @@ export default function QuizDialog({
     return total;
   };
 
-  const handleSubjectChange = (nextSubject: string) => {
-    let nextCategory = category;
-    let nextDifficulty = difficulty;
-    if (nextCategory !== 'all' && countForCombo(nextSubject, nextCategory, 'all') === 0) {
-      nextCategory = 'all';
-    }
-    if (nextDifficulty !== 'all' && countForCombo(nextSubject, nextCategory, nextDifficulty) === 0) {
-      nextDifficulty = 'all';
-    }
-    setSubject(nextSubject);
-    setCategory(nextCategory);
-    setDifficulty(nextDifficulty);
-    loadQuestion(nextSubject, nextCategory, nextDifficulty);
-  };
-
   const handleCategoryChange = (nextCategory: string) => {
     let nextDifficulty = difficulty;
-    if (nextDifficulty !== 'all' && countForCombo(subject, nextCategory, nextDifficulty) === 0) {
+    if (nextDifficulty !== 'all' && countForCombo(nextCategory, nextDifficulty) === 0) {
       nextDifficulty = 'all';
     }
     setCategory(nextCategory);
     setDifficulty(nextDifficulty);
-    loadQuestion(subject, nextCategory, nextDifficulty);
+    loadQuestion(nextCategory, nextDifficulty);
   };
 
   const handleDifficultyChange = (nextDifficulty: string) => {
     setDifficulty(nextDifficulty);
-    loadQuestion(subject, category, nextDifficulty);
+    loadQuestion(category, nextDifficulty);
   };
 
   const handleAnswer = async (answerIndex: number) => {
@@ -328,7 +295,6 @@ export default function QuizDialog({
     }
   };
 
-  const totalAllQuestions = facets?.subjects.reduce((sum, s) => sum + s.count, 0) ?? 0;
   const displayStreak = celebrating ? STREAK_FOR_STAR : streak;
 
   return (
@@ -417,24 +383,6 @@ export default function QuizDialog({
         {activity === 'questions' && (
           <div className={styles.quizFilters}>
             <label className={styles.quizFilterField}>
-              <span>{t('subjectLabel')}</span>
-              <select
-                value={subject}
-                onChange={(e) => handleSubjectChange(e.target.value)}
-                disabled={loading || submitting || !facets}
-              >
-                <option value="all">
-                  {t('allSubjects')} ({totalAllQuestions.toLocaleString(language)})
-                </option>
-                {facets?.subjects.map((item) => (
-                  <option key={item.key} value={item.key}>
-                    {item.label} ({item.count.toLocaleString(language)})
-                  </option>
-                ))}
-              </select>
-            </label>
-
-            <label className={styles.quizFilterField}>
               <span>{t('categoryLabel')}</span>
               <select
                 value={category}
@@ -507,7 +455,7 @@ export default function QuizDialog({
             <button
               type="button"
               className={styles.quizActionPrimary}
-              onClick={() => loadQuestion(subject, category, difficulty)}
+              onClick={() => loadQuestion(category, difficulty)}
             >
               <RotateCcw size={16} />
               {t('retry')}
@@ -628,7 +576,7 @@ export default function QuizDialog({
                   type="button"
                   className={styles.quizActionPrimary}
                   disabled={loading || submitting}
-                  onClick={() => loadQuestion(subject, category, difficulty)}
+                  onClick={() => loadQuestion(category, difficulty)}
                 >
                   {t('nextQuestion')}
                   <ArrowRight size={16} />

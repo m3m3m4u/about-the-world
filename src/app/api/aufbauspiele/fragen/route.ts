@@ -8,7 +8,6 @@ import {
   isCategoryKey,
   isDifficultyKey,
   isLanguage,
-  isSubjectKey,
   pickGameQuestion,
   verifyGameQuestionAnswer,
 } from '@/lib/game-questions';
@@ -25,11 +24,9 @@ export async function GET(request: Request) {
   const langParam = params.get('lang') ?? 'de';
   const lang = isLanguage(langParam) ? langParam : 'de';
 
-  const rawSubject = params.get('subject');
   const rawCategory = params.get('category');
   const rawDifficulty = params.get('difficulty');
 
-  const subject = rawSubject && rawSubject !== 'all' && isSubjectKey(rawSubject) ? rawSubject : undefined;
   const category = rawCategory && rawCategory !== 'all' && isCategoryKey(rawCategory) ? rawCategory : undefined;
   const difficulty =
     rawDifficulty && rawDifficulty !== 'all' && isDifficultyKey(rawDifficulty) ? rawDifficulty : undefined;
@@ -41,9 +38,9 @@ export async function GET(request: Request) {
     .slice(0, 100);
 
   const facets = await getQuestionFacets(lang);
-  let picked = await pickGameQuestion({ language: lang, subject, category, difficulty, excludeIds });
-  if (!picked && (subject || category || difficulty)) {
-    picked = await pickGameQuestion({ language: lang, excludeIds });
+  let picked = await pickGameQuestion({ language: lang, subject: 'geography', category, difficulty, excludeIds });
+  if (!picked && (category || difficulty)) {
+    picked = await pickGameQuestion({ language: lang, subject: 'geography', excludeIds });
   }
   if (!picked) {
     return Response.json({ error: 'No questions available' }, { status: 404, headers: NO_STORE });

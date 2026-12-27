@@ -24,7 +24,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/praesidenten-der-usa', priority: 0.8, changeFrequency: 'weekly' },
     { path: '/us-bundesstaaten', priority: 0.8, changeFrequency: 'weekly' },
     { path: '/buchtipps', priority: 0.9, changeFrequency: 'weekly' },
-    { path: '/quiz', priority: 0.8, changeFrequency: 'weekly' },
     { path: '/stadtspiel', priority: 0.8, changeFrequency: 'weekly' },
     { path: '/farmspiel', priority: 0.8, changeFrequency: 'weekly' },
     { path: '/impressum', priority: 0.4, changeFrequency: 'yearly' },

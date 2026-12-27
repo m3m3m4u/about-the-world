@@ -281,7 +281,7 @@ export async function getQuestionFacets(language: Language): Promise<QuestionFac
   if (cached && cached.expiresAt > now) return cached.data;
 
   let matrix: QuestionFacetMatrixEntry[] = [];
-  const { collection, query } = await buildCollectionQuery({ language });
+  const { collection, query } = await buildCollectionQuery({ language, subject: 'geography' });
   const rows = await collection
     .aggregate<{ _id: { subject: SubjectKey; category: CategoryKey; difficulty: DifficultyKey }; count: number }>([
       { $match: query },
@@ -304,7 +304,7 @@ export async function getQuestionFacets(language: Language): Promise<QuestionFac
         count: row.count,
       }));
   } else {
-    const fallback = filterFallback(await loadFallbackQuestions(), { language });
+    const fallback = filterFallback(await loadFallbackQuestions(), { language, subject: 'geography' });
     const counts = new Map<string, QuestionFacetMatrixEntry>();
     for (const q of fallback) {
       const key = `${q.subject}|${q.category}|${q.difficulty}`;

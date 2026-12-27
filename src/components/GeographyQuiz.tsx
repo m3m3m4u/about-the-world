@@ -10,7 +10,6 @@ import type {
   DifficultyKey,
   QuestionFacets,
   QuizRoundItem,
-  SubjectKey,
 } from '@/lib/game-questions';
 import { FlagIcon } from '@/components/FlagIcon';
 import {
@@ -63,33 +62,13 @@ const LANGUAGE_OPTIONS: { code: Language; label: string }[] = [
 ];
 
 const UI_TEXT = {
-  geoTitle: {
-    de: 'Geographie- & Wissensquiz',
-    en: 'Geography & Knowledge Quiz',
-    fr: 'Quiz de Géographie & Culture Générale',
-    es: 'Quiz de Geografía y Cultura General',
-    it: 'Quiz di Geografia e Cultura Generale',
-  },
-  allTitle: {
-    de: 'Großes Wissensquiz (alle Fächer)',
-    en: 'Multi-Subject Knowledge Quiz',
-    fr: 'Grand Quiz de Culture Générale',
-    es: 'Gran Quiz de Conocimientos',
-    it: 'Grande Quiz Multidisciplinare',
-  },
+  geoTitle: { de: 'Geographie-Quiz', en: 'Geography Quiz', fr: 'Quiz de géographie', es: 'Quiz de geografía', it: 'Quiz di geografia' },
   geoDesc: {
-    de: 'Trainiere dein Wissen mit über 2.400 Fragen aus dem gemeinsamen Quiz- & Spiele-Katalog. Geographie ist vorausgewählt – du kannst jederzeit weitere Fächer dazu wählen!',
-    en: 'Test your knowledge with over 2,400 questions from our unified quiz & game catalog. Geography is pre-selected — feel free to add more subjects anytime!',
-    fr: 'Testez vos connaissances avec plus de 2 400 questions issues du catalogue unifié. La géographie est présélectionnée — ajoutez d’autres matières quand vous voulez !',
-    es: 'Pon a prueba tus conocimientos con más de 2.400 preguntas del catálogo unificado. Geografía está preseleccionada; puedes añadir otras materias.',
-    it: 'Metti alla prova le tue conoscenze con oltre 2.400 domande del catalogo unificato. La geografia è preselezionata: puoi aggiungere altre materie.',
-  },
-  allDesc: {
-    de: 'Kombiniere Geographie, Biologie, Geschichte, Physik, Chemie, Politik, Psychologie, Philosophie und Allgemeinwissen – komplett in 5 Sprachen und mit fair gewichteten Kategorien.',
-    en: 'Combine geography, biology, history, physics, chemistry, politics, psychology, philosophy, and general knowledge — in 5 languages with fairly weighted categories.',
-    fr: 'Combinez géographie, biologie, histoire, physique, chimie, politique, psychologie, philosophie et culture générale en 5 langues avec une pondération équitable.',
-    es: 'Combina geografía, biología, historia, física, química, política, psicología, filosofía y cultura general en 5 idiomas con ponderación equilibrada.',
-    it: 'Combina geografia, biologia, storia, fisica, chimica, politica, psicologia, filosofia e cultura generale in 5 lingue con ponderazione equilibrata.',
+    de: 'Teste dein Geographiewissen zu Hauptstädten, Flüssen, Gebirgen und mehr.',
+    en: 'Test your geography knowledge of capitals, rivers, mountains and more.',
+    fr: 'Testez vos connaissances sur les capitales, les fleuves, les montagnes et bien plus encore.',
+    es: 'Pon a prueba tus conocimientos sobre capitales, ríos, montañas y mucho más.',
+    it: 'Metti alla prova le tue conoscenze su capitali, fiumi, montagne e molto altro.',
   },
   quizLang: {
     de: 'Sprache des Quiz',
@@ -98,33 +77,26 @@ const UI_TEXT = {
     es: 'Idioma del Quiz',
     it: 'Lingua del Quiz',
   },
-  subjectsHeading: {
-    de: '1. Fächer / Quizze auswählen',
-    en: '1. Select Subjects / Quizzes',
-    fr: '1. Choisir les matières / quiz',
-    es: '1. Elegir materias / cuestionarios',
-    it: '1. Scegli materie / quiz',
-  },
   categoriesHeading: {
-    de: '2. Themenbereiche auswählen',
-    en: '2. Select Categories',
-    fr: '2. Choisir les catégories',
-    es: '2. Elegir categorías',
-    it: '2. Scegli le categorie',
+    de: '1. Themenbereiche auswählen',
+    en: '1. Select Categories',
+    fr: '1. Choisir les catégories',
+    es: '1. Elegir categorías',
+    it: '1. Scegli le categorie',
   },
   difficultyHeading: {
-    de: '3. Schwierigkeitsgrad',
-    en: '3. Difficulty',
-    fr: '3. Difficulté',
-    es: '3. Dificultad',
-    it: '3. Difficoltà',
+    de: '2. Schwierigkeitsgrad',
+    en: '2. Difficulty',
+    fr: '2. Difficulté',
+    es: '2. Dificultad',
+    it: '2. Difficoltà',
   },
   countHeading: {
-    de: '4. Anzahl der Fragen',
-    en: '4. Number of Questions',
-    fr: '4. Nombre de questions',
-    es: '4. Número de preguntas',
-    it: '4. Numero di domande',
+    de: '3. Anzahl der Fragen',
+    en: '3. Number of Questions',
+    fr: '3. Nombre de questions',
+    es: '3. Número de preguntas',
+    it: '3. Numero di domande',
   },
   fairNote: {
     de: 'Alle gewählten Kategorien (inkl. Karten & Orientierung) werden pro Runde gleichmäßig gewichtet.',
@@ -134,17 +106,16 @@ const UI_TEXT = {
     it: 'Tutte le categorie scelte (inclusa Carte e orientamento) sono ponderate equamente.',
   },
   selectAll: { de: 'Alle auswählen', en: 'Select All', fr: 'Tout sélectionner', es: 'Seleccionar todo', it: 'Seleziona tutto' },
-  onlyGeo: { de: 'Nur Geographie', en: 'Geography only', fr: 'Géographie seule', es: 'Solo geografía', it: 'Solo geografia' },
   reset: { de: 'Zurücksetzen', en: 'Reset', fr: 'Réinitialiser', es: 'Restablecer', it: 'Reimposta' },
   questions: { de: 'Fragen', en: 'Questions', fr: 'Questions', es: 'Preguntas', it: 'Domande' },
   all: { de: 'Alle', en: 'All', fr: 'Toutes', es: 'Todas', it: 'Tutte' },
   totalPool: { de: 'Ausgewählter Fragenpool:', en: 'Selected question pool:', fr: 'Questions disponibles :', es: 'Preguntas disponibles:', it: 'Domande disponibili:' },
   needSelection: {
-    de: 'Bitte mindestens ein Fach, eine Kategorie und eine Stufe wählen!',
-    en: 'Please select at least one subject, category, and difficulty!',
-    fr: 'Veuillez choisir au moins une matière, une catégorie et un niveau !',
-    es: '¡Elige al menos una materia, categoría y nivel!',
-    it: 'Seleziona almeno una materia, categoria e difficoltà!',
+    de: 'Bitte mindestens eine Kategorie und eine Stufe wählen!',
+    en: 'Please select at least one category and difficulty level!',
+    fr: 'Veuillez choisir au moins une catégorie et un niveau !',
+    es: '¡Elige al menos una categoría y un nivel!',
+    it: 'Seleziona almeno una categoria e un livello di difficoltà!',
   },
   start: { de: 'Quiz starten', en: 'Start Quiz', fr: 'Démarrer le quiz', es: 'Iniciar Quiz', it: 'Avvia Quiz' },
   loading: { de: 'Fragen werden geladen …', en: 'Loading questions…', fr: 'Chargement des questions…', es: 'Cargando preguntas…', it: 'Caricamento domande…' },
@@ -212,7 +183,7 @@ const UI_TEXT = {
   bestStreak: { de: 'Beste Serie:', en: 'Best streak:', fr: 'Meilleure série :', es: 'Mejor racha:', it: 'Miglior serie:' },
 } as const;
 
-export function GeographyQuiz({ initialSubject = 'geography' }: { initialSubject?: SubjectKey | 'all' }) {
+export function GeographyQuiz() {
   const { language, setLanguage } = useLanguage();
   const tx = (key: keyof typeof UI_TEXT) => UI_TEXT[key][language] || UI_TEXT[key].de;
 
@@ -220,9 +191,6 @@ export function GeographyQuiz({ initialSubject = 'geography' }: { initialSubject
   const [facetsLoading, setFacetsLoading] = useState<boolean>(true);
   const [facetsError, setFacetsError] = useState<boolean>(false);
 
-  const [selectedSubjects, setSelectedSubjects] = useState<SubjectKey[]>(
-    initialSubject === 'all' ? [] : [initialSubject],
-  );
   const [selectedCategories, setSelectedCategories] = useState<CategoryKey[]>([]);
   const [selectedDifficulties, setSelectedDifficulties] = useState<DifficultyKey[]>([
     'easy',
@@ -251,7 +219,6 @@ export function GeographyQuiz({ initialSubject = 'geography' }: { initialSubject
   // Highscore state
   const [playerName, setPlayerName] = useState<string>('');
   const [highscores, setHighscores] = useState<HighscoreItem[]>([]);
-  const [hsFilter, setHsFilter] = useState<string>('alle');
   const [isSavingHs, setIsSavingHs] = useState<boolean>(false);
   const [hasSavedHs, setHasSavedHs] = useState<boolean>(false);
   const [saveSuccessMsg, setSaveSuccessMsg] = useState<string | null>(null);
@@ -325,18 +292,7 @@ export function GeographyQuiz({ initialSubject = 'geography' }: { initialSubject
 
         if (!initializedRef.current) {
           initializedRef.current = true;
-          const initialSubs: SubjectKey[] =
-            initialSubject === 'all'
-              ? data.facets.subjects.map((s) => s.key)
-              : data.facets.subjects.some((s) => s.key === initialSubject)
-                ? [initialSubject]
-                : data.facets.subjects.map((s) => s.key);
-          const subSet = new Set(initialSubs);
-          const initialCats = data.facets.categories
-            .filter((cat) => cat.subjects.some((s) => subSet.has(s)))
-            .map((cat) => cat.key);
-          setSelectedSubjects(initialSubs);
-          setSelectedCategories(initialCats);
+          setSelectedCategories(data.facets.categories.map((cat) => cat.key));
         }
       } catch {
         if (!signal?.aborted) setFacetsError(true);
@@ -344,7 +300,7 @@ export function GeographyQuiz({ initialSubject = 'geography' }: { initialSubject
         if (!signal?.aborted) setFacetsLoading(false);
       }
     },
-    [initialSubject],
+    [],
   );
 
   useEffect(() => {
@@ -356,91 +312,45 @@ export function GeographyQuiz({ initialSubject = 'geography' }: { initialSubject
     return () => controller.abort();
   }, [language, loadFacets]);
 
-  const categoriesForSubjects = useMemo(() => {
-    if (!facets || selectedSubjects.length === 0) return [];
-    const subSet = new Set(selectedSubjects);
+  const availableCategories = useMemo(() => {
+    if (!facets) return [];
     const diffSet = new Set(selectedDifficulties);
     return facets.categories
-      .filter((cat) => cat.subjects.some((s) => subSet.has(s)))
       .map((cat) => {
         const count = facets.matrix.reduce((sum, entry) => {
           if (entry.category !== cat.key) return sum;
-          if (!subSet.has(entry.subject)) return sum;
           if (diffSet.size > 0 && !diffSet.has(entry.difficulty)) return sum;
           return sum + entry.count;
         }, 0);
         return { ...cat, filteredCount: count };
       });
-  }, [facets, selectedSubjects, selectedDifficulties]);
+  }, [facets, selectedDifficulties]);
 
   const difficultyCounts = useMemo(() => {
     const counts: Record<DifficultyKey, number> = { easy: 0, medium: 0, hard: 0 };
-    if (!facets || selectedSubjects.length === 0 || selectedCategories.length === 0) return counts;
-    const subSet = new Set(selectedSubjects);
+    if (!facets || selectedCategories.length === 0) return counts;
     const catSet = new Set(selectedCategories);
     for (const entry of facets.matrix) {
-      if (subSet.has(entry.subject) && catSet.has(entry.category)) {
+      if (catSet.has(entry.category)) {
         counts[entry.difficulty] += entry.count;
       }
     }
     return counts;
-  }, [facets, selectedSubjects, selectedCategories]);
+  }, [facets, selectedCategories]);
 
   const totalPoolCount = useMemo(() => {
-    if (!facets || selectedSubjects.length === 0 || selectedCategories.length === 0 || selectedDifficulties.length === 0) {
+    if (!facets || selectedCategories.length === 0 || selectedDifficulties.length === 0) {
       return 0;
     }
-    const subSet = new Set(selectedSubjects);
     const catSet = new Set(selectedCategories);
     const diffSet = new Set(selectedDifficulties);
     return facets.matrix.reduce((sum, entry) => {
-      if (subSet.has(entry.subject) && catSet.has(entry.category) && diffSet.has(entry.difficulty)) {
+      if (catSet.has(entry.category) && diffSet.has(entry.difficulty)) {
         return sum + entry.count;
       }
       return sum;
     }, 0);
-  }, [facets, selectedSubjects, selectedCategories, selectedDifficulties]);
-
-  const toggleSubject = (subKey: SubjectKey) => {
-    if (!facets) return;
-    setSelectedSubjects((prev) => {
-      const exists = prev.includes(subKey);
-      const next = exists ? prev.filter((s) => s !== subKey) : [...prev, subKey];
-      const nextSet = new Set(next);
-      setSelectedCategories((prevCats) => {
-        if (!exists) {
-          const addedCats = facets.categories
-            .filter((cat) => cat.subjects.includes(subKey))
-            .map((cat) => cat.key);
-          return Array.from(new Set([...prevCats, ...addedCats]));
-        }
-        return prevCats.filter((catKey) => {
-          const catMeta = facets.categories.find((c) => c.key === catKey);
-          return catMeta ? catMeta.subjects.some((s) => nextSet.has(s)) : false;
-        });
-      });
-      return next;
-    });
-  };
-
-  const selectAllSubjects = () => {
-    if (!facets) return;
-    setSelectedSubjects(facets.subjects.map((s) => s.key));
-    setSelectedCategories(facets.categories.map((c) => c.key));
-  };
-
-  const selectOnlyGeography = () => {
-    if (!facets) return;
-    setSelectedSubjects(['geography']);
-    setSelectedCategories(
-      facets.categories.filter((c) => c.subjects.includes('geography')).map((c) => c.key),
-    );
-  };
-
-  const clearSubjects = () => {
-    setSelectedSubjects([]);
-    setSelectedCategories([]);
-  };
+  }, [facets, selectedCategories, selectedDifficulties]);
 
   const toggleCategory = (catKey: CategoryKey) => {
     setSelectedCategories((prev) =>
@@ -449,7 +359,7 @@ export function GeographyQuiz({ initialSubject = 'geography' }: { initialSubject
   };
 
   const selectAllCategories = () => {
-    setSelectedCategories(categoriesForSubjects.map((c) => c.key));
+    setSelectedCategories(availableCategories.map((c) => c.key));
   };
 
   const toggleDifficulty = (diff: DifficultyKey) => {
@@ -466,7 +376,6 @@ export function GeographyQuiz({ initialSubject = 'geography' }: { initialSubject
     const effectiveCount = Math.min(selectedQuestionCount, totalPoolCount, 100);
     const params = new URLSearchParams({
       lang: language,
-      subjects: selectedSubjects.join(','),
       categories: selectedCategories.join(','),
       difficulties: selectedDifficulties.join(','),
       count: String(effectiveCount),
@@ -500,7 +409,6 @@ export function GeographyQuiz({ initialSubject = 'geography' }: { initialSubject
     starting,
     selectedQuestionCount,
     language,
-    selectedSubjects,
     selectedCategories,
     selectedDifficulties,
   ]);
@@ -595,16 +503,15 @@ export function GeographyQuiz({ initialSubject = 'geography' }: { initialSubject
       // Ignore storage errors
     }
 
-    const allSubSelected = !!facets && selectedSubjects.length === facets.subjects.length;
     const allCatSelected =
-      categoriesForSubjects.length > 0 && selectedCategories.length === categoriesForSubjects.length;
+      availableCategories.length > 0 && selectedCategories.length === availableCategories.length;
 
     const newHsEntry: HighscoreItem = {
       name: finalName,
       score,
       totalQuestions: roundItems.length,
       percentage: Math.round((score / Math.max(1, roundItems.length)) * 100),
-      subjects: allSubSelected ? ['alle'] : selectedSubjects,
+      subjects: ['geography'],
       categories: allCatSelected ? ['alle'] : selectedCategories,
       timeSpentSeconds: totalTimeSpent,
       createdAt: new Date().toISOString(),
@@ -645,13 +552,6 @@ export function GeographyQuiz({ initialSubject = 'geography' }: { initialSubject
     return facets?.categories.find((c) => c.key === key)?.label ?? key;
   };
 
-  const filteredHighscores = useMemo(() => {
-    if (hsFilter === 'alle') return highscores;
-    return highscores.filter((h) => {
-      const subs = h.subjects && h.subjects.length > 0 ? h.subjects : ['geography'];
-      return subs.includes(hsFilter) || subs.includes('alle');
-    });
-  }, [highscores, hsFilter]);
 
   const maxSelectableCount = Math.min(totalPoolCount, 100);
 
@@ -659,14 +559,13 @@ export function GeographyQuiz({ initialSubject = 'geography' }: { initialSubject
   // RENDER: CONFIGURATION SCREEN
   // =============================================================
   if (gameState === 'config') {
-    const showAllTitle = initialSubject === 'all' || selectedSubjects.length !== 1 || selectedSubjects[0] !== 'geography';
 
     return (
       <div className="flagquiz-container">
         <div className="info-box-section">
-          <h2>{showAllTitle ? tx('allTitle') : tx('geoTitle')}</h2>
+          <h2>{tx('geoTitle')}</h2>
           <p style={{ fontSize: '14px', lineHeight: 1.6, marginTop: 8 }}>
-            {showAllTitle ? tx('allDesc') : tx('geoDesc')}
+            {tx('geoDesc')}
           </p>
 
           <div
@@ -744,52 +643,13 @@ export function GeographyQuiz({ initialSubject = 'geography' }: { initialSubject
             </div>
           ) : (
             <>
-              {/* 1. Subjects */}
-              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8, marginBottom: 12 }}>
-                <h3 className="flagquiz-section-title" style={{ margin: 0, border: 'none' }}>
-                  {tx('subjectsHeading')}
-                </h3>
-                <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
-                  <button type="button" onClick={selectAllSubjects} className="flagquiz-secondary-btn" style={{ fontSize: 12, padding: '4px 10px' }}>
-                    {tx('selectAll')}
-                  </button>
-                  <button type="button" onClick={selectOnlyGeography} className="flagquiz-secondary-btn" style={{ fontSize: 12, padding: '4px 10px' }}>
-                    {tx('onlyGeo')}
-                  </button>
-                  <button type="button" onClick={clearSubjects} className="flagquiz-secondary-btn" style={{ fontSize: 12, padding: '4px 10px', background: 'transparent' }}>
-                    {tx('reset')}
-                  </button>
-                </div>
-              </div>
-
-              <div className="continent-select-grid" style={{ gridTemplateColumns: 'repeat(auto-fill, minmax(190px, 1fr))', marginBottom: 22 }}>
-                {facets.subjects.map((sub) => {
-                  const isSelected = selectedSubjects.includes(sub.key);
-                  return (
-                    <button
-                      key={sub.key}
-                      type="button"
-                      onClick={() => toggleSubject(sub.key)}
-                      className={`continent-chip-btn ${isSelected ? 'selected' : ''}`}
-                    >
-                      <div className="continent-chip-info">
-                        <span style={{ fontSize: '14.5px', color: isSelected ? 'var(--green-dark)' : 'var(--text-color)' }}>
-                          {sub.label}
-                        </span>
-                      </div>
-                      <span className="continent-chip-count">{sub.count.toLocaleString(language)}</span>
-                    </button>
-                  );
-                })}
-              </div>
-
-              {/* 2. Categories */}
+              {/* 1. Categories */}
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8, marginBottom: 8 }}>
                 <h3 className="flagquiz-section-title" style={{ margin: 0, border: 'none' }}>
                   {tx('categoriesHeading')}
                 </h3>
                 <div style={{ display: 'flex', gap: 8 }}>
-                  <button type="button" onClick={selectAllCategories} className="flagquiz-secondary-btn" style={{ fontSize: 12, padding: '4px 10px' }} disabled={categoriesForSubjects.length === 0}>
+                  <button type="button" onClick={selectAllCategories} className="flagquiz-secondary-btn" style={{ fontSize: 12, padding: '4px 10px' }} disabled={availableCategories.length === 0}>
                     {tx('selectAll')}
                   </button>
                   <button type="button" onClick={() => setSelectedCategories([])} className="flagquiz-secondary-btn" style={{ fontSize: 12, padding: '4px 10px', background: 'transparent' }}>
@@ -804,7 +664,7 @@ export function GeographyQuiz({ initialSubject = 'geography' }: { initialSubject
               </p>
 
               <div className="continent-select-grid" style={{ gridTemplateColumns: 'repeat(auto-fill, minmax(220px, 1fr))' }}>
-                {categoriesForSubjects.map((cat) => {
+                {availableCategories.map((cat) => {
                   const isSelected = selectedCategories.includes(cat.key);
                   return (
                     <button
@@ -824,7 +684,7 @@ export function GeographyQuiz({ initialSubject = 'geography' }: { initialSubject
                 })}
               </div>
 
-              {/* 3. Difficulties */}
+              {/* 2. Difficulties */}
               <h3 className="flagquiz-section-title">{tx('difficultyHeading')}</h3>
               <div className="flagquiz-count-row" style={{ marginBottom: 18 }}>
                 {facets.difficulties.map((diff) => {
@@ -842,7 +702,7 @@ export function GeographyQuiz({ initialSubject = 'geography' }: { initialSubject
                 })}
               </div>
 
-              {/* 4. Count */}
+              {/* 3. Count */}
               <h3 className="flagquiz-section-title">{tx('countHeading')}</h3>
               <div className="flagquiz-count-row">
                 {[10, 20, 50].map((num) => (
@@ -901,28 +761,9 @@ export function GeographyQuiz({ initialSubject = 'geography' }: { initialSubject
         <div className="dashboard-section" style={{ marginTop: 28 }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 10, marginBottom: 16 }}>
             <h2 style={{ margin: 0 }}>{tx('leaderboard')}</h2>
-            <div className="highscore-filter-tabs" style={{ margin: 0 }}>
-              <button
-                type="button"
-                onClick={() => setHsFilter('alle')}
-                className={`highscore-filter-btn ${hsFilter === 'alle' ? 'active' : ''}`}
-              >
-                {tx('overall')}
-              </button>
-              {facets?.subjects.map((sub) => (
-                <button
-                  key={sub.key}
-                  type="button"
-                  onClick={() => setHsFilter(sub.key)}
-                  className={`highscore-filter-btn ${hsFilter === sub.key ? 'active' : ''}`}
-                >
-                  {sub.label}
-                </button>
-              ))}
-            </div>
           </div>
 
-          {filteredHighscores.length === 0 ? (
+          {highscores.length === 0 ? (
             <p style={{ textAlign: 'center', color: 'var(--text-muted)', padding: '24px 0' }}>
               {tx('noScores')}
             </p>
@@ -940,7 +781,7 @@ export function GeographyQuiz({ initialSubject = 'geography' }: { initialSubject
                   </tr>
                 </thead>
                 <tbody>
-                  {filteredHighscores.slice(0, 15).map((entry, idx) => {
+                  {highscores.slice(0, 15).map((entry, idx) => {
                     const rank = idx + 1;
                     const subs = entry.subjects && entry.subjects.length > 0 ? entry.subjects : ['geography'];
                     return (

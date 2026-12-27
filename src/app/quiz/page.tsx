@@ -1,29 +1,5 @@
-'use client';
-
-import React from 'react';
-import Link from 'next/link';
-import { SiteLayout } from '@/components/SiteLayout';
-import { GeographyQuiz } from '@/components/GeographyQuiz';
-import { useLanguage } from '@/context/LanguageContext';
-import { ArrowLeft } from 'lucide-react';
+import { redirect } from 'next/navigation';
 
 export default function QuizHubPage() {
-  const { t } = useLanguage();
-
-  return (
-    <SiteLayout activeSection="quiz">
-      <div style={{ marginBottom: 20 }}>
-        <Link
-          href="/"
-          className="nav-btn active"
-          style={{ textDecoration: 'none', display: 'inline-flex', alignItems: 'center', gap: 6 }}
-        >
-          <ArrowLeft style={{ width: 15, height: 15 }} />
-          <span>{t.backToOverview}</span>
-        </Link>
-      </div>
-
-      <GeographyQuiz initialSubject="all" />
-    </SiteLayout>
-  );
+  redirect('/geographie-quiz');
 }

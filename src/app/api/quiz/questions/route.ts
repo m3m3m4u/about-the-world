@@ -4,7 +4,6 @@ import {
   isCategoryKey,
   isDifficultyKey,
   isLanguage,
-  isSubjectKey,
   pickQuizRound,
   verifyGameQuestionAnswer,
 } from '@/lib/game-questions';
@@ -26,13 +25,9 @@ export async function GET(request: Request) {
     return Response.json({ facets }, { headers: NO_STORE });
   }
 
-  const subjectsParam = params.get('subjects');
   const categoriesParam = params.get('categories');
   const difficultiesParam = params.get('difficulties');
 
-  const subjects = subjectsParam
-    ? subjectsParam.split(',').map((s) => s.trim()).filter(isSubjectKey)
-    : undefined;
   const categories = categoriesParam
     ? categoriesParam.split(',').map((c) => c.trim()).filter(isCategoryKey)
     : undefined;
@@ -45,7 +40,7 @@ export async function GET(request: Request) {
 
   const round = await pickQuizRound({
     language: lang,
-    subjects,
+    subjects: ['geography'],
     categories,
     difficulties,
     count,
