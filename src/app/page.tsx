@@ -144,18 +144,6 @@ export default function HomePage() {
         language === 'it' ? 'Tutti i 50 stati degli USA con capitali ed esercizi interattivi sulle mappe.' :
         'All 50 US states with capitals and interactive map exercises.',
     },
-    {
-      id: 'buchtipps',
-      href: '/buchtipps',
-      icon: BookOpen,
-      title: t.navBuchtipps,
-      desc:
-        language === 'de' ? 'Kuratierte Buchempfehlungen zu Geographie, Geschichte, Biologie und KI im Unterricht.' :
-        language === 'fr' ? 'Sélection de livres recommandés en géographie, histoire, biologie et IA à l\'école.' :
-        language === 'es' ? 'Libros recomendados sobre geografía, historia, biología e IA en el aula.' :
-        language === 'it' ? 'Libri consigliati su geografia, storia, biologia e IA nella didattica.' :
-        'Curated book recommendations on geography, world history, biology, and AI in education.',
-    },
     { id: 'city', href: '/stadtspiel', icon: Building2, title: label(language, 'city'), desc: label(language, 'cityDesc') },
     { id: 'farm', href: '/farmspiel', icon: Tractor, title: label(language, 'farm'), desc: label(language, 'farmDesc') },
   ];

@@ -4,8 +4,10 @@ import Link from 'next/link';
 import { ArrowRight, FileText } from 'lucide-react';
 import { useMemo } from 'react';
 import { useLanguage } from '@/context/LanguageContext';
-import { WORKSHEETS, WorksheetSubject } from '@/lib/arbeitsblaetter';
+import type { WorksheetSubject } from '@/lib/arbeitsblaetter';
+import { useWorksheets } from './useWorksheets';
 import { getWorksheetUi } from '@/lib/arbeitsblaetter';
+import styles from './worksheets.module.css';
 import WorksheetLinkCard from './WorksheetLinkCard';
 
 interface RelatedWorksheetsProps {
@@ -13,29 +15,32 @@ interface RelatedWorksheetsProps {
   keywords?: string[];
   subject: WorksheetSubject;
   maxItems?: number;
+  requireMatch?: boolean;
 }
 
 function normalize(value: string) {
   return value.toLocaleLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 }
 
-export default function RelatedWorksheets({ topic, keywords = [], subject, maxItems = 3 }: RelatedWorksheetsProps) {
+export default function RelatedWorksheets({ topic, keywords = [], subject, maxItems = 3, requireMatch = false }: RelatedWorksheetsProps) {
   const { language } = useLanguage();
   const ui = getWorksheetUi(language);
+  const { items: catalog } = useWorksheets(language);
   const items = useMemo(() => {
-    const terms = [topic, ...keywords].map(normalize).filter((term) => term.length > 2);
-    const relevant = WORKSHEETS
+    const terms = Array.from(new Set([topic, ...keywords].map(normalize).filter((term) => term.length > 2)));
+    const relevant = catalog
       .filter((item) => item.subject === subject)
       .map((item) => {
         const searchable = normalize(`${item.title} ${item.description} ${item.topics.join(' ')}`);
         const score = terms.reduce((sum, term) => sum + (searchable.includes(term) ? 1 : 0), 0);
         return { item, score };
       })
+      .filter(({ score }) => !requireMatch || score > 0)
       .sort((a, b) => b.score - a.score)
       .slice(0, maxItems)
       .map(({ item }) => item);
     return relevant;
-  }, [keywords, maxItems, subject, topic]);
+  }, [catalog, keywords, maxItems, requireMatch, subject, topic]);
 
   if (!items.length) return null;
 
@@ -53,7 +58,7 @@ export default function RelatedWorksheets({ topic, keywords = [], subject, maxIt
           {ui.allWorksheets}<ArrowRight size={14} aria-hidden="true" />
         </Link>
       </div>
-      <div className="buchtipps-grid">
+      <div className={styles.grid}>
         {items.map((item) => <WorksheetLinkCard key={item.id} item={item} />)}
       </div>
     </section>

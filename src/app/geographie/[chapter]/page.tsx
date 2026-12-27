@@ -4,12 +4,15 @@ import React, { use } from 'react';
 import { SiteLayout } from '@/components/SiteLayout';
 import { GeographySection } from '@/components/GeographySection';
 import RelatedWorksheets from '@/components/arbeitsblaetter/RelatedWorksheets';
+import { useLanguage } from '@/context/LanguageContext';
+import chapters from '@/data/geography_complete.json';
 
 interface PageProps {
   params: Promise<{ chapter: string }>;
 }
 
 export default function GeographyChapterPage({ params }: PageProps) {
+  const { language } = useLanguage();
   const resolvedParams = use(params);
   const chapterSlug = (resolvedParams.chapter || '').toLowerCase();
 
@@ -37,10 +40,16 @@ export default function GeographyChapterPage({ params }: PageProps) {
 
   const chapterId = slugToChapterId[chapterSlug] || 'vulkanismus_erdbeben';
 
+  const chapter = chapters.find(entry => entry.id === chapterId) ?? chapters[0];
+  const title = chapter.title[language].replace(/^\d+\.\s*/, '');
+  const keywords = [title, chapter.title.de, chapter.title.en]
+    .flatMap(label => label.split(/[^\p{L}]+/u))
+    .filter(word => word.length >= 5);
+
   return (
     <SiteLayout activeSection="geography">
       <GeographySection initialChapterId={chapterId} />
-      <RelatedWorksheets subject="geographie" topic={chapterSlug.replaceAll('-', ' ')} keywords={[chapterSlug, chapterId.replaceAll('_', ' '), 'Geographie']} />
+      <RelatedWorksheets subject="geographie" topic={title} keywords={keywords} requireMatch />
     </SiteLayout>
   );
 }
