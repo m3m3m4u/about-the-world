@@ -3,6 +3,7 @@
 import React, { use } from 'react';
 import { SiteLayout } from '@/components/SiteLayout';
 import { GeographySection } from '@/components/GeographySection';
+import RelatedWorksheets from '@/components/arbeitsblaetter/RelatedWorksheets';
 
 interface PageProps {
   params: Promise<{ chapter: string }>;
@@ -39,6 +40,7 @@ export default function GeographyChapterPage({ params }: PageProps) {
   return (
     <SiteLayout activeSection="geography">
       <GeographySection initialChapterId={chapterId} />
+      <RelatedWorksheets subject="geographie" topic={chapterSlug.replaceAll('-', ' ')} keywords={[chapterSlug, chapterId.replaceAll('_', ' '), 'Geographie']} />
     </SiteLayout>
   );
 }

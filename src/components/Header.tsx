@@ -33,6 +33,7 @@ export function Header({ activeSection }: HeaderProps) {
     { id: 'presidents', href: '/praesidenten-der-usa', label: t.navPresidents },
     { id: 'us-states', href: '/us-bundesstaaten', label: t.navUsStates },
     { id: 'buchtipps', href: '/buchtipps', label: t.navBuchtipps },
+    { id: 'arbeitsblaetter', href: '/arbeitsblaetter', label: t.navWorksheets },
     { id: 'city', href: '/stadtspiel', label: label(language, 'city') },
     { id: 'farm', href: '/farmspiel', label: label(language, 'farm') },
   ];

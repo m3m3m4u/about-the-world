@@ -7,9 +7,11 @@ import Link from 'next/link';
 import { SiteLayout } from '@/components/SiteLayout';
 import { useLanguage } from '@/context/LanguageContext';
 import { BUCHTIPPS_UI } from '@/lib/buchtipps/data';
+import { getWorksheetUi } from '@/lib/arbeitsblaetter';
 import { 
   Globe, 
   BookOpen, 
+  FileText,
   Compass, 
   Map, 
   ArrowRight,
@@ -268,6 +270,19 @@ export default function HomePage() {
           >
             {(BUCHTIPPS_UI[language] || BUCHTIPPS_UI.de).homeBannerBtn}
           </Link>
+        </div>
+      </section>
+
+      <section className="banner-card" style={{ marginTop: 12, marginBottom: 8 }}>
+        <div className="banner-inner">
+          <div className="banner-img-wrapper" style={{ background: 'rgba(46, 125, 50, 0.08)', color: 'var(--green-dark)', borderRadius: 8 }}>
+            <FileText size={38} strokeWidth={1.75} aria-hidden="true" />
+          </div>
+          <div className="banner-text">
+            <h3>{getWorksheetUi(language).bannerTitle}</h3>
+            <p>{getWorksheetUi(language).bannerDescription}</p>
+            <Link href="/arbeitsblaetter" className="button-link">{getWorksheetUi(language).allWorksheets}</Link>
+          </div>
         </div>
       </section>
 

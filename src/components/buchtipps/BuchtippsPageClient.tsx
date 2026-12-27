@@ -7,6 +7,8 @@ import { SiteLayout } from '@/components/SiteLayout';
 import BuchtippsExplorer from '@/components/buchtipps/BuchtippsExplorer';
 import { BUCHTIPPS_UI } from '@/lib/buchtipps/data';
 import { useLanguage } from '@/context/LanguageContext';
+import { FileText } from 'lucide-react';
+import { getWorksheetUi } from '@/lib/arbeitsblaetter';
 
 export default function BuchtippsPageClient() {
   const { language } = useLanguage();
@@ -51,6 +53,19 @@ export default function BuchtippsPageClient() {
 
       {/* Main Explorer (Search, Filter, Grid) */}
       <BuchtippsExplorer />
+
+      <section className="banner-card" style={{ marginTop: 24, marginBottom: 16 }}>
+        <div className="banner-inner">
+          <div className="banner-img-wrapper" style={{ background: 'rgba(46, 125, 50, 0.08)', color: 'var(--green-dark)', borderRadius: 8 }}>
+            <FileText size={36} strokeWidth={1.75} aria-hidden="true" />
+          </div>
+          <div className="banner-text">
+            <h3>{getWorksheetUi(language).bannerTitle}</h3>
+            <p>{getWorksheetUi(language).bannerDescription}</p>
+            <Link href="/arbeitsblaetter" className="button-link">{getWorksheetUi(language).allWorksheets}</Link>
+          </div>
+        </div>
+      </section>
 
       {/* Legal & Transparency Notice Banner */}
       <div className="buchtipp-legal-notice">

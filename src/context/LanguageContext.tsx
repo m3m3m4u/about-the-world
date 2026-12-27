@@ -18,6 +18,7 @@ export interface Translations {
   navGeographyQuiz: string;
   navMapQuiz: string;
   navBuchtipps: string;
+  navWorksheets: string;
   navContentsToggle: string;
   welcomeHeading: string;
   welcomeText: string;
@@ -259,6 +260,7 @@ export const translations: Record<Language, Translations> = {
     navGeographyQuiz: 'Geographie-Quiz',
     navMapQuiz: 'Kartenquiz',
     navBuchtipps: 'Buchtipps',
+    navWorksheets: 'Arbeitsblätter',
     navContentsToggle: 'Inhalte',
     welcomeHeading: 'Herzlich Willkommen auf about-the-world.org',
     welcomeText: 'Hier findest du zahlreiche Inhalte und interaktive Übungen rund um das Thema Geographie, Weltgeschichte und Politik. Lerne alles über die Länder und Kulturen dieser Erde!',
@@ -489,6 +491,7 @@ navBiology: 'Tiere- und Pflanzenquiz',
     navGeographyQuiz: 'Geography Quiz',
     navMapQuiz: 'Map Quiz',
     navBuchtipps: 'Book Tips',
+    navWorksheets: 'Worksheets',
     navContentsToggle: 'Contents',
     welcomeHeading: 'Welcome to about-the-world.org',
     welcomeText: 'Here you will find extensive educational content and interactive exercises around geography, world history, and politics. Learn everything about the countries and cultures of the world!',
@@ -719,6 +722,7 @@ navBiology: 'Tiere- und Pflanzenquiz',
     navGeographyQuiz: 'Quiz de Géographie',
     navMapQuiz: 'Quiz des Cartes',
     navBuchtipps: 'Livres recommandés',
+    navWorksheets: 'Fiches pédagogiques',
     navContentsToggle: 'Contenus',
     welcomeHeading: 'Bienvenue sur about-the-world.org',
     welcomeText: 'Vous trouverez ici des contenus éducatifs et des exercices interactifs sur la géographie, l\'histoire et la politique mondiale.',
@@ -949,6 +953,7 @@ navBiology: 'Tiere- und Pflanzenquiz',
     navGeographyQuiz: 'Quiz de Geografía',
     navMapQuiz: 'Quiz de Mapas',
     navBuchtipps: 'Libros recomendados',
+    navWorksheets: 'Fichas',
     navContentsToggle: 'Contenidos',
     welcomeHeading: 'Bienvenido a about-the-world.org',
     welcomeText: 'Aquí encontrarás contenidos educativos y ejercicios interactivos sobre geografía, historia mundial y política.',
@@ -1179,6 +1184,7 @@ navBiology: 'Tiere- und Pflanzenquiz',
     navGeographyQuiz: 'Quiz di Geografia',
     navMapQuiz: 'Quiz sulle Mappe',
     navBuchtipps: 'Libri consigliati',
+    navWorksheets: 'Schede didattiche',
     navContentsToggle: 'Contenuti',
     welcomeHeading: 'Benvenuti su about-the-world.org',
     welcomeText: 'Qui troverai contenuti didattici ed esercizi interattivi su geografia, storia del mondo e politica.',

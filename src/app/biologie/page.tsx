@@ -6,6 +6,7 @@ import { SiteLayout } from '@/components/SiteLayout';
 import { BiologySection } from '@/components/BiologySection';
 import { useLanguage } from '@/context/LanguageContext';
 import { ArrowLeft } from 'lucide-react';
+import RelatedWorksheets from '@/components/arbeitsblaetter/RelatedWorksheets';
 
 export default function BiologyPage() {
   const { t } = useLanguage();
@@ -24,6 +25,7 @@ export default function BiologyPage() {
       </div>
 
       <BiologySection />
+      <RelatedWorksheets subject="biologie" topic={t.biologyTitle} keywords={['Tiere', 'Pflanzen', 'Säugetiere', 'Insekten', 'Biology']} />
     </SiteLayout>
   );
 }

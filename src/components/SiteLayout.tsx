@@ -43,6 +43,10 @@ export function SiteLayout({ children, activeSection }: SiteLayoutProps) {
               {t.navBuchtipps}
             </Link>
             <span>•</span>
+            <Link href="/arbeitsblaetter" className="footer-cookie-btn" style={{ textDecoration: 'none' }}>
+              {t.navWorksheets}
+            </Link>
+            <span>•</span>
             <button
               type="button"
               onClick={() => setLegalType('impressum')}

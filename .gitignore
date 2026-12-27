@@ -49,8 +49,8 @@ yarn-error.log*
 next-env.d.ts
 
 # Migration & Helper Scripts
-/scripts/
-scripts/
+/scripts/*
+!/scripts/game-questions.mjs
 
 # Python cache
 __pycache__/

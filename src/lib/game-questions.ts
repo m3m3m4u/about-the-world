@@ -12,6 +12,7 @@ type Selection = {
 type GameQuestion = Required<Selection> & {
   _id: string;
   languageScope?: Language;
+  archivedDuplicateOf?: string;
   question: Text;
   correctAnswer: Text;
   wrongAnswers: [Text, Text, Text];
@@ -24,6 +25,7 @@ export async function getGameQuestions(selection: Selection, language: Language)
   const db = await getDatabase();
   const questions = await db.collection<GameQuestion>('game_questions').find({
     ...selection,
+    archivedDuplicateOf: { $exists: false },
     $or: [{ languageScope: { $exists: false } }, { languageScope: language }],
   }).sort({ _id: 1 }).toArray();
   return questions.map(q => ({

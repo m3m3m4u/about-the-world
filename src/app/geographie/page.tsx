@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { SiteLayout } from '@/components/SiteLayout';
 import { GeographySection } from '@/components/GeographySection';
 import { useLanguage } from '@/context/LanguageContext';
+import RelatedWorksheets from '@/components/arbeitsblaetter/RelatedWorksheets';
 
 export default function GeographyPage() {
   const { t } = useLanguage();
@@ -22,6 +23,7 @@ export default function GeographyPage() {
       </div>
 
       <GeographySection />
+      <RelatedWorksheets subject="geographie" topic={t.navGeography} keywords={['Klima', 'Europa', 'Länder', 'Erdkunde']} />
     </SiteLayout>
   );
 }

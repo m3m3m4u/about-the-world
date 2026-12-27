@@ -3,6 +3,8 @@
 import React, { use } from 'react';
 import { SiteLayout } from '@/components/SiteLayout';
 import { CountriesSection } from '@/components/CountriesSection';
+import RelatedWorksheets from '@/components/arbeitsblaetter/RelatedWorksheets';
+import { useLanguage } from '@/context/LanguageContext';
 
 interface PageProps {
   params: Promise<{ continent: string }>;
@@ -32,10 +34,12 @@ export default function ContinentPage({ params }: PageProps) {
   };
 
   const continentId = slugToContinentId[continentSlug] || 'europa';
+  const { t } = useLanguage();
 
   return (
     <SiteLayout activeSection="countries">
       <CountriesSection initialContinentId={continentId} />
+      <RelatedWorksheets subject="geographie" topic={t.navCountries} keywords={[continentId, 'Länder', 'Geographie']} />
     </SiteLayout>
   );
 }
